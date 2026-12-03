@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 09:25\n"
-"PO-Revision-Date: 2025-08-27 09:14+0000\n"
-"Last-Translator: Michal Pilař <michal@mediamonkey.com>\n"
+"PO-Revision-Date: 2026-12-03 17:51+0000\n"
+"Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
+"bot@bots.noreply.weblate.org>\n"
 "Language-Team: Czech <http://translations.mediamonkey.com/projects/"
 "mediamonkey-5-x/application/cs/>\n"
 "Language: cs\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Weblate 5.6.1\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Note: Added in 5.0.2
@@ -273,10 +274,8 @@ msgid "Close to tray"
 msgstr "Zavřít do systémové lišty"
 
 #: actions.js:860
-#, fuzzy
-#| msgid "Switch to mini/micro player"
 msgid "Switch to MiniPlayer"
-msgstr "Přepnout na mini/mikropřehrávač"
+msgstr "Přepnout do Minipřehrávače"
 
 #: actions.js:900
 msgid "MiniPlayer"
@@ -287,10 +286,8 @@ msgid "Menu bar"
 msgstr "Menu"
 
 #: actions.js:931
-#, fuzzy
-#| msgid "Migration Wizard"
 msgid "Navigation bar"
-msgstr "Průvodce migrací"
+msgstr "Navigační panel"
 
 #: actions.js:949 dialogs/dlgOptions.js:90
 msgid "Toolbar"
@@ -408,36 +405,32 @@ msgstr "&Organizovat soubory"
 
 #. whenLoaded promise is awaited directly in the dialog
 #: actions.js:1315
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Fill missing Album Artist"
-msgstr "Interpret alba"
+msgstr "Doplnit chybějícího interpreta alba"
 
 #: actions.js:1316
 msgid ""
 "Fills empty Album Artist fields from a unique existing Album Artist or a "
 "common track Artist."
 msgstr ""
+"Doplní prázdná pole Interpret alba z jediného existujícího interpreta alba "
+"nebo ze společného interpreta skladeb."
 
 #: actions.js:1328
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Set compilation flag"
-msgstr "Povolit kompilace"
+msgstr "Nastavit příznak kompilace"
 
 #: actions.js:1329
 msgid "Sets 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Nastaví u vybraných skladeb 'Součást kompilace'."
 
 #: actions.js:1341
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Clear compilation flag"
-msgstr "Povolit kompilace"
+msgstr "Zrušit příznak kompilace"
 
 #: actions.js:1342
 msgid "Clears 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Zruší u vybraných skladeb 'Součást kompilace'."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Measure the full content at the fixed CSS width, including the hidden warning.
@@ -459,21 +452,19 @@ msgid "&Clean ID3v1 and v2 tags"
 msgstr "&Vyčistit ID3v1 a v2 tagy"
 
 #: actions.js:1411
-#, fuzzy
-#| msgid "Remove image"
 msgid "&Remove tags"
-msgstr "Odstranit obrázek"
+msgstr "&Odstranit tagy"
 
 #: actions.js:1414
 msgid ""
 "Removes tags and embedded artwork while retaining metadata in the database."
 msgstr ""
+"Odstraní ze souborů tagy a vložené obrázky, metadata v databázi zůstanou "
+"zachována."
 
 #: actions.js:1428
-#, fuzzy
-#| msgid "Copy to"
 msgid "Copy tags"
-msgstr "Kopírovat do"
+msgstr "Kopírovat tagy"
 
 #: actions.js:1428 actions.js:1472 helpers/autoTagFramework.js:299
 msgid "artwork"
@@ -484,18 +475,20 @@ msgid ""
 "Copies metadata / artwork of a track so that it can be pasted into other "
 "tracks."
 msgstr ""
+"Zkopíruje metadata / obrázky skladby, aby je bylo možné vložit do jiných "
+"skladeb."
 
 #: actions.js:1472
-#, fuzzy
-#| msgid "Update tags"
 msgid "Paste tags"
-msgstr "Upravit tagy"
+msgstr "Vložit tagy"
 
 #: actions.js:1475
 msgid ""
 "Pastes copied metadata / artwork into the selected tracks, exactly as it was "
 "in the source track."
 msgstr ""
+"Vloží zkopírovaná metadata / obrázky do vybraných skladeb přesně tak, jak "
+"byly ve zdrojové skladbě."
 
 #. A failed save must leave the controls and edited values available for retry.
 #: actions.js:1492 actions.js:1532 actions.js:3193 actions.js:8408
@@ -508,62 +501,50 @@ msgid "Error"
 msgstr "Chyba"
 
 #: actions.js:1521 dialogs/dlgManageArtwork.js:8
-#, fuzzy
-#| msgid "artwork"
 msgid "Manage artwork"
-msgstr "obrázek"
+msgstr "Spravovat obrázky"
 
 #. Keep the original selection and finish each operation before starting the next.
 #: actions.js:1560
 msgid "Remove missing external artwork"
-msgstr ""
+msgstr "Odstranit chybějící externí obrázky"
 
 #: actions.js:1574
 msgid "Delete external artwork files if embedded artwork exists"
-msgstr ""
+msgstr "Smazat soubory externích obrázků, pokud existují vložené obrázky"
 
 #: actions.js:1588
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Move Cover (front) to top"
-msgstr "Obal (přední)"
+msgstr "Přesunout Obal (přední) na začátek"
 
 #: actions.js:1602
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move embedded artwork to top"
-msgstr "Konvertovat obrázek do"
+msgstr "Přesunout vložený obrázek na začátek"
 
 #: actions.js:1616
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move external artwork to top"
-msgstr "Konvertovat obrázek do"
+msgstr "Přesunout externí obrázek na začátek"
 
 #: actions.js:1630
 msgid "Embed external artwork"
-msgstr ""
+msgstr "Vložit externí obrázky do tagů"
 
 #: actions.js:1644
 msgid "Extract embedded artwork to file"
-msgstr ""
+msgstr "Extrahovat vložené obrázky do souboru"
 
 #: actions.js:1658 dialogs/dlgConvertArtwork.js:8
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Convert artwork"
-msgstr "Konvertovat obrázek do"
+msgstr "Konvertovat obrázky"
 
 #: actions.js:1692
-#, fuzzy
-#| msgid "Rebuild database"
 msgid "Rebuild artwork cache"
-msgstr "Obnovit databázi"
+msgstr "Znovu sestavit mezipaměť obrázků"
 
 #: actions.js:1706 dialogs/dlgPadNumbersWithZeros.js:8
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:39
 msgid "Pad numbers with leading zeros"
-msgstr ""
+msgstr "Doplnit čísla úvodními nulami"
 
 #: actions.js:1735
 msgid "Con&vert format"
@@ -610,10 +591,8 @@ msgstr "&Přidat/Upravit soubory v knihovně"
 
 #. #21447
 #: actions.js:1950
-#, fuzzy
-#| msgid "Open in Explorer"
 msgid "Open in Finder"
-msgstr "Otevřít v Průzkumníkovi"
+msgstr "Otevřít ve Finderu"
 
 #: actions.js:1950
 msgid "Open in Explorer"
@@ -631,48 +610,42 @@ msgstr "Název nové složky"
 #. Native details toggles bypass the layout notifications used by ListView.
 #: actions.js:1991 actions.js:1998 actions.js:2025 actions.js:2030
 #: dialogs/dlgRemoveDuplicates.js:216
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Manage duplicates"
-msgstr "Odstranit duplicity"
+msgstr "Spravovat duplikáty"
 
 #: actions.js:2021
 msgid ""
 "Duplicates can be detected based on metadata (Title, Artist, Album, Length), "
 "but more accurately based on audio hashes/fingerprints."
 msgstr ""
+"Duplikáty lze rozpoznat podle metadat (Název, Interpret, Album, Délka), "
+"přesněji však podle zvukových hashů/digitálních otisků."
 
 #: actions.js:2022
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "%d of the selected files are missing audio hashes"
-msgstr "Aktualizovat vybrané soubory v databázi"
+msgstr "Zvukový hash chybí u %d vybraných souborů"
 
 #: actions.js:2023
 msgid "%d of the selected files are missing fingerprints"
-msgstr ""
+msgstr "Digitální otisk chybí u %d vybraných souborů"
 
 #: actions.js:2024
 msgid ""
 "Would you like to manage duplicates even though hashes/fingerprints are "
 "missing?"
-msgstr ""
+msgstr "Chcete spravovat duplikáty, i když chybí hashe/digitální otisky?"
 
 #: actions.js:2026
-#, fuzzy
-#| msgid "Analyze files for duplicates (takes extra time)"
 msgid "Analyze files (takes time)"
-msgstr "Analyzovat soubory se stejným obsahem (trvá delší dobu)"
+msgstr "Analyzovat soubory (trvá déle)"
 
 #: actions.js:2029
 msgid "Include fingerprints (slow)"
-msgstr ""
+msgstr "Včetně digitálních otisků (pomalé)"
 
 #: actions.js:2030
-#, fuzzy
-#| msgid "Alert"
 msgid "Alert!"
-msgstr "Upozornění"
+msgstr "Upozornění!"
 
 #: actions.js:2072 controls/mediaTree.js:346
 msgid "Collapse the tree"
@@ -925,7 +898,7 @@ msgstr "Vše"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Finder"
-msgstr ""
+msgstr "Finder"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Explorer"
@@ -1014,13 +987,15 @@ msgstr "Vyčistit mezipaměť URL"
 #. default
 #: actions.js:2651 MediaMonkeyApp.pas:15794 dialogs\dlgMaintainLibrary.html:50
 msgid "Convert mapped drives to UNC paths"
-msgstr ""
+msgstr "Převést namapované jednotky na cesty UNC"
 
 #: actions.js:2654
 msgid ""
 "Converts mapped network drives to their UNC (Universal Naming Convention) "
 "equivalents"
 msgstr ""
+"Převede namapované síťové jednotky na odpovídající cesty UNC (Universal "
+"Naming Convention)"
 
 #. default
 #: actions.js:2664 dialogs/dlgMaintainLibrary.js:8
@@ -1028,25 +1003,19 @@ msgid "Manage database"
 msgstr "Správa databáze"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure you want to rebuild the database?"
-msgstr "Opravdu chcete smazat"
+msgstr "Opravdu chcete znovu sestavit databázi?"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "This will restore the database from a backup."
 msgid "This is only recommended if the database is corrupted."
-msgstr "Obnoví databázi ze zálohy."
+msgstr "Doporučeno pouze v případě, že je databáze poškozená."
 
 #
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Maintenance can finish after the progress panel owner was cleaned up.
 #: actions.js:2719 dialogs\dlgMaintainLibrary.html:29
-#, fuzzy
-#| msgid "Backup"
 msgid "Back up now"
-msgstr "Záloha"
+msgstr "Zálohovat nyní"
 
 #: actions.js:2725
 msgid "This will create a backup of the current database"
@@ -1078,10 +1047,12 @@ msgid ""
 "Restoring a backup will replace your current database. MediaMonkey will "
 "restart when the restore is complete."
 msgstr ""
+"Obnovení zálohy nahradí vaši aktuální databázi. Po dokončení obnovení se "
+"MediaMonkey restartuje."
 
 #: actions.js:2760
 msgid "Back up the current database before restoring"
-msgstr ""
+msgstr "Před obnovením zálohovat aktuální databázi"
 
 #: actions.js:2770 Settings.pas:3525
 msgid "Restore FAILED!"
@@ -1141,10 +1112,8 @@ msgstr "Nový playlist"
 
 #. navigationHandlers['playlist'].navigate(newplaylist); // navigation is intentionally disabled, so that user can D&D tracks from the current view to the new playlist (#12355)
 #: actions.js:3003
-#, fuzzy
-#| msgid "playlist"
 msgid "Edit playlist"
-msgstr "playlist"
+msgstr "Upravit playlist"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. do not show in fullwindow mode
@@ -1310,13 +1279,11 @@ msgstr "&Nápověda"
 
 #: actions.js:3333
 msgid "Forum"
-msgstr ""
+msgstr "Fórum"
 
 #: actions.js:3345
-#, fuzzy
-#| msgid "Technical Support"
 msgid "Technical support"
-msgstr "Technická Podpora"
+msgstr "Technická podpora"
 
 #: actions.js:3357 dialogs\dlgExtensions.html:22
 msgid "Check for updates"
@@ -1332,10 +1299,8 @@ msgid "Debug"
 msgstr "Ladění"
 
 #: actions.js:3389
-#, fuzzy
-#| msgid "Open file"
 msgid "Open"
-msgstr "Otevřít soubor"
+msgstr "Otevřít"
 
 #: actions.js:3395
 msgid "Send logs"
@@ -1381,22 +1346,16 @@ msgstr "Upravit rychlost"
 
 #. Saving notifies the speed badge, which reads the live player values.
 #: actions.js:3572
-#, fuzzy
-#| msgid "Speed"
 msgid "Speed up"
-msgstr "Rychlost"
+msgstr "Zrychlit"
 
 #: actions.js:3596
-#, fuzzy
-#| msgid "Move down"
 msgid "Slow down"
-msgstr "Přesunout dolů"
+msgstr "Zpomalit"
 
 #: actions.js:3620
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch up"
-msgstr "Výška tónu"
+msgstr "Zvýšit výšku tónu"
 
 #: actions.js:3632 actions.js:3656 dialogs/dlgSpeedPitch.js:28
 msgid "Adjust pitch"
@@ -1407,20 +1366,16 @@ msgid "semitones"
 msgstr "půltóny"
 
 #: actions.js:3644
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch down"
-msgstr "Výška tónu"
+msgstr "Snížit výšku tónu"
 
 #: actions.js:3668
 msgid "Reset speed/pitch"
-msgstr ""
+msgstr "Obnovit rychlost/výšku tónu"
 
 #: actions.js:3709
-#, fuzzy
-#| msgid "&Rip Audio CD"
 msgid "&Rip audio CD"
-msgstr "Čti Audio CD"
+msgstr "&Čti audio CD"
 
 #. to break the loop (#19401)
 #: actions.js:3757 viewHandlers.js:5600 helpers/views.js:184 CDUtils.pas:829
@@ -1433,8 +1388,6 @@ msgid "Burn"
 msgstr "Vypálit"
 
 #: actions.js:3780 dialogs/dlgCDDBResult.js:8 CDDBUtils.pas:1035
-#, fuzzy
-#| msgid "Lookup Audio CD metadata"
 msgid "Lookup audio CD metadata"
 msgstr "Vyhledat metadata audio CD"
 
@@ -1686,10 +1639,8 @@ msgid "New tab"
 msgstr "Nová záložka"
 
 #: actions.js:4641
-#, fuzzy
-#| msgid "Close tab"
 msgid "Reopen closed tab"
-msgstr "Zavřít záložku"
+msgstr "Znovu otevřít zavřenou záložku"
 
 #. the initial refresh to hide the 'loading...' in case the players are loaded from the last time
 #. #22348: only new playlists need the editor opened by Send to
@@ -1734,10 +1685,8 @@ msgid "Playlist"
 msgstr "Playlist"
 
 #: actions.js:4825
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Playlist (export)"
-msgstr "Formát playlistů"
+msgstr "Playlist (export)"
 
 #. if not uninstalled
 #: actions.js:4838
@@ -1762,22 +1711,16 @@ msgid "Anal&yze volume"
 msgstr "Analyzovat &hlasitost"
 
 #: actions.js:4919
-#, fuzzy
-#| msgid "&Level Track volume"
 msgid "&Level track volume"
-msgstr "Vyrovnat hlasitost skladeb"
+msgstr "&Vyrovnat hlasitost skladeb"
 
 #: actions.js:4927
-#, fuzzy
-#| msgid ""
-#| "Leveling Track volume irreversibly modifies the track. Are you sure you "
-#| "want to level the volume of the selected Tracks?"
 msgid ""
 "Leveling track volume irreversibly modifies the track. Are you sure you want "
 "to level the volume of the selected tracks?"
 msgstr ""
 "Vyrovnání hlasitosti nevratně modifikuje skladby. Opravdu chcete vyrovnat "
-"hlasitost označených skladeb?"
+"hlasitost vybraných skladeb?"
 
 #. @ts-ignore
 #: actions.js:4951
@@ -1798,10 +1741,8 @@ msgstr "Zobrazit filtr"
 
 #. Include the current filter before switching to another one (#22371).
 #: actions.js:5005
-#, fuzzy
-#| msgid "View filter"
 msgid "New filter"
-msgstr "Zobrazit filtr"
+msgstr "Nový filtr"
 
 #. "Any text"
 #: actions.js:5070 QueryManage.pas:3000 QueryManage.pas:3004 ResStrings.pas:552
@@ -1817,7 +1758,7 @@ msgstr "Pokročilé vyhledávání"
 #. so that it is right most to the includeSubfolders action (with iconPriority 10)
 #: actions.js:5154 actions.js:5194 controls\mainTabContent.html:3
 msgid "Left sidebar"
-msgstr ""
+msgstr "Levý postranní panel"
 
 #: actions.js:5215 layouts/Touch/actions_add.js:7
 #: controls\mainTabContent.html:4
@@ -1826,7 +1767,7 @@ msgstr "Průzkumník médií"
 
 #: actions.js:5300 actions.js:5329 maincontent.html:49
 msgid "Right sidebar"
-msgstr ""
+msgstr "Pravý postranní panel"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. standard lyrics
@@ -1895,14 +1836,10 @@ msgstr "Aktualizovat"
 
 #. @ts-ignore
 #: actions.js:5576
-#, fuzzy
-#| msgid "New AutoPlay&list"
 msgid "Refresh AutoPlaylist"
-msgstr "Nový AutoPlaylist"
+msgstr "Aktualizovat AutoPlaylist"
 
 #: actions.js:5599 dialogs/dlgOptions.js:16
-#, fuzzy
-#| msgid "Party Mode"
 msgid "Party mode"
 msgstr "Party mód"
 
@@ -2074,10 +2011,8 @@ msgid "Extra large"
 msgstr "Velmi velké"
 
 #: actions.js:6337 viewHandlers.js:4098 controls\playlistHeader.html:8
-#, fuzzy
-#| msgid "Save new order"
 msgid "Play in order"
-msgstr "Uložit nové pořadí"
+msgstr "Přehraj v pořadí"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. adds shuffle menu commands to button context menu
@@ -2154,10 +2089,8 @@ msgstr "Upravit tagy"
 
 #. some items placed by scripts here
 #: actions.js:7420 MediaMonkeyApp.pas:7646
-#, fuzzy
-#| msgid "Album Comment"
 msgid "Album metadata"
-msgstr "Komentář alba"
+msgstr "Metadata alba"
 
 #: actions.js:7471
 msgid "&Tools"
@@ -2174,21 +2107,22 @@ msgstr "Získat MediaMonkey Gold"
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:7931
 msgid "Check Local Network access"
-msgstr ""
+msgstr "Zkontrolovat přístup k místní síti"
 
 #. relevant System Settings panel instead.
 #: actions.js:7937
 msgid "The Local Network settings panel could not be opened."
-msgstr ""
+msgstr "Panel nastavení Místní síť se nepodařilo otevřít."
 
 #: actions.js:7943
 msgid "AirPlay speakers"
-msgstr ""
+msgstr "Reproduktory AirPlay"
 
 #. discovery and multi-speaker grouping.
 #: actions.js:7951
 msgid "The AirPlay route picker could not be opened. See the log for details."
 msgstr ""
+"Výběr výstupu AirPlay se nepodařilo otevřít. Podrobnosti najdete v protokolu."
 
 #. assume always called with this = action
 #. In OSX network connections are done using Finder
@@ -2214,29 +2148,25 @@ msgid ""
 "%d selected tracks were skipped because Album Artist could not be determined "
 "unambiguously."
 msgstr ""
+"Přeskočeno %d vybraných skladeb, protože nebylo možné jednoznačně určit "
+"interpreta alba."
 
 #: actions.js:8445
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to remove the %s tag(s) from the selected files "
-#| "(file properties will not be removed from the Library)?"
 msgid ""
 "This will remove all tags from the selected files (file properties will not "
 "be removed from the Library)."
 msgstr ""
-"Opravdu chcete odstranit %s tagy z vybraných souborů (data souborů nebudou "
-"odstraněna z knihovny)?"
+"Tím se z vybraných souborů odstraní všechny tagy (vlastnosti souborů v "
+"knihovně zůstanou zachovány)."
 
 #: actions.js:8445 dialogs/dlgWizard/pnlScan.js:160
 msgid "Are you sure you want to proceed?"
 msgstr "Opravdu chcete pokračovat?"
 
 #: actions.js:8448
-#, fuzzy
-#| msgid "Are you sure you want to remove %d selected items?"
 msgid ""
 "Are you sure you want to run the artwork operation on %d selected files?"
-msgstr "Opravdu chcete odstranit %d vybraných položek?"
+msgstr "Opravdu chcete provést operaci s obrázky u %d vybraných souborů?"
 
 #: actions.js:8451
 msgid ""
@@ -2260,26 +2190,25 @@ msgstr "Prosím, restartujte MediaMonkey k dokončení instalace."
 #: mminit.js:1994
 msgid "The skin could not be loaded. MediaMonkey started in Safe mode."
 msgstr ""
+"Skin se nepodařilo načíst. MediaMonkey bylo spuštěno v bezpečném režimu."
 
 #: mminit.js:1995
 msgid "The skin could not be loaded. A working skin has been restored."
-msgstr ""
+msgstr "Skin se nepodařilo načíst. Byl obnoven funkční skin."
 
 #: mminit.js:2003
 msgid "The skin could not be updated. The previous appearance has been kept."
-msgstr ""
+msgstr "Skin se nepodařilo aktualizovat. Zůstává zachován předchozí vzhled."
 
 #. Keep the recovery marker until a successful start; never restart in a loop.
 #: mminit.js:2013
 msgid "The skin could not be loaded even in Safe mode."
-msgstr ""
+msgstr "Skin se nepodařilo načíst ani v bezpečném režimu."
 
 #. CSS is already usable. A disk/cache failure must not change skins.
 #: mminit.js:2303
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The skin was loaded, but its cache could not be saved."
-msgstr "Disk nemohl být připraven."
+msgstr "Skin byl načten, ale jeho mezipaměť se nepodařilo uložit."
 
 #. add remaining disabled stars
 #. LS: previsouly was as 'var utils = app.utils' in templateFormats.js
@@ -2484,10 +2413,8 @@ msgstr "Vyhledávání"
 #: templates.js:752 controls/artWindow.js:1674 controls/artWindow.js:2591
 #: controls/artWindow.js:2859 DBStructure.pas:673
 #: dialogs\dlgTrackProperties\tabLyrics.html:7
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Synced lyrics"
-msgstr "Uložit text"
+msgstr "Synchronizovaný text"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Prefer an unsaved synced result to plain lyrics, just as Preview does.
@@ -2500,10 +2427,8 @@ msgid "Lookup"
 msgstr "Vyhledat"
 
 #: templates.js:1001 controls/artWindow.js:2606
-#, fuzzy
-#| msgid "sync"
 msgid "synced"
-msgstr "synchronizace"
+msgstr "synchronizovaný"
 
 #. online track not present in the library - toast message and add to the library
 #. online track not present in the library - toast message and add to the library
@@ -2552,10 +2477,8 @@ msgstr "Délka"
 #. to keep data loaded
 #: templates.js:3494 DatabaseManage.pas:5129 MediaMonkeyApp.pas:5908
 #: MediaMonkeyApp.pas:13674
-#, fuzzy
-#| msgid "Auto-conversion rule"
 msgid "Artwork conversion failed"
-msgstr "Pravidlo Auto-konverze"
+msgstr "Konverze obrázku se nezdařila"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. row node items used e.g. when showing sub-containers + items in "List view" mode (e.g. playlists, folders)
@@ -2574,18 +2497,16 @@ msgid "kbps"
 msgstr "kbs"
 
 #: templates.js:3889 controls/seriesViewHeader.js:70
-#, fuzzy
-#| msgid "Casting"
 msgid "Cast"
-msgstr "Casting"
+msgstr "Obsazení"
 
 #: templates.js:3906 templates.js:3920
 msgid "Less"
-msgstr ""
+msgstr "Méně"
 
 #: templates.js:3906 templates.js:3920
 msgid "More"
-msgstr ""
+msgstr "Více"
 
 #. no image
 #: templates.js:3946 templates.js:4766
@@ -2594,22 +2515,16 @@ msgid "Season"
 msgstr "Sezóna"
 
 #: templates.js:3948 dialogs/dlgTrackProperties/tabArtwork.js:36
-#, fuzzy
-#| msgid "Episodes"
 msgid "Episode"
-msgstr "Epizody"
+msgstr "Epizoda"
 
 #: templates.js:3971
-#, fuzzy
-#| msgid "Criteria"
 msgid "Writer"
-msgstr "Podmínka"
+msgstr "Scénář"
 
 #: templates.js:3973 controls/seriesViewHeader.js:738
-#, fuzzy
-#| msgid "Audio"
 msgid "Studio"
-msgstr "Hudba"
+msgstr "Studio"
 
 #: templates.js:3974 viewHandlers.js:7854 controls/publisherViewHeader.js:353
 #: controls/seriesViewHeader.js:741
@@ -2622,10 +2537,8 @@ msgstr "Country"
 #: controls/trackListView.js:1384 helpers/trackDetails.js:79
 #: helpers/views.js:157 DBStructure.pas:673 MaskHelper.pas:3299
 #: MaskHelper.pas:4091 dialogs\dlgTrackProperties\tabDetails.html:14
-#, fuzzy
-#| msgid "Language(s)"
 msgid "Language"
-msgstr "Jazyk(y)"
+msgstr "Jazyk"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. don't save
@@ -2652,10 +2565,8 @@ msgid "fps"
 msgstr "fps"
 
 #: templates.js:4094
-#, fuzzy
-#| msgid "Loading"
 msgid "Loading..."
-msgstr "Načítání"
+msgstr "Načítání..."
 
 #: templates.js:4769
 msgid "Disc"
@@ -2681,6 +2592,8 @@ msgid ""
 "Sorting the 'Playing' list or a playlist doesn't modify the play order. Use "
 "'Save new order' to update the play order."
 msgstr ""
+"Seřazení seznamu 'Přehrávání' nebo playlistu nemění pořadí přehrávání. "
+"Pořadí přehrávání aktualizujete tlačítkem 'Uložit nové pořadí'."
 
 #: uitools.js:1424 viewHandlers.js:431 Devices.pas:12058
 #: dialogs\dlgScanResults.html:10
@@ -2694,15 +2607,11 @@ msgstr "%s byl úspěšně nainstalován."
 
 #. reload whole skin
 #: uitools.js:1612
-#, fuzzy
-#| msgid "Please restart MediaMonkey to finish the installation."
 msgid "Please restart MediaMonkey to apply the changes."
-msgstr "Prosím, restartujte MediaMonkey k dokončení instalace."
+msgstr "Restartujte prosím MediaMonkey, aby se změny projevily."
 
 #. we are entering party mode
 #: uitools.js:1941
-#, fuzzy
-#| msgid "Exit Party Mode"
 msgid "Exit Party mode"
 msgstr "Ukončit Party mód"
 
@@ -2756,25 +2665,25 @@ msgstr "Odkaz na webové stránky:"
 
 #: uitools.js:3403
 msgid "Please enter a valid website URL (http:// or https://)."
-msgstr ""
+msgstr "Zadejte platnou adresu URL webové stránky (http:// nebo https://)."
 
 #: uitools.js:3408
 msgid "The website could not be found. Check the address and try again."
 msgstr ""
+"Webovou stránku se nepodařilo najít. Zkontrolujte adresu a zkuste to znovu."
 
 #. Leave canceled navigations, subframes, local UI and video players alone.
 #: uitools.js:3409 dialogs/dlgInputText.js:27 HTMLWindow.pas:3411
 #: HTMLWindow.pas:3413
 msgid "Unable to open website"
-msgstr ""
+msgstr "Webovou stránku nelze otevřít"
 
 #: uitools.js:3411
-#, fuzzy
-#| msgid "There is a problem with your internet connection."
 msgid ""
 "The website could not be reached. Check the address and your internet "
 "connection."
-msgstr "Nastal problém s internetovým připojením."
+msgstr ""
+"Webová stránka není dostupná. Zkontrolujte adresu a připojení k internetu."
 
 #. if (app.dialogs.openedWindowsCount() > 1) { // reloading can always terminate some processes (even when all other windows are closed (e.g. media sync and all processes from JS code)
 #: uitools.js:3501
@@ -2870,16 +2779,12 @@ msgstr "Seznam (podle obsahu)"
 
 #. Use the same collection scope for the count and analysis (#17227).
 #: viewHandlers.js:427
-#, fuzzy
-#| msgid ""
-#| "%d tracks in your library have not been analyzed for redundancy. Would "
-#| "you like to analyze them now (this takes a fair amount of time)?"
 msgid ""
 "%d tracks in this Collection have not been analyzed for redundancy. Would "
 "you like to analyze them now (this takes a fair amount of time)?"
 msgstr ""
-"%d skladeb ve Vaší knihovně nebylo analyzováno pro redundanci. Přejete si, "
-"aby byly analyzovány nyní (to zabere notnou dávku času)?"
+"%d skladeb v této kolekci nebylo analyzováno na duplicity. Chcete je "
+"analyzovat nyní (zabere to dost času)?"
 
 #: viewHandlers.js:428
 msgid ""
@@ -2965,16 +2870,12 @@ msgid "Genres"
 msgstr "Žánry"
 
 #: viewHandlers.js:703 viewHandlers.js:705 viewHandlers.js:1359
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Album details"
-msgstr "Interpret alba"
+msgstr "Podrobnosti alba"
 
 #: viewHandlers.js:710 viewHandlers.js:712
-#, fuzzy
-#| msgid "Series/Title"
 msgid "Series details"
-msgstr "Série/název"
+msgstr "Podrobnosti série"
 
 #: viewHandlers.js:716
 msgid "Media Nodes"
@@ -2997,20 +2898,16 @@ msgid "In progress"
 msgstr "Probíhá"
 
 #: viewHandlers.js:736 controls\tvCollectionView.html:3
-#, fuzzy
-#| msgid "Continue"
 msgid "Continue watching"
-msgstr "Pokračovat"
+msgstr "Pokračovat ve sledování"
 
 #: viewHandlers.js:740 controls\videoCollectionView.html:10
 msgid "Recently watched"
 msgstr "Nedávno sledované"
 
 #: viewHandlers.js:744 controls\tvCollectionView.html:17
-#, fuzzy
-#| msgid "Recently watched"
 msgid "Recently added (unwatched)"
-msgstr "Nedávno sledované"
+msgstr "Nedávno přidané (nezhlédnuté)"
 
 #: viewHandlers.js:748
 msgid "Column filter"
@@ -3059,37 +2956,31 @@ msgstr "Zobrazení záložek"
 
 #: viewHandlers.js:1369
 msgid "Graphs"
-msgstr ""
+msgstr "Grafy"
 
 #: viewHandlers.js:1376 controls/coolGraphView.js:398
 msgid "Listening clock"
-msgstr ""
+msgstr "Poslech během dne"
 
 #: viewHandlers.js:1380 controls/coolGraphView.js:231
 msgid "Music played by decade"
-msgstr ""
+msgstr "Přehraná hudba podle desetiletí"
 
 #: viewHandlers.js:1384 controls/coolGraphView.js:323
-#, fuzzy
-#| msgid "Weekly"
 msgid "Weekly plays"
-msgstr "Týdenně"
+msgstr "Přehrávání podle dní v týdnu"
 
 #: viewHandlers.js:1388 controls/coolGraphView.js:162
-#, fuzzy
-#| msgid "Top %d Genres"
 msgid "Top 5 genres"
-msgstr "%d nejčastějších žánrů"
+msgstr "5 nejčastějších žánrů"
 
 #: viewHandlers.js:1392 controls/coolGraphView.js:521
 msgid "Listening trends"
-msgstr ""
+msgstr "Vývoj poslechu"
 
 #: viewHandlers.js:1396 controls/coolGraphView.js:448
-#, fuzzy
-#| msgid "Top %d Artists"
 msgid "Top 5 artists"
-msgstr "%d nejčastějších interpretů"
+msgstr "5 nejčastějších interpretů"
 
 #. UI.onlineartistlist.controlClass.oneRow = true;
 #. synchro so set as fast as possible
@@ -3140,14 +3031,12 @@ msgstr "&Odstranit"
 
 #. LS: use copy (so that the original array in the handler is preserved)
 #: viewHandlers.js:3724
-#, fuzzy
-#| msgid "Open Link in New Tab"
 msgid "Open in new tab"
-msgstr "Otevřít odkaz na nové záložce"
+msgstr "Otevřít na nové záložce"
 
 #: viewHandlers.js:3726
 msgid "click"
-msgstr ""
+msgstr "klik"
 
 #. removes the device profile from database
 #. cannot edit/add release of unknown album
@@ -3207,17 +3096,12 @@ msgid "Do you really want to copy '%s'?"
 msgstr "Opravdu chcete kopírovat '%s'?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid "Do you really want to copy '%s'?"
 msgid "Do you really want to copy the selected folders?"
-msgstr "Opravdu chcete kopírovat '%s'?"
+msgstr "Opravdu chcete kopírovat vybrané složky?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to move the selected folders to the recycle bin?"
 msgid "Do you really want to move the selected folders?"
-msgstr "Opravdu chcete přesunout vybrané složky do koše?"
+msgstr "Opravdu chcete přesunout vybrané složky?"
 
 #: viewHandlers.js:5035
 msgid "Copy Library content only"
@@ -3294,10 +3178,8 @@ msgid "Are you sure you want to move the folder \"%s\" to the recycle bin?"
 msgstr "Opravdu chcete přesunout složku \"%s\" do koše?"
 
 #: viewHandlers.js:5804
-#, fuzzy
-#| msgid "Image location"
 msgid "Saved network location"
-msgstr "Umístění obrázku"
+msgstr "Uložené síťové umístění"
 
 #. ignore late results so a retry cannot be overwritten by the old load.
 #. for a detected server. Do not tell the user that the device does not exist.
@@ -3586,19 +3468,19 @@ msgstr "Počáteční tónina"
 #: MaskHelper.pas:3287 ResStrings.pas:460 ResStrings.pas:532
 #: dialogs\dlgTrackProperties\tabDetails.html:43
 msgid "Energy"
-msgstr ""
+msgstr "Energie"
 
 #: viewHandlers.js:8359 dblistutils.pas:2604
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent Albums"
-msgstr "Nekonzistentní obal/obrázek"
+msgstr "Nekonzistentní alba"
 
 #: viewHandlers.js:8362
 msgid ""
 "Albums possibly split across different Album Artists, or albums with "
 "inconsistent compilation flags."
 msgstr ""
+"Alba možná rozdělená mezi různé interprety alba nebo alba s nekonzistentním "
+"příznakem kompilace."
 
 #. #19480
 #: viewHandlers.js:8447
@@ -3626,10 +3508,13 @@ msgid ""
 "preferred location, image order, format, or maximum resolution in Options > "
 "Tags & Playlists."
 msgstr ""
+"Obrázek není stejný pro všechny skladby na albu nebo neodpovídá "
+"preferovanému umístění, pořadí obrázků, formátu či maximálnímu rozlišení v "
+"Možnosti > Tagy a Playlisty."
 
 #: viewHandlers.js:8466
 msgid "Synced (timed) lyrics variant is not present."
-msgstr ""
+msgstr "Chybí varianta synchronizovaného (časovaného) textu."
 
 #: viewHandlers.js:8469
 msgid "Files have been deleted or moved."
@@ -3709,18 +3594,16 @@ msgid ""
 "This addon cannot be disabled or uninstalled because it is currently "
 "providing core functionality."
 msgstr ""
+"Tento doplněk nelze zakázat ani odinstalovat, protože aktuálně zajišťuje "
+"základní funkce programu."
 
 #: controls/addonListView.js:112
-#, fuzzy
-#| msgid "Install"
 msgid "Uninstall"
-msgstr "Instalovat"
+msgstr "Odinstalovat"
 
 #: controls/addonListView.js:120
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "Instalovat"
+msgstr "Nainstalováno"
 
 #: controls/addonListView.js:132 controls/buttons.js:505
 msgid "Install"
@@ -3737,17 +3620,19 @@ msgstr "Instalace aktualizace"
 
 #: controls/albumIssuesHeader.js:18
 msgid "These settings apply to Inconsistent Albums and its album nodes."
-msgstr ""
+msgstr "Tato nastavení platí pro uzel Nekonzistentní alba a jeho uzly alb."
 
 #: controls/albumIssuesHeader.js:30
 msgid "Match album year"
-msgstr ""
+msgstr "Shodný rok alba"
 
 #: controls/albumIssuesHeader.js:31
 msgid ""
 "Require the same album year when looking for albums split across different "
 "Album Artists."
 msgstr ""
+"Při hledání alb rozdělených mezi různé interprety alba vyžadovat stejný rok "
+"alba."
 
 #. to allow pasting artwork
 #. So that this div can be drawn above a scrollbar
@@ -3926,10 +3811,8 @@ msgstr "Chyba stažení"
 
 #. MusicBrainz data type
 #: controls/artistViewHeader.js:22
-#, fuzzy
-#| msgid "Website link:"
 msgid "Website"
-msgstr "Odkaz na webové stránky:"
+msgstr "Webové stránky"
 
 #. so it always take this control for actions
 #: controls/artistViewHeader.js:387 controls/publisherViewHeader.js:194
@@ -4006,10 +3889,8 @@ msgstr "Povolit úpravy"
 #. to refresh also the layout (for the newly found lyrics)
 #: controls/artWindow.js:1730 controls/artWindow.js:1746
 #: controls/artWindow.js:2601 controls/lyricsWindow.js:97
-#, fuzzy
-#| msgid "Lyrics not found"
 msgid "Synced lyrics not found"
-msgstr "Texty nebyly nalezeny"
+msgstr "Synchronizovaný text nebyl nalezen"
 
 #. search link is present only if searching artwork in album a not on web (when searchMissingArtwork is false)
 #. artwork was not loaded - file was already deleted or artwork removed from tag outside MM5, or file with artwork overwritten
@@ -4037,10 +3918,8 @@ msgstr "Vybráno"
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. csFile
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:21
-#, fuzzy
-#| msgid "Use in"
 msgid "Use for"
-msgstr "Použít v"
+msgstr "Použít pro"
 
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:25
 msgid "Image type"
@@ -4049,19 +3928,15 @@ msgstr "Typ obrázku"
 #. #17514
 #: controls/artworkList.js:286
 msgid "Move external image(s) to tag"
-msgstr ""
+msgstr "Přesunout externí obrázky do tagu"
 
 #: controls/artworkList.js:295
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Move tagged image(s) to file"
-msgstr "Uložit obrázek do složky souboru"
+msgstr "Přesunout obrázky z tagu do souboru"
 
 #: controls/artworkList.js:307
-#, fuzzy
-#| msgid "Con&vert format"
 msgid "Convert to preferred format"
-msgstr "Převést formát"
+msgstr "Konvertovat do preferovaného formátu"
 
 #. needed, otherwise load event is not called sometimes
 #. source
@@ -4108,10 +3983,8 @@ msgid "Artwork (original)"
 msgstr "Obrázek (původní)"
 
 #: controls/backgroundImage.js:246 dialogs/dlgManageArtistImages.js:732
-#, fuzzy
-#| msgid "artist image"
 msgid "Manage artist images"
-msgstr "obrázek interpreta"
+msgstr "Spravovat obrázky interpreta"
 
 #. #16618
 #: controls/backgroundImage.js:283 controls/buttons.js:429
@@ -4121,10 +3994,8 @@ msgid "Ignore"
 msgstr "Ignorovat"
 
 #: controls/backgroundImage.js:299 dialogs\dlgManageArtistImages.html:24
-#, fuzzy
-#| msgid "Open file"
 msgid "Open folder"
-msgstr "Otevřít soubor"
+msgstr "Otevřít složku"
 
 #. this.typeActions = [this.showArtistsAction, this.showAlbumAction];
 #: controls/backgroundImage.js:315
@@ -4134,7 +4005,7 @@ msgstr "Obrázek pozadí"
 #: controls/barGraph.js:58 controls/clockGraph.js:74
 #: controls/coolGraphView.js:195 controls/coolGraphView.js:483
 msgid "No data"
-msgstr ""
+msgstr "Žádná data"
 
 #. Tooltip functions
 #: controls/barGraph.js:65 controls/statusbar.js:156 controls/statusbar.js:163
@@ -4144,10 +4015,8 @@ msgid "file"
 msgstr "soubor"
 
 #: controls/baseVis.js:296
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Show synced lyrics"
-msgstr "Uložit text"
+msgstr "Zobrazit synchronizovaný text"
 
 #. F10 - toggle automatic preset change
 #: controls/baseVis.js:645 controls/baseVis.js:646
@@ -4258,13 +4127,11 @@ msgstr "Auto-konverze"
 
 #: controls/clockGraph.js:78
 msgid "AM"
-msgstr ""
+msgstr "AM"
 
 #: controls/clockGraph.js:78
-#, fuzzy
-#| msgid "BPM"
 msgid "PM"
-msgstr "BPM"
+msgstr "PM"
 
 #: controls/clockGraph.js:89 controls/columnGraph.js:84
 #: controls/coolGraphView.js:182 controls/coolGraphView.js:183
@@ -4275,85 +4142,73 @@ msgstr "BPM"
 #: controls/coolGraphView.js:471 controls/coolGraphView.js:472
 #: controls/coolGraphView.js:473 controls/coolGraphView.js:475
 #: controls/coolGraphView.js:483 controls/coolGraphView.js:484
-#, fuzzy
-#| msgid "playlist"
 msgid "plays"
-msgstr "playlist"
+msgstr "přehrání"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Mono"
 msgid "Mon"
-msgstr "Mono"
+msgstr "Po"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "iTunes"
 msgid "Tue"
-msgstr "iTunes"
+msgstr "Út"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Web"
 msgid "Wed"
-msgstr "Web"
+msgstr "St"
 
 #: controls/columnGraph.js:40
 msgid "Thu"
-msgstr ""
+msgstr "Čt"
 
 #: controls/columnGraph.js:40
 msgid "Fri"
-msgstr ""
+msgstr "Pá"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Status"
 msgid "Sat"
-msgstr "Status"
+msgstr "So"
 
 #: controls/columnGraph.js:40
 msgid "Sun"
-msgstr ""
+msgstr "Ne"
 
 #: controls/columnGraph.js:41
 msgid "Monday"
-msgstr ""
+msgstr "Pondělí"
 
 #: controls/columnGraph.js:41
 msgid "Tuesday"
-msgstr ""
+msgstr "Úterý"
 
 #: controls/columnGraph.js:41
 msgid "Wednesday"
-msgstr ""
+msgstr "Středa"
 
 #: controls/columnGraph.js:41
 msgid "Thursday"
-msgstr ""
+msgstr "Čtvrtek"
 
 #: controls/columnGraph.js:41
 msgid "Friday"
-msgstr ""
+msgstr "Pátek"
 
 #: controls/columnGraph.js:41
 msgid "Saturday"
-msgstr ""
+msgstr "Sobota"
 
 #: controls/columnGraph.js:41
 msgid "Sunday"
-msgstr ""
+msgstr "Neděle"
 
 #. Tooltip functions
 #: controls/columnGraph.js:84
 msgid "This year"
-msgstr ""
+msgstr "Letos"
 
 #: controls/columnGraph.js:84 controls\barGraph.html:11
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last year"
-msgstr "Hráno"
+msgstr "Poslední rok"
 
 #. get parent listview
 #. Explicit edits also sort protected lists, just like a header click.
@@ -4404,30 +4259,22 @@ msgstr "Otevřít Nástroje pro vývojáře v Chrome"
 
 #
 #: controls/coolGraphView.js:180 controls/coolGraphView.js:194
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played genres"
-msgstr "Nejhranější (50)"
+msgstr "Nejhranější žánry"
 
 #
 #: controls/coolGraphView.js:467 controls/coolGraphView.js:482
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played artists"
-msgstr "Nejhranější (50)"
+msgstr "Nejhranější interpreti"
 
 #: controls/coolGraphView.js:534
-#, fuzzy
-#| msgid "Last access"
 msgid "Last active days"
-msgstr "Poslední přístup"
+msgstr "Poslední aktivní dny"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:153
-#, fuzzy
-#| msgid "playlist"
 msgid "play"
-msgstr "playlist"
+msgstr "přehrání"
 
 #. so that is not used for another dataSource meanwhile (or destroyed)
 #: controls/deviceConfig.js:65
@@ -4440,10 +4287,8 @@ msgstr "Chcete aplikovat tyto změny?"
 
 #. this.loadTab(key, true /*reload*/ );
 #: controls/deviceConfig.js:246
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not save the sync profile."
-msgstr "Požadovaná rychlost nemohla být nastavena"
+msgstr "Synchronizační profil nelze uložit."
 
 #: controls/deviceConfig.js:301 controls/deviceConfig.js:306
 #: dialogs/dlgMigrateWizard.js:80 helpers/mediaSync.js:3432 ResStrings.pas:564
@@ -4605,11 +4450,11 @@ msgstr "prázdný"
 #. this happened in crash log A14AD65E, why?
 #: controls/editors.js:662
 msgid "Read-only"
-msgstr ""
+msgstr "Pouze pro čtení"
 
 #: controls/editors.js:663
 msgid "Ctrl+Enter to apply, Esc to cancel"
-msgstr ""
+msgstr "Ctrl+Enter pro použití, Esc pro zrušení"
 
 #: controls/equalizer.js:111 MediaMonkeyApp.pas:13131 MediaMonkeyApp.pas:13133
 #: MusicUtils.pas:963 controls\autoConvertConfig.html:11
@@ -4646,16 +4491,12 @@ msgid "Balance:"
 msgstr "Balanc:"
 
 #: controls/feedlistview.js:22
-#, fuzzy
-#| msgid "Unsubscribe"
 msgid "Subscribe"
-msgstr "Zrušit odběr"
+msgstr "Odebírat"
 
 #: controls/feedlistview.js:33
-#, fuzzy
-#| msgid "Are you sure you want to unsubscribe"
 msgid "Are you sure you want to subscribe to %d podcast feeds?"
-msgstr "Opravdu se chcete odhlásit z tohoto odběru"
+msgstr "Opravdu se chcete přihlásit k odběru %d podcastů?"
 
 #: controls/feedlistview.js:83
 msgid "feed"
@@ -4733,11 +4574,11 @@ msgstr "Zavřít záložky napravo"
 
 #: controls/maintabs.js:78 controls/maintabs.js:274
 msgid "Tabs"
-msgstr ""
+msgstr "Záložky"
 
 #: controls/maintabs.js:324
 msgid "Tab"
-msgstr ""
+msgstr "Záložka"
 
 #: controls/maskEditWizard.js:70
 msgid "Main directory:"
@@ -4784,10 +4625,8 @@ msgstr "Měnit aktivní uzel stromu při procházení obsahu"
 
 #. do not notify about focus of this LV
 #: controls/menuToggleButton.js:26 controls/menuToggleButton.js:27
-#, fuzzy
-#| msgid "Choose fields"
 msgid "Choose view"
-msgstr "Vybrat políčka"
+msgstr "Vybrat zobrazení"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. data.subViews = oldPreset.subViews;
@@ -4857,10 +4696,8 @@ msgstr "Viditelné"
 
 #. to hide mutual exclusive sub-view before showing our sub-view
 #: controls/multiview.js:350
-#, fuzzy
-#| msgid "Elements"
 msgid "Sub-elements"
-msgstr "Prvky"
+msgstr "Dílčí prvky"
 
 #: controls/multiview.js:363 helpers/views.js:573
 #: dialogs\dlgAutoConvertRule.html:39
@@ -4934,22 +4771,16 @@ msgid "Choose layout"
 msgstr "Vyberte rozvržení"
 
 #: controls/partialDateEdit.js:80 QueryManage.pas:4446 QueryManage.pas:4455
-#, fuzzy
-#| msgid "Monthly"
 msgid "Month"
-msgstr "Měsíčně"
+msgstr "Měsíc"
 
 #: controls/partialDateEdit.js:81 QueryManage.pas:4464 QueryManage.pas:4473
-#, fuzzy
-#| msgid "Daily"
 msgid "Day"
-msgstr "Denně"
+msgstr "Den"
 
 #: controls/partialDateEdit.js:120 dialogs/dlgManageArtistImages.js:293
-#, fuzzy
-#| msgid "&Clear"
 msgid "Clear"
-msgstr "&Smazat"
+msgstr "Vymazat"
 
 #. 401769 = 31.12.2999 23:59:59
 #. 401769 = 31.12.2999 23:59:59
@@ -4965,16 +4796,12 @@ msgstr "Současnost"
 
 #: controls/partialDateEdit.js:548 controls/partialDateEdit.js:554
 #: dialogs/dlgTrackProperties.js:1743 dialogs/dlgOptions/pnl_Appearance.js:25
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Invalid date"
-msgstr "Neplatné rozšíření!"
+msgstr "Neplatné datum"
 
 #: controls/pieGraph.js:163 Scripts/vis_artwork/vis_artwork.js:105
-#, fuzzy
-#| msgid "Totals"
 msgid "Total"
-msgstr "Celkové počty"
+msgstr "Celkem"
 
 #: controls/player.js:216 Scripts/vis_artwork/vis_artwork.js:96
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:86
@@ -5123,16 +4950,12 @@ msgid "Type"
 msgstr "Typ"
 
 #: controls/publisherViewHeader.js:355
-#, fuzzy
-#| msgid "Label"
 msgid "Label code"
-msgstr "Název"
+msgstr "Kód vydavatelství"
 
 #: controls/publisherViewHeader.js:358
-#, fuzzy
-#| msgid "Activate"
 msgid "Active"
-msgstr "Aktivovat"
+msgstr "Aktivní"
 
 #: controls/publisherViewHeader.js:516 dialogs/dlgSearchImage.js:201
 msgid "image"
@@ -5278,10 +5101,8 @@ msgid "Random album"
 msgstr "Náhodná alba"
 
 #: controls/searchEditor.js:936
-#, fuzzy
-#| msgid "Refresh"
 msgid "%s to refresh"
-msgstr "Aktualizovat"
+msgstr "%s pro obnovení"
 
 #: controls/searchEditor.js:942 dialogs/dlgEditView.js:492
 msgid "A..Z"
@@ -5292,10 +5113,8 @@ msgid "Z..A"
 msgstr "Z..A"
 
 #: controls/searchEditor.js:959 controls/searchEditor.js:988
-#, fuzzy
-#| msgid "Random album (auto-refresh)"
 msgid "Random (auto-refresh)"
-msgstr "Náhodné album (automatické obnovení)"
+msgstr "Náhodně (automatické obnovení)"
 
 #. set loaded flag
 #. show results immediatelly
@@ -5331,26 +5150,20 @@ msgid "episode"
 msgstr "epizoda"
 
 #: controls/seriesViewHeader.js:646
-#, fuzzy
-#| msgid "Library"
 msgid "in Library"
-msgstr "Knihovna"
+msgstr "v knihovně"
 
 #: controls/seriesViewHeader.js:744
-#, fuzzy
-#| msgid "File length"
 msgid "Episode length"
-msgstr "Velikost"
+msgstr "Délka epizody"
 
 #: controls/seriesViewHeader.js:795
-#, fuzzy
-#| msgid "Edit series in TVDB"
 msgid "Open series on TVDB"
-msgstr "Upravit sérii v TVDB"
+msgstr "Otevřít sérii na TVDB"
 
 #: controls/seriesViewHeader.js:798
 msgid "Open series on IMDb"
-msgstr ""
+msgstr "Otevřít sérii na IMDb"
 
 #. load values:
 #: controls/serverConfig.js:80
@@ -5387,13 +5200,11 @@ msgstr "Vybráno %d z %d"
 #. The toast animation changes bottom; position it inside a fixed host.
 #: controls/toastMessage.js:346
 msgid "MediaMonkey is not your default media player"
-msgstr ""
+msgstr "MediaMonkey není váš výchozí přehrávač médií"
 
 #: controls/toastMessage.js:349
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Set as default"
-msgstr "Obnovit původní"
+msgstr "Nastavit jako výchozí"
 
 #. save as recently used
 #: controls/tracklistFilter.js:381
@@ -5468,10 +5279,8 @@ msgstr "Skupiny"
 #: controls/trackListView.js:162 MaskHelper.pas:3300 MaskHelper.pas:3932
 #: MaskHelper.pas:4092 QueryManage.pas:5229
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "Subtitles"
 msgid "Subtitle"
-msgstr "Titulky"
+msgstr "Podtitul"
 
 #: controls/trackListView.js:229 MaskHelper.pas:3272 ResStrings.pas:471
 #: ResStrings.pas:529
@@ -5584,10 +5393,8 @@ msgstr "Přípona"
 
 #. this field should not be used for whole album, specific for each track
 #: controls/trackListView.js:1022 MaskHelper.pas:4090 ResStrings.pas:466
-#, fuzzy
-#| msgid "File Format"
 msgid "File created"
-msgstr "Formát souboru"
+msgstr "Datum vytvoření souboru"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. this field should not be used for whole album, specific for each track
@@ -5656,10 +5463,8 @@ msgstr "Původní textař"
 #: controls/trackListView.js:1405 dialogs/dlgAutotag.js:2414
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:215 DBStructure.pas:673
 #: MaskHelper.pas:3301 QueryManage.pas:5209
-#, fuzzy
-#| msgid "Confirmation"
 msgid "Compilation"
-msgstr "Potvrzení"
+msgstr "Kompilace"
 
 #: controls/trackListView.js:1429 MaskHelper.pas:3302 MaskHelper.pas:3720
 #: MaskHelper.pas:4039 QueryManage.pas:5228 ResStrings.pas:499
@@ -6011,16 +5816,12 @@ msgid "Image download failed"
 msgstr "Stahování obrázku se nezdařilo"
 
 #: dialogs/dlgArtworkDetail.js:190
-#, fuzzy
-#| msgid "Previous file"
 msgid "Previous page"
-msgstr "Předchozí soubor"
+msgstr "Předchozí stránka"
 
 #: dialogs/dlgArtworkDetail.js:192
-#, fuzzy
-#| msgid "Next file"
 msgid "Next page"
-msgstr "Další soubor"
+msgstr "Další stránka"
 
 #: dialogs/dlgAutoConvertRule.js:89 FormatsManage.pas:4789
 #: FormatsManage.pas:4823 FormatsManage.pas:4879 controls\searchEditor.html:12
@@ -6106,6 +5907,7 @@ msgid ""
 "No metadata source is enabled. Please enable a suitable metadata source for "
 "%s."
 msgstr ""
+"Není zapnutý žádný zdroj metadat. Zapněte prosím vhodný zdroj metadat pro %s."
 
 #: dialogs/dlgAutotag.js:205 dialogs/dlgAutotag.js:225 DBStructure.pas:883
 #: DBStructure.pas:1747
@@ -6126,10 +5928,8 @@ msgid "Save"
 msgstr "Uložit"
 
 #: dialogs/dlgAutotag.js:504 dialogs\dlgAutotag.html:20
-#, fuzzy
-#| msgid "Tag & Continue"
 msgid "Save & Continue"
-msgstr "Otagovat a pokračovat"
+msgstr "Uložit a pokračovat"
 
 #: dialogs/dlgAutotag.js:520
 msgid "Tracks %d to %d of %d"
@@ -6233,10 +6033,8 @@ msgid "Visible if content exists"
 msgstr "Viditelné, pokud obsah existuje"
 
 #: dialogs/dlgCollectionOptions.js:94
-#, fuzzy
-#| msgid "Fixed"
 msgid "Mixed"
-msgstr "Pevné"
+msgstr "Smíšený"
 
 #: dialogs/dlgCollectionOptions.js:94 GlobVars.pas:2131
 msgid "Classical Music"
@@ -6380,10 +6178,8 @@ msgstr "Nastavení synchronizace"
 
 #. grouped summary column rendered by templates.groupTotalTimeFunc.
 #: dialogs/dlgEditView.js:424
-#, fuzzy
-#| msgid "Total Files"
 msgid "Total time"
-msgstr "Celkem souborů"
+msgstr "Celkový čas"
 
 #: dialogs/dlgEditView.js:747 dialogs/dlgOptions/pnl_VSTEffects.js:345
 #: dialogs\dlgOptions\pnl_LayoutToolbar.html:8
@@ -6396,22 +6192,20 @@ msgstr "Zobrazeno"
 
 #. Translate scope and View names as separate labels, with the scope first.
 #: dialogs/dlgEditView.js:799
-#, fuzzy
-#| msgid "Save to: %s"
 msgid "Applies to: %s"
-msgstr "Uložit do: %s"
+msgstr "Platí pro: %s"
 
 #: dialogs/dlgEditView.js:800
-#, fuzzy
-#| msgid "Views"
 msgid "Views: %s"
-msgstr "Zobrazení"
+msgstr "Zobrazení: %s"
 
 #: dialogs/dlgEditView.js:806
 msgid ""
 "Sorting is applied temporarily, and only affects display order (not play "
 "order) for this view."
 msgstr ""
+"Třídění je pouze dočasné a mění jen pořadí zobrazení (ne pořadí přehrávání) "
+"v tomto zobrazení."
 
 #: dialogs/dlgEditView.js:1277
 msgid "Everywhere"
@@ -6435,10 +6229,8 @@ msgid "Get more addons"
 msgstr "Získat další doplňky"
 
 #: dialogs/dlgExtensions.js:14
-#, fuzzy
-#| msgid "Web"
 msgid "web"
-msgstr "Web"
+msgstr "web"
 
 #: dialogs/dlgExtensions.js:29
 msgid "Find more addons"
@@ -6502,10 +6294,8 @@ msgid "Monthly"
 msgstr "Měsíčně"
 
 #: dialogs/dlgManageArtistImages.js:483 dialogs/dlgManageArtistImages.js:734
-#, fuzzy
-#| msgid "Ignore"
 msgid "Ignored"
-msgstr "Ignorovat"
+msgstr "Ignorované"
 
 #: dialogs/dlgManageArtistImages.js:491 dialogs/dlgManageArtistImages.js:596
 #: QueryManage.pas:4830
@@ -6514,10 +6304,8 @@ msgstr "Místní"
 
 #: dialogs/dlgManageArtistImages.js:691 dialogs/dlgManageArtistImages.js:793
 #: dialogs/dlgTrackProperties/tabArtwork.js:76
-#, fuzzy
-#| msgid "Registration failed"
 msgid "The operation failed."
-msgstr "Registrace se nezdařila"
+msgstr "Operace se nezdařila."
 
 #: dialogs/dlgManageViews.js:17 helpers/views.js:574
 msgid "Manage views"
@@ -6794,10 +6582,8 @@ msgid "Install Now"
 msgstr "Nainstalovat nyní"
 
 #: dialogs/dlgNewVersion.js:58
-#, fuzzy
-#| msgid "GPU Info"
 msgid "Info"
-msgstr "Informace o GPU"
+msgstr "Informace"
 
 #: dialogs/dlgOptions.js:8
 msgid "Hotkeys"
@@ -6867,7 +6653,7 @@ msgstr "Integrace do OS"
 
 #: dialogs/dlgOptions.js:151
 msgid "VST3 Effects"
-msgstr ""
+msgstr "Efekty VST3"
 
 #: dialogs/dlgPodcastSubscription.js:55
 msgid "Please enter the Podcast's title and URL to subscribe."
@@ -6892,16 +6678,16 @@ msgstr "Registrovat MediaMonkey Gold"
 
 #: dialogs/dlgRemoveDuplicates.js:232
 msgid "Duplicates: %d group found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "Duplikáty: nalezena %d skupina, %d/%d duplikátů vybráno ke smazání"
 
 #: dialogs/dlgRemoveDuplicates.js:233
 msgid "Duplicates: %d groups found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "Duplikáty: nalezeno %d skupin, %d/%d duplikátů vybráno ke smazání"
 
 #. any (OR)
 #: dialogs/dlgRemoveDuplicates.js:266
 msgid "Metadata similarity"
-msgstr ""
+msgstr "Podobnost metadat"
 
 #: dialogs/dlgRemoveDuplicates.js:328 dialogs/dlgRemoveDuplicates.js:617
 #: dialogs/dlgSupportedFormat.js:9 controls\autoConvertConfig.html:20
@@ -6909,21 +6695,17 @@ msgid "Set formats"
 msgstr "Nastavit formáty"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs\dlgRemoveDuplicates.html:51
-#, fuzzy
-#| msgid "Image location"
 msgid "Set locations"
-msgstr "Umístění obrázku"
+msgstr "Nastavit umístění"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs/dlgRemoveDuplicates.js:428
 #: dialogs/dlgRemoveDuplicates.js:617
 msgid "Order"
-msgstr ""
+msgstr "Pořadí"
 
 #: dialogs/dlgRemoveDuplicates.js:428 dialogs\dlgRemoveDuplicates.html:39
-#, fuzzy
-#| msgid "Output quality"
 msgid "Set quality"
-msgstr "Výstupní kvalita"
+msgstr "Nastavit kvalitu"
 
 #: dialogs/dlgScanResults.js:8
 msgid "Scan results"
@@ -6994,14 +6776,12 @@ msgid "File types"
 msgstr "Typy souborů"
 
 #: dialogs/dlgSelectLocations.js:162
-#, fuzzy
-#| msgid "Select an Action"
 msgid "Select locations"
-msgstr "Vyberte akci"
+msgstr "Vybrat umístění"
 
 #: dialogs/dlgSelectLocations.js:170 dialogs\dlgSelectLocations.html:14
 msgid "Add..."
-msgstr ""
+msgstr "Přidat..."
 
 #: dialogs/dlgSelectPlaylist.js:4 dialogs\dlgSelectPlaylist.html:10
 msgid "Select playlist"
@@ -7044,10 +6824,8 @@ msgid "Sleep timer can be used only with Gold!"
 msgstr "Časovač lze použít pouze v MediaMonkey Gold!"
 
 #: dialogs/dlgSupportedFormat.js:15 dialogs/dlgSupportedFormat.js:20
-#, fuzzy
-#| msgid "Incompatible"
 msgid "Compatible"
-msgstr "Nekompatibilní"
+msgstr "Kompatibilní"
 
 #: dialogs/dlgSupportedFormats.js:9
 msgid "Compatible media formats"
@@ -7097,12 +6875,12 @@ msgid ""
 "Selected files contain multiple different values. Edits will replace the "
 "value for all files."
 msgstr ""
+"Vybrané soubory obsahují různé hodnoty. Úprava nahradí hodnotu ve všech "
+"souborech."
 
 #: dialogs/dlgTrackProperties.js:548
-#, fuzzy
-#| msgid "Multiple Artist Albums"
 msgid "Multiple values"
-msgstr "Alba s více interprety"
+msgstr "Různé hodnoty"
 
 #. track needs conversion
 #. e.g. online/cloud tracks that failed to download
@@ -7123,27 +6901,25 @@ msgid "File Properties"
 msgstr "Vlastnosti souboru"
 
 #: dialogs/dlgUpdateTags.js:12
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "Update tags in %d selected files to match the Library."
-msgstr "Aktualizovat vybrané soubory v databázi"
+msgstr "Upravit tagy v %d vybraných souborech podle knihovny."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid ""
 "This will remove existing tags from the selected files, then rewrite "
 "metadata and artwork using current settings."
 msgstr ""
+"Tím se z vybraných souborů odstraní stávající tagy a poté se podle "
+"aktuálního nastavení znovu zapíší metadata a obrázky."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid "Information not stored in the Library may be lost."
-msgstr ""
+msgstr "Informace, které nejsou uloženy v knihovně, mohou být ztraceny."
 
 #. Keep the warning's space reserved so toggling does not resize the dialog.
 #: dialogs/dlgUpdateTags.js:21
-#, fuzzy
-#| msgid "Remove &duplicates"
 msgid "Remove & rewrite"
-msgstr "Odstranit duplikáty"
+msgstr "Odstranit a znovu zapsat"
 
 #: dialogs/dlgUpdateTags.js:21 dialogs\dlgMovedFiles.html:38
 msgid "Update"
@@ -7180,16 +6956,14 @@ msgstr "Otevírání databáze"
 
 #. Menu callbacks can run in the popup window's native context.
 #: dialogs/miniPlayer.js:26
-#, fuzzy
-#| msgid "Always retain the"
 msgid "Always on top"
-msgstr "Vždy ponechat nejméně"
+msgstr "Vždy navrchu"
 
 #: dialogs/dlgOptions/pnl_Appearance.js:7
 #: dialogs/dlgOptions/pnl_Appearance.js:34
 #: dialogs\dlgOptions\pnl_Appearance.html:37
 msgid "System"
-msgstr ""
+msgstr "Systémový"
 
 #: dialogs/dlgOptions/pnl_AutoOrganize.js:12
 msgid "Automatically organize files (during scans or edits)"
@@ -7436,11 +7210,9 @@ msgstr "Smazat kolekci"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:64
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:65
-#, fuzzy
-#| msgid "To automatically update tags, please upgrade to MediaMonkey Gold!"
 msgid "To automatically save metadata, please upgrade to MediaMonkey Gold!"
 msgstr ""
-"Chcete-li automaticky aktualizovat tag, přejděte prosím na MediaMonkey Gold!"
+"Chcete-li automaticky ukládat metadata, přejděte prosím na MediaMonkey Gold!"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:129
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:39
@@ -7449,10 +7221,8 @@ msgstr "Zdroje textů písní"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:144
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:44
-#, fuzzy
-#| msgid "Lyrics sources"
 msgid "Synced lyrics sources"
-msgstr "Zdroje textů písní"
+msgstr "Zdroje synchronizovaných textů"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:158
 msgid "Auto-tag metadata sources"
@@ -7463,10 +7233,8 @@ msgid "Album Summary"
 msgstr "Souhrn alba"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:301
-#, fuzzy
-#| msgid "Tags to look up"
 msgid "Fields to look up"
-msgstr "Tagy k vyhledání"
+msgstr "Pole k vyhledání"
 
 #. #20905
 #: dialogs/dlgOptions/pnl_OSIntegration.js:15 FileAssoc.pas:839
@@ -7520,16 +7288,12 @@ msgid "Unsupported by %s."
 msgstr "Plugin '%s' nepodporuje."
 
 #: dialogs/dlgOptions/pnl_Player.js:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "System default"
-msgstr "Obnovit původní"
+msgstr "Výchozí systémové"
 
 #: dialogs/dlgOptions/pnl_Player.js:16
-#, fuzzy
-#| msgid "Available"
 msgid "Unavailable"
-msgstr "Dostupné"
+msgstr "Nedostupné"
 
 #: dialogs/dlgOptions/pnl_Search.js:9
 msgid "When typing in a view:"
@@ -7589,56 +7353,52 @@ msgstr "Automaticky analyzuje hlasitost skladeb jako proces na pozadí"
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:8
 msgid "32-bit"
-msgstr ""
+msgstr "32bitová"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:7
 msgid "64-bit"
-msgstr ""
+msgstr "64bitová"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Included in playback chain"
-msgstr ""
+msgstr "Zařazeno do řetězce přehrávání"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Excluded from playback chain"
-msgstr ""
+msgstr "Vyřazeno z řetězce přehrávání"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:349
-#, fuzzy
-#| msgid "Check"
 msgid "Checking"
-msgstr "Zkontrolovat"
+msgstr "Kontroluji"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:351
 msgid "Missing"
-msgstr ""
+msgstr "Chybí"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:355
-#, fuzzy
-#| msgid "Metadata"
 msgid "Metadata only"
-msgstr "Metadata"
+msgstr "Pouze metadata"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:358
 msgid ""
 "This plug-in is no longer available. Use Rescan to remove it from the "
 "catalog."
 msgstr ""
+"Tento plugin již není k dispozici. Tlačítkem Znovu skenovat jej odstraníte z "
+"katalogu."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:360
 msgid "Checking plug-in availability"
-msgstr ""
+msgstr "Kontroluji dostupnost pluginu"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:362
-#, fuzzy
-#| msgid "Plug-in %s could not be opened."
 msgid "Plug-in availability could not be determined"
-msgstr "Plugin %s nemohl být otevřen."
+msgstr "Dostupnost pluginu nelze zjistit"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:364
 msgid "This entry has metadata only and cannot participate in playback."
-msgstr ""
+msgstr "Tato položka obsahuje pouze metadata a nelze ji použít při přehrávání."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:574 helpers/mediaSync.js:826
 #: helpers/mediaSync.js:3357
@@ -7646,112 +7406,92 @@ msgid "Scanning"
 msgstr "Skenování"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:617
-#, fuzzy
-#| msgid "Image location"
 msgid "VST3 scan locations"
-msgstr "Umístění obrázku"
+msgstr "Umístění pro skenování VST3"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:618
-#, fuzzy
-#| msgid "Scan the following locations for media: "
 msgid "Scan these locations for VST3 effects:"
-msgstr "Vyhledejte média na následujících místech: "
+msgstr "Skenovat tato umístění pro efekty VST3:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:718
 msgid "Vendor"
-msgstr ""
+msgstr "Výrobce"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "faster"
 msgid "Poster"
-msgstr "rychleji"
+msgstr "Plakát"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Backup"
 msgid "Backdrop"
-msgstr "Záloha"
+msgstr "Pozadí"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Dinner"
 msgid "Banner"
-msgstr "Večeře"
+msgstr "Banner"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Logout"
 msgid "Logo"
-msgstr "Odhlášení"
+msgstr "Logo"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Save thumbnail"
 msgid "Thumbnail"
-msgstr "Uložit náhled videa"
+msgstr "Miniatura"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "&Clear"
 msgid "ClearArt"
-msgstr "&Smazat"
+msgstr "ClearArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
 msgid "KeyArt"
-msgstr ""
+msgstr "KeyArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
-#, fuzzy
-#| msgid "Disc"
 msgid "DiscArt"
-msgstr "Disk"
+msgstr "DiscArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:36
 msgid "Movie"
-msgstr ""
+msgstr "Film"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:50
 msgid "Landscape"
-msgstr ""
+msgstr "Na šířku"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:96
-#, fuzzy
-#| msgid "Standard read"
 msgid "Standard artwork"
-msgstr "Standardní čtení"
+msgstr "Standardní obrázek"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:110
 msgid ""
 "This image format is not supported for external video artwork. Convert it to "
 "JPG or PNG."
 msgstr ""
+"Tento formát obrázku není pro externí obrázky videa podporován. Konvertujte "
+"ho do JPG nebo PNG."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:124
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The converted artwork could not be saved."
-msgstr "Disk nemohl být připraven."
+msgstr "Konvertovaný obrázek se nepodařilo uložit."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:139
 msgid "This artwork can be used by other videos in the same series or season."
-msgstr ""
+msgstr "Tento obrázek mohou používat i další videa ze stejné série nebo sezóny."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:166
 msgid ""
 "This artwork file will be deleted when the changes are saved. Do you want to "
 "proceed?"
-msgstr ""
+msgstr "Tento soubor obrázku bude po uložení změn smazán. Chcete pokračovat?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:193
 msgid "Change the role and standard filename of this artwork?"
-msgstr ""
+msgstr "Změnit roli a standardní název souboru tohoto obrázku?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:215
 msgid "This artwork file is already listed."
-msgstr ""
+msgstr "Tento soubor obrázku už je v seznamu."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:631
 msgid ""
@@ -7837,14 +7577,12 @@ msgid "period"
 msgstr "období"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:383
-#, fuzzy
-#| msgid "Image size"
 msgid "Invalid tag name."
-msgstr "Velikost obrázku"
+msgstr "Neplatný název tagu."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:388
 msgid "Invalid CUESHEET."
-msgstr ""
+msgstr "Neplatný CUESHEET."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:716
 msgid "Tag name"
@@ -7857,7 +7595,7 @@ msgstr "Název tagu"
 #: dialogs/dlgTrackProperties/tabCustom.js:810
 #: dialogs/dlgTrackProperties/tabCustom.js:1074
 msgid "CUESHEET cannot be edited for more than one physical file at a time."
-msgstr ""
+msgstr "CUESHEET nelze upravovat pro více fyzických souborů najednou."
 
 #. do not save
 #: dialogs/dlgTrackProperties/tabCustom.js:782
@@ -7867,19 +7605,19 @@ msgstr "Hodnota tagu"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:787
 msgid "The native FLAC CUESHEET is read-only."
-msgstr ""
+msgstr "Nativní FLAC CUESHEET je pouze pro čtení."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:866
-#, fuzzy
-#| msgid "Tag name"
 msgid "Raw name"
-msgstr "Název tagu"
+msgstr "Interní název"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:969
 msgid ""
 "Removing CUESHEET will remove the track segmentation after the source is "
 "reloaded."
 msgstr ""
+"Odstraněním CUESHEET se po opětovném načtení zdroje zruší rozdělení na "
+"skladby."
 
 #: dialogs/dlgTrackProperties/tabDetails.js:116
 #: dialogs/dlgTrackProperties/tabDetails.js:118 helpers/mediaSync.js:2894
@@ -7892,10 +7630,8 @@ msgid "Not calculated"
 msgstr "Nespočítano"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:277
-#, fuzzy
-#| msgid "Search results"
 msgid "Search canceled"
-msgstr "Výsledky hledání"
+msgstr "Hledání zrušeno"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:296
 #: dialogs/dlgTrackProperties/tabLyrics.js:302
@@ -7936,80 +7672,74 @@ msgstr "Nezobrazovat informace"
 
 #. Settle every path, but only the current request may publish or clear the cache.
 #: helpers/albumIssues.js:2
-#, fuzzy
-#| msgid "Albums - compilation"
 msgid "Album Artist / compilation inconsistencies"
-msgstr "Alba - kompilace"
+msgstr "Nekonzistence interpreta alba / kompilace"
 
 #: helpers/albumIssues.js:2
 msgid ""
 "Albums possibly split across different Album Artists, or with compilation "
 "flag set on only some tracks."
 msgstr ""
+"Alba, která jsou možná rozdělena mezi různé interprety alba nebo mají "
+"příznak kompilace nastaven jen u některých skladeb."
 
 #: helpers/albumIssues.js:3
-#, fuzzy
-#| msgid "Collapse albums"
 msgid "Ungrouped albums"
-msgstr "Sbalit alba"
+msgstr "Neseskupená alba"
 
 #: helpers/albumIssues.js:3
 msgid "One album name split across different Album Artists."
-msgstr ""
+msgstr "Jeden název alba rozdělený mezi různé interprety alba."
 
 #: helpers/albumIssues.js:4
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent compilation flags"
-msgstr "Nekonzistentní obal/obrázek"
+msgstr "Nekonzistentní příznak kompilace"
 
 #: helpers/albumIssues.js:4
 msgid "Albums with compilation flag set on some tracks but not others."
-msgstr ""
+msgstr "Alba, která mají příznak kompilace nastaven jen u některých skladeb."
 
 #: helpers/albumIssues.js:5
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Missing Album Artist"
-msgstr "Interpret alba"
+msgstr "Chybí interpret alba"
 
 #: helpers/albumIssues.js:5
 msgid "Tracks with an album name and no Album Artist."
-msgstr ""
+msgstr "Skladby s názvem alba, ale bez interpreta alba."
 
 #: helpers/albumIssues.js:6
 msgid "Various Artists without compilation flag"
-msgstr ""
+msgstr "Různí interpreti bez příznaku kompilace"
 
 #: helpers/albumIssues.js:6 helpers/albumIssues.js:318
 msgid ""
 "Tracks with Album Artist set to Various Artists and compilation flag not set."
 msgstr ""
+"Skladby s interpretem alba 'Různí interpreti' bez nastaveného příznaku "
+"kompilace."
 
 #. The last consumer releases listeners, pending work and the cached native list.
 #. Observe once per generation, including when only the track view uses it.
 #: helpers/albumIssues.js:101 helpers/albumIssues.js:120 dblistutils.pas:2471
 msgid "Album detection did not complete."
-msgstr ""
+msgstr "Detekce alb nebyla dokončena."
 
 #. also reloads the focused tree node and can overlap these two loads.
 #: helpers/albumIssues.js:314
 msgid "Possible album split across different Album Artists."
-msgstr ""
+msgstr "Album je možná rozděleno mezi různé interprety alba."
 
 #: helpers/albumIssues.js:316
 msgid "Compilation flag is set on %d of %d tracks."
-msgstr ""
+msgstr "Příznak kompilace je nastaven u %d z %d skladeb."
 
 #: helpers/albumIssues.js:320
 msgid "Album Artist is missing on %d of %d tracks."
-msgstr ""
+msgstr "Interpret alba chybí u %d z %d skladeb."
 
 #: helpers/albumIssues.js:324
-#, fuzzy
-#| msgid "Album Artists"
 msgid "Album Artist \"%s\": %d tracks."
-msgstr "Interpreti alba"
+msgstr "Interpret alba \"%s\": %d skladeb."
 
 #: helpers/artistDataSource.js:18
 msgid "artist info"
@@ -8332,40 +8062,42 @@ msgid ""
 "will be added separately from the original library entries. To preserve "
 "those entries, use Media Properties or Locate moved/missing files instead."
 msgstr ""
+"Sledovat disk aktuálně připojený jako %s jako nové umístění? Jeho soubory "
+"budou přidány odděleně od původních položek knihovny. Chcete-li tyto položky "
+"zachovat, použijte místo toho Vlastnosti média nebo Najít přesunuté/"
+"chybějící soubory."
 
 #: helpers/monitoringMedia.js:40
 msgid "The drive changed or is unavailable. Monitoring remains paused."
-msgstr ""
+msgstr "Disk se změnil nebo není dostupný. Sledování zůstává pozastaveno."
 
 #: helpers/monitoringMedia.js:47
 msgid "Monitored media at %s is missing. Monitoring is paused."
-msgstr ""
+msgstr "Sledované médium %s chybí. Sledování je pozastaveno."
 
 #: helpers/monitoringMedia.js:49
 msgid ""
 "A different drive is connected at %s. Monitoring is paused to protect your "
 "existing library."
 msgstr ""
+"Jako %s je připojen jiný disk. Sledování je pozastaveno, aby byla chráněna "
+"vaše stávající knihovna."
 
 #: helpers/monitoringMedia.js:51
 msgid "The library media for %s could not be identified. Monitoring is paused."
-msgstr ""
+msgstr "Médium knihovny pro %s nelze identifikovat. Sledování je pozastaveno."
 
 #: helpers/monitoringMedia.js:54
 msgid "Monitor this drive as a new location"
-msgstr ""
+msgstr "Sledovat tento disk jako nové umístění"
 
 #: helpers/monitoringMedia.js:59
-#, fuzzy
-#| msgid "Image location"
 msgid "Check locations"
-msgstr "Umístění obrázku"
+msgstr "Zkontrolovat umístění"
 
 #: helpers/publisherDataSource.js:97
-#, fuzzy
-#| msgid "publisher"
 msgid "publisher info"
-msgstr "vydavatel"
+msgstr "informací o vydavateli"
 
 #: helpers/searchCommon.js:380
 msgid "Pairing"
@@ -8390,58 +8122,44 @@ msgstr ""
 "jinou kombinaci barev."
 
 #: helpers/views.js:145
-#, fuzzy
-#| msgid "Lyricist"
 msgid "Lyricists"
-msgstr "Textař"
+msgstr "Textaři"
 
 #: helpers/views.js:146
-#, fuzzy
-#| msgid "Screenwriter"
 msgid "Screenwriters"
-msgstr "Scénárista"
+msgstr "Scenáristé"
 
 #: helpers/views.js:154
 msgid "Decades"
-msgstr ""
+msgstr "Desetiletí"
 
 #: helpers/views.js:162 dialogs\dlgChooseFields.html:10
 msgid "File type"
 msgstr "Typ souboru"
 
 #: helpers/views.js:166
-#, fuzzy
-#| msgid "all episodes"
 msgid "all nodes"
-msgstr "všechny epizody"
+msgstr "všechny uzly"
 
 #: helpers/views.js:167 helpers/views.js:168
-#, fuzzy
-#| msgid "File list"
 msgid "This list"
-msgstr "Soubor se seznamem"
+msgstr "Tento seznam"
 
 #: helpers/views.js:170
 msgid "Wherever this custom view is used"
-msgstr ""
+msgstr "Všude, kde se používá toto vlastní zobrazení"
 
 #: helpers/views.js:172 dialogs\dlgOptions\pnl_Appearance.html:62
-#, fuzzy
-#| msgid "From other applications..."
 msgid "the entire application"
-msgstr "Z jiných aplikací..."
+msgstr "celá aplikace"
 
 #: helpers/views.js:174 dialogs\dlgOptions\pnl_Appearance.html:63
-#, fuzzy
-#| msgid "All Collections"
 msgid "all Collections"
-msgstr "Všechny kolekce"
+msgstr "všechny kolekce"
 
 #: helpers/views.js:176
-#, fuzzy
-#| msgid "Configure Collections and nodes"
 msgid "the Collection: %s > all nodes"
-msgstr "Konfigurace kolekcí a uzlů"
+msgstr "kolekce: %s > všechny uzly"
 
 #. prepare innerplayer object
 #: helpers/views.js:182 Scripts/youtube/controls/youtubeWindow.js:463
@@ -8451,12 +8169,12 @@ msgstr "Výsledky hledání"
 #: helpers/waveformData.js:669
 msgid "Preview: The audio device is unavailable. It may be in exclusive use."
 msgstr ""
+"Náhled: Audio zařízení není dostupné. Možná ho výhradně používá jiná "
+"aplikace."
 
 #: helpers/waveformData.js:670
-#, fuzzy
-#| msgid "Level playback volume"
 msgid "Preview playback failed."
-msgstr "Vyrovnat hlasitost přehrávání"
+msgstr "Přehrávání náhledu se nezdařilo."
 
 #: Scripts/artAndDetailsLayout/controls/artWindow_add.js:6
 msgid "Side by side"
@@ -8487,22 +8205,16 @@ msgid "Select tracks to be updated"
 msgstr "Vyberte skladby, které mají být aktualizovány"
 
 #: Scripts/export/actions_add.js:9
-#, fuzzy
-#| msgid "Country"
 msgid "Count"
-msgstr "Country"
+msgstr "Počet"
 
 #: Scripts/export/actions_add.js:75
-#, fuzzy
-#| msgid "is not accessible"
 msgid "File is not accessible for writing"
-msgstr "není dostupná"
+msgstr "Do souboru nelze zapisovat"
 
 #: Scripts/export/actions_add.js:76
-#, fuzzy
-#| msgid "portable"
 msgid "Export failed"
-msgstr "přenosný"
+msgstr "Export se nezdařil"
 
 #: Scripts/export/actions_add.js:151 Scripts/export/actions_add.js:171
 #: Scripts/export/actions_add.js:183
@@ -8549,14 +8261,12 @@ msgid "Select where to export all M3U files"
 msgstr "Vyberte, kam chcete exportovat všechny soubory M3U"
 
 #: Scripts/exportPlaylists/actions_add.js:60
-#, fuzzy
-#| msgid "Image search"
 msgid "Save hierarchy"
-msgstr "Vyhledávání obrázků"
+msgstr "Zachovat hierarchii"
 
 #: Scripts/exportPlaylists/actions_add.js:61
 msgid "Saves child playlists in subfolders"
-msgstr ""
+msgstr "Uloží podřízené playlisty do podsložek"
 
 #: Scripts/exportPodcasts/actions_add.js:2
 msgid "Export subscribed podcasts"
@@ -8730,10 +8440,8 @@ msgstr "Cílová kořenová složka synchronizace"
 #: Scripts/undockControls/actions_add.js:105
 #: Scripts/undockControls/actions_add.js:145
 #: Scripts/undockControls/controls/nowPlayingView_add.js:29
-#, fuzzy
-#| msgid "&Undo"
 msgid "Undock"
-msgstr "&Zpět"
+msgstr "Oddělit"
 
 #: Scripts/vis_artwork/vis_artwork.js:32 MediaMonkeyApp.pas:15233
 #: dialogs\dlgConvertFormat.html:31
@@ -8747,58 +8455,44 @@ msgid "Background"
 msgstr "Pozadí"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "artwork"
 msgid "Blurred artwork"
-msgstr "obrázek"
+msgstr "Rozostřený obrázek"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Artwork only"
 msgid "Artwork colors"
-msgstr "Pouze obrázek"
+msgstr "Barvy obrázku"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Solid color"
-msgstr "Neplatné rozšíření!"
+msgstr "Jednolitá barva"
 
 #: Scripts/vis_artwork/vis_artwork.js:93
 msgid "Fill area (crop artwork)"
-msgstr ""
+msgstr "Vyplnit plochu (oříznout obrázek)"
 
 #: Scripts/vis_artwork/vis_artwork.js:95
-#, fuzzy
-#| msgid "In progress"
 msgid "Show progress"
-msgstr "Probíhá"
+msgstr "Zobrazit průběh"
 
 #: Scripts/vis_artwork/vis_artwork.js:103
-#, fuzzy
-#| msgid "Collapse"
 msgid "Elapsed"
-msgstr "Sbalit"
+msgstr "Uplynulý"
 
 #: Scripts/vis_artwork/vis_artwork.js:104
-#, fuzzy
-#| msgid "Remaining time"
 msgid "Remaining"
-msgstr "Zbývající čas"
+msgstr "Zbývající"
 
 #: Scripts/vis_goom/vis_goom.js:158
 msgid "Goom engine render failed"
-msgstr ""
+msgstr "Vykreslování jádra Goom se nezdařilo"
 
 #: Scripts/vis_goom/vis_goom.js:381
 msgid "Goom engine failed to initialize"
-msgstr ""
+msgstr "Inicializace jádra Goom se nezdařila"
 
 #: Scripts/vis_goom/dialogs/dlgGoomConfig.js:15
-#, fuzzy
-#| msgid "Visualization"
 msgid "Goom visualization"
-msgstr "Vizualizace"
+msgstr "Vizualizace Goom"
 
 #: Scripts/vis_milkshake/vis_milkshake.js:142
 msgid "Milkshake requires Hardware Acceleration to be enabled"
@@ -8844,6 +8538,7 @@ msgstr "Všechny žánry"
 #: AutoOrganize.pas:1455 MediaManage.pas:3250
 msgid "Some external video metadata files could not be moved along with %s."
 msgstr ""
+"Některé externí soubory metadat videa se nepodařilo přesunout spolu s %s."
 
 #: AutoOrganize.pas:1590
 msgid "All Collections"
@@ -8855,15 +8550,13 @@ msgstr "Všechny playlisty"
 
 #. No queue, file or metadata lock is held while building/showing the log.
 #: BackgroundStuff.pas:230
-#, fuzzy
-#| msgid "There was a problem downloading the following file(s):"
 msgid "There was a problem updating tags for the following files:"
-msgstr "Nastal problém při stahování následujících souborů:"
+msgstr "Nastal problém při aktualizaci tagů následujících souborů:"
 
 #. Translation and exception handling must run outside the admission lock.
 #: BackgroundStuff.pas:345
 msgid "The application is closing. Changes were not saved."
-msgstr ""
+msgstr "Aplikace se zavírá. Změny nebyly uloženy."
 
 #: BackgroundStuff.pas:1424
 msgid "%d files to be tagged"
@@ -8876,6 +8569,8 @@ msgid ""
 "Metadata changes were requested while closing. Closing was canceled; please "
 "save your changes again."
 msgstr ""
+"Během zavírání byly požadovány změny metadat. Zavírání bylo zrušeno, uložte "
+"prosím změny znovu."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. The transaction is still owned by another task.
@@ -8888,6 +8583,8 @@ msgid ""
 "The library database could not be saved. Closing was canceled; changes "
 "remain queued."
 msgstr ""
+"Databázi knihovny se nepodařilo uložit. Zavírání bylo zrušeno, změny "
+"zůstávají ve frontě."
 
 #. Missing consent must preserve the queued changes.
 #: BaseApp.pas:9161
@@ -8895,11 +8592,13 @@ msgid ""
 "Some tag changes could not be saved to the files. Retry, or ignore them and "
 "close?"
 msgstr ""
+"Některé změny tagů se nepodařilo uložit do souborů. Opakovat, nebo je "
+"ignorovat a zavřít?"
 
 #. Discard is reachable only through the explicit Ignore choice.
 #: BaseApp.pas:9179
 msgid "Closing canceled."
-msgstr ""
+msgstr "Zavírání zrušeno."
 
 #. also releases this wait as soon as the background work settles.
 #: BaseApp.pas:9380
@@ -8911,6 +8610,8 @@ msgid ""
 "Saving tags to files is disabled. Click Enable to write these changes to the "
 "affected files."
 msgstr ""
+"Ukládání tagů do souborů je vypnuté. Kliknutím na Zapnout zapíšete tyto "
+"změny do příslušných souborů."
 
 #. we don't know parent playlist id yet
 #: BaseMedia.pas:4904 Importers.pas:152 M3Umanage.pas:627 MP3Utils.pas:1856
@@ -8948,39 +8649,33 @@ msgid "Please try again later."
 msgstr "Zkuste to prosím znovu později."
 
 #: CDDBUtils.pas:448
-#, fuzzy
-#| msgid "The feed is no longer available"
 msgid "The service is temporarily unavailable."
-msgstr "Zdroj již není k dispozici"
+msgstr "Služba je dočasně nedostupná."
 
 #: CDDBUtils.pas:450
 msgid "The service is receiving too many requests."
-msgstr ""
+msgstr "Služba přijímá příliš mnoho požadavků."
 
 #: CDDBUtils.pas:453
-#, fuzzy
-#| msgid "The server is not running"
 msgid "The server did not respond in time."
-msgstr "Server není spuštěn"
+msgstr "Server neodpověděl včas."
 
 #: CDDBUtils.pas:457
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not connect to the server."
-msgstr "Požadovaná rychlost nemohla být nastavena"
+msgstr "Nelze se připojit k serveru."
 
 #: CDDBUtils.pas:458
 msgid "Check your internet connection and try again."
-msgstr ""
+msgstr "Zkontrolujte připojení k internetu a zkuste to znovu."
 
 #: CDDBUtils.pas:461
 msgid "The server returned incomplete or invalid information."
-msgstr ""
+msgstr "Server vrátil neúplné nebo neplatné informace."
 
 #. Toasts render HTML. Escape translated text and server names before adding markup.
 #: CDDBUtils.pas:468
 msgid "Could not retrieve CD information from %s."
-msgstr ""
+msgstr "Nepodařilo se načíst informace o CD z %s."
 
 #: CDDBUtils.pas:893 CDDBUtils.pas:1375
 msgid "Retrieving result %d of %d"
@@ -8999,20 +8694,16 @@ msgid "The media for the Freedb query is unavailable."
 msgstr "Médium pro Freedb dotaz není dostupné."
 
 #: CDDBUtils.pas:2384
-#, fuzzy
-#| msgid "Please select an Audio CD before requesting information from Freedb."
 msgid "Please select an audio CD before requesting information from Freedb."
-msgstr "Prosím vyberte audio CD před požadováním informací z Freedb."
+msgstr "Před vyžádáním informací z Freedb vyberte audio CD."
 
 #: CDDBUtils.pas:2401
 msgid "Requesting information for %s (%d of %d)"
 msgstr "Žádám o informace pro %s (%d z %d)"
 
 #: CDDBUtils.pas:2449 CDDBUtils.pas:2474
-#, fuzzy
-#| msgid "This Audio CD was not found in Freedb."
 msgid "This audio CD was not found in Freedb."
-msgstr "This Audio CD was not found in Freedb."
+msgstr "Toto audio CD nebylo v databázi Freedb nalezeno."
 
 #. not found
 #: CDUtils.pas:1594 CDUtils.pas:1597 CDUtils.pas:1600 CDUtils.pas:1607
@@ -9232,10 +8923,8 @@ msgid "Inconsistent Artwork"
 msgstr "Nekonzistentní obal/obrázek"
 
 #: dblistutils.pas:2599
-#, fuzzy
-#| msgid "Unknown Series"
 msgid "Unknown Synced Lyrics"
-msgstr "Neznámá série"
+msgstr "Neznámý synchronizovaný text"
 
 #: dblistutils.pas:2600
 msgid "Multiple Artist Albums"
@@ -9291,16 +8980,12 @@ msgstr "Neznámá kvalita"
 
 #. BPS was added in the past, check a offer rescan
 #: DBStructure.pas:672 DBStructure.pas:1716
-#, fuzzy
-#| msgid ""
-#| "This version of MediaMonkey supports new tag(s) (%s). Would you like to "
-#| "rescan files now in order to read these tags?"
 msgid ""
 "This version of MediaMonkey supports the following new tags: %s. Would you "
 "like to rescan files now to read these tags?"
 msgstr ""
-"Tato verze MediaMonkey podporuje nové tagy (%s). Chcete nyní znovu "
-"naskenovat soubory, abyste mohli načíst tyto tagy?"
+"Tato verze MediaMonkey podporuje následující nové tagy: %s. Chcete nyní "
+"znovu naskenovat soubory a načíst tyto tagy?"
 
 #. in order to skip all -- when user canceled DB upgrade
 #: DBStructure.pas:1163
@@ -9353,17 +9038,13 @@ msgid "Are you sure you want to reset this profile to its default settings?"
 msgstr "Opravdu chcete obnovit výchozí nastavení tohoto profilu?"
 
 #: Devices.pas:7916
-#, fuzzy
-#| msgid "downloading"
 msgid "Downloading"
-msgstr "stahování"
+msgstr "Stahuji"
 
 #. delete the old one
 #: Devices.pas:7930 Devices.pas:7952
-#, fuzzy
-#| msgid "Exporting"
 msgid "Extracting"
-msgstr "Export"
+msgstr "Rozbaluji"
 
 #: Devices.pas:9192
 msgid "The device '%s' cannot be stopped now as it appears to be in use."
@@ -9441,10 +9122,8 @@ msgid "File %s is not supported by the device"
 msgstr "Soubor %s není podporovaný zařízením"
 
 #: Devices.pas:16115
-#, fuzzy
-#| msgid "Deleting burnt files"
 msgid "Deleting files on \"%s\""
-msgstr "Mazání vypálených souborů"
+msgstr "Mažu soubory na \"%s\""
 
 #. no track being converted, see the tracks being downloaded from cloud
 #: Devices.pas:16167
@@ -9457,10 +9136,8 @@ msgid "Conversion of file %s failed"
 msgstr "Konverze souboru %s byla neůspěšná"
 
 #: ebur128.pas:165
-#, fuzzy
-#| msgid "%s cannot be reached"
 msgid "%s cannot be loaded"
-msgstr "%s není dostupný"
+msgstr "%s nelze načíst"
 
 #: ErrHandlers.pas:118
 msgid "File %s is read-only. Do you want to change it?"
@@ -9512,28 +9189,16 @@ msgid "Result"
 msgstr "Výsledek"
 
 #: ErrHandlers.pas:390
-#, fuzzy
-#| msgid ""
-#| "One or more tracks could not be ripped or verified. Select track(s) you "
-#| "wish to retry:"
 msgid "One or more tracks could not be ripped or verified."
-msgstr ""
-"Jednu nebo více skladeb nebylo možné přečíst nebo ověřit. Vyberte stopy, "
-"které chcete zkusit znovu:"
+msgstr "Jednu nebo více skladeb nebylo možné přečíst nebo ověřit."
 
 #: ErrHandlers.pas:391
-#, fuzzy
-#| msgid "There was a problem ripping or verifying the following track(s):"
 msgid "There was a problem ripping or verifying the following files:"
-msgstr ""
-"Nastal problém při čtení hudebního CD (nebo verifikaci) pro následující "
-"soubor(y):"
+msgstr "Nastal problém při čtení nebo ověřování následujících souborů:"
 
 #: ErrHandlers.pas:392
-#, fuzzy
-#| msgid "Select the folders you want to scan for media files:"
 msgid "Select the tracks you want to retry:"
-msgstr "Vyberte složky, ve kterých chcete vyhledat mediální soubory:"
+msgstr "Vyberte skladby, které chcete zkusit znovu:"
 
 #: ErrHandlers.pas:393
 msgid ""
@@ -9673,20 +9338,16 @@ msgid "Sync device"
 msgstr "Synchronizovat zařízení"
 
 #: FileAssoc.pas:843
-#, fuzzy
-#| msgid "Play Audio CD"
 msgid "Play audio CD"
-msgstr "Přehrát Audio CD"
+msgstr "Přehrát audio CD"
 
 #: FileAssoc.pas:844
 msgid "Burn CD/DVD/BD"
 msgstr "Vypálit CD/DVD/BD"
 
 #: FileAssoc.pas:846
-#, fuzzy
-#| msgid "Rip Audio CD"
 msgid "Rip audio CD"
-msgstr "Čti Audio CD"
+msgstr "Čti audio CD"
 
 #: FileAssoc.pas:848
 msgid "&Install MediaMonkey package"
@@ -9987,10 +9648,8 @@ msgstr "Přehrávání se nezdařilo: %s je nedostupné."
 
 #. The helper is gone after the failed seek, but the file can still play from the beginning.
 #: FullPlayer.pas:5961
-#, fuzzy
-#| msgid "Seek bar"
 msgid "Seek failed"
-msgstr "Ukazatel průběhu"
+msgstr "Posouvání se nezdařilo"
 
 #. and DLL diagnostics in the log while presenting the source's reason.
 #: FullPlayer.pas:5984 FullPlayer.pas:5997
@@ -10042,23 +9701,17 @@ msgstr ""
 "pomocí akce „Zpět“ vrátíte změny v seznamu 'Přehrávání'."
 
 #: FullPlayer.pas:10140
-#, fuzzy
-#| msgid ""
-#| "File %s is now playing. Deleting it will interrupt playback. Are you sure "
-#| "you want to delete it?"
 msgid ""
 "File %s is now playing. Removing it from the Playing list will interrupt "
 "playback. Are you sure you want to proceed?"
 msgstr ""
-"Soubor %s právě hraje. Pokud jej smažete, přehrávání bude přerušeno. Opravdu "
-"jej chcete smazat?"
+"Soubor %s právě hraje. Pokud jej odstraníte ze seznamu 'Přehrávání', "
+"přehrávání bude přerušeno. Opravdu chcete pokračovat?"
 
 #. prepare audio streams menu
 #: FullPlayer.pas:11160
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey is unable to switch audio streams."
-msgstr "MediaMonkey není schopno zobrazit titulky."
+msgstr "MediaMonkey není schopno přepnout zvukové streamy."
 
 #: FullPlayer.pas:11792
 msgid "Computing waveform for file %s"
@@ -10263,7 +9916,7 @@ msgstr ""
 #. Keep the sequence on this browser window so renderer reloads start fresh.
 #: HTMLWindow.pas:8045 HTMLWindow_OSX.pas:1173
 msgid "Ready to play"
-msgstr ""
+msgstr "Připraveno k přehrávání"
 
 #. Do not show this message while the application is launching.
 #: HTMLWindow.pas:15986
@@ -10280,14 +9933,10 @@ msgid "Alert"
 msgstr "Upozornění"
 
 #: HTMLWindow_OSX.pas:845 HTMLWindow_OSX.pas:850
-#, fuzzy
-#| msgid "Player controls"
 msgid "Player options"
-msgstr "Ovládání přehrávače"
+msgstr "Možnosti přehrávače"
 
 #: HTMLWindow_OSX.pas:853
-#, fuzzy
-#| msgid "Minimize to MiniPlayer"
 msgid "Minimize to miniplayer"
 msgstr "Minimalizovat do Minipřehrávače"
 
@@ -10341,7 +9990,7 @@ msgstr "Zpracovávání playlistů"
 
 #: MacNetworkSmbDiscovery.pas:355
 msgid "Refresh after connecting to the network source"
-msgstr ""
+msgstr "Po připojení k síťovému zdroji aktualizujte zobrazení"
 
 #: MaskHelper.pas:3275 ResStrings.pas:545
 msgid "Auto Number"
@@ -10419,6 +10068,7 @@ msgstr "Přeskočeno #"
 #: MediaManage.pas:3281
 msgid "Some external video metadata files could not be copied with %s."
 msgstr ""
+"Některé externí soubory metadat videa se nepodařilo zkopírovat spolu s %s."
 
 #: MediaManage.pas:3328
 msgid "An error occured while moving file %s to %s. Do you want to try again?"
@@ -10473,7 +10123,7 @@ msgstr "Vytváření složky \"%s\" selhalo"
 
 #: MediaMonkeyApp.pas:8040
 msgid "Remove & rewrite tags & artwork"
-msgstr ""
+msgstr "Odstranit a znovu zapsat tagy a obrázky"
 
 #. suppress calling handleUnusedItems with notifyCommonChange, will be called once at the end
 #: MediaMonkeyApp.pas:8443 MediaMonkeyApp.pas:8447
@@ -10609,21 +10259,17 @@ msgstr "Problém při aktualizaci seznamu skladeb %s: %s"
 #. Programmer's name for it: SUnbalancedOperation
 #: MMCollections.pas:32
 msgid "Unbalanced call to BeginUpdate/EndUpdate"
-msgstr ""
+msgstr "Nevyvážené volání BeginUpdate/EndUpdate"
 
 #. Programmer's name for it: SGenericItemNotFound
 #: MMCollections.pas:33
-#, fuzzy
-#| msgid "not found!"
 msgid "Item not found"
-msgstr "nenalezeno!"
+msgstr "Položka nebyla nalezena"
 
 #. Programmer's name for it: SGenericDuplicateItem
 #: MMCollections.pas:34
-#, fuzzy
-#| msgid "Duplicate Titles"
 msgid "Duplicates not allowed"
-msgstr "Duplikátní názvy"
+msgstr "Duplikáty nejsou povoleny"
 
 #: MP3Manage.pas:449
 msgid "Compatible: CBR   96 kbps - Fair Quality"
@@ -10679,10 +10325,8 @@ msgid "Updating file %d of %d."
 msgstr "Aktualizuji soubor %d z %d."
 
 #: MP3Utils.pas:1770
-#, fuzzy
-#| msgid "Updating file %d of %d."
 msgid "Updating file creation date"
-msgstr "Aktualizuji soubor %d z %d."
+msgstr "Aktualizuji datum vytvoření souboru"
 
 #. fail of this isn't a reason for terminating scanning
 #: MP3Utils.pas:1960 MP3Utils.pas:3948 MP3Utils.pas:3971
@@ -10715,6 +10359,8 @@ msgid ""
 "Tag update failed: external video metadata for %s could not be safely "
 "updated."
 msgstr ""
+"Aktualizace tagu se nezdařila: externí metadata videa pro %s nelze bezpečně "
+"aktualizovat."
 
 #. wrong file format, no neeed for next attempt
 #: MP3Utils.pas:4945
@@ -10723,22 +10369,16 @@ msgstr "Aktualizace tagu se nezdařila: %s má špatný formát."
 
 #. Repeat in case the track is only temporarily locked.
 #: MP3Utils.pas:5053
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Tag removal failed: %s is inaccessible."
-msgstr "Aktualizace tagu se nezdařila: %s je nepřístupná."
+msgstr "Odstranění tagů se nezdařilo: soubor %s je nedostupný."
 
 #: MP3Utils.pas:5066
-#, fuzzy
-#| msgid "Tag update failed: %s has wrong format."
 msgid "Tag removal failed: %s has an invalid format."
-msgstr "Aktualizace tagu se nezdařila: %s má špatný formát."
+msgstr "Odstranění tagů se nezdařilo: soubor %s má neplatný formát."
 
 #: MP3Utils.pas:5114
-#, fuzzy
-#| msgid "Removing %s tags %d of %d (%s)"
 msgid "Removing tags %d of %d (%s)"
-msgstr "Odstraňuji %s tag %d z %d (%s)"
+msgstr "Odstraňuji tagy %d z %d (%s)"
 
 #. No need to check
 #: MP3Utils.pas:5198
@@ -10763,10 +10403,8 @@ msgid "trial-expired"
 msgstr "trial vypršel"
 
 #: MusicUtils.pas:541 MusicUtils.pas:588
-#, fuzzy
-#| msgid "Calculating signatures..."
 msgid "Calculating hash/fingerprint..."
-msgstr "Počítám signatury..."
+msgstr "Počítám hash/digitální otisk..."
 
 #: MusicUtils.pas:992 Utils.pas:4610
 msgid "Yesterday"
@@ -10983,10 +10621,8 @@ msgid "It does not seem to be an OPML directory."
 msgstr "Nezdá se, že by toto byl OPML adresář."
 
 #: PodcastManage.pas:2982
-#, fuzzy
-#| msgid "Unsupported by %s."
 msgid "Unsupported file type"
-msgstr "Plugin '%s' nepodporuje."
+msgstr "Nepodporovaný typ souboru"
 
 #. eliminate the word
 #. Replace OR operator by ; (it has the same meaning)
@@ -11070,11 +10706,11 @@ msgstr "před méně než (hodin)"
 #. Regular playlist membership is stored directly in PlaylistSongs.
 #: QueryManage.pas:4779
 msgid "is any static playlist"
-msgstr ""
+msgstr "je libovolný statický playlist"
 
 #: QueryManage.pas:4790
 msgid "is not any static playlist"
-msgstr ""
+msgstr "není žádný statický playlist"
 
 # #-#-#-#-#  htmladd.po (PACKAGE VERSION)  #-#-#-#-#
 # temporarily added here
@@ -11203,7 +10839,7 @@ msgstr ""
 
 #: RegManage.pas:638
 msgid "Your license is for a different product."
-msgstr ""
+msgstr "Vaše licence je pro jiný produkt."
 
 #: RegManage.pas:639
 msgid "Activation failed"
@@ -11363,10 +10999,8 @@ msgid "Analyzing volume"
 msgstr "Analyzuji hlasitost"
 
 #: ResStrings.pas:566
-#, fuzzy
-#| msgid "No Audio CD was found. Please insert a CD."
 msgid "No audio CD was found. Please insert a CD."
-msgstr "Žádné audio CD není vloženo, prosím vložte nějaké."
+msgstr "Nebylo nalezeno žádné audio CD. Vložte prosím CD."
 
 #: ResStrings.pas:568
 msgid "Table of Contents of CD-ROM %s: was not read successfully."
@@ -11520,41 +11154,41 @@ msgstr "Přehrávač MediaMonkey"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1738
-#, fuzzy
-#| msgid "Reset settings"
 msgid "Cannot reset settings."
-msgstr "Resetovat nastavení"
+msgstr "Nelze resetovat nastavení."
 
 #: Settings.pas:3482
 msgid ""
 "A backup of this installation was found. Do you want to restore the database "
 "and settings from it?"
 msgstr ""
+"Byla nalezena záloha této instalace. Chcete z ní obnovit databázi a "
+"nastavení?"
 
 #: Settings.pas:3484
-#, fuzzy
-#| msgid ""
-#| "Do you want to use the database and settings from an existing "
-#| "installation of MediaMonkey?"
 msgid "Do you want to restore the database and settings from a backup?"
-msgstr "Chcete použít databázi a nastavení z existující instalace MediaMonkey?"
+msgstr "Chcete obnovit databázi a nastavení ze zálohy?"
 
 #: Settings.pas:3510
 msgid ""
 "Restore database and settings from %s? This will replace the current "
 "database and settings."
 msgstr ""
+"Obnovit databázi a nastavení z %s? Tím se nahradí aktuální databáze a "
+"nastavení."
 
 #. Programming errors must retain their original exception and stack.
 #: Settings.pas:3553
 msgid "Cannot load settings from %s."
-msgstr ""
+msgstr "Nelze načíst nastavení z %s."
 
 #: Settings.pas:3559
 msgid ""
 "Click Retry to read the file again, or Cancel to restore from a backup or "
 "exit."
 msgstr ""
+"Klikněte na Opakovat pro nové načtení souboru, nebo na Storno pro obnovení "
+"ze zálohy či ukončení."
 
 #: Shutdowner.pas:172
 msgid "Your computer is going to shutdown"
@@ -11665,8 +11299,6 @@ msgid "The %s player is turned off or inaccessible."
 msgstr "Přehrávač %s je buď vypnutý nebo nedostupný."
 
 #: UpNp.pas:9703
-#, fuzzy
-#| msgid "Buffering on"
 msgid "Buffering"
 msgstr "Načítání"
 
@@ -11700,14 +11332,12 @@ msgid "The link/URL entered does not point to a media server device"
 msgstr "Vložený odkaz není odkaz zařízení typu mediální server"
 
 #: UpNp.pas:12124
-#, fuzzy
-#| msgid "Play"
 msgid "AirPlay"
-msgstr "Hraj"
+msgstr "AirPlay"
 
 #: UpNp.pas:12124
 msgid "Select one or more AirPlay speakers."
-msgstr ""
+msgstr "Vyberte jeden nebo více reproduktorů AirPlay."
 
 #: UpNp.pas:13828
 msgid "Playing to %s has failed"
@@ -11823,11 +11453,8 @@ msgstr ""
 "'Přehrávání', knihovny a počítače."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:15
-#, fuzzy
-#| msgid "Confirm desired options on removal of files from the 'Playing' list"
 msgid "Confirm removal of currently playing file from the 'Playing' list"
-msgstr ""
-"Potvrdit požadované možnosti odstranění souborů ze seznamu 'Přehrávání'"
+msgstr "Potvrzovat odstranění právě hrajícího souboru ze seznamu 'Přehrávání'"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:22
 msgid "Applies the changes made to an existing Hotkey entry"
@@ -11850,19 +11477,14 @@ msgstr ""
 "odvozováním také z cesty k souborům."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:2
-#, fuzzy
-#| msgid ""
-#| "If enabled, will prompt for a password when attempting to exit Party Mode."
 msgid ""
 "If enabled, will prompt for a password when attempting to exit Party mode."
 msgstr ""
 "Pokud je povoleno, vyzve vás k zadání hesla při pokusu o ukončení Party módu."
 
 #: dialogs\dlgOptions\pnl_Player.html:50
-#, fuzzy
-#| msgid "Volume"
 msgid "Volume:"
-msgstr "Hlasitost"
+msgstr "Hlasitost:"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:21
 msgid "ID3v2 text encoding:"
@@ -11873,10 +11495,8 @@ msgid "ID3v2.3 tags"
 msgstr "ID3v2.3 tagy"
 
 #: controls\barGraph.html:8
-#, fuzzy
-#| msgid "period"
 msgid "Period"
-msgstr "období"
+msgstr "Období"
 
 #: controls\devicesView.html:15
 msgid "Add"
@@ -11921,10 +11541,8 @@ msgid "Confirm All"
 msgstr "Potvrdit vše"
 
 #: dialogs\dlgCollectionOptions.html:21
-#, fuzzy
-#| msgid "Content"
 msgid "Content type"
-msgstr "Obsah"
+msgstr "Typ obsahu"
 
 #: dialogs\dlgConvertFormat.html:38
 msgid "Rip type"
@@ -11936,10 +11554,8 @@ msgid ""
 msgstr "Definuje, jak mnoho nových epizod bude stažených, když jsou detekovány"
 
 #: dialogs\dlgRemoveDuplicates.html:15
-#, fuzzy
-#| msgid "Small"
 msgid "all"
-msgstr "Malé"
+msgstr "všechny"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:15
 msgid "Causes the Hotkey to function even when MediaMonkey isn't in focus"
@@ -11965,7 +11581,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:26
 msgid "MediaMonkey will recommend images closest to the chosen size"
-msgstr ""
+msgstr "MediaMonkey doporučí obrázky nejbližší zvolené velikosti"
 
 #: dialogs\dlgOptions\pnl_Performance.html:31
 msgid "Lower"
@@ -12000,17 +11616,15 @@ msgstr ""
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:14
 msgid "100px - 1440px"
-msgstr ""
+msgstr "100px - 1440px"
 
 #: controls\windowtitle.html:17
 msgid "Restore window"
 msgstr "Obnovit okno"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:15
-#, fuzzy
-#| msgid "Remove artwork from tags if larger than:"
 msgid "Remove artwork from file folders if larger than:"
-msgstr "Odstranit z tagů obrázky větší než:"
+msgstr "Odstranit ze složek souborů obrázky větší než:"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:29
 msgid "Max. resolution"
@@ -12047,13 +11661,15 @@ msgstr ""
 
 #: dialogs\dlgManageArtwork.html:12
 msgid "Remove external images if a tagged image exists"
-msgstr ""
+msgstr "Odstranit externí obrázky, pokud existuje obrázek v tagu"
 
 #: dialogs\dlgPadNumbersWithZeros.html:9
 msgid ""
 "Pad number fields (Track #, Disc #) with leading zeros to make all numbers "
 "the same length."
 msgstr ""
+"Doplní číselná pole (Č. skladby, Č. disku) úvodními nulami, aby měla všechna "
+"čísla stejnou délku."
 
 #: dialogs\dlgSleep.html:28
 msgid "Action at end:"
@@ -12080,20 +11696,16 @@ msgid "Only for files with changed timestamp or size"
 msgstr "Pouze pro soubory se změněným časem či velikostí"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:18
-#, fuzzy
-#| msgid "This locks the current configuration of Party Mode."
 msgid "This locks the current configuration of Party mode."
-msgstr "Uzamkne současnou konfiguraci party módu."
+msgstr "Uzamkne současnou konfiguraci Party módu."
 
 #: dialogs\dlgOptions\pnl_Performance.html:18
 msgid "Volume analysis"
 msgstr "Analýza hlasitosti"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
-#, fuzzy
-#| msgid "Disable crossfading"
 msgid "Smart crossfading"
-msgstr "Vypnout Crossfading"
+msgstr "Chytrý crossfade"
 
 #: dialogs\dlgOptions\pnl_Search.html:10
 msgid "Show results only after pressing ENTER"
@@ -12132,10 +11744,8 @@ msgid "1 week"
 msgstr "1 týden"
 
 #: dialogs\dlgRemoveDuplicates.html:43
-#, fuzzy
-#| msgid "Format on the target"
 msgid "Formats, in this order:"
-msgstr "Formát cíle"
+msgstr "Formáty v tomto pořadí:"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:9
 msgid "Confirm desired options on removal of files from Playlist"
@@ -12146,12 +11756,6 @@ msgid "Check for updates (when connected)"
 msgstr "Test nové verze (při připojení)"
 
 #: dialogs\dlgOptions\pnl_Library.html:76
-#, fuzzy
-#| msgid ""
-#| "This creates a digital signature, for the audio content of each track "
-#| "(tags are ignored), so that each track can be uniquely identified. If any "
-#| "two tracks are duplicates (i.e. they have matching signatures) they will "
-#| "appear in the Files to Edit - Duplicate Content view."
 msgid ""
 "This creates a digital signature (hash) of the audio stream of each track "
 "during scanning, and an audio fingerprint as each track is played, to "
@@ -12159,10 +11763,11 @@ msgid ""
 "fingerprints, they'll appear in the Duplicate manager and in the Files to "
 "Edit - Duplicate Content view."
 msgstr ""
-"To vytváří digitální podpis pro audio obsah každé skladby (tagy jsou "
-"ignorovány), takže každá skladba může být jednoznačně identifikována. Pokud "
-"jsou dvě stopy duplicitní (tj. mají shodné podpisy), objeví se v zobrazení "
-"Soubory k úpravě - Duplicitní obsah."
+"Při skenování vytvoří digitální podpis (hash) zvukového streamu každé "
+"skladby a při přehrávání její digitální otisk, aby bylo možné skladby "
+"jednoznačně identifikovat. Pokud mají dvě skladby shodné hashe/otisky, "
+"objeví se ve Správci duplikátů a v zobrazení Skladby k editaci - Duplikátní "
+"obsah."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:51
 msgid ""
@@ -12178,10 +11783,8 @@ msgid "Enable speed adjustment"
 msgstr "Povolit nastavení rychlosti"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15
-#, fuzzy
-#| msgid "Show 'Playing' list"
 msgid "Show lyrics later"
-msgstr "Zobrazit seznam 'Přehrávání'"
+msgstr "Zobrazit text později"
 
 #: dialogs\dlgWizard\pnlRegistration.html:8
 msgid ""
@@ -12196,10 +11799,8 @@ msgid "Customize case for these phrases mid-string"
 msgstr "Přizpůsobit velikost písmen pro tyto fráze uprostřed řetězce"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:13
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Small window resolution"
-msgstr "Max. rozlišení"
+msgstr "Rozlišení malého okna"
 
 #: controls\windowtitle.html:16
 msgid "Maximize window"
@@ -12239,7 +11840,7 @@ msgstr "Třídění"
 
 #: dialogs\dlgEditView.html:71
 msgid "Applies to Browser and Grid views throughout the application"
-msgstr ""
+msgstr "Platí pro strukturovaná zobrazení a mřížky v celé aplikaci"
 
 #: dialogs\dlgMaintainLibrary.html:18
 msgid "Retain backups:"
@@ -12247,7 +11848,7 @@ msgstr "Zachovat zálohy:"
 
 #: dialogs\dlgManageArtwork.html:10
 msgid "Make album artwork consistent with the first track that has artwork"
-msgstr ""
+msgstr "Sjednotit obrázky alba podle první skladby, která má obrázek"
 
 #: dialogs\dlgMP3Settings.html:18
 msgid "Use manual settings"
@@ -12312,10 +11913,8 @@ msgid "Level ripped tracks:"
 msgstr "Vyrovnat hlasitost skladbeb načtených z CD:"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:247
-#, fuzzy
-#| msgid "Fingerprinting"
 msgid "Fingerprint"
-msgstr "Kontroluji digitální otisk"
+msgstr "Digitální otisk"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:37
 msgid "Capitalize common abbreviations"
@@ -12353,10 +11952,8 @@ msgid "Trim long paths/filenames"
 msgstr "Oříznout dlouhé cesty/názvy souborů"
 
 #: dialogs\dlgMaintainLibrary.html:44
-#, fuzzy
-#| msgid "Manage views"
 msgid "Manage"
-msgstr "Spravovat zobrazení"
+msgstr "Správa"
 
 #: dialogs\dlgMovedFiles.html:9
 msgid "Update the Library with the new location for the following files:"
@@ -12368,7 +11965,7 @@ msgstr "Informace/Koupit"
 
 #: dialogs\dlgRemoveDuplicates.html:49
 msgid "Locations, in this order:"
-msgstr ""
+msgstr "Umístění v tomto pořadí:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:11
 msgid ""
@@ -12411,10 +12008,8 @@ msgstr "Z jiných aplikací..."
 
 # f_video plugin
 #: dialogs\dlgOptions\pnl_Player.html:44
-#, fuzzy
-#| msgid "Output audio device"
 msgid "Output device:"
-msgstr "Výstupní audio zařízení"
+msgstr "Výstupní zařízení:"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18
 msgid "Notify last.fm about playing tracks"
@@ -12457,10 +12052,8 @@ msgid "Only if rating is less than"
 msgstr "Jen když hodnocení je menší než"
 
 #: dialogs\dlgSelectLocations.html:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset to defaults"
-msgstr "Obnovit původní"
+msgstr "Obnovit výchozí"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:62
 msgid ""
@@ -12468,6 +12061,9 @@ msgid ""
 "Playing, and Search results (though sort order is ignored for Playing and "
 "playlists, and the Playing panel's settings are separate)."
 msgstr ""
+"Sdílí tato nastavení zobrazení napříč všemi kolekcemi a také uzly Složky, "
+"Playlisty, Přehrávání a Výsledky hledání (u Přehrávání a playlistů se však "
+"třídění ignoruje a panel Přehrávání má samostatná nastavení)."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:12
 msgid ""
@@ -12488,14 +12084,11 @@ msgid "Download podcasts to:"
 msgstr "Stahuj podcasty do:"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:12
-#, fuzzy
-#| msgid ""
-#| "Drag available elements to a panel to be displayed, or to re-order them."
 msgid ""
 "Drag elements to the area of the UI where they should display, or to re-"
 "order them."
 msgstr ""
-"Přetáhněte dostupné prvky na panel, který se má zobrazit, nebo je "
+"Přetáhněte prvky do oblasti rozhraní, kde se mají zobrazit, nebo je "
 "přerovnejte."
 
 #: dialogs\dlgOptions\pnl_Performance.html:26
@@ -12517,11 +12110,6 @@ msgid ""
 msgstr "Uloží pozici přehrávání (skvělé pro Audioknihy) souborů tohoto typu."
 
 #: dialogs\dlgOptions\pnl_Player.html:32
-#, fuzzy
-#| msgid ""
-#| "This determines what files are played when the 'Play now' command is run "
-#| "for a single file. Party Mode and Playback rule settings can override "
-#| "this default."
 msgid ""
 "This determines what files are played when the 'Play now' command is run for "
 "a single file. Party mode and Playback rule settings can override this "
@@ -12556,10 +12144,8 @@ msgid "My Library"
 msgstr "Má knihovna"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:34
-#, fuzzy
-#| msgid "Encoding quality"
 msgid "JPEG quality"
-msgstr "Kvalita kodeku"
+msgstr "Kvalita JPEG"
 
 #: dialogs\dlgAutoorganize.html:27
 msgid "Resulting directories and filenames:"
@@ -12651,10 +12237,8 @@ msgid "(Unknown)"
 msgstr "(neznámé)"
 
 #: maincontent.html:42
-#, fuzzy
-#| msgid "Top panel"
 msgid "Top bar"
-msgstr "Horní panel"
+msgstr "Horní lišta"
 
 #: controls\artistAlbums.html:34
 msgid "EPs"
@@ -12703,16 +12287,12 @@ msgid "Verifies ripped tracks against the AccurateRip.com database"
 msgstr "Prověří načtené skladby přes AccurateRip.com databázi"
 
 #: dialogs\dlgMaintainLibrary.html:22
-#, fuzzy
-#| msgid "Include addons"
 msgid "Include"
-msgstr "Zahrnout doplňky"
+msgstr "Zahrnout"
 
 #: dialogs\dlgManageArtwork.html:22
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Position 'Cover (front)' first"
-msgstr "Obal (přední)"
+msgstr "Umístit 'Obal (přední)' na začátek"
 
 #: dialogs\dlgMP3Settings.html:50
 msgid "Use advanced settings"
@@ -12775,10 +12355,8 @@ msgid "DLNA Settings"
 msgstr "Nastavení DLNA"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:102
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Part of a compilation"
-msgstr "Povolit kompilace"
+msgstr "Součást kompilace"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:32
 msgid "Scrobble content that"
@@ -12816,6 +12394,8 @@ msgstr ""
 #: controls\deviceConfig\options\pnl_Tagging.html:33
 msgid "Sets the JPEG quality used when an image must be encoded or resized."
 msgstr ""
+"Nastavuje kvalitu JPEG, která se použije, když je nutné obrázek překódovat "
+"nebo změnit jeho velikost."
 
 #: dialogs\dlgAutotagFromFilename.html:26
 msgid "Update empty fields only"
@@ -12826,10 +12406,8 @@ msgid "Encode tracks with volume leveled"
 msgstr "Převést skladby ve vyrovnané hlasitosti"
 
 #: dialogs\dlgManageArtwork.html:24
-#, fuzzy
-#| msgid "Destination"
 msgid "Position"
-msgstr "Cíl"
+msgstr "Umístit"
 
 #: dialogs\dlgPodcastSubscription.html:44
 msgid "Login"
@@ -12848,10 +12426,8 @@ msgid "Update & Previous song (Alt-Left)"
 msgstr "Uložit a jít na předchozí (Alt-levá šipka)"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:65
-#, fuzzy
-#| msgid "Each Node in each Collection"
 msgid "each node type in each Collection"
-msgstr "Každý uzel v každé kolekci"
+msgstr "každý typ uzlu v každé kolekci"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:3
 msgid "Confirm desired options on copy of Library folders"
@@ -12884,10 +12460,8 @@ msgstr ""
 "Přehrává video přes výchozí video přehrávač systému namísto MediaMonkey"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:110
-#, fuzzy
-#| msgid "Image search"
 msgid "Image order"
-msgstr "Vyhledávání obrázků"
+msgstr "Pořadí obrázků"
 
 #: dialogs\dlgWizard\pnlRegistration.html:6
 msgid ""
@@ -12906,6 +12480,7 @@ msgstr ""
 msgid ""
 "This determines the text encoding used when MediaMonkey saves playlists."
 msgstr ""
+"Určuje kódování textu, které MediaMonkey použije při ukládání playlistů."
 
 #: dialogs\dlgAddonInstall.html:48
 msgid "I accept the terms in the license agreement"
@@ -12965,7 +12540,7 @@ msgstr "Uložit bez potvrzení."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefer synced lyrics"
-msgstr ""
+msgstr "Upřednostňovat synchronizované texty"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:16
 msgid "Fade out"
@@ -12980,6 +12555,8 @@ msgid ""
 "Limits the longer edge of converted images. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Omezí delší stranu konvertovaných obrázků. Ponechte prázdné, chcete-li "
+"zachovat původní rozměry."
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:10
 msgid "Logout"
@@ -12990,6 +12567,8 @@ msgid ""
 "Set internal render resolutions. Higher values improve detail, but increase "
 "CPU usage significantly. "
 msgstr ""
+"Nastavte vnitřní rozlišení vykreslování. Vyšší hodnoty zlepší detaily, ale "
+"výrazně zvýší zátěž CPU. "
 
 #: controls\artistAlbums.html:28
 msgid "Albums - soundtrack"
@@ -13001,13 +12580,15 @@ msgstr "Singly"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:34
 msgid "UTF-16"
-msgstr ""
+msgstr "UTF-16"
 
 #: dialogs\dlgAddArtwork.html:54
 msgid ""
 "Limits the longer edge of the saved image. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Omezí delší stranu ukládaného obrázku. Ponechte prázdné, chcete-li zachovat "
+"původní rozměry."
 
 #: dialogs\dlgAddonInstall.html:34
 msgid "Product type"
@@ -13023,13 +12604,11 @@ msgstr "Prověřit skladby načtené z CD"
 
 #: dialogs\dlgConvertFormat.html:50
 msgid "Rip as single file (CUE)"
-msgstr ""
+msgstr "Číst jako jeden soubor (CUE)"
 
 #: dialogs\dlgMaintainLibrary.html:63
-#, fuzzy
-#| msgid "Running"
 msgid "Run"
-msgstr "Běžící"
+msgstr "Spustit"
 
 #: dialogs\dlgMovedFiles.html:17
 msgid "Unlocatable files"
@@ -13076,10 +12655,8 @@ msgstr ""
 "soubory, které změnily svou velikost či časové razítko."
 
 #: dialogs\dlgOptions\pnl_Library.html:52
-#, fuzzy
-#| msgid "Ignore files smaller than"
 msgid "Ignore hidden files and folders"
-msgstr "Ignorovat soubory menší než"
+msgstr "Ignorovat skryté soubory a složky"
 
 #: dialogs\dlgOptions\pnl_Library.html:70
 msgid "Update file info from tags when rescanning files"
@@ -13117,7 +12694,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:11
 msgid "Open VST editors in use when playback starts"
-msgstr ""
+msgstr "Při spuštění přehrávání otevřít editory používaných VST pluginů"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:153
 msgid "Start time"
@@ -13136,16 +12713,12 @@ msgstr ""
 "najednou)."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:27
-#, fuzzy
-#| msgid "Displayed"
 msgid "Display fps"
-msgstr "Zobrazeno"
+msgstr "Zobrazit fps"
 
 #: controls\barGraph.html:10
-#, fuzzy
-#| msgid "All files"
 msgid "All time"
-msgstr "Všechny soubory"
+msgstr "Celé období"
 
 #: controls\devicesView.html:18
 msgid "No storage configured."
@@ -13185,20 +12758,16 @@ msgid "On the fly audio burning"
 msgstr "Vypalování hudebního CD za běhu"
 
 #: dialogs\dlgManageArtwork.html:26
-#, fuzzy
-#| msgid "Save image"
 msgid "tagged images"
-msgstr "Uložit obrázek"
+msgstr "obrázky z tagů"
 
 #: dialogs\dlgMP3Settings.html:70
 msgid "Bitrate (min)"
 msgstr "Bitrate (min)"
 
 #: dialogs\dlgRemoveDuplicates.html:14
-#, fuzzy
-#| msgid "Any"
 msgid "any"
-msgstr "Cokoli"
+msgstr "kterákoli"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:12
 msgid "Ignore prefixes:"
@@ -13300,20 +12869,16 @@ msgid "Create playlists of tracks newly added to the library"
 msgstr "Vytvořit playlisty ze skladeb nově přidaných do knihovny"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "course title"
 msgid "Secondary title"
-msgstr "název kurzu"
+msgstr "Vedlejší název"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:145
 msgid "Producer(s)"
 msgstr "Producent(i)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Add media"
 msgid "Add time"
-msgstr "Přidání média"
+msgstr "Přidat čas"
 
 #: controls\autoConvertConfig.html:9
 msgid "Target volume level"
@@ -13358,10 +12923,8 @@ msgid "Install addon from file"
 msgstr "Nainstalovat doplněk ze souboru"
 
 #: dialogs\dlgManageArtwork.html:27
-#, fuzzy
-#| msgid "Generated image"
 msgid "external images"
-msgstr "Generovaný obrázek"
+msgstr "externí obrázky"
 
 #: dialogs\dlgMP3Settings.html:95
 msgid "Strict ISO compliance"
@@ -13400,10 +12963,8 @@ msgstr ""
 "obrázky a propojuje je se soubory, co jsou přidávány do knihovny."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:27
-#, fuzzy
-#| msgid "Artwork"
 msgid "Artwork size"
-msgstr "Obrázek"
+msgstr "Velikost obrázku"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:126
 msgid ""
@@ -13435,10 +12996,8 @@ msgid "Search the following fields via the Search bar:"
 msgstr "Prohledávat následující položky přes Vyhledávací box:"
 
 #: dialogs\dlgOptions\pnl_Search.html:26
-#, fuzzy
-#| msgid "Always show tray icon"
 msgid "Always show search bar"
-msgstr "Vždy viditelná ikona v system-tray"
+msgstr "Vždy zobrazovat vyhledávací pole"
 
 #: dialogs\dlgTrackProperties\tabArtwork.html:8
 msgid "Apply to all selected"
@@ -13472,6 +13031,10 @@ msgid ""
 "Column filter, etc.), along with which columns to display and the associated "
 "sort order."
 msgstr ""
+"Zobrazení umožňují zvolit, jak se různé typy obsahu zobrazí: jako seznam, "
+"seskupené podle alba, jako mřížka apod. Zobrazení také určují, jaké 'Prvky' "
+"obsahují (např. metadata z Wikipedie, Související umělci, Sloupcový filtr "
+"apod.), a také které sloupce se zobrazí a v jakém pořadí se třídí."
 
 #: dialogs\dlgMovedFiles.html:24
 msgid "Update selected files in the database"
@@ -13486,10 +13049,8 @@ msgid "This is not a valid RSS link and may not subscribe correctly. "
 msgstr "Toto není platný odkaz RSS a nemusí správně přihlásit odběr. "
 
 #: dialogs\dlgRemoveDuplicates.html:12
-#, fuzzy
-#| msgid "Find updates"
 msgid "Find duplicates if"
-msgstr "Nalézt aktualizace"
+msgstr "Najít duplikáty, pokud platí"
 
 #: dialogs\dlgSleep.html:17
 msgid "Start fading in"
@@ -13597,18 +13158,16 @@ msgstr ""
 "protože to může snížit kvalitu zakódovaných souborů."
 
 #: dialogs\dlgManageArtwork.html:29
-#, fuzzy
-#| msgid "highest"
 msgid "higher"
-msgstr "nejvyšší"
+msgstr "výše"
 
 #: dialogs\dlgManageArtwork.html:11
 msgid "Remove external images if inaccessible"
-msgstr ""
+msgstr "Odstranit externí obrázky, pokud jsou nedostupné"
 
 #: dialogs\dlgManageArtwork.html:33
 msgid "Convert images to the preferred format"
-msgstr ""
+msgstr "Konvertovat obrázky do preferovaného formátu"
 
 #: dialogs\dlgSleep.html:24
 msgid "% of current volume"
@@ -13705,10 +13264,8 @@ msgid "Show confirmation dialog"
 msgstr "Zobrazit potvrzovací dialogové okno"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:29
-#, fuzzy
-#| msgid "No playlist found"
 msgid "M3U playlist encoding"
-msgstr "Nebyl nalezen žádný playlist"
+msgstr "Kódování playlistu M3U"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:40
 msgid "Force files to resync whenever the source file has changed (slower)"
@@ -13739,10 +13296,8 @@ msgid "Only if they have been listened to"
 msgstr "Jenom pokud byly poslouchány"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:32
-#, fuzzy
-#| msgid "Content to display"
 msgid "Date display"
-msgstr "Obsah k zobrazení"
+msgstr "Zobrazení data"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:18
 msgid "Confirm rename operations that exceed 64 character CD limit"
@@ -13775,7 +13330,7 @@ msgstr "Analyzovat hlasitost pouze pro neanalyzované skladby"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
 msgid "Rescan"
-msgstr ""
+msgstr "Znovu skenovat"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:173
 msgid "Play counter"
@@ -13786,10 +13341,8 @@ msgid "Scan the following locations for media: "
 msgstr "Vyhledejte média na následujících místech: "
 
 #: controls\curveGraph.html:18
-#, fuzzy
-#| msgid "Active layout"
 msgid "active days"
-msgstr "Aktivní rozvržení"
+msgstr "aktivních dní"
 
 #: controls\deviceConfig.html:8
 msgid "Sync now"
@@ -13797,7 +13350,7 @@ msgstr "Synchronizovat nyní"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:31
 msgid "ASCII"
-msgstr ""
+msgstr "ASCII"
 
 #: controls\serverConfig\content.html:4
 msgid "(global settings)"
@@ -13810,16 +13363,16 @@ msgstr "Odesílat informace do last.fm, pokud je Scrobbling zapnutý"
 #: dialogs\dlgAddArtwork.html:59
 msgid "Sets the JPEG quality used when the image must be encoded or resized."
 msgstr ""
+"Nastavuje kvalitu JPEG, která se použije, když je nutné obrázek zakódovat "
+"nebo změnit jeho velikost."
 
 #: dialogs\dlgConvertFormat.html:42
 msgid "Secure read (takes extra time)"
 msgstr "Spolehlivé čtení (trvá delší dobu)"
 
 #: dialogs\dlgManageArtistImages.html:22
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save online images to the artist folder"
-msgstr "Uložit obrázek do složky souboru"
+msgstr "Uložit online obrázky do složky interpreta"
 
 #: dialogs\dlgMovedFiles.html:16
 msgid "Unmoved files"
@@ -13904,10 +13457,8 @@ msgid "Broadcasts"
 msgstr "Vysílání"
 
 #: controls\clockGraph.html:52
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last day"
-msgstr "Hráno"
+msgstr "Poslední den"
 
 #: controls\windowtitle.html:15
 msgid "Minimize window"
@@ -13954,19 +13505,15 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:20
 msgid "Audio content (identical hash or fingerprint)"
-msgstr ""
+msgstr "Zvukový obsah (shodný hash nebo digitální otisk)"
 
 #: dialogs\dlgRemoveDuplicates.html:33
-#, fuzzy
-#| msgid "is not accessible"
 msgid "Files that are accessible"
-msgstr "není dostupná"
+msgstr "Dostupné soubory"
 
 #: dialogs\dlgSupportedFormat.html:27
-#, fuzzy
-#| msgid "Audio format"
 msgid "Audio formats"
-msgstr "Audio formát"
+msgstr "Audio formáty"
 
 #: dialogs\dlgSupportedFormat.html:51
 msgid "Min"
@@ -13981,14 +13528,12 @@ msgid "Show scan results dialog"
 msgstr "Zobrazit dialogové okno výsledků skenování"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:14
-#, fuzzy
-#| msgid "Reading metadata"
 msgid "Save metadata"
-msgstr "Čtení metadat"
+msgstr "Uložit metadata"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefers synced (timed) lyrics during lookup."
-msgstr ""
+msgstr "Při vyhledávání upřednostní synchronizované (časované) texty."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:130
 msgid "Replace existing information if confidence > "
@@ -14027,6 +13572,8 @@ msgid ""
 "Set the current line start and shift all following timestamps by the same "
 "amount (Alt+Shift+F8)"
 msgstr ""
+"Nastavit začátek aktuálního řádku a posunout všechny následující časové "
+"značky o stejnou hodnotu (Alt+Shift+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48
 msgid "subdirectory for each playlist type"
@@ -14045,13 +13592,6 @@ msgstr ""
 "vícenásobné žánry zobrazovaly jako jeden text (např. 'Rock;Pop;Akustický')"
 
 #: dialogs\dlgAutotag.html:10
-#, fuzzy
-#| msgid ""
-#| "Auto-tag looks up track metadata (e.g. Artist, Genre, Album) based on the "
-#| "Title and track length, and Album metadata (e.g. Album Artist, Date) "
-#| "based on the Album. If the Title is missing it's looked up via an audio "
-#| "fingerprint. Change the recommendations if needed, and select which "
-#| "tracks to tag."
 msgid ""
 "Auto-tag looks up track metadata (e.g. Artist, Genre, Album, Series) based "
 "on the Title and track length, and Album metadata (e.g. Album Artist, Date) "
@@ -14060,16 +13600,14 @@ msgid ""
 "to update."
 msgstr ""
 "Automatické tagování vyhledává metadata skladby (např. Interpret, Žánr, "
-"Album) na základě názvu a délky skladby a metadata alba (např. Interpret "
-"alba, Datum) na základě alba. Pokud název chybí, vyhledá se pomocí "
+"Album, Série) na základě názvu a délky skladby a metadata alba (např. "
+"Interpret alba, Datum) na základě alba. Pokud název chybí, vyhledá se pomocí "
 "digitálního otisku. V případě potřeby změňte doporučení a vyberte, které "
-"soubory chcete otagovat."
+"skladby chcete aktualizovat."
 
 #: dialogs\dlgErrorLog.html:13
-#, fuzzy
-#| msgid "Skip counter"
 msgid "Stop countdown"
-msgstr "Počet přeskočení"
+msgstr "Zastavit odpočítávání"
 
 #: dialogs\dlgMaintainLibrary.html:46
 msgid "Maintenance"
@@ -14100,6 +13638,8 @@ msgid ""
 "Shares these View settings across all Collections. Special nodes such as "
 "Folders and Playing have separate settings."
 msgstr ""
+"Sdílí tato nastavení zobrazení napříč všemi kolekcemi. Speciální uzly jako "
+"Složky a Přehrávání mají samostatná nastavení."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:2
 msgid ""
@@ -14188,7 +13728,7 @@ msgstr "Video Podcast"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:32
 msgid "UTF-8 with BOM"
-msgstr ""
+msgstr "UTF-8 s BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:21
 msgid "Convert artwork to"
@@ -14220,6 +13760,9 @@ msgid ""
 "nodes per Collection, except that custom view settings apply globally and "
 "special nodes such as Folders and Playing have separate settings."
 msgstr ""
+"Sdílí nastavení zobrazení (sloupce, pole vedle obrázku, třídění) napříč "
+"všemi uzly v rámci každé kolekce. Vlastní nastavení zobrazení však platí "
+"globálně a speciální uzly jako Složky a Přehrávání mají samostatná nastavení."
 
 #: dialogs\dlgOptions\pnl_AutoDJ.html:7
 msgid "Automatically maintain at least"
@@ -14255,10 +13798,8 @@ msgid "Idle"
 msgstr "Nečinný"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
-#, fuzzy
-#| msgid "Set as sync target"
 msgid "Set line start"
-msgstr "Nastavit jako cíl synchronizace"
+msgstr "Nastavit začátek řádku"
 
 #: dialogs\dlgWizard\pnlRegistration.html:11
 msgid "use custom Collections for sub-libraries"
@@ -14305,26 +13846,20 @@ msgid "View type"
 msgstr "Typ zobrazení"
 
 #: dialogs\dlgManageArtwork.html:18
-#, fuzzy
-#| msgid "Select image files"
 msgid "Move tagged images to files"
-msgstr "Vyberte obrázky"
+msgstr "Přesunout obrázky z tagů do souborů"
 
 #: dialogs\dlgRemoveDuplicates.html:37
-#, fuzzy
-#| msgid "0 - Highest quality, very slow"
 msgid "Higher quality, in this order:"
-msgstr "0 - Nejvyšší kvalita, velmi pomalé"
+msgstr "Vyšší kvalita, v tomto pořadí:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:35
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Display format"
-msgstr "Formát playlistů"
+msgstr "Formát zobrazení"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:57
 msgid "Column, field, and sort configuration scope"
-msgstr ""
+msgstr "Rozsah konfigurace sloupců, polí a třídění"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:9
 msgid "Choose the action for which a Hotkey should be created"
@@ -14359,10 +13894,8 @@ msgid "Sets the size of the gap or overlap between tracks"
 msgstr "Nastavuje velikost mezery nebo překryvu mezi skladbami"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
-#, fuzzy
-#| msgid "Crossfades during seek operation"
 msgid "Crossfade during manual skips"
-msgstr "Crossfade během operace posouvání"
+msgstr "Crossfade při ručním přeskočení"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:7
 msgid "Level playback / sync volume:"
@@ -14394,20 +13927,16 @@ msgstr ""
 "zařízení, které se pokusí připojit."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23
-#, fuzzy
-#| msgid "Audio streams"
 msgid "Audio sensitivity"
-msgstr "Audio streamy"
+msgstr "Citlivost na zvuk"
 
 #: controls\barGraph.html:12
-#, fuzzy
-#| msgid "1 month"
 msgid "Last month"
-msgstr "1 měsíc"
+msgstr "Poslední měsíc"
 
 #: controls\curveGraph.html:11
 msgid "Last"
-msgstr ""
+msgstr "Posledních"
 
 #: controls\deviceConfig\options\pnl_FileLocations.html:80
 msgid ""
@@ -14447,6 +13976,9 @@ msgid ""
 "MM, MMM, or MMMM for month, and yy or yyyy for year. This does not change "
 "the values stored in files."
 msgstr ""
+"Určuje, jak se zobrazí Datum a Původní datum. Pro den použijte d nebo dd, "
+"pro měsíc M, MM, MMM nebo MMMM a pro rok yy nebo yyyy. Hodnoty uložené v "
+"souborech se tím nezmění."
 
 #: dialogs\dlgOptions\pnl_InputPlugins.html:10
 msgid "Download more input plug-ins..."
@@ -14493,11 +14025,11 @@ msgstr "Záložka"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
 msgid "Set line start and shift the rest"
-msgstr ""
+msgstr "Nastavit začátek řádku a posunout zbytek"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:24
 msgid "0.5x - 4x"
-msgstr ""
+msgstr "0,5x - 4x"
 
 #: controls\deviceConfig\syncToDevice.html:18
 msgid ""
@@ -14534,6 +14066,8 @@ msgid ""
 "Replaces artwork on the selected tracks in each album using the first track "
 "with artwork, in disc and track order."
 msgstr ""
+"Nahradí obrázky vybraných skladeb v každém albu obrázkem první skladby, "
+"která ho má (podle pořadí disků a skladeb)."
 
 #: dialogs\videoConvSettings.html:102
 msgid "Preserve aspect ratio"
@@ -14564,10 +14098,8 @@ msgid "Also checks for addon updates."
 msgstr "Také kontrolovat aktualizace doplňků."
 
 #: dialogs\dlgOptions\pnl_General.html:25
-#, fuzzy
-#| msgid "OS integration"
 msgid "YouTube integration"
-msgstr "Integrace do OS"
+msgstr "Integrace YouTube"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:83
 msgid "Auto-tagging"
@@ -14598,7 +14130,7 @@ msgstr "Dirigent(i)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:14
 msgid "Show lyrics earlier"
-msgstr ""
+msgstr "Zobrazit text dříve"
 
 #: dialogs\dlgWizard\pnlRegistration.html:3
 msgid ""
@@ -14609,10 +14141,8 @@ msgstr ""
 "pokročilé funkce:"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:18
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Large window resolution"
-msgstr "Max. rozlišení"
+msgstr "Rozlišení velkého okna"
 
 #: controls\windowtitle.html:18
 msgid "Close window"
@@ -14660,7 +14190,7 @@ msgstr "Nová verze"
 
 #: dialogs\dlgPadNumbersWithZeros.html:17
 msgid "Number of digits"
-msgstr ""
+msgstr "Počet číslic"
 
 #: dialogs\dlgPodcastSubscription.html:66
 msgid "Defines which episodes are to be deleted"
@@ -14684,6 +14214,9 @@ msgid ""
 "similar nodes per Collection. Exception: Each Custom view has separate "
 "settings that apply globally."
 msgstr ""
+"Sdílí nastavení zobrazení (sloupce, pole vedle obrázku, třídění) pouze mezi "
+"podobnými uzly v rámci každé kolekce. Výjimka: každé vlastní zobrazení má "
+"samostatné nastavení platné globálně."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:3
 msgid "Organize files according to the following rules"
@@ -14709,7 +14242,7 @@ msgstr "Zdroje"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:24
 msgid "Preferences"
-msgstr ""
+msgstr "Předvolby"
 
 #: dialogs\dlgOptions\pnl_OSIntegration.html:15
 msgid "Determines which actions are presented when a disk is inserted"
@@ -14725,7 +14258,7 @@ msgstr "Průhlednost"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:114
 msgid "When both ordering rules are enabled, 'Cover (front)' takes priority."
-msgstr ""
+msgstr "Pokud jsou zapnuta obě pravidla řazení, má přednost 'Obal (přední)'."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:65
 msgid ""
@@ -14744,10 +14277,8 @@ msgid "When analyzing Track volume, also analyze Album volume"
 msgstr "Při analyzování hlasitosti skladby analyzovat také hlasitost alba"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:258
-#, fuzzy
-#| msgid "Audio channels"
 msgid "Audio hash"
-msgstr "Audio kanály"
+msgstr "Audio hash"
 
 #: samples\genreTextLayour.html:3
 msgid "Alternative Rock"
@@ -14781,7 +14312,7 @@ msgstr "Standardní čtení"
 
 #: dialogs\dlgManageViews.html:11
 msgid "Choose a View to apply to the current node"
-msgstr ""
+msgstr "Vyberte zobrazení, které chcete použít pro aktuální uzel"
 
 #: dialogs\dlgPodcastSubscription.html:96
 msgid ""
@@ -14793,7 +14324,7 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:65
 msgid "Copy missing metadata from deleted tracks"
-msgstr ""
+msgstr "Zkopírovat chybějící metadata ze smazaných skladeb"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:15
 msgid "when sorting by"
@@ -14801,7 +14332,7 @@ msgstr "při třídění podle"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:59
 msgid "Share column, field, and sort settings for each view across"
-msgstr ""
+msgstr "Rozsah sdílení nastavení sloupců, polí a třídění pro každé zobrazení"
 
 #: dialogs\dlgOptions\pnl_Download.html:21
 msgid "Every week"
@@ -14827,12 +14358,11 @@ msgstr "Informační okénko"
 msgid ""
 "This determines the text encoding used when MediaMonkey saves .m3u files."
 msgstr ""
+"Určuje kódování textu, které MediaMonkey použije při ukládání souborů .m3u."
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Start time"
 msgid "Subtract time"
-msgstr "Počáteční čas"
+msgstr "Ubrat čas"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:25
 msgid "Choose which files to update"
@@ -14849,7 +14379,7 @@ msgstr "Zobrazí potvrzovací dialog se seznamem souborů, které budou ovlivně
 
 #: controls\deviceConfig\options\pnl_Playlists.html:33
 msgid "UTF-8 without BOM"
-msgstr ""
+msgstr "UTF-8 bez BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:10
 msgid "Remove artwork from tags if larger than:"
@@ -15039,10 +14569,8 @@ msgid "Use presets"
 msgstr "Použít nastavení"
 
 #: dialogs\dlgRemoveDuplicates.html:17
-#, fuzzy
-#| msgid "Use %s for the next match"
 msgid "of these match:"
-msgstr "Použít %s pro další shodu"
+msgstr "z těchto podmínek:"
 
 #: dialogs\videoConvSettings.html:49
 msgid "large"
@@ -15073,24 +14601,20 @@ msgid "Looks up artwork if it's missing"
 msgstr "Vyhledat obal/obrázek, pokud chybí"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Sync artwork to file folders"
 msgid "Save synced lyrics to the file's folder"
-msgstr "Synchronizovat obrázky do složek souborů"
+msgstr "Ukládat synchronizované texty do složky souboru"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
 msgid "Applies crossfading rules also when manually skipping tracks"
-msgstr ""
+msgstr "Použije pravidla crossfade i při ručním přeskakování skladeb"
 
 #: dialogs\dlgOptions\pnl_Streaming.html:25
 msgid "Cache remote content when streaming:"
 msgstr "Při streamování ukládat do mezipaměti vzdálený obsah:"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
-#, fuzzy
-#| msgid "Image location"
 msgid "Scan locations"
-msgstr "Umístění obrázku"
+msgstr "Umístění skenování"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:182
 msgid "Skip counter"
@@ -15110,11 +14634,11 @@ msgstr "Vysunout médium po zápisu"
 
 #: dialogs\dlgManageArtwork.html:17
 msgid "Move external images to tags"
-msgstr ""
+msgstr "Přesunout externí obrázky do tagů"
 
 #: dialogs\dlgRemoveDuplicates.html:30
 msgid "Recommend which copy to keep, preferring (in priority order):"
-msgstr ""
+msgstr "Doporučit, kterou kopii ponechat, s upřednostněním (v pořadí priority):"
 
 #: dialogs\dlgSupportedFormat.html:67
 msgid "Video format"
@@ -15122,26 +14646,21 @@ msgstr "Formát videa"
 
 #: dialogs\dlgUpdateTags.html:11
 msgid "Remove existing tags and embedded artwork before updating"
-msgstr ""
+msgstr "Před úpravou odstranit stávající tagy a vložené obrázky"
 
 #: dialogs\videoConvSettings.html:97
 msgid "Fit size exactly"
 msgstr "Přesně přizpůsobit velikost"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:14
-#, fuzzy
-#| msgid ""
-#| "If enabled, MediaMonkey will prompt you whether to delete the currently "
-#| "playing file from the system, since doing so will cause an interruption "
-#| "of playback."
 msgid ""
 "If enabled, MediaMonkey will prompt you whether to remove the currently "
 "playing file from the 'Playing' list, since doing so will cause an "
 "interruption of playback."
 msgstr ""
-"Jestliže je zapnuto, MediaMonkey se Vás dotáže, zdali odstranit právě "
-"hrající soubor z počítače, protože pokud tak učiníte, bude to mít za "
-"následek přerušení přehrávání."
+"Jestliže je zapnuto, MediaMonkey se vás dotáže, zdali odstranit právě "
+"hrající soubor ze seznamu 'Přehrávání', protože pokud tak učiníte, bude to "
+"mít za následek přerušení přehrávání."
 
 #: dialogs\dlgOptions\pnl_General.html:50
 msgid "Temporary directory:"
@@ -15152,10 +14671,8 @@ msgid ".nfo files, Path and Filenames"
 msgstr "Soubory .nfo, cesta a názvy souborů"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Saves synced (timed) lyrics to the file's folder"
-msgstr "Uložit obrázek do složky souboru"
+msgstr "Uloží synchronizované (časované) texty do složky souboru"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:12
 msgid "Remove silence at the beginning / end of track"
@@ -15163,7 +14680,7 @@ msgstr "Odstranit ticho na začátku a konci skladby"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
 msgid "Avoids applying a second fade when the track already fades naturally"
-msgstr ""
+msgstr "Nepřidává další útlum, pokud skladba již přirozeně zeslabuje"
 
 #: dialogs\dlgWizard\pnlRegistration.html:5
 msgid ""
@@ -15198,10 +14715,8 @@ msgid "Selected Artist nodes"
 msgstr "Vybrané uzly umělce"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save synced lyrics to file folders"
-msgstr "Uložit obrázek do složky souboru"
+msgstr "Ukládat synchronizované texty do složek souborů"
 
 #: controls\serverConfig\content.html:9
 msgid "Show index for categories with many items"
@@ -15217,17 +14732,15 @@ msgstr "Odstranit podtržítka"
 
 #: dialogs\dlgCollectionOptions.html:24
 msgid "This determines how content in the Collection is presented."
-msgstr ""
+msgstr "Určuje, jak se bude obsah kolekce zobrazovat."
 
 #: dialogs\dlgConvertFormat.html:46
 msgid "Add converted files to the library"
 msgstr "Přidat převedené soubory do knihovny"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64
-#, fuzzy
-#| msgid "Each Collection"
 msgid "each Collection"
-msgstr "Každá kolekce"
+msgstr "každá kolekce"
 
 #: dialogs\dlgOptions\pnl_General.html:10
 msgid "Include beta builds"
@@ -15285,7 +14798,7 @@ msgstr "Naposledy hráno"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26
 msgid "Set the current line start to the playback position (Alt+F8)"
-msgstr ""
+msgstr "Nastavit začátek aktuálního řádku na pozici přehrávání (Alt+F8)"
 
 #: dialogs\dlgWizard\pnlRegistration.html:9
 msgid "organize files automatically"
@@ -15296,16 +14809,12 @@ msgid "Fix quotes and apostrophes"
 msgstr "Opravit uvozovky a apostrofy"
 
 #: maincontent.html:61
-#, fuzzy
-#| msgid "Bottom panel"
 msgid "Bottom bar"
-msgstr "Spodní panel"
+msgstr "Spodní lišta"
 
 #: controls\barGraph.html:13
-#, fuzzy
-#| msgid "Last check:"
 msgid "Last week"
-msgstr "Poslední revize:"
+msgstr "Poslední týden"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:39
 msgid ""
@@ -15329,20 +14838,16 @@ msgid "When the format is"
 msgstr "Když formát je"
 
 #: dialogs\dlgMaintainLibrary.html:13
-#, fuzzy
-#| msgid "Save to tag"
 msgid "Save to"
-msgstr "Uložit do tagu"
+msgstr "Uložit do"
 
 #: dialogs\dlgManageArtwork.html:15
 msgid "Move images between files and tags:"
-msgstr ""
+msgstr "Přesunout obrázky mezi soubory a tagy:"
 
 #: dialogs\dlgManageArtwork.html:35
-#, fuzzy
-#| msgid "Configure..."
 msgid "Change..."
-msgstr "Konfigurace..."
+msgstr "Změnit..."
 
 #: dialogs\dlgRegisterGold.html:32
 msgid "If you don't have a license key, you can"
@@ -15406,6 +14911,8 @@ msgid ""
 "When enabled, numeric fields (Track #, Disc #) are displayed with leading "
 "zeros."
 msgstr ""
+"Pokud je zapnuto, zobrazují se číselná pole (Č. skladby, Č. disku) s "
+"úvodními nulami."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:27
 msgid "Target volume for leveling tracks:"
@@ -15436,6 +14943,8 @@ msgid ""
 "Converts this image before saving it. This selection applies only to this "
 "Add cover operation."
 msgstr ""
+"Před uložením obrázek zkonvertuje. Tato volba platí pouze pro tuto operaci "
+"Přidání obrázku."
 
 #: dialogs\dlgBurn.html:26
 msgid "Cache files from network"
@@ -15470,8 +14979,6 @@ msgid "Maximum cache size"
 msgstr "Maximální velikost mezipaměti"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:3
-#, fuzzy
-#| msgid "Secure Party Mode with password:"
 msgid "Secure Party mode with password:"
 msgstr "Zabezpečit Party mód heslem:"
 
@@ -15492,6 +14999,8 @@ msgid ""
 "Converts newly added or changed images before saving them to tags or file "
 "folders."
 msgstr ""
+"Před uložením do tagů nebo složek souborů zkonvertuje nově přidané nebo "
+"změněné obrázky."
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:36
 msgid "Lowercase common short words"
