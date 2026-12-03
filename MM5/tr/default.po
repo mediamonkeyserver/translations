@@ -7,8 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "POT-Creation-Date: 2026-12-03 09:25\n"
-"PO-Revision-Date: 2025-09-30 21:50+0000\n"
-"Last-Translator: rusty <rs@mediamonkey.com>\n"
+"PO-Revision-Date: 2026-12-04 17:54+0000\n"
+"Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
+"bot@bots.noreply.weblate.org>\n"
 "Language-Team: Turkish <http://translations.mediamonkey.com/projects/"
 "mediamonkey-5-x/application/tr/>\n"
 "Language: tr\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Note: Added in 5.0.2
@@ -272,10 +273,8 @@ msgid "Close to tray"
 msgstr "Tepsiye yakın"
 
 #: actions.js:860
-#, fuzzy
-#| msgid "Switch to mini/micro player"
 msgid "Switch to MiniPlayer"
-msgstr "Mini/mikro oynatıcıya geç"
+msgstr "Mini Oynatıcıya geç"
 
 #: actions.js:900
 msgid "MiniPlayer"
@@ -286,10 +285,8 @@ msgid "Menu bar"
 msgstr "Menü çubuğu"
 
 #: actions.js:931
-#, fuzzy
-#| msgid "Migration Wizard"
 msgid "Navigation bar"
-msgstr "Geçiş Sihirbazı"
+msgstr "Gezinti çubuğu"
 
 #: actions.js:949 dialogs/dlgOptions.js:90
 msgid "Toolbar"
@@ -407,36 +404,33 @@ msgstr "Dosyaları düzen&le"
 
 #. whenLoaded promise is awaited directly in the dialog
 #: actions.js:1315
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Fill missing Album Artist"
-msgstr "Albüm Sanatçısı"
+msgstr "Eksik Albüm Sanatçısını doldur"
 
 #: actions.js:1316
 msgid ""
 "Fills empty Album Artist fields from a unique existing Album Artist or a "
 "common track Artist."
 msgstr ""
+"Boş Albüm Sanatçısı alanlarını, mevcut tek Albüm Sanatçısıyla veya "
+"parçaların ortak Sanatçısıyla doldurur."
 
 #: actions.js:1328
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Set compilation flag"
-msgstr "Derlemelere izin ver"
+msgstr "Derleme işaretini ayarla"
 
 #: actions.js:1329
 msgid "Sets 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Seçili parçalar için 'Bir derlemenin parçası' seçeneğini işaretler."
 
 #: actions.js:1341
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Clear compilation flag"
-msgstr "Derlemelere izin ver"
+msgstr "Derleme işaretini kaldır"
 
 #: actions.js:1342
 msgid "Clears 'Part of a compilation' for the selected tracks."
 msgstr ""
+"Seçili parçalar için 'Bir derlemenin parçası' seçeneğinin işaretini kaldırır."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Measure the full content at the fixed CSS width, including the hidden warning.
@@ -458,21 +452,19 @@ msgid "&Clean ID3v1 and v2 tags"
 msgstr "&ID3v1 ve v2 etiketlerini temizle"
 
 #: actions.js:1411
-#, fuzzy
-#| msgid "Remove image"
 msgid "&Remove tags"
-msgstr "Resmi kaldır"
+msgstr "&Etiketleri kaldır"
 
 #: actions.js:1414
 msgid ""
 "Removes tags and embedded artwork while retaining metadata in the database."
 msgstr ""
+"Meta verileri veritabanında tutarak etiketleri ve gömülü albüm kapaklarını "
+"kaldırır."
 
 #: actions.js:1428
-#, fuzzy
-#| msgid "Copy to"
 msgid "Copy tags"
-msgstr "Şuraya kopyala"
+msgstr "Etiketleri kopyala"
 
 #: actions.js:1428 actions.js:1472 helpers/autoTagFramework.js:299
 msgid "artwork"
@@ -483,18 +475,20 @@ msgid ""
 "Copies metadata / artwork of a track so that it can be pasted into other "
 "tracks."
 msgstr ""
+"Bir parçanın meta verilerini / albüm kapağını, diğer parçalara "
+"yapıştırılabilmesi için kopyalar."
 
 #: actions.js:1472
-#, fuzzy
-#| msgid "Update tags"
 msgid "Paste tags"
-msgstr "Etiketleri güncelle"
+msgstr "Etiketleri yapıştır"
 
 #: actions.js:1475
 msgid ""
 "Pastes copied metadata / artwork into the selected tracks, exactly as it was "
 "in the source track."
 msgstr ""
+"Kopyalanan meta verileri / albüm kapağını, kaynak parçadakiyle tamamen aynı "
+"şekilde seçili parçalara yapıştırır."
 
 #. A failed save must leave the controls and edited values available for retry.
 #: actions.js:1492 actions.js:1532 actions.js:3193 actions.js:8408
@@ -507,72 +501,58 @@ msgid "Error"
 msgstr "Hata"
 
 #: actions.js:1521 dialogs/dlgManageArtwork.js:8
-#, fuzzy
-#| msgid "artwork"
 msgid "Manage artwork"
-msgstr "albüm kapağı"
+msgstr "Albüm kapaklarını yönet"
 
 #. Keep the original selection and finish each operation before starting the next.
 #: actions.js:1560
 msgid "Remove missing external artwork"
-msgstr ""
+msgstr "Eksik harici albüm kapaklarını kaldır"
 
 #: actions.js:1574
 msgid "Delete external artwork files if embedded artwork exists"
-msgstr ""
+msgstr "Gömülü albüm kapağı varsa harici albüm kapağı dosyalarını sil"
 
 #: actions.js:1588
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Move Cover (front) to top"
-msgstr "Kapak (ön)"
+msgstr "Kapak (ön) resmini en üste taşı"
 
 #: actions.js:1602
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move embedded artwork to top"
-msgstr "Albüm kapağını dönüştür:"
+msgstr "Gömülü albüm kapağını en üste taşı"
 
 #: actions.js:1616
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move external artwork to top"
-msgstr "Albüm kapağını dönüştür:"
+msgstr "Harici albüm kapağını en üste taşı"
 
 #: actions.js:1630
 msgid "Embed external artwork"
-msgstr ""
+msgstr "Harici albüm kapağını etiketlere göm"
 
 #: actions.js:1644
 msgid "Extract embedded artwork to file"
-msgstr ""
+msgstr "Gömülü albüm kapağını dosyaya çıkar"
 
 #: actions.js:1658 dialogs/dlgConvertArtwork.js:8
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Convert artwork"
-msgstr "Albüm kapağını dönüştür:"
+msgstr "Albüm kapağını dönüştür"
 
 #: actions.js:1692
-#, fuzzy
-#| msgid "Rebuild database"
 msgid "Rebuild artwork cache"
-msgstr "Veritabanını yeniden oluştur"
+msgstr "Albüm kapağı önbelleğini yeniden oluştur"
 
 #: actions.js:1706 dialogs/dlgPadNumbersWithZeros.js:8
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:39
 msgid "Pad numbers with leading zeros"
-msgstr ""
+msgstr "Numaraların başına sıfır ekle"
 
 #: actions.js:1735
 msgid "Con&vert format"
 msgstr "Biç&imi dönüştür"
 
 #: actions.js:1758 actions.js:1765
-#, fuzzy
-#| msgid "&Open URL or File"
 msgid "&Open URL or file"
-msgstr "&URL veya Dosya Aç"
+msgstr "&URL veya dosya aç"
 
 #: actions.js:1766
 msgid ""
@@ -609,10 +589,8 @@ msgstr "&Kitaplığa dosya ekle"
 
 #. #21447
 #: actions.js:1950
-#, fuzzy
-#| msgid "Open in Explorer"
 msgid "Open in Finder"
-msgstr "Gezginde Aç"
+msgstr "Finder'da aç"
 
 #: actions.js:1950
 msgid "Open in Explorer"
@@ -630,48 +608,44 @@ msgstr "Yeni klasör adı"
 #. Native details toggles bypass the layout notifications used by ListView.
 #: actions.js:1991 actions.js:1998 actions.js:2025 actions.js:2030
 #: dialogs/dlgRemoveDuplicates.js:216
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Manage duplicates"
-msgstr "Çiftleri kaldırın"
+msgstr "Yinelenenleri yönet"
 
 #: actions.js:2021
 msgid ""
 "Duplicates can be detected based on metadata (Title, Artist, Album, Length), "
 "but more accurately based on audio hashes/fingerprints."
 msgstr ""
+"Yinelenenler meta verilere (Başlık, Sanatçı, Albüm, Uzunluk) göre "
+"algılanabilir, ancak ses karmalarına/parmak izlerine göre daha doğru "
+"algılanır."
 
 #: actions.js:2022
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "%d of the selected files are missing audio hashes"
-msgstr "Veritabanındaki seçili dosyaları güncelle"
+msgstr "Seçili dosyalardan %d tanesinin ses karması eksik"
 
 #: actions.js:2023
 msgid "%d of the selected files are missing fingerprints"
-msgstr ""
+msgstr "Seçili dosyalardan %d tanesinin parmak izi eksik"
 
 #: actions.js:2024
 msgid ""
 "Would you like to manage duplicates even though hashes/fingerprints are "
 "missing?"
 msgstr ""
+"Hash'ler/parmak izleri eksik olsa da yinelenenleri yönetmek ister misiniz?"
 
 #: actions.js:2026
-#, fuzzy
-#| msgid "Analyze files for duplicates (takes extra time)"
 msgid "Analyze files (takes time)"
-msgstr "Dosyaları yinelenenler açısından analiz edin (ekstra zaman alır)"
+msgstr "Dosyaları analiz et (zaman alır)"
 
 #: actions.js:2029
 msgid "Include fingerprints (slow)"
-msgstr ""
+msgstr "Parmak izlerini dahil et (yavaş)"
 
 #: actions.js:2030
-#, fuzzy
-#| msgid "Alert"
 msgid "Alert!"
-msgstr "Uyarı"
+msgstr "Uyarı!"
 
 #: actions.js:2072 controls/mediaTree.js:346
 msgid "Collapse the tree"
@@ -924,7 +898,7 @@ msgstr "Tümü"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Finder"
-msgstr ""
+msgstr "Finder"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Explorer"
@@ -1013,13 +987,15 @@ msgstr "URL önbelleğini temizle"
 #. default
 #: actions.js:2651 MediaMonkeyApp.pas:15794 dialogs\dlgMaintainLibrary.html:50
 msgid "Convert mapped drives to UNC paths"
-msgstr ""
+msgstr "Eşlenmiş sürücüleri UNC yollarına dönüştür"
 
 #: actions.js:2654
 msgid ""
 "Converts mapped network drives to their UNC (Universal Naming Convention) "
 "equivalents"
 msgstr ""
+"Eşlenmiş ağ sürücülerini UNC (Universal Naming Convention) karşılıklarına "
+"dönüştürür"
 
 #. default
 #: actions.js:2664 dialogs/dlgMaintainLibrary.js:8
@@ -1027,24 +1003,18 @@ msgid "Manage database"
 msgstr "Veritabanını yönet"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure you want to rebuild the database?"
-msgstr "Silmek istediğinizden emin misiniz?"
+msgstr "Veritabanını yeniden oluşturmak istediğinizden emin misiniz?"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "This will restore the database from a backup."
 msgid "This is only recommended if the database is corrupted."
-msgstr "Bu, veritabanını bir yedekten geri yükleyecektir."
+msgstr "Bu işlem yalnızca veritabanı bozuksa önerilir."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Maintenance can finish after the progress panel owner was cleaned up.
 #: actions.js:2719 dialogs\dlgMaintainLibrary.html:29
-#, fuzzy
-#| msgid "Backup"
 msgid "Back up now"
-msgstr "Yedekleme"
+msgstr "Şimdi yedekle"
 
 #: actions.js:2725
 msgid "This will create a backup of the current database"
@@ -1075,10 +1045,12 @@ msgid ""
 "Restoring a backup will replace your current database. MediaMonkey will "
 "restart when the restore is complete."
 msgstr ""
+"Bir yedeği geri yüklemek geçerli veritabanınızı değiştirir. Geri yükleme "
+"tamamlandığında MediaMonkey yeniden başlatılır."
 
 #: actions.js:2760
 msgid "Back up the current database before restoring"
-msgstr ""
+msgstr "Geri yüklemeden önce geçerli veritabanını yedekle"
 
 #: actions.js:2770 Settings.pas:3525
 msgid "Restore FAILED!"
@@ -1138,10 +1110,8 @@ msgstr "Yeni çal&malistesi"
 
 #. navigationHandlers['playlist'].navigate(newplaylist); // navigation is intentionally disabled, so that user can D&D tracks from the current view to the new playlist (#12355)
 #: actions.js:3003
-#, fuzzy
-#| msgid "playlist"
 msgid "Edit playlist"
-msgstr "çalmalistesi"
+msgstr "Çalma listesini düzenle"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. do not show in fullwindow mode
@@ -1315,13 +1285,11 @@ msgstr "&Yardım"
 
 #: actions.js:3333
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: actions.js:3345
-#, fuzzy
-#| msgid "Technical Support"
 msgid "Technical support"
-msgstr "Teknik Destek"
+msgstr "Teknik destek"
 
 #: actions.js:3357 dialogs\dlgExtensions.html:22
 msgid "Check for updates"
@@ -1337,10 +1305,8 @@ msgid "Debug"
 msgstr "Hata Ayıklama"
 
 #: actions.js:3389
-#, fuzzy
-#| msgid "Open file"
 msgid "Open"
-msgstr "Dosyayı aç"
+msgstr "Aç"
 
 #: actions.js:3395
 msgid "Send logs"
@@ -1386,22 +1352,16 @@ msgstr "Hızı ayarla"
 
 #. Saving notifies the speed badge, which reads the live player values.
 #: actions.js:3572
-#, fuzzy
-#| msgid "Speed"
 msgid "Speed up"
-msgstr "Hız"
+msgstr "Hızlandır"
 
 #: actions.js:3596
-#, fuzzy
-#| msgid "Move down"
 msgid "Slow down"
-msgstr "Aşağı taşı"
+msgstr "Yavaşlat"
 
 #: actions.js:3620
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch up"
-msgstr "Alan"
+msgstr "Perdeyi yükselt"
 
 #: actions.js:3632 actions.js:3656 dialogs/dlgSpeedPitch.js:28
 msgid "Adjust pitch"
@@ -1412,20 +1372,16 @@ msgid "semitones"
 msgstr "yarı tonlar"
 
 #: actions.js:3644
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch down"
-msgstr "Alan"
+msgstr "Perdeyi alçalt"
 
 #: actions.js:3668
 msgid "Reset speed/pitch"
-msgstr ""
+msgstr "Hızı/perdeyi sıfırla"
 
 #: actions.js:3709
-#, fuzzy
-#| msgid "&Rip Audio CD"
 msgid "&Rip audio CD"
-msgstr "&Rip Ses CD'si"
+msgstr "Ses CD'sini &kopyala"
 
 #. to break the loop (#19401)
 #: actions.js:3757 viewHandlers.js:5600 helpers/views.js:184 CDUtils.pas:829
@@ -1438,8 +1394,6 @@ msgid "Burn"
 msgstr "Yanık"
 
 #: actions.js:3780 dialogs/dlgCDDBResult.js:8 CDDBUtils.pas:1035
-#, fuzzy
-#| msgid "Lookup Audio CD metadata"
 msgid "Lookup audio CD metadata"
 msgstr "Ses CD'si meta verilerini ara"
 
@@ -1691,10 +1645,8 @@ msgid "New tab"
 msgstr "Yeni sekme"
 
 #: actions.js:4641
-#, fuzzy
-#| msgid "Close tab"
 msgid "Reopen closed tab"
-msgstr "Sekmeyi kapat"
+msgstr "Kapatılan sekmeyi yeniden aç"
 
 #. the initial refresh to hide the 'loading...' in case the players are loaded from the last time
 #. #22348: only new playlists need the editor opened by Send to
@@ -1739,10 +1691,8 @@ msgid "Playlist"
 msgstr "Çalmalistesi"
 
 #: actions.js:4825
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Playlist (export)"
-msgstr "Çalma listesi biçimi"
+msgstr "Çalma listesi (dışa aktar)"
 
 #. if not uninstalled
 #: actions.js:4838
@@ -1767,22 +1717,16 @@ msgid "Anal&yze volume"
 msgstr "Sesi anal&iz et"
 
 #: actions.js:4919
-#, fuzzy
-#| msgid "&Level Track volume"
 msgid "&Level track volume"
-msgstr "&Parça Ses Düzeni"
+msgstr "Parça ses seviyesini &dengele"
 
 #: actions.js:4927
-#, fuzzy
-#| msgid ""
-#| "Leveling Track volume irreversibly modifies the track. Are you sure you "
-#| "want to level the volume of the selected Tracks?"
 msgid ""
 "Leveling track volume irreversibly modifies the track. Are you sure you want "
 "to level the volume of the selected tracks?"
 msgstr ""
-"Parça ses seviyesini dengeleme, parçayı geri döndürülemez şekilde "
-"değiştirir. Seçili Parçaların ses seviyesini dengelemek istediğinizden emin "
+"Parça ses seviyesini dengelemek parçayı geri döndürülemez şekilde "
+"değiştirir. Seçili parçaların ses seviyesini dengelemek istediğinizden emin "
 "misiniz?"
 
 #. @ts-ignore
@@ -1804,10 +1748,8 @@ msgstr "Filtreyi görüntüle"
 
 #. Include the current filter before switching to another one (#22371).
 #: actions.js:5005
-#, fuzzy
-#| msgid "View filter"
 msgid "New filter"
-msgstr "Filtreyi görüntüle"
+msgstr "Yeni filtre"
 
 #. "Any text"
 #: actions.js:5070 QueryManage.pas:3000 QueryManage.pas:3004 ResStrings.pas:552
@@ -1823,7 +1765,7 @@ msgstr "Gelişmiş arama"
 #. so that it is right most to the includeSubfolders action (with iconPriority 10)
 #: actions.js:5154 actions.js:5194 controls\mainTabContent.html:3
 msgid "Left sidebar"
-msgstr ""
+msgstr "Sol kenar çubuğu"
 
 #: actions.js:5215 layouts/Touch/actions_add.js:7
 #: controls\mainTabContent.html:4
@@ -1832,7 +1774,7 @@ msgstr "Medya Ağacı"
 
 #: actions.js:5300 actions.js:5329 maincontent.html:49
 msgid "Right sidebar"
-msgstr ""
+msgstr "Sağ kenar çubuğu"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. standard lyrics
@@ -1901,16 +1843,12 @@ msgstr "Yenile"
 
 #. @ts-ignore
 #: actions.js:5576
-#, fuzzy
-#| msgid "New AutoPlay&list"
 msgid "Refresh AutoPlaylist"
-msgstr "Yeni Oynatma&listesi"
+msgstr "Otomatik Çalma Listesini yenile"
 
 #: actions.js:5599 dialogs/dlgOptions.js:16
-#, fuzzy
-#| msgid "Party Mode"
 msgid "Party mode"
-msgstr "Parti Modu"
+msgstr "Parti modu"
 
 #. is listened e.g. by Player component to update player controls disabled state
 #: actions.js:5660
@@ -2080,10 +2018,8 @@ msgid "Extra large"
 msgstr "Çok büyük"
 
 #: actions.js:6337 viewHandlers.js:4098 controls\playlistHeader.html:8
-#, fuzzy
-#| msgid "Save new order"
 msgid "Play in order"
-msgstr "Yeni siparişi kaydet"
+msgstr "Sırayla oynat"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. adds shuffle menu commands to button context menu
@@ -2160,10 +2096,8 @@ msgstr "Etiketleri düzenle"
 
 #. some items placed by scripts here
 #: actions.js:7420 MediaMonkeyApp.pas:7646
-#, fuzzy
-#| msgid "Album Comment"
 msgid "Album metadata"
-msgstr "Albüm Yorumu"
+msgstr "Albüm meta verileri"
 
 #: actions.js:7471
 msgid "&Tools"
@@ -2180,21 +2114,21 @@ msgstr "MediaMonkey Gold"
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:7931
 msgid "Check Local Network access"
-msgstr ""
+msgstr "Yerel Ağ erişimini kontrol et"
 
 #. relevant System Settings panel instead.
 #: actions.js:7937
 msgid "The Local Network settings panel could not be opened."
-msgstr ""
+msgstr "Yerel Ağ ayarları paneli açılamadı."
 
 #: actions.js:7943
 msgid "AirPlay speakers"
-msgstr ""
+msgstr "AirPlay hoparlörleri"
 
 #. discovery and multi-speaker grouping.
 #: actions.js:7951
 msgid "The AirPlay route picker could not be opened. See the log for details."
-msgstr ""
+msgstr "AirPlay yönlendirme seçicisi açılamadı. Ayrıntılar için günlüğe bakın."
 
 #. assume always called with this = action
 #. In OSX network connections are done using Finder
@@ -2220,18 +2154,15 @@ msgid ""
 "%d selected tracks were skipped because Album Artist could not be determined "
 "unambiguously."
 msgstr ""
+"Albüm Sanatçısı kesin olarak belirlenemediği için seçili %d parça atlandı."
 
 #: actions.js:8445
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to remove the %s tag(s) from the selected files "
-#| "(file properties will not be removed from the Library)?"
 msgid ""
 "This will remove all tags from the selected files (file properties will not "
 "be removed from the Library)."
 msgstr ""
-"Seçili dosyalardan %s etiketlerini kaldırmak istediğinizden emin misiniz "
-"(dosya özellikleri Kitaplıktan kaldırılmayacak)?"
+"Bu işlem seçili dosyalardaki tüm etiketleri kaldırır (dosya özellikleri "
+"Kitaplıktan kaldırılmaz)."
 
 # From installer
 #: actions.js:8445 dialogs/dlgWizard/pnlScan.js:160
@@ -2239,11 +2170,11 @@ msgid "Are you sure you want to proceed?"
 msgstr "Devam etmek istediğinize emin misiniz?"
 
 #: actions.js:8448
-#, fuzzy
-#| msgid "Are you sure you want to remove %d selected items?"
 msgid ""
 "Are you sure you want to run the artwork operation on %d selected files?"
-msgstr "Seçili %d öğeyi kaldırmak istediğinizden emin misiniz?"
+msgstr ""
+"Albüm kapağı işlemini seçili %d dosyada çalıştırmak istediğinizden emin "
+"misiniz?"
 
 #: actions.js:8451
 msgid ""
@@ -2266,27 +2197,25 @@ msgstr "Kurulumu tamamlamak için lütfen MediaMonkey'i yeniden başlatın."
 #. Store the persisted name, including .zip, rather than the addon's ID.
 #: mminit.js:1994
 msgid "The skin could not be loaded. MediaMonkey started in Safe mode."
-msgstr ""
+msgstr "Tema yüklenemedi. MediaMonkey Güvenli modda başlatıldı."
 
 #: mminit.js:1995
 msgid "The skin could not be loaded. A working skin has been restored."
-msgstr ""
+msgstr "Tema yüklenemedi. Çalışan bir tema geri yüklendi."
 
 #: mminit.js:2003
 msgid "The skin could not be updated. The previous appearance has been kept."
-msgstr ""
+msgstr "Tema güncellenemedi. Önceki görünüm korundu."
 
 #. Keep the recovery marker until a successful start; never restart in a loop.
 #: mminit.js:2013
 msgid "The skin could not be loaded even in Safe mode."
-msgstr ""
+msgstr "Tema Güvenli modda bile yüklenemedi."
 
 #. CSS is already usable. A disk/cache failure must not change skins.
 #: mminit.js:2303
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The skin was loaded, but its cache could not be saved."
-msgstr "Düzen ayarlanamadı."
+msgstr "Tema yüklendi ancak önbelleği kaydedilemedi."
 
 #. add remaining disabled stars
 #. LS: previsouly was as 'var utils = app.utils' in templateFormats.js
@@ -2491,10 +2420,8 @@ msgstr "Aranıyor"
 #: templates.js:752 controls/artWindow.js:1674 controls/artWindow.js:2591
 #: controls/artWindow.js:2859 DBStructure.pas:673
 #: dialogs\dlgTrackProperties\tabLyrics.html:7
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Synced lyrics"
-msgstr "Şarkı sözlerini kaydet"
+msgstr "Senkronize şarkı sözleri"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Prefer an unsaved synced result to plain lyrics, just as Preview does.
@@ -2507,8 +2434,6 @@ msgid "Lookup"
 msgstr "Göz at"
 
 #: templates.js:1001 controls/artWindow.js:2606
-#, fuzzy
-#| msgid "sync"
 msgid "synced"
 msgstr "senkronize"
 
@@ -2559,10 +2484,8 @@ msgstr "Uzunluk"
 #. to keep data loaded
 #: templates.js:3494 DatabaseManage.pas:5129 MediaMonkeyApp.pas:5908
 #: MediaMonkeyApp.pas:13674
-#, fuzzy
-#| msgid "Auto-conversion rule"
 msgid "Artwork conversion failed"
-msgstr "Otomatik dönüştürme kuralı"
+msgstr "Albüm kapağı dönüştürme başarısız oldu"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. row node items used e.g. when showing sub-containers + items in "List view" mode (e.g. playlists, folders)
@@ -2581,18 +2504,16 @@ msgid "kbps"
 msgstr "kbps"
 
 #: templates.js:3889 controls/seriesViewHeader.js:70
-#, fuzzy
-#| msgid "Casting"
 msgid "Cast"
-msgstr "Yayınlanıyor"
+msgstr "Oyuncular"
 
 #: templates.js:3906 templates.js:3920
 msgid "Less"
-msgstr ""
+msgstr "Daha az"
 
 #: templates.js:3906 templates.js:3920
 msgid "More"
-msgstr ""
+msgstr "Daha fazla"
 
 #. no image
 #: templates.js:3946 templates.js:4766
@@ -2601,22 +2522,16 @@ msgid "Season"
 msgstr "Mevsim"
 
 #: templates.js:3948 dialogs/dlgTrackProperties/tabArtwork.js:36
-#, fuzzy
-#| msgid "Episodes"
 msgid "Episode"
-msgstr "Bölümler"
+msgstr "Bölüm"
 
 #: templates.js:3971
-#, fuzzy
-#| msgid "Criteria"
 msgid "Writer"
-msgstr "Kriterler"
+msgstr "Senarist"
 
 #: templates.js:3973 controls/seriesViewHeader.js:738
-#, fuzzy
-#| msgid "Audio"
 msgid "Studio"
-msgstr "Ses"
+msgstr "Stüdyo"
 
 #: templates.js:3974 viewHandlers.js:7854 controls/publisherViewHeader.js:353
 #: controls/seriesViewHeader.js:741
@@ -2629,10 +2544,8 @@ msgstr "Ülke"
 #: controls/trackListView.js:1384 helpers/trackDetails.js:79
 #: helpers/views.js:157 DBStructure.pas:673 MaskHelper.pas:3299
 #: MaskHelper.pas:4091 dialogs\dlgTrackProperties\tabDetails.html:14
-#, fuzzy
-#| msgid "Language(s)"
 msgid "Language"
-msgstr "Dil(s)"
+msgstr "Dil"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. don't save
@@ -2659,10 +2572,8 @@ msgid "fps"
 msgstr "fps"
 
 #: templates.js:4094
-#, fuzzy
-#| msgid "Loading"
 msgid "Loading..."
-msgstr "Yükleniyor"
+msgstr "Yükleniyor..."
 
 #: templates.js:4769
 msgid "Disc"
@@ -2688,6 +2599,9 @@ msgid ""
 "Sorting the 'Playing' list or a playlist doesn't modify the play order. Use "
 "'Save new order' to update the play order."
 msgstr ""
+"'Oynatılıyor' listesini veya bir çalma listesini sıralamak oynatma sırasını "
+"değiştirmez. Oynatma sırasını güncellemek için 'Yeni sırayı kaydet'i "
+"kullanın."
 
 #: uitools.js:1424 viewHandlers.js:431 Devices.pas:12058
 #: dialogs\dlgScanResults.html:10
@@ -2701,17 +2615,13 @@ msgstr "%s başarıyla kuruldu."
 
 #. reload whole skin
 #: uitools.js:1612
-#, fuzzy
-#| msgid "Please restart MediaMonkey to finish the installation."
 msgid "Please restart MediaMonkey to apply the changes."
-msgstr "Kurulumu tamamlamak için lütfen MediaMonkey'i yeniden başlatın."
+msgstr "Değişiklikleri uygulamak için lütfen MediaMonkey'i yeniden başlatın."
 
 #. we are entering party mode
 #: uitools.js:1941
-#, fuzzy
-#| msgid "Exit Party Mode"
 msgid "Exit Party mode"
-msgstr "Parti Modundan Çık"
+msgstr "Parti modundan çık"
 
 #: uitools.js:1948 uitools.js:1949
 msgid "Enter password"
@@ -2763,25 +2673,23 @@ msgstr "Web sitesi bağlantısı:"
 
 #: uitools.js:3403
 msgid "Please enter a valid website URL (http:// or https://)."
-msgstr ""
+msgstr "Lütfen geçerli bir web sitesi URL'si girin (http:// veya https://)."
 
 #: uitools.js:3408
 msgid "The website could not be found. Check the address and try again."
-msgstr ""
+msgstr "Web sitesi bulunamadı. Adresi kontrol edip tekrar deneyin."
 
 #. Leave canceled navigations, subframes, local UI and video players alone.
 #: uitools.js:3409 dialogs/dlgInputText.js:27 HTMLWindow.pas:3411
 #: HTMLWindow.pas:3413
 msgid "Unable to open website"
-msgstr ""
+msgstr "Web sitesi açılamıyor"
 
 #: uitools.js:3411
-#, fuzzy
-#| msgid "There is a problem with your internet connection."
 msgid ""
 "The website could not be reached. Check the address and your internet "
 "connection."
-msgstr "İnternet bağlantınızda bir sorun var."
+msgstr "Web sitesine ulaşılamadı. Adresi ve internet bağlantınızı kontrol edin."
 
 #. if (app.dialogs.openedWindowsCount() > 1) { // reloading can always terminate some processes (even when all other windows are closed (e.g. media sync and all processes from JS code)
 #: uitools.js:3501
@@ -2879,16 +2787,12 @@ msgstr "Liste (İçeriğe Göre)"
 
 #. Use the same collection scope for the count and analysis (#17227).
 #: viewHandlers.js:427
-#, fuzzy
-#| msgid ""
-#| "%d tracks in your library have not been analyzed for redundancy. Would "
-#| "you like to analyze them now (this takes a fair amount of time)?"
 msgid ""
 "%d tracks in this Collection have not been analyzed for redundancy. Would "
 "you like to analyze them now (this takes a fair amount of time)?"
 msgstr ""
-"Kütüphanenizdeki %d parça yedeklilik açısından analiz edilmedi. Bunları "
-"şimdi analiz etmek ister misiniz (bu oldukça fazla zaman alır)?"
+"Bu Koleksiyondaki %d parça yinelenenler açısından analiz edilmedi. Bunları "
+"şimdi analiz etmek ister misiniz (bu epey zaman alır)?"
 
 #: viewHandlers.js:428
 msgid ""
@@ -2974,16 +2878,12 @@ msgid "Genres"
 msgstr "Türler"
 
 #: viewHandlers.js:703 viewHandlers.js:705 viewHandlers.js:1359
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Album details"
-msgstr "Albüm Sanatçısı"
+msgstr "Albüm ayrıntıları"
 
 #: viewHandlers.js:710 viewHandlers.js:712
-#, fuzzy
-#| msgid "Series/Title"
 msgid "Series details"
-msgstr "Seri/Başlık"
+msgstr "Dizi ayrıntıları"
 
 #: viewHandlers.js:716
 msgid "Media Nodes"
@@ -3006,20 +2906,16 @@ msgid "In progress"
 msgstr "Devam etmekte"
 
 #: viewHandlers.js:736 controls\tvCollectionView.html:3
-#, fuzzy
-#| msgid "Continue"
 msgid "Continue watching"
-msgstr "Devam"
+msgstr "İzlemeye devam et"
 
 #: viewHandlers.js:740 controls\videoCollectionView.html:10
 msgid "Recently watched"
 msgstr "Son zamanlarda izlenenler"
 
 #: viewHandlers.js:744 controls\tvCollectionView.html:17
-#, fuzzy
-#| msgid "Recently watched"
 msgid "Recently added (unwatched)"
-msgstr "Son zamanlarda izlenenler"
+msgstr "Son eklenenler (izlenmemiş)"
 
 #: viewHandlers.js:748
 msgid "Column filter"
@@ -3068,37 +2964,31 @@ msgstr "Sekmeli görünüm"
 
 #: viewHandlers.js:1369
 msgid "Graphs"
-msgstr ""
+msgstr "Grafikler"
 
 #: viewHandlers.js:1376 controls/coolGraphView.js:398
 msgid "Listening clock"
-msgstr ""
+msgstr "Dinleme saati"
 
 #: viewHandlers.js:1380 controls/coolGraphView.js:231
 msgid "Music played by decade"
-msgstr ""
+msgstr "On yıllara göre oynatılan müzik"
 
 #: viewHandlers.js:1384 controls/coolGraphView.js:323
-#, fuzzy
-#| msgid "Weekly"
 msgid "Weekly plays"
-msgstr "Haftalık"
+msgstr "Haftalık oynatmalar"
 
 #: viewHandlers.js:1388 controls/coolGraphView.js:162
-#, fuzzy
-#| msgid "Top %d Genres"
 msgid "Top 5 genres"
-msgstr "En İyi %d Tür"
+msgstr "En çok oynatılan 5 tür"
 
 #: viewHandlers.js:1392 controls/coolGraphView.js:521
 msgid "Listening trends"
-msgstr ""
+msgstr "Dinleme eğilimleri"
 
 #: viewHandlers.js:1396 controls/coolGraphView.js:448
-#, fuzzy
-#| msgid "Top %d Artists"
 msgid "Top 5 artists"
-msgstr "En İyi %d Sanatçı"
+msgstr "En çok oynatılan 5 sanatçı"
 
 #. UI.onlineartistlist.controlClass.oneRow = true;
 #. synchro so set as fast as possible
@@ -3149,14 +3039,12 @@ msgstr "&Kaldır"
 
 #. LS: use copy (so that the original array in the handler is preserved)
 #: viewHandlers.js:3724
-#, fuzzy
-#| msgid "Open Link in New Tab"
 msgid "Open in new tab"
-msgstr "Bağlantıyı Yeni Sekmede Aç"
+msgstr "Yeni sekmede aç"
 
 #: viewHandlers.js:3726
 msgid "click"
-msgstr ""
+msgstr "tıklama"
 
 #. removes the device profile from database
 #. cannot edit/add release of unknown album
@@ -3216,18 +3104,12 @@ msgid "Do you really want to copy '%s'?"
 msgstr "Gerçekten '%s'i kopyalamak istiyor musunuz?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid "Do you really want to copy '%s'?"
 msgid "Do you really want to copy the selected folders?"
-msgstr "Gerçekten '%s'i kopyalamak istiyor musunuz?"
+msgstr "Gerçekten seçili klasörleri kopyalamak istiyor musunuz?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to move the selected folders to the recycle bin?"
 msgid "Do you really want to move the selected folders?"
-msgstr ""
-"Seçili klasörleri geri dönüşüm kutusuna taşımak istediğinizden emin misiniz?"
+msgstr "Gerçekten seçili klasörleri taşımak istiyor musunuz?"
 
 #: viewHandlers.js:5035
 msgid "Copy Library content only"
@@ -3306,10 +3188,8 @@ msgstr ""
 "\"%s\" klasörünü geri dönüşüm kutusuna taşımak istediğinizden emin misiniz?"
 
 #: viewHandlers.js:5804
-#, fuzzy
-#| msgid "Image location"
 msgid "Saved network location"
-msgstr "Resim konumu"
+msgstr "Kayıtlı ağ konumu"
 
 #. ignore late results so a retry cannot be overwritten by the old load.
 #. for a detected server. Do not tell the user that the device does not exist.
@@ -3599,19 +3479,19 @@ msgstr "Başlangıç Anahtarı"
 #: MaskHelper.pas:3287 ResStrings.pas:460 ResStrings.pas:532
 #: dialogs\dlgTrackProperties\tabDetails.html:43
 msgid "Energy"
-msgstr ""
+msgstr "Enerji"
 
 #: viewHandlers.js:8359 dblistutils.pas:2604
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent Albums"
-msgstr "Tutarsız Albüm Kapağı"
+msgstr "Tutarsız Albümler"
 
 #: viewHandlers.js:8362
 msgid ""
 "Albums possibly split across different Album Artists, or albums with "
 "inconsistent compilation flags."
 msgstr ""
+"Farklı Albüm Sanatçılarına bölünmüş olabilecek albümler veya derleme "
+"işaretleri tutarsız albümler."
 
 #. #19480
 #: viewHandlers.js:8447
@@ -3639,10 +3519,13 @@ msgid ""
 "preferred location, image order, format, or maximum resolution in Options > "
 "Tags & Playlists."
 msgstr ""
+"Albüm kapağı, albümdeki parçalar arasında aynı değil veya Seçenekler > "
+"Etiketler & çalma listeleri sayfasındaki tercih edilen konum, resim sırası, "
+"biçim ya da maksimum çözünürlükle eşleşmiyor."
 
 #: viewHandlers.js:8466
 msgid "Synced (timed) lyrics variant is not present."
-msgstr ""
+msgstr "Senkronize (zamanlı) şarkı sözü sürümü yok."
 
 #: viewHandlers.js:8469
 msgid "Files have been deleted or moved."
@@ -3722,18 +3605,16 @@ msgid ""
 "This addon cannot be disabled or uninstalled because it is currently "
 "providing core functionality."
 msgstr ""
+"Bu eklenti şu anda temel işlevleri sağladığı için devre dışı bırakılamaz "
+"veya kaldırılamaz."
 
 #: controls/addonListView.js:112
-#, fuzzy
-#| msgid "Install"
 msgid "Uninstall"
-msgstr "Kur"
+msgstr "Kaldır"
 
 #: controls/addonListView.js:120
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "Kur"
+msgstr "Yükleme tarihi"
 
 #: controls/addonListView.js:132 controls/buttons.js:505
 msgid "Install"
@@ -3751,16 +3632,19 @@ msgstr "Güncelleme yükleniyor"
 #: controls/albumIssuesHeader.js:18
 msgid "These settings apply to Inconsistent Albums and its album nodes."
 msgstr ""
+"Bu ayarlar Tutarsız Albümler ve altındaki albüm düğümleri için geçerlidir."
 
 #: controls/albumIssuesHeader.js:30
 msgid "Match album year"
-msgstr ""
+msgstr "Albüm yılını eşleştir"
 
 #: controls/albumIssuesHeader.js:31
 msgid ""
 "Require the same album year when looking for albums split across different "
 "Album Artists."
 msgstr ""
+"Farklı Albüm Sanatçılarına bölünmüş albümler aranırken aynı albüm yılını "
+"zorunlu kılar."
 
 #. to allow pasting artwork
 #. So that this div can be drawn above a scrollbar
@@ -3941,10 +3825,8 @@ msgstr "İndirme hatası"
 
 #. MusicBrainz data type
 #: controls/artistViewHeader.js:22
-#, fuzzy
-#| msgid "Website link:"
 msgid "Website"
-msgstr "Web sitesi bağlantısı:"
+msgstr "Web sitesi"
 
 #. so it always take this control for actions
 #: controls/artistViewHeader.js:387 controls/publisherViewHeader.js:194
@@ -4021,10 +3903,8 @@ msgstr "Düzenlemelere izin ver"
 #. to refresh also the layout (for the newly found lyrics)
 #: controls/artWindow.js:1730 controls/artWindow.js:1746
 #: controls/artWindow.js:2601 controls/lyricsWindow.js:97
-#, fuzzy
-#| msgid "Lyrics not found"
 msgid "Synced lyrics not found"
-msgstr "Şarkı sözleri bulunamadı"
+msgstr "Senkronize şarkı sözleri bulunamadı"
 
 #. search link is present only if searching artwork in album a not on web (when searchMissingArtwork is false)
 #. artwork was not loaded - file was already deleted or artwork removed from tag outside MM5, or file with artwork overwritten
@@ -4053,7 +3933,7 @@ msgstr "Seçili"
 #. csFile
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:21
 msgid "Use for"
-msgstr ""
+msgstr "Kullanım amacı"
 
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:25
 msgid "Image type"
@@ -4062,19 +3942,15 @@ msgstr "Resim türü"
 #. #17514
 #: controls/artworkList.js:286
 msgid "Move external image(s) to tag"
-msgstr ""
+msgstr "Harici resim(ler)i etikete taşı"
 
 #: controls/artworkList.js:295
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Move tagged image(s) to file"
-msgstr "Resmi dosya klasörüne kaydet"
+msgstr "Etiketteki resim(ler)i dosyaya taşı"
 
 #: controls/artworkList.js:307
-#, fuzzy
-#| msgid "Con&vert format"
 msgid "Convert to preferred format"
-msgstr "Biç&imi dönüştür"
+msgstr "Tercih edilen biçime dönüştür"
 
 #. needed, otherwise load event is not called sometimes
 #. source
@@ -4122,10 +3998,8 @@ msgid "Artwork (original)"
 msgstr "Albüm kapağı (orijinal)"
 
 #: controls/backgroundImage.js:246 dialogs/dlgManageArtistImages.js:732
-#, fuzzy
-#| msgid "artist image"
 msgid "Manage artist images"
-msgstr "Sanatçısı görselleri"
+msgstr "Sanatçı resimlerini yönet"
 
 #. #16618
 #: controls/backgroundImage.js:283 controls/buttons.js:429
@@ -4135,10 +4009,8 @@ msgid "Ignore"
 msgstr "Görmezden gel"
 
 #: controls/backgroundImage.js:299 dialogs\dlgManageArtistImages.html:24
-#, fuzzy
-#| msgid "Open file"
 msgid "Open folder"
-msgstr "Dosyayı aç"
+msgstr "Klasörü aç"
 
 #. this.typeActions = [this.showArtistsAction, this.showAlbumAction];
 #: controls/backgroundImage.js:315
@@ -4148,7 +4020,7 @@ msgstr "Arka plan resmi"
 #: controls/barGraph.js:58 controls/clockGraph.js:74
 #: controls/coolGraphView.js:195 controls/coolGraphView.js:483
 msgid "No data"
-msgstr ""
+msgstr "Veri yok"
 
 #. Tooltip functions
 #: controls/barGraph.js:65 controls/statusbar.js:156 controls/statusbar.js:163
@@ -4158,10 +4030,8 @@ msgid "file"
 msgstr "dosya"
 
 #: controls/baseVis.js:296
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Show synced lyrics"
-msgstr "Şarkı sözlerini kaydet"
+msgstr "Senkronize şarkı sözlerini göster"
 
 #. F10 - toggle automatic preset change
 #: controls/baseVis.js:645 controls/baseVis.js:646
@@ -4272,13 +4142,11 @@ msgstr "Otomatik dönüştürme"
 
 #: controls/clockGraph.js:78
 msgid "AM"
-msgstr ""
+msgstr "ÖÖ"
 
 #: controls/clockGraph.js:78
-#, fuzzy
-#| msgid "BPM"
 msgid "PM"
-msgstr "BPM"
+msgstr "ÖS"
 
 #: controls/clockGraph.js:89 controls/columnGraph.js:84
 #: controls/coolGraphView.js:182 controls/coolGraphView.js:183
@@ -4289,85 +4157,73 @@ msgstr "BPM"
 #: controls/coolGraphView.js:471 controls/coolGraphView.js:472
 #: controls/coolGraphView.js:473 controls/coolGraphView.js:475
 #: controls/coolGraphView.js:483 controls/coolGraphView.js:484
-#, fuzzy
-#| msgid "playlist"
 msgid "plays"
-msgstr "çalmalistesi"
+msgstr "oynatma"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Mono"
 msgid "Mon"
-msgstr "Mono"
+msgstr "Pzt"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "iTunes"
 msgid "Tue"
-msgstr "iTunes"
+msgstr "Sal"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Web"
 msgid "Wed"
-msgstr "Web"
+msgstr "Çar"
 
 #: controls/columnGraph.js:40
 msgid "Thu"
-msgstr ""
+msgstr "Per"
 
 #: controls/columnGraph.js:40
 msgid "Fri"
-msgstr ""
+msgstr "Cum"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Status"
 msgid "Sat"
-msgstr "Durum"
+msgstr "Cmt"
 
 #: controls/columnGraph.js:40
 msgid "Sun"
-msgstr ""
+msgstr "Paz"
 
 #: controls/columnGraph.js:41
 msgid "Monday"
-msgstr ""
+msgstr "Pazartesi"
 
 #: controls/columnGraph.js:41
 msgid "Tuesday"
-msgstr ""
+msgstr "Salı"
 
 #: controls/columnGraph.js:41
 msgid "Wednesday"
-msgstr ""
+msgstr "Çarşamba"
 
 #: controls/columnGraph.js:41
 msgid "Thursday"
-msgstr ""
+msgstr "Perşembe"
 
 #: controls/columnGraph.js:41
 msgid "Friday"
-msgstr ""
+msgstr "Cuma"
 
 #: controls/columnGraph.js:41
 msgid "Saturday"
-msgstr ""
+msgstr "Cumartesi"
 
 #: controls/columnGraph.js:41
 msgid "Sunday"
-msgstr ""
+msgstr "Pazar"
 
 #. Tooltip functions
 #: controls/columnGraph.js:84
 msgid "This year"
-msgstr ""
+msgstr "Bu yıl"
 
 #: controls/columnGraph.js:84 controls\barGraph.html:11
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last year"
-msgstr "Son Oynanan"
+msgstr "Geçen yıl"
 
 #. get parent listview
 #. Explicit edits also sort protected lists, just like a header click.
@@ -4417,29 +4273,21 @@ msgid "Open DevTools in Chrome"
 msgstr "Chrome'da DevTools'u açın"
 
 #: controls/coolGraphView.js:180 controls/coolGraphView.js:194
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played genres"
-msgstr "En çok oynanan (50)"
+msgstr "En çok oynatılan türler"
 
 #: controls/coolGraphView.js:467 controls/coolGraphView.js:482
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played artists"
-msgstr "En çok oynanan (50)"
+msgstr "En çok oynatılan sanatçılar"
 
 #: controls/coolGraphView.js:534
-#, fuzzy
-#| msgid "Last access"
 msgid "Last active days"
-msgstr "Son erişim"
+msgstr "Son etkin günler"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:153
-#, fuzzy
-#| msgid "playlist"
 msgid "play"
-msgstr "çalmalistesi"
+msgstr "oynatma"
 
 #. so that is not used for another dataSource meanwhile (or destroyed)
 #: controls/deviceConfig.js:65
@@ -4452,10 +4300,8 @@ msgstr "Bu değişiklikleri uygulamak ister misiniz?"
 
 #. this.loadTab(key, true /*reload*/ );
 #: controls/deviceConfig.js:246
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not save the sync profile."
-msgstr "İstenilen hız ayarlanamadı"
+msgstr "Senkronizasyon profili kaydedilemedi."
 
 #: controls/deviceConfig.js:301 controls/deviceConfig.js:306
 #: dialogs/dlgMigrateWizard.js:80 helpers/mediaSync.js:3432 ResStrings.pas:564
@@ -4617,11 +4463,11 @@ msgstr "boş"
 #. this happened in crash log A14AD65E, why?
 #: controls/editors.js:662
 msgid "Read-only"
-msgstr ""
+msgstr "Salt okunur"
 
 #: controls/editors.js:663
 msgid "Ctrl+Enter to apply, Esc to cancel"
-msgstr ""
+msgstr "Uygulamak için Ctrl+Enter, iptal için Esc"
 
 #: controls/equalizer.js:111 MediaMonkeyApp.pas:13131 MediaMonkeyApp.pas:13133
 #: MusicUtils.pas:963 controls\autoConvertConfig.html:11
@@ -4658,16 +4504,12 @@ msgid "Balance:"
 msgstr "Denge:"
 
 #: controls/feedlistview.js:22
-#, fuzzy
-#| msgid "Unsubscribe"
 msgid "Subscribe"
-msgstr "Abonelikten çık"
+msgstr "Abone ol"
 
 #: controls/feedlistview.js:33
-#, fuzzy
-#| msgid "Are you sure you want to unsubscribe"
 msgid "Are you sure you want to subscribe to %d podcast feeds?"
-msgstr "Aboneliğinizi iptal etmek istediğinizden emin misiniz?"
+msgstr "%d podcast beslemesine abone olmak istediğinizden emin misiniz?"
 
 #: controls/feedlistview.js:83
 msgid "feed"
@@ -4745,11 +4587,11 @@ msgstr "Sağdaki sekmeleri kapat"
 
 #: controls/maintabs.js:78 controls/maintabs.js:274
 msgid "Tabs"
-msgstr ""
+msgstr "Sekmeler"
 
 #: controls/maintabs.js:324
 msgid "Tab"
-msgstr ""
+msgstr "Sekme"
 
 #: controls/maskEditWizard.js:70
 msgid "Main directory:"
@@ -4798,10 +4640,8 @@ msgstr "İçeriğe göz atarken ağaç düğümlerine odaklanma"
 
 #. do not notify about focus of this LV
 #: controls/menuToggleButton.js:26 controls/menuToggleButton.js:27
-#, fuzzy
-#| msgid "Choose fields"
 msgid "Choose view"
-msgstr "Alanları seçin"
+msgstr "Görünüm seç"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. data.subViews = oldPreset.subViews;
@@ -4871,10 +4711,8 @@ msgstr "Görülebilir"
 
 #. to hide mutual exclusive sub-view before showing our sub-view
 #: controls/multiview.js:350
-#, fuzzy
-#| msgid "Elements"
 msgid "Sub-elements"
-msgstr "Öğeler"
+msgstr "Alt öğeler"
 
 #: controls/multiview.js:363 helpers/views.js:573
 #: dialogs\dlgAutoConvertRule.html:39
@@ -4948,22 +4786,16 @@ msgid "Choose layout"
 msgstr "Düzeni seçin"
 
 #: controls/partialDateEdit.js:80 QueryManage.pas:4446 QueryManage.pas:4455
-#, fuzzy
-#| msgid "Monthly"
 msgid "Month"
-msgstr "Aylık"
+msgstr "Ay"
 
 #: controls/partialDateEdit.js:81 QueryManage.pas:4464 QueryManage.pas:4473
-#, fuzzy
-#| msgid "Daily"
 msgid "Day"
-msgstr "Günlük"
+msgstr "Gün"
 
 #: controls/partialDateEdit.js:120 dialogs/dlgManageArtistImages.js:293
-#, fuzzy
-#| msgid "&Clear"
 msgid "Clear"
-msgstr "&Temizle"
+msgstr "Temizle"
 
 #. 401769 = 31.12.2999 23:59:59
 #. 401769 = 31.12.2999 23:59:59
@@ -4979,16 +4811,12 @@ msgstr "Mevcut"
 
 #: controls/partialDateEdit.js:548 controls/partialDateEdit.js:554
 #: dialogs/dlgTrackProperties.js:1743 dialogs/dlgOptions/pnl_Appearance.js:25
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Invalid date"
-msgstr "Geçersiz Eklenti!"
+msgstr "Geçersiz tarih"
 
 #: controls/pieGraph.js:163 Scripts/vis_artwork/vis_artwork.js:105
-#, fuzzy
-#| msgid "Totals"
 msgid "Total"
-msgstr "Toplamlar"
+msgstr "Toplam"
 
 #: controls/player.js:216 Scripts/vis_artwork/vis_artwork.js:96
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:86
@@ -5139,16 +4967,12 @@ msgid "Type"
 msgstr "Tip"
 
 #: controls/publisherViewHeader.js:355
-#, fuzzy
-#| msgid "Label"
 msgid "Label code"
-msgstr "Etiket"
+msgstr "Plak şirketi kodu"
 
 #: controls/publisherViewHeader.js:358
-#, fuzzy
-#| msgid "Activate"
 msgid "Active"
-msgstr "Etkinleştir"
+msgstr "Faaliyet yılları"
 
 #: controls/publisherViewHeader.js:516 dialogs/dlgSearchImage.js:201
 msgid "image"
@@ -5296,10 +5120,8 @@ msgid "Random album"
 msgstr "Rastgele albüm"
 
 #: controls/searchEditor.js:936
-#, fuzzy
-#| msgid "Refresh"
 msgid "%s to refresh"
-msgstr "Yenile"
+msgstr "Yenilemek için %s"
 
 #: controls/searchEditor.js:942 dialogs/dlgEditView.js:492
 msgid "A..Z"
@@ -5310,10 +5132,8 @@ msgid "Z..A"
 msgstr "Z..A"
 
 #: controls/searchEditor.js:959 controls/searchEditor.js:988
-#, fuzzy
-#| msgid "Random album (auto-refresh)"
 msgid "Random (auto-refresh)"
-msgstr "Rastgele albüm (otomatik yenileme)"
+msgstr "Rastgele (otomatik yenileme)"
 
 #. set loaded flag
 #. show results immediatelly
@@ -5349,26 +5169,20 @@ msgid "episode"
 msgstr "bölüm"
 
 #: controls/seriesViewHeader.js:646
-#, fuzzy
-#| msgid "Library"
 msgid "in Library"
-msgstr "Kitaplık"
+msgstr "Kitaplıkta"
 
 #: controls/seriesViewHeader.js:744
-#, fuzzy
-#| msgid "Episode #"
 msgid "Episode length"
-msgstr "Bölüm #"
+msgstr "Bölüm süresi"
 
 #: controls/seriesViewHeader.js:795
-#, fuzzy
-#| msgid "Edit series in TVDB"
 msgid "Open series on TVDB"
-msgstr "TVDB'de diziyi düzenle"
+msgstr "Diziyi TVDB'de aç"
 
 #: controls/seriesViewHeader.js:798
 msgid "Open series on IMDb"
-msgstr ""
+msgstr "Diziyi IMDb'de aç"
 
 #. load values:
 #: controls/serverConfig.js:80
@@ -5405,13 +5219,11 @@ msgstr "%d'den %d'si seçildi"
 #. The toast animation changes bottom; position it inside a fixed host.
 #: controls/toastMessage.js:346
 msgid "MediaMonkey is not your default media player"
-msgstr ""
+msgstr "MediaMonkey varsayılan medya oynatıcınız değil"
 
 #: controls/toastMessage.js:349
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Set as default"
-msgstr "Varsayılana sıfırla"
+msgstr "Varsayılan yap"
 
 #. save as recently used
 #: controls/tracklistFilter.js:381
@@ -5486,10 +5298,8 @@ msgstr "Gruplar"
 #: controls/trackListView.js:162 MaskHelper.pas:3300 MaskHelper.pas:3932
 #: MaskHelper.pas:4092 QueryManage.pas:5229
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "Subtitles"
 msgid "Subtitle"
-msgstr "Altyazılar"
+msgstr "Alt başlık"
 
 #: controls/trackListView.js:229 MaskHelper.pas:3272 ResStrings.pas:471
 #: ResStrings.pas:529
@@ -5602,10 +5412,8 @@ msgstr "Eklenti"
 
 #. this field should not be used for whole album, specific for each track
 #: controls/trackListView.js:1022 MaskHelper.pas:4090 ResStrings.pas:466
-#, fuzzy
-#| msgid "File Format"
 msgid "File created"
-msgstr "Dosya Biçimi"
+msgstr "Dosya oluşturma"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. this field should not be used for whole album, specific for each track
@@ -5674,10 +5482,8 @@ msgstr "Orijinal Söz Yazarı"
 #: controls/trackListView.js:1405 dialogs/dlgAutotag.js:2414
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:215 DBStructure.pas:673
 #: MaskHelper.pas:3301 QueryManage.pas:5209
-#, fuzzy
-#| msgid "Confirmation"
 msgid "Compilation"
-msgstr "Onay"
+msgstr "Derleme"
 
 #: controls/trackListView.js:1429 MaskHelper.pas:3302 MaskHelper.pas:3720
 #: MaskHelper.pas:4039 QueryManage.pas:5228 ResStrings.pas:499
@@ -6033,16 +5839,12 @@ msgid "Image download failed"
 msgstr "Görüntü indirme başarısız oldu"
 
 #: dialogs/dlgArtworkDetail.js:190
-#, fuzzy
-#| msgid "Previous file"
 msgid "Previous page"
-msgstr "Önceki"
+msgstr "Önceki sayfa"
 
 #: dialogs/dlgArtworkDetail.js:192
-#, fuzzy
-#| msgid "Next file"
 msgid "Next page"
-msgstr "Sonraki"
+msgstr "Sonraki sayfa"
 
 #: dialogs/dlgAutoConvertRule.js:89 FormatsManage.pas:4789
 #: FormatsManage.pas:4823 FormatsManage.pas:4879 controls\searchEditor.html:12
@@ -6128,6 +5930,8 @@ msgid ""
 "No metadata source is enabled. Please enable a suitable metadata source for "
 "%s."
 msgstr ""
+"Hiçbir meta veri kaynağı etkin değil. Lütfen %s için uygun bir meta veri "
+"kaynağını etkinleştirin."
 
 #: dialogs/dlgAutotag.js:205 dialogs/dlgAutotag.js:225 DBStructure.pas:883
 #: DBStructure.pas:1747
@@ -6148,10 +5952,8 @@ msgid "Save"
 msgstr "Kaydet"
 
 #: dialogs/dlgAutotag.js:504 dialogs\dlgAutotag.html:20
-#, fuzzy
-#| msgid "Tag & Continue"
 msgid "Save & Continue"
-msgstr "Etiketle & Devam Et"
+msgstr "Kaydet & Devam Et"
 
 #: dialogs/dlgAutotag.js:520
 msgid "Tracks %d to %d of %d"
@@ -6255,10 +6057,8 @@ msgid "Visible if content exists"
 msgstr "İçerik mevcutsa görünür"
 
 #: dialogs/dlgCollectionOptions.js:94
-#, fuzzy
-#| msgid "Fixed"
 msgid "Mixed"
-msgstr "Sabit"
+msgstr "Karışık"
 
 #: dialogs/dlgCollectionOptions.js:94 GlobVars.pas:2131
 msgid "Classical Music"
@@ -6401,10 +6201,8 @@ msgstr "Senkronizasyon ayarları"
 
 #. grouped summary column rendered by templates.groupTotalTimeFunc.
 #: dialogs/dlgEditView.js:424
-#, fuzzy
-#| msgid "Total Files"
 msgid "Total time"
-msgstr "Toplam Dosyalar"
+msgstr "Toplam süre"
 
 #: dialogs/dlgEditView.js:747 dialogs/dlgOptions/pnl_VSTEffects.js:345
 #: dialogs\dlgOptions\pnl_LayoutToolbar.html:8
@@ -6417,22 +6215,20 @@ msgstr "Görüntüleniyor"
 
 #. Translate scope and View names as separate labels, with the scope first.
 #: dialogs/dlgEditView.js:799
-#, fuzzy
-#| msgid "Save to: %s"
 msgid "Applies to: %s"
-msgstr "Şuraya kaydet: %s"
+msgstr "Uygulandığı yer: %s"
 
 #: dialogs/dlgEditView.js:800
-#, fuzzy
-#| msgid "Views"
 msgid "Views: %s"
-msgstr "Görünümler"
+msgstr "Görünümler: %s"
 
 #: dialogs/dlgEditView.js:806
 msgid ""
 "Sorting is applied temporarily, and only affects display order (not play "
 "order) for this view."
 msgstr ""
+"Sıralama geçicidir ve bu görünümde yalnızca görüntüleme sırasını etkiler "
+"(oynatma sırasını değiştirmez)."
 
 #: dialogs/dlgEditView.js:1277
 msgid "Everywhere"
@@ -6456,10 +6252,8 @@ msgid "Get more addons"
 msgstr "Daha fazla eklenti edinin"
 
 #: dialogs/dlgExtensions.js:14
-#, fuzzy
-#| msgid "Web"
 msgid "web"
-msgstr "Web"
+msgstr "web"
 
 #: dialogs/dlgExtensions.js:29
 msgid "Find more addons"
@@ -6523,10 +6317,8 @@ msgid "Monthly"
 msgstr "Aylık"
 
 #: dialogs/dlgManageArtistImages.js:483 dialogs/dlgManageArtistImages.js:734
-#, fuzzy
-#| msgid "Ignore"
 msgid "Ignored"
-msgstr "Görmezden gel"
+msgstr "Yoksayılan"
 
 #: dialogs/dlgManageArtistImages.js:491 dialogs/dlgManageArtistImages.js:596
 #: QueryManage.pas:4830
@@ -6535,10 +6327,8 @@ msgstr "Yerel"
 
 #: dialogs/dlgManageArtistImages.js:691 dialogs/dlgManageArtistImages.js:793
 #: dialogs/dlgTrackProperties/tabArtwork.js:76
-#, fuzzy
-#| msgid "Registration failed"
 msgid "The operation failed."
-msgstr "Kayıt başarısız oldu"
+msgstr "İşlem başarısız oldu."
 
 #: dialogs/dlgManageViews.js:17 helpers/views.js:574
 msgid "Manage views"
@@ -6817,10 +6607,8 @@ msgid "Install Now"
 msgstr "Şimdi Yükle"
 
 #: dialogs/dlgNewVersion.js:58
-#, fuzzy
-#| msgid "GPU Info"
 msgid "Info"
-msgstr "GPU Bilgisi"
+msgstr "Bilgi"
 
 #: dialogs/dlgOptions.js:8
 msgid "Hotkeys"
@@ -6890,7 +6678,7 @@ msgstr "İşletim sistemi entegrasyonu"
 
 #: dialogs/dlgOptions.js:151
 msgid "VST3 Effects"
-msgstr ""
+msgstr "VST3 Efektleri"
 
 #: dialogs/dlgPodcastSubscription.js:55
 msgid "Please enter the Podcast's title and URL to subscribe."
@@ -6916,15 +6704,17 @@ msgstr "MediaMonkey Gold'a kaydolun"
 #: dialogs/dlgRemoveDuplicates.js:232
 msgid "Duplicates: %d group found, %d/%d duplicates selected for deletion"
 msgstr ""
+"Yinelenenler: %d grup bulundu, %d/%d yinelenen öğe silinmek üzere seçildi"
 
 #: dialogs/dlgRemoveDuplicates.js:233
 msgid "Duplicates: %d groups found, %d/%d duplicates selected for deletion"
 msgstr ""
+"Yinelenenler: %d grup bulundu, %d/%d yinelenen öğe silinmek üzere seçildi"
 
 #. any (OR)
 #: dialogs/dlgRemoveDuplicates.js:266
 msgid "Metadata similarity"
-msgstr ""
+msgstr "Meta veri benzerliği"
 
 #: dialogs/dlgRemoveDuplicates.js:328 dialogs/dlgRemoveDuplicates.js:617
 #: dialogs/dlgSupportedFormat.js:9 controls\autoConvertConfig.html:20
@@ -6932,21 +6722,17 @@ msgid "Set formats"
 msgstr "Biçimleri ayarlayın"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs\dlgRemoveDuplicates.html:51
-#, fuzzy
-#| msgid "Image location"
 msgid "Set locations"
-msgstr "Resim konumu"
+msgstr "Konumları ayarla"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs/dlgRemoveDuplicates.js:428
 #: dialogs/dlgRemoveDuplicates.js:617
 msgid "Order"
-msgstr ""
+msgstr "Sıra"
 
 #: dialogs/dlgRemoveDuplicates.js:428 dialogs\dlgRemoveDuplicates.html:39
-#, fuzzy
-#| msgid "Output quality"
 msgid "Set quality"
-msgstr "Çıktı kalitesi"
+msgstr "Kaliteyi ayarla"
 
 #: dialogs/dlgScanResults.js:8
 msgid "Scan results"
@@ -7016,14 +6802,12 @@ msgid "File types"
 msgstr "Dosya türleri"
 
 #: dialogs/dlgSelectLocations.js:162
-#, fuzzy
-#| msgid "Select an Action"
 msgid "Select locations"
-msgstr "Bir Eylem Seçin"
+msgstr "Konumları seç"
 
 #: dialogs/dlgSelectLocations.js:170 dialogs\dlgSelectLocations.html:14
 msgid "Add..."
-msgstr ""
+msgstr "Ekle..."
 
 #: dialogs/dlgSelectPlaylist.js:4 dialogs\dlgSelectPlaylist.html:10
 msgid "Select playlist"
@@ -7066,10 +6850,8 @@ msgid "Sleep timer can be used only with Gold!"
 msgstr "Uyku zamanlayıcısı sadece Gold ile kullanılabilir!"
 
 #: dialogs/dlgSupportedFormat.js:15 dialogs/dlgSupportedFormat.js:20
-#, fuzzy
-#| msgid "Incompatible"
 msgid "Compatible"
-msgstr "Uyumsuz"
+msgstr "Uyumlu"
 
 #: dialogs/dlgSupportedFormats.js:9
 msgid "Compatible media formats"
@@ -7120,12 +6902,12 @@ msgid ""
 "Selected files contain multiple different values. Edits will replace the "
 "value for all files."
 msgstr ""
+"Seçili dosyalar birden fazla farklı değer içeriyor. Düzenleme, tüm "
+"dosyalardaki değeri değiştirir."
 
 #: dialogs/dlgTrackProperties.js:548
-#, fuzzy
-#| msgid "Multiple Artist Albums"
 msgid "Multiple values"
-msgstr "Çoklu Sanatçı Albümleri"
+msgstr "Birden fazla değer"
 
 #. track needs conversion
 #. e.g. online/cloud tracks that failed to download
@@ -7146,27 +6928,25 @@ msgid "File Properties"
 msgstr "Dosya Özellikleri"
 
 #: dialogs/dlgUpdateTags.js:12
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "Update tags in %d selected files to match the Library."
-msgstr "Veritabanındaki seçili dosyaları güncelle"
+msgstr "Seçili %d dosyadaki etiketleri Kitaplıkla eşleşecek şekilde güncelle."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid ""
 "This will remove existing tags from the selected files, then rewrite "
 "metadata and artwork using current settings."
 msgstr ""
+"Bu işlem seçili dosyalardaki mevcut etiketleri kaldırır, ardından meta "
+"verileri ve albüm kapağını geçerli ayarlarla yeniden yazar."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid "Information not stored in the Library may be lost."
-msgstr ""
+msgstr "Kitaplıkta saklanmayan bilgiler kaybolabilir."
 
 #. Keep the warning's space reserved so toggling does not resize the dialog.
 #: dialogs/dlgUpdateTags.js:21
-#, fuzzy
-#| msgid "Remove &duplicates"
 msgid "Remove & rewrite"
-msgstr "Kopyaları &kaldır"
+msgstr "Kaldır ve yeniden yaz"
 
 #: dialogs/dlgUpdateTags.js:21 dialogs\dlgMovedFiles.html:38
 msgid "Update"
@@ -7203,16 +6983,14 @@ msgstr "Veritabanı açılıyor"
 
 #. Menu callbacks can run in the popup window's native context.
 #: dialogs/miniPlayer.js:26
-#, fuzzy
-#| msgid "Always retain the"
 msgid "Always on top"
-msgstr "Her zaman şunu koru"
+msgstr "Her zaman üstte"
 
 #: dialogs/dlgOptions/pnl_Appearance.js:7
 #: dialogs/dlgOptions/pnl_Appearance.js:34
 #: dialogs\dlgOptions\pnl_Appearance.html:37
 msgid "System"
-msgstr ""
+msgstr "Sistem"
 
 #: dialogs/dlgOptions/pnl_AutoOrganize.js:12
 msgid "Automatically organize files (during scans or edits)"
@@ -7458,11 +7236,9 @@ msgstr "Koleksiyonu Sil"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:64
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:65
-#, fuzzy
-#| msgid "To automatically update tags, please upgrade to MediaMonkey Gold!"
 msgid "To automatically save metadata, please upgrade to MediaMonkey Gold!"
 msgstr ""
-"Etiketleri otomatik olarak güncellemek için lütfen MediaMonkey Gold'a "
+"Meta verileri otomatik olarak kaydetmek için lütfen MediaMonkey Gold'a "
 "yükseltin!"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:129
@@ -7472,10 +7248,8 @@ msgstr "Şarkı sözü kaynakları"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:144
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:44
-#, fuzzy
-#| msgid "Lyrics sources"
 msgid "Synced lyrics sources"
-msgstr "Şarkı sözü kaynakları"
+msgstr "Senkronize şarkı sözü kaynakları"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:158
 msgid "Auto-tag metadata sources"
@@ -7486,10 +7260,8 @@ msgid "Album Summary"
 msgstr "Albüm Özeti"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:301
-#, fuzzy
-#| msgid "Tags to look up"
 msgid "Fields to look up"
-msgstr "Aranacak etiketler"
+msgstr "Aranacak alanlar"
 
 #. #20905
 #: dialogs/dlgOptions/pnl_OSIntegration.js:15 FileAssoc.pas:839
@@ -7546,16 +7318,12 @@ msgid "Unsupported by %s."
 msgstr "%s tarafından desteklenmiyor."
 
 #: dialogs/dlgOptions/pnl_Player.js:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "System default"
-msgstr "Varsayılana sıfırla"
+msgstr "Sistem varsayılanı"
 
 #: dialogs/dlgOptions/pnl_Player.js:16
-#, fuzzy
-#| msgid "Available"
 msgid "Unavailable"
-msgstr "Mevcut"
+msgstr "Kullanılamıyor"
 
 #: dialogs/dlgOptions/pnl_Search.js:9
 msgid "When typing in a view:"
@@ -7615,56 +7383,52 @@ msgstr "Arka plan işlemi olarak parçaların sesini otomatik olarak analiz eder
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:8
 msgid "32-bit"
-msgstr ""
+msgstr "32 bit"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:7
 msgid "64-bit"
-msgstr ""
+msgstr "64 bit"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Included in playback chain"
-msgstr ""
+msgstr "Oynatma zincirine dahil"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Excluded from playback chain"
-msgstr ""
+msgstr "Oynatma zincirinden hariç"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:349
-#, fuzzy
-#| msgid "Check"
 msgid "Checking"
-msgstr "Kontrol et"
+msgstr "Kontrol ediliyor"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:351
 msgid "Missing"
-msgstr ""
+msgstr "Eksik"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:355
-#, fuzzy
-#| msgid "Metadata"
 msgid "Metadata only"
-msgstr "Meta veri"
+msgstr "Yalnızca meta veri"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:358
 msgid ""
 "This plug-in is no longer available. Use Rescan to remove it from the "
 "catalog."
 msgstr ""
+"Bu eklenti artık mevcut değil. Katalogdan kaldırmak için Yeniden tara'yı "
+"kullanın."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:360
 msgid "Checking plug-in availability"
-msgstr ""
+msgstr "Eklentinin kullanılabilirliği kontrol ediliyor"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:362
-#, fuzzy
-#| msgid "Plug-in %s could not be opened."
 msgid "Plug-in availability could not be determined"
-msgstr "Eklenti %s açılamadı."
+msgstr "Eklentinin kullanılabilirliği belirlenemedi"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:364
 msgid "This entry has metadata only and cannot participate in playback."
-msgstr ""
+msgstr "Bu girişte yalnızca meta veri var ve oynatmada kullanılamaz."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:574 helpers/mediaSync.js:826
 #: helpers/mediaSync.js:3357
@@ -7672,110 +7436,94 @@ msgid "Scanning"
 msgstr "Taranıyor"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:617
-#, fuzzy
-#| msgid "Image location"
 msgid "VST3 scan locations"
-msgstr "Resim konumu"
+msgstr "VST3 tarama konumları"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:618
-#, fuzzy
-#| msgid "Scan the following locations for media: "
 msgid "Scan these locations for VST3 effects:"
-msgstr "Medya için şu konumları tara: "
+msgstr "VST3 efektleri için şu konumları tara:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:718
 msgid "Vendor"
-msgstr ""
+msgstr "Üretici"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "faster"
 msgid "Poster"
-msgstr "Daha hızlı"
+msgstr "Poster"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Backup"
 msgid "Backdrop"
-msgstr "Yedekleme"
+msgstr "Arka plan"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Dinner"
 msgid "Banner"
-msgstr "Yemek"
+msgstr "Afiş"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Logout"
 msgid "Logo"
-msgstr "Çıkış yap"
+msgstr "Logo"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Save thumbnail"
 msgid "Thumbnail"
-msgstr "Küçük resmi kaydet"
+msgstr "Küçük resim"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "&Clear"
 msgid "ClearArt"
-msgstr "&Temizle"
+msgstr "ClearArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
 msgid "KeyArt"
-msgstr ""
+msgstr "KeyArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
-#, fuzzy
-#| msgid "Disc"
 msgid "DiscArt"
-msgstr "Disk"
+msgstr "DiscArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:36
 msgid "Movie"
-msgstr ""
+msgstr "Film"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:50
 msgid "Landscape"
-msgstr ""
+msgstr "Yatay"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:96
-#, fuzzy
-#| msgid "Standard read"
 msgid "Standard artwork"
-msgstr "Standart okuma"
+msgstr "Standart görsel"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:110
 msgid ""
 "This image format is not supported for external video artwork. Convert it to "
 "JPG or PNG."
 msgstr ""
+"Bu resim biçimi harici video görselleri için desteklenmiyor. Resmi JPG veya "
+"PNG biçimine dönüştürün."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:124
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The converted artwork could not be saved."
-msgstr "Düzen ayarlanamadı."
+msgstr "Dönüştürülen resim kaydedilemedi."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:139
 msgid "This artwork can be used by other videos in the same series or season."
 msgstr ""
+"Bu resim aynı dizi veya sezondaki diğer videolar tarafından da kullanılıyor "
+"olabilir."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:166
 msgid ""
 "This artwork file will be deleted when the changes are saved. Do you want to "
 "proceed?"
 msgstr ""
+"Değişiklikler kaydedildiğinde bu resim dosyası silinecek. Devam etmek "
+"istiyor musunuz?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:193
 msgid "Change the role and standard filename of this artwork?"
-msgstr ""
+msgstr "Bu resmin rolü ve standart dosya adı değiştirilsin mi?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:215
 msgid "This artwork file is already listed."
-msgstr ""
+msgstr "Bu resim dosyası zaten listede."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:631
 msgid ""
@@ -7862,14 +7610,12 @@ msgid "period"
 msgstr "dönem"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:383
-#, fuzzy
-#| msgid "Playlist name"
 msgid "Invalid tag name."
-msgstr "Çalma listesi adı"
+msgstr "Geçersiz etiket adı."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:388
 msgid "Invalid CUESHEET."
-msgstr ""
+msgstr "Geçersiz CUESHEET."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:716
 msgid "Tag name"
@@ -7882,7 +7628,7 @@ msgstr "Etiket adı"
 #: dialogs/dlgTrackProperties/tabCustom.js:810
 #: dialogs/dlgTrackProperties/tabCustom.js:1074
 msgid "CUESHEET cannot be edited for more than one physical file at a time."
-msgstr ""
+msgstr "CUESHEET aynı anda birden fazla fiziksel dosya için düzenlenemez."
 
 #. do not save
 #: dialogs/dlgTrackProperties/tabCustom.js:782
@@ -7892,19 +7638,19 @@ msgstr "Etiket değeri"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:787
 msgid "The native FLAC CUESHEET is read-only."
-msgstr ""
+msgstr "Yerel FLAC CUESHEET salt okunurdur."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:866
-#, fuzzy
-#| msgid "Tag name"
 msgid "Raw name"
-msgstr "Etiket adı"
+msgstr "Ham ad"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:969
 msgid ""
 "Removing CUESHEET will remove the track segmentation after the source is "
 "reloaded."
 msgstr ""
+"CUESHEET kaldırılırsa, kaynak yeniden yüklendikten sonra parça bölümlemesi "
+"de kaldırılır."
 
 #: dialogs/dlgTrackProperties/tabDetails.js:116
 #: dialogs/dlgTrackProperties/tabDetails.js:118 helpers/mediaSync.js:2894
@@ -7917,10 +7663,8 @@ msgid "Not calculated"
 msgstr "Hesaplanmadı"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:277
-#, fuzzy
-#| msgid "Search results"
 msgid "Search canceled"
-msgstr "Arama sonuçları"
+msgstr "Arama iptal edildi"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:296
 #: dialogs/dlgTrackProperties/tabLyrics.js:302
@@ -7962,80 +7706,75 @@ msgstr "Bilgi gösterme"
 
 #. Settle every path, but only the current request may publish or clear the cache.
 #: helpers/albumIssues.js:2
-#, fuzzy
-#| msgid "Albums - compilation"
 msgid "Album Artist / compilation inconsistencies"
-msgstr "Albümler - derleme"
+msgstr "Albüm Sanatçısı / derleme tutarsızlıkları"
 
 #: helpers/albumIssues.js:2
 msgid ""
 "Albums possibly split across different Album Artists, or with compilation "
 "flag set on only some tracks."
 msgstr ""
+"Farklı Albüm Sanatçılarına bölünmüş olabilecek ya da derleme işareti "
+"yalnızca bazı parçalarda ayarlı olan albümler."
 
 #: helpers/albumIssues.js:3
-#, fuzzy
-#| msgid "Collapse albums"
 msgid "Ungrouped albums"
-msgstr "Albümleri daralt"
+msgstr "Gruplanmamış albümler"
 
 #: helpers/albumIssues.js:3
 msgid "One album name split across different Album Artists."
-msgstr ""
+msgstr "Farklı Albüm Sanatçılarına bölünmüş tek albüm adı."
 
 #: helpers/albumIssues.js:4
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent compilation flags"
-msgstr "Tutarsız Albüm Kapağı"
+msgstr "Tutarsız derleme işaretleri"
 
 #: helpers/albumIssues.js:4
 msgid "Albums with compilation flag set on some tracks but not others."
 msgstr ""
+"Derleme işareti bazı parçalarda ayarlı olup diğerlerinde olmayan albümler."
 
 #: helpers/albumIssues.js:5
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Missing Album Artist"
-msgstr "Albüm Sanatçısı"
+msgstr "Eksik Albüm Sanatçısı"
 
 #: helpers/albumIssues.js:5
 msgid "Tracks with an album name and no Album Artist."
-msgstr ""
+msgstr "Albüm adı olan ancak Albüm Sanatçısı olmayan parçalar."
 
 #: helpers/albumIssues.js:6
 msgid "Various Artists without compilation flag"
-msgstr ""
+msgstr "Derleme işareti olmayan Çeşitli Sanatçılar"
 
 #: helpers/albumIssues.js:6 helpers/albumIssues.js:318
 msgid ""
 "Tracks with Album Artist set to Various Artists and compilation flag not set."
 msgstr ""
+"Albüm Sanatçısı Çeşitli Sanatçılar olan ancak derleme işareti ayarlanmamış "
+"parçalar."
 
 #. The last consumer releases listeners, pending work and the cached native list.
 #. Observe once per generation, including when only the track view uses it.
 #: helpers/albumIssues.js:101 helpers/albumIssues.js:120 dblistutils.pas:2471
 msgid "Album detection did not complete."
-msgstr ""
+msgstr "Albüm algılama tamamlanamadı."
 
 #. also reloads the focused tree node and can overlap these two loads.
 #: helpers/albumIssues.js:314
 msgid "Possible album split across different Album Artists."
-msgstr ""
+msgstr "Albüm farklı Albüm Sanatçılarına bölünmüş olabilir."
 
 #: helpers/albumIssues.js:316
 msgid "Compilation flag is set on %d of %d tracks."
-msgstr ""
+msgstr "Derleme işareti %d/%d parçada ayarlı."
 
 #: helpers/albumIssues.js:320
 msgid "Album Artist is missing on %d of %d tracks."
-msgstr ""
+msgstr "Albüm Sanatçısı %d/%d parçada eksik."
 
 #: helpers/albumIssues.js:324
-#, fuzzy
-#| msgid "Album Artists"
 msgid "Album Artist \"%s\": %d tracks."
-msgstr "Albüm Sanatçıları"
+msgstr "Albüm Sanatçısı \"%s\": %d parça."
 
 #: helpers/artistDataSource.js:18
 msgid "artist info"
@@ -8365,40 +8104,43 @@ msgid ""
 "will be added separately from the original library entries. To preserve "
 "those entries, use Media Properties or Locate moved/missing files instead."
 msgstr ""
+"%s konumunda şu anda bağlı olan sürücü yeni bir konum olarak izlensin mi? "
+"Dosyaları, orijinal kitaplık girdilerinden ayrı olarak eklenecek. Bu "
+"girdileri korumak için bunun yerine 'Medya Özellikleri' veya 'Taşınan/eksik "
+"dosyaları bulun' komutunu kullanın."
 
 #: helpers/monitoringMedia.js:40
 msgid "The drive changed or is unavailable. Monitoring remains paused."
 msgstr ""
+"Sürücü değişti veya kullanılamıyor. İzleme duraklatılmış olarak kalıyor."
 
 #: helpers/monitoringMedia.js:47
 msgid "Monitored media at %s is missing. Monitoring is paused."
-msgstr ""
+msgstr "%s konumundaki izlenen medya bulunamıyor. İzleme duraklatıldı."
 
 #: helpers/monitoringMedia.js:49
 msgid ""
 "A different drive is connected at %s. Monitoring is paused to protect your "
 "existing library."
 msgstr ""
+"%s konumuna farklı bir sürücü bağlı. Mevcut kitaplığınızı korumak için "
+"izleme duraklatıldı."
 
 #: helpers/monitoringMedia.js:51
 msgid "The library media for %s could not be identified. Monitoring is paused."
-msgstr ""
+msgstr "%s için kitaplık medyası tanımlanamadı. İzleme duraklatıldı."
 
 #: helpers/monitoringMedia.js:54
 msgid "Monitor this drive as a new location"
-msgstr ""
+msgstr "Bu sürücüyü yeni bir konum olarak izle"
 
 #: helpers/monitoringMedia.js:59
-#, fuzzy
-#| msgid "Image location"
 msgid "Check locations"
-msgstr "Resim konumu"
+msgstr "Konumları kontrol et"
 
 #: helpers/publisherDataSource.js:97
-#, fuzzy
-#| msgid "publisher"
 msgid "publisher info"
-msgstr "yayıncı"
+msgstr "yayıncı bilgisi"
 
 #: helpers/searchCommon.js:380
 msgid "Pairing"
@@ -8423,58 +8165,44 @@ msgstr ""
 "bir renk kombinasyonu seçin."
 
 #: helpers/views.js:145
-#, fuzzy
-#| msgid "Lyricist"
 msgid "Lyricists"
-msgstr "Söz yazarı"
+msgstr "Söz Yazarları"
 
 #: helpers/views.js:146
-#, fuzzy
-#| msgid "Screenwriter"
 msgid "Screenwriters"
-msgstr "Senarist"
+msgstr "Senaristler"
 
 #: helpers/views.js:154
 msgid "Decades"
-msgstr ""
+msgstr "On Yıllar"
 
 #: helpers/views.js:162 dialogs\dlgChooseFields.html:10
 msgid "File type"
 msgstr "Dosya türü"
 
 #: helpers/views.js:166
-#, fuzzy
-#| msgid "all episodes"
 msgid "all nodes"
-msgstr "tüm bölümler"
+msgstr "tüm düğümler"
 
 #: helpers/views.js:167 helpers/views.js:168
-#, fuzzy
-#| msgid "File list"
 msgid "This list"
-msgstr "Dosya listesi"
+msgstr "Bu liste"
 
 #: helpers/views.js:170
 msgid "Wherever this custom view is used"
-msgstr ""
+msgstr "Bu özel görünümün kullanıldığı her yer"
 
 #: helpers/views.js:172 dialogs\dlgOptions\pnl_Appearance.html:62
-#, fuzzy
-#| msgid "From other applications..."
 msgid "the entire application"
-msgstr "Diğer uygulamalardan..."
+msgstr "tüm uygulama"
 
 #: helpers/views.js:174 dialogs\dlgOptions\pnl_Appearance.html:63
-#, fuzzy
-#| msgid "All Collections"
 msgid "all Collections"
-msgstr "Tüm Koleksiyonlar"
+msgstr "tüm Koleksiyonlar"
 
 #: helpers/views.js:176
-#, fuzzy
-#| msgid "Configure Collections and nodes"
 msgid "the Collection: %s > all nodes"
-msgstr "Koleksiyonları ve düğümleri yapılandırın"
+msgstr "Koleksiyon: %s > tüm düğümler"
 
 #. prepare innerplayer object
 #: helpers/views.js:182 Scripts/youtube/controls/youtubeWindow.js:463
@@ -8484,12 +8212,12 @@ msgstr "Arama sonuçları"
 #: helpers/waveformData.js:669
 msgid "Preview: The audio device is unavailable. It may be in exclusive use."
 msgstr ""
+"Önizleme: Ses cihazı kullanılamıyor. Başka bir uygulama tarafından özel "
+"modda kullanılıyor olabilir."
 
 #: helpers/waveformData.js:670
-#, fuzzy
-#| msgid "Level playback volume"
 msgid "Preview playback failed."
-msgstr "Oynatma ses seviyesini ayarlayın"
+msgstr "Önizleme oynatması başarısız oldu."
 
 #: Scripts/artAndDetailsLayout/controls/artWindow_add.js:6
 msgid "Side by side"
@@ -8520,23 +8248,17 @@ msgid "Select tracks to be updated"
 msgstr "Güncellenecek parçaları seçin"
 
 #: Scripts/export/actions_add.js:9
-#, fuzzy
-#| msgid "Country"
 msgid "Count"
-msgstr "Ülke"
+msgstr "Sayı"
 
 #: Scripts/export/actions_add.js:75
-#, fuzzy
-#| msgid "is not accessible"
 msgid "File is not accessible for writing"
-msgstr "erişilebilir değil"
+msgstr "Dosyaya yazılamıyor"
 
 # From installer
 #: Scripts/export/actions_add.js:76
-#, fuzzy
-#| msgid "portable"
 msgid "Export failed"
-msgstr "taşınabilir"
+msgstr "Dışa aktarma başarısız oldu"
 
 #: Scripts/export/actions_add.js:151 Scripts/export/actions_add.js:171
 #: Scripts/export/actions_add.js:183
@@ -8585,14 +8307,12 @@ msgid "Select where to export all M3U files"
 msgstr "Tüm M3U dosyalarının nereye aktarılacağını seçin"
 
 #: Scripts/exportPlaylists/actions_add.js:60
-#, fuzzy
-#| msgid "Image search"
 msgid "Save hierarchy"
-msgstr "Resim araması"
+msgstr "Hiyerarşiyi kaydet"
 
 #: Scripts/exportPlaylists/actions_add.js:61
 msgid "Saves child playlists in subfolders"
-msgstr ""
+msgstr "Alt çalma listelerini alt klasörlere kaydeder"
 
 #: Scripts/exportPodcasts/actions_add.js:2
 msgid "Export subscribed podcasts"
@@ -8766,10 +8486,8 @@ msgstr "Kök senkronizasyonu"
 #: Scripts/undockControls/actions_add.js:105
 #: Scripts/undockControls/actions_add.js:145
 #: Scripts/undockControls/controls/nowPlayingView_add.js:29
-#, fuzzy
-#| msgid "&Undo"
 msgid "Undock"
-msgstr "&Geri al"
+msgstr "Ayır"
 
 #: Scripts/vis_artwork/vis_artwork.js:32 MediaMonkeyApp.pas:15233
 #: dialogs\dlgConvertFormat.html:31
@@ -8782,56 +8500,44 @@ msgid "Background"
 msgstr "Arka plan"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "artwork"
 msgid "Blurred artwork"
-msgstr "albüm kapağı"
+msgstr "Bulanık albüm kapağı"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Artwork only"
 msgid "Artwork colors"
-msgstr "Yalnızca albüm kapağı"
+msgstr "Albüm kapağı renkleri"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
 msgid "Solid color"
-msgstr ""
+msgstr "Düz renk"
 
 #: Scripts/vis_artwork/vis_artwork.js:93
 msgid "Fill area (crop artwork)"
-msgstr ""
+msgstr "Alanı doldur (albüm kapağını kırp)"
 
 #: Scripts/vis_artwork/vis_artwork.js:95
-#, fuzzy
-#| msgid "In progress"
 msgid "Show progress"
-msgstr "Devam etmekte"
+msgstr "İlerlemeyi göster"
 
 #: Scripts/vis_artwork/vis_artwork.js:103
-#, fuzzy
-#| msgid "Collapse"
 msgid "Elapsed"
-msgstr "Çöktü"
+msgstr "Geçen"
 
 #: Scripts/vis_artwork/vis_artwork.js:104
-#, fuzzy
-#| msgid "Remaining time"
 msgid "Remaining"
-msgstr "Kalan zaman"
+msgstr "Kalan"
 
 #: Scripts/vis_goom/vis_goom.js:158
 msgid "Goom engine render failed"
-msgstr ""
+msgstr "Goom motoru görüntü oluşturamadı"
 
 #: Scripts/vis_goom/vis_goom.js:381
 msgid "Goom engine failed to initialize"
-msgstr ""
+msgstr "Goom motoru başlatılamadı"
 
 #: Scripts/vis_goom/dialogs/dlgGoomConfig.js:15
-#, fuzzy
-#| msgid "&Visualization"
 msgid "Goom visualization"
-msgstr "&Görsel"
+msgstr "Goom görselleştirmesi"
 
 #: Scripts/vis_milkshake/vis_milkshake.js:142
 msgid "Milkshake requires Hardware Acceleration to be enabled"
@@ -8876,7 +8582,7 @@ msgstr "Tüm Türler"
 #. This is a special case, the file isn't part of the filesystem, but can be downloaded from device using one of our device plug-ins
 #: AutoOrganize.pas:1455 MediaManage.pas:3250
 msgid "Some external video metadata files could not be moved along with %s."
-msgstr ""
+msgstr "Bazı harici video meta veri dosyaları %s ile birlikte taşınamadı."
 
 #: AutoOrganize.pas:1590
 msgid "All Collections"
@@ -8888,15 +8594,13 @@ msgstr "Tüm Çalma Listeleri"
 
 #. No queue, file or metadata lock is held while building/showing the log.
 #: BackgroundStuff.pas:230
-#, fuzzy
-#| msgid "There was a problem downloading the following file(s):"
 msgid "There was a problem updating tags for the following files:"
-msgstr "Aşağıdaki dosya(s) indirilirken bir sorun oluştu:"
+msgstr "Aşağıdaki dosyaların etiketleri güncellenirken bir sorun oluştu:"
 
 #. Translation and exception handling must run outside the admission lock.
 #: BackgroundStuff.pas:345
 msgid "The application is closing. Changes were not saved."
-msgstr ""
+msgstr "Uygulama kapanıyor. Değişiklikler kaydedilmedi."
 
 #: BackgroundStuff.pas:1424
 msgid "%d files to be tagged"
@@ -8909,6 +8613,8 @@ msgid ""
 "Metadata changes were requested while closing. Closing was canceled; please "
 "save your changes again."
 msgstr ""
+"Kapatma sırasında meta veri değişiklikleri istendi. Kapatma iptal edildi; "
+"lütfen değişikliklerinizi yeniden kaydedin."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. The transaction is still owned by another task.
@@ -8921,6 +8627,8 @@ msgid ""
 "The library database could not be saved. Closing was canceled; changes "
 "remain queued."
 msgstr ""
+"Kitaplık veritabanı kaydedilemedi. Kapatma iptal edildi; değişiklikler "
+"sırada beklemeye devam ediyor."
 
 #. Missing consent must preserve the queued changes.
 #: BaseApp.pas:9161
@@ -8928,11 +8636,13 @@ msgid ""
 "Some tag changes could not be saved to the files. Retry, or ignore them and "
 "close?"
 msgstr ""
+"Bazı etiket değişiklikleri dosyalara kaydedilemedi. Tekrar denensin mi, "
+"yoksa yok sayılıp uygulama kapatılsın mı?"
 
 #. Discard is reachable only through the explicit Ignore choice.
 #: BaseApp.pas:9179
 msgid "Closing canceled."
-msgstr ""
+msgstr "Kapatma iptal edildi."
 
 #. also releases this wait as soon as the background work settles.
 #: BaseApp.pas:9380
@@ -8944,6 +8654,8 @@ msgid ""
 "Saving tags to files is disabled. Click Enable to write these changes to the "
 "affected files."
 msgstr ""
+"Etiketlerin dosyalara kaydedilmesi devre dışı. Bu değişiklikleri ilgili "
+"dosyalara yazmak için Etkinleştir'e tıklayın."
 
 #. we don't know parent playlist id yet
 #: BaseMedia.pas:4904 Importers.pas:152 M3Umanage.pas:627 MP3Utils.pas:1856
@@ -8981,39 +8693,33 @@ msgid "Please try again later."
 msgstr "Lütfen daha sonra tekrar deneyin."
 
 #: CDDBUtils.pas:448
-#, fuzzy
-#| msgid "The feed is no longer available"
 msgid "The service is temporarily unavailable."
-msgstr "Besleme artık mevcut değil"
+msgstr "Hizmet geçici olarak kullanılamıyor."
 
 #: CDDBUtils.pas:450
 msgid "The service is receiving too many requests."
-msgstr ""
+msgstr "Hizmet çok fazla istek alıyor."
 
 #: CDDBUtils.pas:453
-#, fuzzy
-#| msgid "The server is not running"
 msgid "The server did not respond in time."
-msgstr "Sunucu çalışmıyor"
+msgstr "Sunucu zamanında yanıt vermedi."
 
 #: CDDBUtils.pas:457
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not connect to the server."
-msgstr "İstenilen hız ayarlanamadı"
+msgstr "Sunucuya bağlanılamadı."
 
 #: CDDBUtils.pas:458
 msgid "Check your internet connection and try again."
-msgstr ""
+msgstr "İnternet bağlantınızı kontrol edip tekrar deneyin."
 
 #: CDDBUtils.pas:461
 msgid "The server returned incomplete or invalid information."
-msgstr ""
+msgstr "Sunucu eksik veya geçersiz bilgi döndürdü."
 
 #. Toasts render HTML. Escape translated text and server names before adding markup.
 #: CDDBUtils.pas:468
 msgid "Could not retrieve CD information from %s."
-msgstr ""
+msgstr "%s kaynağından CD bilgileri alınamadı."
 
 #: CDDBUtils.pas:893 CDDBUtils.pas:1375
 msgid "Retrieving result %d of %d"
@@ -9032,20 +8738,16 @@ msgid "The media for the Freedb query is unavailable."
 msgstr "Freedb sorgusuna ait medya bulunamadı."
 
 #: CDDBUtils.pas:2384
-#, fuzzy
-#| msgid "Please select an Audio CD before requesting information from Freedb."
 msgid "Please select an audio CD before requesting information from Freedb."
-msgstr "Freedb'den bilgi talep etmeden önce lütfen bir Ses CD'si seçin."
+msgstr "Freedb'den bilgi istemeden önce lütfen bir ses CD'si seçin."
 
 #: CDDBUtils.pas:2401
 msgid "Requesting information for %s (%d of %d)"
 msgstr "%s için bilgi isteniyor (%d/%d)"
 
 #: CDDBUtils.pas:2449 CDDBUtils.pas:2474
-#, fuzzy
-#| msgid "This Audio CD was not found in Freedb."
 msgid "This audio CD was not found in Freedb."
-msgstr "Bu Ses CD'si Freedb'de bulunamadı."
+msgstr "Bu ses CD'si Freedb'de bulunamadı."
 
 #. not found
 #: CDUtils.pas:1594 CDUtils.pas:1597 CDUtils.pas:1600 CDUtils.pas:1607
@@ -9264,10 +8966,8 @@ msgid "Inconsistent Artwork"
 msgstr "Tutarsız Albüm Kapağı"
 
 #: dblistutils.pas:2599
-#, fuzzy
-#| msgid "Unknown Series"
 msgid "Unknown Synced Lyrics"
-msgstr "Bilinmeyen Seri"
+msgstr "Bilinmeyen Senkronize Şarkı Sözleri"
 
 #: dblistutils.pas:2600
 msgid "Multiple Artist Albums"
@@ -9323,15 +9023,11 @@ msgstr "Bilinmeyen Kalite"
 
 #. BPS was added in the past, check a offer rescan
 #: DBStructure.pas:672 DBStructure.pas:1716
-#, fuzzy
-#| msgid ""
-#| "This version of MediaMonkey supports new tag(s) (%s). Would you like to "
-#| "rescan files now in order to read these tags?"
 msgid ""
 "This version of MediaMonkey supports the following new tags: %s. Would you "
 "like to rescan files now to read these tags?"
 msgstr ""
-"MediaMonkey'in bu sürümü yeni etiket(ler)i (%s) destekliyor. Bu etiketleri "
+"MediaMonkey'in bu sürümü şu yeni etiketleri destekliyor: %s. Bu etiketleri "
 "okumak için dosyaları şimdi yeniden taramak ister misiniz?"
 
 #. in order to skip all -- when user canceled DB upgrade
@@ -9384,17 +9080,13 @@ msgstr ""
 "Bu profili varsayılan ayarlarına sıfırlamak istediğinizden emin misiniz?"
 
 #: Devices.pas:7916
-#, fuzzy
-#| msgid "downloading"
 msgid "Downloading"
-msgstr "indiriliyor"
+msgstr "İndiriliyor"
 
 #. delete the old one
 #: Devices.pas:7930 Devices.pas:7952
-#, fuzzy
-#| msgid "Exporting"
 msgid "Extracting"
-msgstr "Dışa aktarma"
+msgstr "Çıkarılıyor"
 
 #: Devices.pas:9192
 msgid "The device '%s' cannot be stopped now as it appears to be in use."
@@ -9473,10 +9165,8 @@ msgid "File %s is not supported by the device"
 msgstr "Dosya %s cihaz tarafından desteklenmiyor"
 
 #: Devices.pas:16115
-#, fuzzy
-#| msgid "Deleted %d files from %d"
 msgid "Deleting files on \"%s\""
-msgstr "%d dosyası %d'den silindi"
+msgstr "\"%s\" üzerindeki dosyalar siliniyor"
 
 #. no track being converted, see the tracks being downloaded from cloud
 #: Devices.pas:16167
@@ -9489,10 +9179,8 @@ msgid "Conversion of file %s failed"
 msgstr "%s dosyasının dönüştürülmesi başarısız oldu"
 
 #: ebur128.pas:165
-#, fuzzy
-#| msgid "%s cannot be reached"
 msgid "%s cannot be loaded"
-msgstr "%s'ye ulaşılamıyor"
+msgstr "%s yüklenemiyor"
 
 #: ErrHandlers.pas:118
 msgid "File %s is read-only. Do you want to change it?"
@@ -9544,27 +9232,16 @@ msgid "Result"
 msgstr "Sonuç"
 
 #: ErrHandlers.pas:390
-#, fuzzy
-#| msgid ""
-#| "One or more tracks could not be ripped or verified. Select track(s) you "
-#| "wish to retry:"
 msgid "One or more tracks could not be ripped or verified."
-msgstr ""
-"Bir veya daha fazla parça kopyalanamadı veya doğrulanamadı. Tekrar denemek "
-"istediğiniz parçayı/parçaları seçin:"
+msgstr "Bir veya daha fazla parça kopyalanamadı ya da doğrulanamadı."
 
 #: ErrHandlers.pas:391
-#, fuzzy
-#| msgid "There was a problem ripping or verifying the following track(s):"
 msgid "There was a problem ripping or verifying the following files:"
-msgstr ""
-"Aşağıdaki parça(lar)ı kopyalama veya doğrulama sırasında bir sorun oluştu:"
+msgstr "Aşağıdaki dosyalar kopyalanırken veya doğrulanırken bir sorun oluştu:"
 
 #: ErrHandlers.pas:392
-#, fuzzy
-#| msgid "Select the folders you want to scan for media files:"
 msgid "Select the tracks you want to retry:"
-msgstr "Medya dosyalarını taramak istediğiniz klasörleri seçin:"
+msgstr "Yeniden denemek istediğiniz parçaları seçin:"
 
 #: ErrHandlers.pas:393
 msgid ""
@@ -9702,8 +9379,6 @@ msgid "Sync device"
 msgstr "Aygıtı senkronize et"
 
 #: FileAssoc.pas:843
-#, fuzzy
-#| msgid "Play Audio CD"
 msgid "Play audio CD"
 msgstr "Ses CD'sini oynat"
 
@@ -9712,10 +9387,8 @@ msgid "Burn CD/DVD/BD"
 msgstr "CD/DVD/BD yazdır"
 
 #: FileAssoc.pas:846
-#, fuzzy
-#| msgid "Rip Audio CD"
 msgid "Rip audio CD"
-msgstr "Ses CD'sini Kopyala"
+msgstr "Ses CD'sini kopyala"
 
 #: FileAssoc.pas:848
 msgid "&Install MediaMonkey package"
@@ -10019,10 +9692,8 @@ msgstr "Oynatma başarısız oldu: %s erişilemiyor."
 
 #. The helper is gone after the failed seek, but the file can still play from the beginning.
 #: FullPlayer.pas:5961
-#, fuzzy
-#| msgid "Seek bar"
 msgid "Seek failed"
-msgstr "Arama çubuğu"
+msgstr "Konuma atlama başarısız oldu"
 
 #. and DLL diagnostics in the log while presenting the source's reason.
 #: FullPlayer.pas:5984 FullPlayer.pas:5997
@@ -10076,23 +9747,17 @@ msgstr ""
 "kullanın."
 
 #: FullPlayer.pas:10140
-#, fuzzy
-#| msgid ""
-#| "File %s is now playing. Deleting it will interrupt playback. Are you sure "
-#| "you want to delete it?"
 msgid ""
 "File %s is now playing. Removing it from the Playing list will interrupt "
 "playback. Are you sure you want to proceed?"
 msgstr ""
-"%s dosyası şu anda oynatılıyor. Silinmesi oynatmayı kesintiye uğratır. "
-"Silmek istediğinizden emin misiniz?"
+"%s dosyası şu anda oynatılıyor. Bu dosyayı 'Oynatılıyor' listesinden "
+"kaldırmak oynatmayı kesecek. Devam etmek istediğinizden emin misiniz?"
 
 #. prepare audio streams menu
 #: FullPlayer.pas:11160
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey is unable to switch audio streams."
-msgstr "MediaMonkey altyazıları gösteremiyor."
+msgstr "MediaMonkey ses akışları arasında geçiş yapamıyor."
 
 #: FullPlayer.pas:11792
 msgid "Computing waveform for file %s"
@@ -10299,7 +9964,7 @@ msgstr ""
 #. Keep the sequence on this browser window so renderer reloads start fresh.
 #: HTMLWindow.pas:8045 HTMLWindow_OSX.pas:1173
 msgid "Ready to play"
-msgstr ""
+msgstr "Oynatmaya hazır"
 
 #. Do not show this message while the application is launching.
 #: HTMLWindow.pas:15986
@@ -10316,16 +9981,12 @@ msgid "Alert"
 msgstr "Uyarı"
 
 #: HTMLWindow_OSX.pas:845 HTMLWindow_OSX.pas:850
-#, fuzzy
-#| msgid "Player controls"
 msgid "Player options"
-msgstr "Oynatıcı kontrolleri"
+msgstr "Oynatıcı seçenekleri"
 
 #: HTMLWindow_OSX.pas:853
-#, fuzzy
-#| msgid "Minimize to MiniPlayer"
 msgid "Minimize to miniplayer"
-msgstr "Mini Oynatıcı'ya Küçült"
+msgstr "Mini Oynatıcıya küçült"
 
 #: Importers.pas:234
 msgid ""
@@ -10377,7 +10038,7 @@ msgstr "Çalma listeleri işleniyor"
 
 #: MacNetworkSmbDiscovery.pas:355
 msgid "Refresh after connecting to the network source"
-msgstr ""
+msgstr "Ağ kaynağına bağlandıktan sonra yenileyin"
 
 #: MaskHelper.pas:3275 ResStrings.pas:545
 msgid "Auto Number"
@@ -10454,7 +10115,7 @@ msgstr "Atlandı#"
 #. This is a special case, the file isn't part of the filesystem, but can be downloaded from device using one of our device plug-ins
 #: MediaManage.pas:3281
 msgid "Some external video metadata files could not be copied with %s."
-msgstr ""
+msgstr "Bazı harici video meta veri dosyaları %s ile birlikte kopyalanamadı."
 
 #: MediaManage.pas:3328
 msgid "An error occured while moving file %s to %s. Do you want to try again?"
@@ -10510,7 +10171,7 @@ msgstr "\"%s\" klasörü oluşturulamadı"
 
 #: MediaMonkeyApp.pas:8040
 msgid "Remove & rewrite tags & artwork"
-msgstr ""
+msgstr "Etiketleri ve albüm kapağını kaldır ve yeniden yaz"
 
 #. suppress calling handleUnusedItems with notifyCommonChange, will be called once at the end
 #: MediaMonkeyApp.pas:8443 MediaMonkeyApp.pas:8447
@@ -10646,21 +10307,17 @@ msgstr "Çalma listesi %s güncellenirken sorun oluştu: %s"
 #. Programmer's name for it: SUnbalancedOperation
 #: MMCollections.pas:32
 msgid "Unbalanced call to BeginUpdate/EndUpdate"
-msgstr ""
+msgstr "BeginUpdate/EndUpdate çağrıları dengesiz"
 
 #. Programmer's name for it: SGenericItemNotFound
 #: MMCollections.pas:33
-#, fuzzy
-#| msgid "not found!"
 msgid "Item not found"
-msgstr "Bulunamadı!"
+msgstr "Öğe bulunamadı"
 
 #. Programmer's name for it: SGenericDuplicateItem
 #: MMCollections.pas:34
-#, fuzzy
-#| msgid "Duplicate Titles"
 msgid "Duplicates not allowed"
-msgstr "Çift Başlıklar"
+msgstr "Yinelenenlere izin verilmiyor"
 
 #: MP3Manage.pas:449
 msgid "Compatible: CBR   96 kbps - Fair Quality"
@@ -10716,10 +10373,8 @@ msgid "Updating file %d of %d."
 msgstr "%d dosyasının %d'si güncelleniyor."
 
 #: MP3Utils.pas:1770
-#, fuzzy
-#| msgid "Updating file %d of %d."
 msgid "Updating file creation date"
-msgstr "%d dosyasının %d'si güncelleniyor."
+msgstr "Dosya oluşturma tarihi güncelleniyor"
 
 #. fail of this isn't a reason for terminating scanning
 #: MP3Utils.pas:1960 MP3Utils.pas:3948 MP3Utils.pas:3971
@@ -10752,6 +10407,8 @@ msgid ""
 "Tag update failed: external video metadata for %s could not be safely "
 "updated."
 msgstr ""
+"Etiket güncellemesi başarısız oldu: %s için harici video meta verileri "
+"güvenli şekilde güncellenemedi."
 
 #. wrong file format, no neeed for next attempt
 #: MP3Utils.pas:4945
@@ -10760,22 +10417,16 @@ msgstr "Etiket güncellemesi başarısız oldu: %s yanlış biçimde."
 
 #. Repeat in case the track is only temporarily locked.
 #: MP3Utils.pas:5053
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Tag removal failed: %s is inaccessible."
-msgstr "Etiket güncellemesi başarısız oldu: %s erişilemiyor."
+msgstr "Etiket kaldırma başarısız oldu: %s erişilemiyor."
 
 #: MP3Utils.pas:5066
-#, fuzzy
-#| msgid "Tag update failed: %s has wrong format."
 msgid "Tag removal failed: %s has an invalid format."
-msgstr "Etiket güncellemesi başarısız oldu: %s yanlış biçimde."
+msgstr "Etiket kaldırma başarısız oldu: %s geçersiz biçimde."
 
 #: MP3Utils.pas:5114
-#, fuzzy
-#| msgid "Removing %s tags %d of %d (%s)"
 msgid "Removing tags %d of %d (%s)"
-msgstr "%s etiketi kaldırılıyor %d/%d (%s)"
+msgstr "Etiketler kaldırılıyor %d/%d (%s)"
 
 #. No need to check
 #: MP3Utils.pas:5198
@@ -10800,10 +10451,8 @@ msgid "trial-expired"
 msgstr "deneme süresi dolmuş"
 
 #: MusicUtils.pas:541 MusicUtils.pas:588
-#, fuzzy
-#| msgid "Calculating signatures..."
 msgid "Calculating hash/fingerprint..."
-msgstr "İmzalar hesaplanıyor..."
+msgstr "Karma/parmak izi hesaplanıyor..."
 
 #: MusicUtils.pas:992 Utils.pas:4610
 msgid "Yesterday"
@@ -10995,10 +10644,8 @@ msgid "It does not seem to be an OPML directory."
 msgstr "OPML dizini gibi görünmüyor."
 
 #: PodcastManage.pas:2982
-#, fuzzy
-#| msgid "Unsupported by %s."
 msgid "Unsupported file type"
-msgstr "%s tarafından desteklenmiyor."
+msgstr "Desteklenmeyen dosya türü"
 
 #. eliminate the word
 #. Replace OR operator by ; (it has the same meaning)
@@ -11082,11 +10729,11 @@ msgstr "> (saat önce)"
 #. Regular playlist membership is stored directly in PlaylistSongs.
 #: QueryManage.pas:4779
 msgid "is any static playlist"
-msgstr ""
+msgstr "herhangi bir statik çalma listesinde"
 
 #: QueryManage.pas:4790
 msgid "is not any static playlist"
-msgstr ""
+msgstr "hiçbir statik çalma listesinde değil"
 
 # #-#-#-#-#  htmladd.po (MediaMonkey 5.0)  #-#-#-#-#
 # temporarily added here
@@ -11215,7 +10862,7 @@ msgstr ""
 
 #: RegManage.pas:638
 msgid "Your license is for a different product."
-msgstr ""
+msgstr "Lisansınız farklı bir ürüne ait."
 
 #: RegManage.pas:639
 msgid "Activation failed"
@@ -11375,8 +11022,6 @@ msgid "Analyzing volume"
 msgstr "Ses analizi"
 
 #: ResStrings.pas:566
-#, fuzzy
-#| msgid "No Audio CD was found. Please insert a CD."
 msgid "No audio CD was found. Please insert a CD."
 msgstr "Ses CD'si bulunamadı. Lütfen bir CD takın."
 
@@ -11534,43 +11179,41 @@ msgstr "MediaMonkey Oynatıcı"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1738
-#, fuzzy
-#| msgid "Reset settings"
 msgid "Cannot reset settings."
-msgstr "Ayarları sıfırla"
+msgstr "Ayarlar sıfırlanamıyor."
 
 #: Settings.pas:3482
 msgid ""
 "A backup of this installation was found. Do you want to restore the database "
 "and settings from it?"
 msgstr ""
+"Bu kurulumun bir yedeği bulundu. Veritabanını ve ayarları bu yedekten geri "
+"yüklemek istiyor musunuz?"
 
 #: Settings.pas:3484
-#, fuzzy
-#| msgid ""
-#| "Do you want to use the database and settings from an existing "
-#| "installation of MediaMonkey?"
 msgid "Do you want to restore the database and settings from a backup?"
-msgstr ""
-"Mevcut bir MediaMonkey kurulumundaki veritabanını ve ayarları kullanmak "
-"ister misiniz?"
+msgstr "Veritabanını ve ayarları bir yedekten geri yüklemek istiyor musunuz?"
 
 #: Settings.pas:3510
 msgid ""
 "Restore database and settings from %s? This will replace the current "
 "database and settings."
 msgstr ""
+"Veritabanı ve ayarlar %s konumundaki yedekten geri yüklensin mi? Bu işlem "
+"geçerli veritabanını ve ayarları değiştirecektir."
 
 #. Programming errors must retain their original exception and stack.
 #: Settings.pas:3553
 msgid "Cannot load settings from %s."
-msgstr ""
+msgstr "Ayarlar %s konumundan yüklenemiyor."
 
 #: Settings.pas:3559
 msgid ""
 "Click Retry to read the file again, or Cancel to restore from a backup or "
 "exit."
 msgstr ""
+"Dosyayı yeniden okumak için Tekrar dene'yi, yedekten geri yüklemek veya "
+"çıkmak için İptal'i tıklayın."
 
 #: Shutdowner.pas:172
 msgid "Your computer is going to shutdown"
@@ -11681,10 +11324,8 @@ msgid "The %s player is turned off or inaccessible."
 msgstr "Bilgisayarınız uyku moduna geçecek"
 
 #: UpNp.pas:9703
-#, fuzzy
-#| msgid "Buffering on"
 msgid "Buffering"
-msgstr "Arabelleğe alma açık"
+msgstr "Arabelleğe alınıyor"
 
 #: UpNp.pas:9901
 msgid "Multi-zone"
@@ -11716,14 +11357,12 @@ msgid "The link/URL entered does not point to a media server device"
 msgstr "Girilen bağlantı/URL bir medya sunucu cihazına işaret etmiyor"
 
 #: UpNp.pas:12124
-#, fuzzy
-#| msgid "Play"
 msgid "AirPlay"
-msgstr "Oynat"
+msgstr "AirPlay"
 
 #: UpNp.pas:12124
 msgid "Select one or more AirPlay speakers."
-msgstr ""
+msgstr "Bir veya daha fazla AirPlay hoparlörü seçin."
 
 #: UpNp.pas:13828
 msgid "Playing to %s has failed"
@@ -11840,12 +11479,9 @@ msgstr ""
 "sisteminden silmek isteyip istemediğinizi sormuş olacaktır."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:15
-#, fuzzy
-#| msgid "Confirm desired options on removal of files from the 'Playing' list"
 msgid "Confirm removal of currently playing file from the 'Playing' list"
 msgstr ""
-"Dosyaların 'Oynatma' kuyruğundan kaldırılmasına ilişkin istenen seçenekleri "
-"onaylayın"
+"Şu anda oynatılan dosyanın 'Oynatılıyor' listesinden kaldırılmasını onayla"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:22
 msgid "Applies the changes made to an existing Hotkey entry"
@@ -11868,18 +11504,14 @@ msgstr ""
 "sonuçlar verecektir."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:2
-#, fuzzy
-#| msgid ""
-#| "If enabled, will prompt for a password when attempting to exit Party Mode."
 msgid ""
 "If enabled, will prompt for a password when attempting to exit Party mode."
-msgstr "Etkinleştirilirse, Parti Modundan çıkmaya çalışırken parola istenir."
+msgstr ""
+"Etkinleştirilirse, Parti modundan çıkılmaya çalışıldığında parola sorar."
 
 #: dialogs\dlgOptions\pnl_Player.html:50
-#, fuzzy
-#| msgid "Volume"
 msgid "Volume:"
-msgstr "Ses"
+msgstr "Ses seviyesi:"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:21
 msgid "ID3v2 text encoding:"
@@ -11890,10 +11522,8 @@ msgid "ID3v2.3 tags"
 msgstr "ID3v2.3 etiketleri"
 
 #: controls\barGraph.html:8
-#, fuzzy
-#| msgid "period"
 msgid "Period"
-msgstr "dönem"
+msgstr "Dönem"
 
 #: controls\devicesView.html:15
 msgid "Add"
@@ -11939,10 +11569,8 @@ msgid "Confirm All"
 msgstr "Tümünü Onayla"
 
 #: dialogs\dlgCollectionOptions.html:21
-#, fuzzy
-#| msgid "Content"
 msgid "Content type"
-msgstr "İçerik"
+msgstr "İçerik türü"
 
 #: dialogs\dlgConvertFormat.html:38
 msgid "Rip type"
@@ -11954,10 +11582,8 @@ msgid ""
 msgstr "Yeni bölümler algılanırsa kaç yeni bölümün indirileceğini tanımlar"
 
 #: dialogs\dlgRemoveDuplicates.html:15
-#, fuzzy
-#| msgid "Small"
 msgid "all"
-msgstr "Küçük"
+msgstr "tümü"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:15
 msgid "Causes the Hotkey to function even when MediaMonkey isn't in focus"
@@ -11981,7 +11607,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:26
 msgid "MediaMonkey will recommend images closest to the chosen size"
-msgstr ""
+msgstr "MediaMonkey, seçilen boyuta en yakın resimleri önerir"
 
 #: dialogs\dlgOptions\pnl_Performance.html:31
 msgid "Lower"
@@ -12016,17 +11642,15 @@ msgstr ""
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:14
 msgid "100px - 1440px"
-msgstr ""
+msgstr "100px - 1440px"
 
 #: controls\windowtitle.html:17
 msgid "Restore window"
 msgstr "Küçült"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:15
-#, fuzzy
-#| msgid "Remove artwork from tags if larger than:"
 msgid "Remove artwork from file folders if larger than:"
-msgstr "Etiketlerdeki resmi, boyutu …’den büyükse kaldır:"
+msgstr "Dosya klasörlerindeki albüm kapağını şu boyuttan büyükse kaldır:"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:29
 msgid "Max. resolution"
@@ -12064,13 +11688,15 @@ msgstr ""
 
 #: dialogs\dlgManageArtwork.html:12
 msgid "Remove external images if a tagged image exists"
-msgstr ""
+msgstr "Etikete gömülü resim varsa harici resimleri kaldır"
 
 #: dialogs\dlgPadNumbersWithZeros.html:9
 msgid ""
 "Pad number fields (Track #, Disc #) with leading zeros to make all numbers "
 "the same length."
 msgstr ""
+"Sayı alanlarının (Parça #, Disk #) başına sıfır ekleyerek tüm sayıları aynı "
+"uzunluğa getirir."
 
 #: dialogs\dlgSleep.html:28
 msgid "Action at end:"
@@ -12097,10 +11723,8 @@ msgid "Only for files with changed timestamp or size"
 msgstr "Yalnızca zaman damgası veya boyutu değiştirilmiş dosyalar için"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:18
-#, fuzzy
-#| msgid "This locks the current configuration of Party Mode."
 msgid "This locks the current configuration of Party mode."
-msgstr "Bu, Parti Modunun geçerli yapılandırmasını kilitler."
+msgstr "Parti modunun geçerli yapılandırmasını kilitler."
 
 #: dialogs\dlgOptions\pnl_Performance.html:18
 msgid "Volume analysis"
@@ -12108,10 +11732,8 @@ msgstr "Ses analizi"
 
 # string till 5.0.2 version only
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
-#, fuzzy
-#| msgid "Disable crossfading"
 msgid "Smart crossfading"
-msgstr "Çapraz geçişi devre dışı bırak"
+msgstr "Akıllı yumuşak geçiş"
 
 #: dialogs\dlgOptions\pnl_Search.html:10
 msgid "Show results only after pressing ENTER"
@@ -12150,10 +11772,8 @@ msgid "1 week"
 msgstr "1 hafta"
 
 #: dialogs\dlgRemoveDuplicates.html:43
-#, fuzzy
-#| msgid "Format on the target"
 msgid "Formats, in this order:"
-msgstr "Hedefe yönelik format"
+msgstr "Biçimler, bu sırayla:"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:9
 msgid "Confirm desired options on removal of files from Playlist"
@@ -12166,12 +11786,6 @@ msgid "Check for updates (when connected)"
 msgstr "Bağlandığında güncellemeleri kontrol edin"
 
 #: dialogs\dlgOptions\pnl_Library.html:76
-#, fuzzy
-#| msgid ""
-#| "This creates a digital signature, for the audio content of each track "
-#| "(tags are ignored), so that each track can be uniquely identified. If any "
-#| "two tracks are duplicates (i.e. they have matching signatures) they will "
-#| "appear in the Files to Edit - Duplicate Content view."
 msgid ""
 "This creates a digital signature (hash) of the audio stream of each track "
 "during scanning, and an audio fingerprint as each track is played, to "
@@ -12179,10 +11793,11 @@ msgid ""
 "fingerprints, they'll appear in the Duplicate manager and in the Files to "
 "Edit - Duplicate Content view."
 msgstr ""
-"Bu, her parçanın ses içeriği için dijital bir imza oluşturur (etiketler yok "
-"sayılır), böylece her parça benzersiz bir şekilde tanımlanabilir. Herhangi "
-"iki parçanın kopyası varsa (yani eşleşen imzaları varsa) Düzenlenecek "
-"Dosyalar - Kopya İçerik görünümünde görünürler."
+"Parçaları benzersiz şekilde tanımlamak için tarama sırasında her parçanın "
+"ses akışının dijital imzasını (hash), her parça oynatıldığında da ses parmak "
+"izini oluşturur. İki parçanın hash/parmak izi eşleşirse bu parçalar "
+"Yinelenenler yöneticisinde ve Düzenlenecek Dosyalar - Yinelenen İçerik "
+"görünümünde gösterilir."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:51
 msgid ""
@@ -12198,10 +11813,8 @@ msgid "Enable speed adjustment"
 msgstr "Hız ayarını etkinleştir"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15
-#, fuzzy
-#| msgid "Show 'Playing' list"
 msgid "Show lyrics later"
-msgstr "'Oynatma' kuyruğu göster"
+msgstr "Şarkı sözlerini daha geç göster"
 
 #: dialogs\dlgWizard\pnlRegistration.html:8
 msgid ""
@@ -12216,10 +11829,8 @@ msgid "Customize case for these phrases mid-string"
 msgstr "Bu ifadeler için harf durumunu dize ortasında özelleştirin"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:13
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Small window resolution"
-msgstr "Maksimum çözünürlük"
+msgstr "Küçük pencere çözünürlüğü"
 
 #: controls\windowtitle.html:16
 msgid "Maximize window"
@@ -12260,7 +11871,7 @@ msgstr "Sıralama"
 
 #: dialogs\dlgEditView.html:71
 msgid "Applies to Browser and Grid views throughout the application"
-msgstr ""
+msgstr "Uygulamanın tamamında Tarayıcı ve Izgara görünümlerine uygulanır"
 
 #: dialogs\dlgMaintainLibrary.html:18
 msgid "Retain backups:"
@@ -12268,7 +11879,7 @@ msgstr "Yedekleri saklayın:"
 
 #: dialogs\dlgManageArtwork.html:10
 msgid "Make album artwork consistent with the first track that has artwork"
-msgstr ""
+msgstr "Albüm kapağını, kapağı olan ilk parçayla tutarlı hale getir"
 
 #: dialogs\dlgMP3Settings.html:18
 msgid "Use manual settings"
@@ -12332,10 +11943,8 @@ msgid "Level ripped tracks:"
 msgstr "Seviye rip parçaları:"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:247
-#, fuzzy
-#| msgid "Fingerprinting"
 msgid "Fingerprint"
-msgstr "Parmak İzi"
+msgstr "Parmak izi"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:37
 msgid "Capitalize common abbreviations"
@@ -12374,10 +11983,8 @@ msgid "Trim long paths/filenames"
 msgstr "Uzun yolları/dosya adlarını kırp"
 
 #: dialogs\dlgMaintainLibrary.html:44
-#, fuzzy
-#| msgid "Manage views"
 msgid "Manage"
-msgstr "Görünümleri yönet"
+msgstr "Yönet"
 
 #: dialogs\dlgMovedFiles.html:9
 msgid "Update the Library with the new location for the following files:"
@@ -12389,7 +11996,7 @@ msgstr "Bilgi/Satın Al"
 
 #: dialogs\dlgRemoveDuplicates.html:49
 msgid "Locations, in this order:"
-msgstr ""
+msgstr "Konumlar, bu sırayla:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:11
 msgid ""
@@ -12433,10 +12040,8 @@ msgstr "Diğer uygulamalardan..."
 
 # f_video plugin
 #: dialogs\dlgOptions\pnl_Player.html:44
-#, fuzzy
-#| msgid "Output audio device"
 msgid "Output device:"
-msgstr "Çıkış ses cihazı"
+msgstr "Çıkış cihazı:"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18
 msgid "Notify last.fm about playing tracks"
@@ -12479,10 +12084,8 @@ msgid "Only if rating is less than"
 msgstr "Yalnızca derecelendirme şu değerden düşükse"
 
 #: dialogs\dlgSelectLocations.html:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset to defaults"
-msgstr "Varsayılana sıfırla"
+msgstr "Varsayılanlara sıfırla"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:62
 msgid ""
@@ -12490,6 +12093,10 @@ msgid ""
 "Playing, and Search results (though sort order is ignored for Playing and "
 "playlists, and the Playing panel's settings are separate)."
 msgstr ""
+"Bu Görünüm ayarlarını tüm Koleksiyonlar ile Klasörler, Çalma listeleri, "
+"Oynatılıyor ve Arama sonuçları genelinde paylaşır (Oynatılıyor listesi ve "
+"çalma listelerinde sıralama düzeni yok sayılır, Oynatılıyor panelinin "
+"ayarları ise ayrıdır)."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:12
 msgid ""
@@ -12510,14 +12117,12 @@ msgid "Download podcasts to:"
 msgstr "Podcastleri şuraya indirin:"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:12
-#, fuzzy
-#| msgid ""
-#| "Drag available elements to a panel to be displayed, or to re-order them."
 msgid ""
 "Drag elements to the area of the UI where they should display, or to re-"
 "order them."
 msgstr ""
-"Mevcut öğeleri görüntülenecek veya yeniden sıralanacak bir panele sürükleyin."
+"Öğeleri arayüzde görünmelerini istediğiniz alana ya da yeniden sıralamak "
+"için istediğiniz konuma sürükleyin."
 
 #: dialogs\dlgOptions\pnl_Performance.html:26
 msgid ""
@@ -12540,19 +12145,14 @@ msgstr ""
 "harika)."
 
 #: dialogs\dlgOptions\pnl_Player.html:32
-#, fuzzy
-#| msgid ""
-#| "This determines what files are played when the 'Play now' command is run "
-#| "for a single file. Party Mode and Playback rule settings can override "
-#| "this default."
 msgid ""
 "This determines what files are played when the 'Play now' command is run for "
 "a single file. Party mode and Playback rule settings can override this "
 "default."
 msgstr ""
-"Bu, tek bir dosya için 'Şimdi oynat' komutu çalıştırıldığında hangi "
-"dosyaların oynatılacağını belirler. Parti Modu ve Oynatma kuralı ayarları bu "
-"varsayılanı geçersiz kılabilir."
+"Bu, 'Şimdi oynat' komutu tek bir dosya için çalıştırıldığında hangi "
+"dosyaların oynatılacağını belirler. Parti modu ve Oynatma kuralları ayarları "
+"bu varsayılanı geçersiz kılabilir."
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:11
 msgid "ID3v1 tags"
@@ -12579,10 +12179,8 @@ msgid "My Library"
 msgstr "Kütüphanem"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:34
-#, fuzzy
-#| msgid "Encoding quality"
 msgid "JPEG quality"
-msgstr "Kodlama kalitesi"
+msgstr "JPEG kalitesi"
 
 #: dialogs\dlgAutoorganize.html:27
 msgid "Resulting directories and filenames:"
@@ -12675,10 +12273,8 @@ msgid "(Unknown)"
 msgstr "(Bilinmiyor)"
 
 #: maincontent.html:42
-#, fuzzy
-#| msgid "Top panel"
 msgid "Top bar"
-msgstr "Üst panel"
+msgstr "Üst çubuk"
 
 #: controls\artistAlbums.html:34
 msgid "EPs"
@@ -12727,16 +12323,12 @@ msgid "Verifies ripped tracks against the AccurateRip.com database"
 msgstr "Kopyalanan parçaları AccurateRip.com veritabanına göre doğrular"
 
 #: dialogs\dlgMaintainLibrary.html:22
-#, fuzzy
-#| msgid "Include addons"
 msgid "Include"
-msgstr "Eklentileri dahil et"
+msgstr "Dahil et"
 
 #: dialogs\dlgManageArtwork.html:22
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Position 'Cover (front)' first"
-msgstr "Kapak (ön)"
+msgstr "'Kapak (ön)' resmini başa al"
 
 #: dialogs\dlgMP3Settings.html:50
 msgid "Use advanced settings"
@@ -12801,10 +12393,8 @@ msgid "DLNA Settings"
 msgstr "DLNA Ayarları"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:102
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Part of a compilation"
-msgstr "Derlemelere izin ver"
+msgstr "Bir derlemenin parçası"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:32
 msgid "Scrobble content that"
@@ -12838,6 +12428,8 @@ msgstr "Medya için taranması gereken diğer dizinleri açıklar."
 #: controls\deviceConfig\options\pnl_Tagging.html:33
 msgid "Sets the JPEG quality used when an image must be encoded or resized."
 msgstr ""
+"Bir resmin kodlanması veya yeniden boyutlandırılması gerektiğinde kullanılan "
+"JPEG kalitesini ayarlar."
 
 #: dialogs\dlgAutotagFromFilename.html:26
 msgid "Update empty fields only"
@@ -12848,10 +12440,8 @@ msgid "Encode tracks with volume leveled"
 msgstr "Ses seviyesi ayarlı parçaları kodlayın"
 
 #: dialogs\dlgManageArtwork.html:24
-#, fuzzy
-#| msgid "Destination"
 msgid "Position"
-msgstr "Varış noktası"
+msgstr "Sıralamada"
 
 #: dialogs\dlgPodcastSubscription.html:44
 msgid "Login"
@@ -12871,10 +12461,8 @@ msgid "Update & Previous song (Alt-Left)"
 msgstr "Güncelleme ve Önceki şarkı (Alt-Sol)"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:65
-#, fuzzy
-#| msgid "Each Node in each Collection"
 msgid "each node type in each Collection"
-msgstr "Her Koleksiyondaki Her Düğüm"
+msgstr "her Koleksiyondaki her düğüm türü"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:3
 msgid "Confirm desired options on copy of Library folders"
@@ -12908,10 +12496,8 @@ msgstr ""
 "aracılığıyla oynatır"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:110
-#, fuzzy
-#| msgid "Image search"
 msgid "Image order"
-msgstr "Resim araması"
+msgstr "Resim sırası"
 
 #: dialogs\dlgWizard\pnlRegistration.html:6
 msgid ""
@@ -12931,6 +12517,8 @@ msgstr ""
 msgid ""
 "This determines the text encoding used when MediaMonkey saves playlists."
 msgstr ""
+"MediaMonkey'in çalma listelerini kaydederken kullandığı metin kodlamasını "
+"belirler."
 
 #: dialogs\dlgAddonInstall.html:48
 msgid "I accept the terms in the license agreement"
@@ -12990,7 +12578,7 @@ msgstr "Değişikliği onaylamadan kaydeder."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefer synced lyrics"
-msgstr ""
+msgstr "Senkronize şarkı sözlerini tercih et"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:16
 msgid "Fade out"
@@ -13005,6 +12593,8 @@ msgid ""
 "Limits the longer edge of converted images. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Dönüştürülen resimlerin uzun kenarını sınırlar. Orijinal boyutları korumak "
+"için boş bırakın."
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:10
 msgid "Logout"
@@ -13015,6 +12605,8 @@ msgid ""
 "Set internal render resolutions. Higher values improve detail, but increase "
 "CPU usage significantly. "
 msgstr ""
+"Dahili işleme çözünürlüklerini ayarlayın. Daha yüksek değerler ayrıntıyı "
+"artırır ancak CPU kullanımını önemli ölçüde yükseltir. "
 
 #: controls\artistAlbums.html:28
 msgid "Albums - soundtrack"
@@ -13026,13 +12618,15 @@ msgstr "Singles"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:34
 msgid "UTF-16"
-msgstr ""
+msgstr "UTF-16"
 
 #: dialogs\dlgAddArtwork.html:54
 msgid ""
 "Limits the longer edge of the saved image. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Kaydedilen resmin uzun kenarını sınırlar. Orijinal boyutları korumak için "
+"boş bırakın."
 
 #: dialogs\dlgAddonInstall.html:34
 msgid "Product type"
@@ -13048,13 +12642,11 @@ msgstr "Parçalanmış parçaları doğrulayın"
 
 #: dialogs\dlgConvertFormat.html:50
 msgid "Rip as single file (CUE)"
-msgstr ""
+msgstr "Tek dosya olarak kopyala (CUE)"
 
 #: dialogs\dlgMaintainLibrary.html:63
-#, fuzzy
-#| msgid "Running"
 msgid "Run"
-msgstr "Çalışıyor"
+msgstr "Çalıştır"
 
 #: dialogs\dlgMovedFiles.html:17
 msgid "Unlocatable files"
@@ -13100,10 +12692,8 @@ msgstr ""
 "dosyaları yeniden ekleyerek ilk taramadan sonraki tüm taramaları hızlandırır."
 
 #: dialogs\dlgOptions\pnl_Library.html:52
-#, fuzzy
-#| msgid "Ignore files smaller than"
 msgid "Ignore hidden files and folders"
-msgstr "Küçük dosyaları yoksay"
+msgstr "Gizli dosya ve klasörleri yok say"
 
 #: dialogs\dlgOptions\pnl_Library.html:70
 msgid "Update file info from tags when rescanning files"
@@ -13144,7 +12734,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:11
 msgid "Open VST editors in use when playback starts"
-msgstr ""
+msgstr "Oynatma başladığında kullanılan VST düzenleyicilerini aç"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:153
 msgid "Start time"
@@ -13162,16 +12752,12 @@ msgstr ""
 "Sınırsız yayın ve yayınlama (ücretsiz sürümde süre 30 dakikayla sınırlıdır)."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:27
-#, fuzzy
-#| msgid "Displayed"
 msgid "Display fps"
-msgstr "Görüntüleniyor"
+msgstr "fps göster"
 
 #: controls\barGraph.html:10
-#, fuzzy
-#| msgid "All files"
 msgid "All time"
-msgstr "Tüm dosyalar"
+msgstr "Tüm zamanlar"
 
 #: controls\devicesView.html:18
 msgid "No storage configured."
@@ -13210,20 +12796,16 @@ msgid "On the fly audio burning"
 msgstr "Anında ses kaydı"
 
 #: dialogs\dlgManageArtwork.html:26
-#, fuzzy
-#| msgid "Save image"
 msgid "tagged images"
-msgstr "Resmi kaydet"
+msgstr "etiketlerdeki resimleri"
 
 #: dialogs\dlgMP3Settings.html:70
 msgid "Bitrate (min)"
 msgstr "Bit hızı (dk)"
 
 #: dialogs\dlgRemoveDuplicates.html:14
-#, fuzzy
-#| msgid "Any"
 msgid "any"
-msgstr "Herhangi"
+msgstr "herhangi biri"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:12
 msgid "Ignore prefixes:"
@@ -13328,20 +12910,16 @@ msgid "Create playlists of tracks newly added to the library"
 msgstr "Kitaplığa yeni eklenen parçaların çalma listelerini oluşturun"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "course title"
 msgid "Secondary title"
-msgstr "ders başlığı"
+msgstr "İkincil başlık"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:145
 msgid "Producer(s)"
 msgstr "Yapımcı(lar)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Add new"
 msgid "Add time"
-msgstr "Yeni ekle"
+msgstr "Zaman ekle"
 
 #: controls\autoConvertConfig.html:9
 msgid "Target volume level"
@@ -13385,10 +12963,8 @@ msgid "Install addon from file"
 msgstr "Eklentiyi dosyadan yükle"
 
 #: dialogs\dlgManageArtwork.html:27
-#, fuzzy
-#| msgid "Generated image"
 msgid "external images"
-msgstr "Görüntü oluşturuldu"
+msgstr "harici resimleri"
 
 #: dialogs\dlgMP3Settings.html:95
 msgid "Strict ISO compliance"
@@ -13428,10 +13004,8 @@ msgstr ""
 "belirler."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:27
-#, fuzzy
-#| msgid "Artwork"
 msgid "Artwork size"
-msgstr "Albüm kapağı"
+msgstr "Albüm kapağı boyutu"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:126
 msgid ""
@@ -13463,10 +13037,8 @@ msgid "Search the following fields via the Search bar:"
 msgstr "Arama çubuğu aracılığıyla aşağıdaki alanlarda arama yapın:"
 
 #: dialogs\dlgOptions\pnl_Search.html:26
-#, fuzzy
-#| msgid "Always show tray icon"
 msgid "Always show search bar"
-msgstr "Her zaman tepsi simgesini göster"
+msgstr "Arama çubuğunu her zaman göster"
 
 #: dialogs\dlgTrackProperties\tabArtwork.html:8
 msgid "Apply to all selected"
@@ -13500,6 +13072,11 @@ msgid ""
 "Column filter, etc.), along with which columns to display and the associated "
 "sort order."
 msgstr ""
+"Görünümler, farklı içerik türlerinin nasıl gösterileceğini seçmenizi sağlar: "
+"liste olarak, albüme göre gruplanmış, ızgara olarak vb. Görünümler ayrıca "
+"hangi 'Öğelerin' dahil edileceğini (örn. Wikipedia'dan meta veriler, İlgili "
+"Sanatçılar, Sütun filtresi vb.), hangi sütunların gösterileceğini ve ilgili "
+"sıralama düzenini de belirler."
 
 #: dialogs\dlgMovedFiles.html:24
 msgid "Update selected files in the database"
@@ -13515,10 +13092,8 @@ msgstr ""
 "Bu geçerli bir RSS bağlantısı değil ve doğru şekilde abone olunamayabilir. "
 
 #: dialogs\dlgRemoveDuplicates.html:12
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Find duplicates if"
-msgstr "Çiftleri kaldırın"
+msgstr "Aşağıdakilerin"
 
 #: dialogs\dlgSleep.html:17
 msgid "Start fading in"
@@ -13625,18 +13200,16 @@ msgstr ""
 "kalitesini düşürebileceğinden devre dışı bırakılmalıdır."
 
 #: dialogs\dlgManageArtwork.html:29
-#, fuzzy
-#| msgid "highest"
 msgid "higher"
-msgstr "en yüksek"
+msgstr "öne al"
 
 #: dialogs\dlgManageArtwork.html:11
 msgid "Remove external images if inaccessible"
-msgstr ""
+msgstr "Erişilemeyen harici resimleri kaldır"
 
 #: dialogs\dlgManageArtwork.html:33
 msgid "Convert images to the preferred format"
-msgstr ""
+msgstr "Resimleri tercih edilen biçime dönüştür"
 
 #: dialogs\dlgSleep.html:24
 msgid "% of current volume"
@@ -13734,10 +13307,8 @@ msgid "Show confirmation dialog"
 msgstr "Onay iletişim kutusunu göster"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:29
-#, fuzzy
-#| msgid "No playlist found"
 msgid "M3U playlist encoding"
-msgstr "Çalma listesi bulunamadı"
+msgstr "M3U çalma listesi kodlaması"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:40
 msgid "Force files to resync whenever the source file has changed (slower)"
@@ -13766,10 +13337,8 @@ msgid "Only if they have been listened to"
 msgstr "Yalnızca dinlenmişlerse"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:32
-#, fuzzy
-#| msgid "Content to display"
 msgid "Date display"
-msgstr "Görüntülenecek içerik"
+msgstr "Tarih gösterimi"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:18
 msgid "Confirm rename operations that exceed 64 character CD limit"
@@ -13802,7 +13371,7 @@ msgstr "Yalnızca bilinmeyen Seviyelendirme Ayarına sahip dosyaları analiz edi
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
 msgid "Rescan"
-msgstr ""
+msgstr "Yeniden tara"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:173
 msgid "Play counter"
@@ -13813,10 +13382,8 @@ msgid "Scan the following locations for media: "
 msgstr "Medya için şu konumları tara: "
 
 #: controls\curveGraph.html:18
-#, fuzzy
-#| msgid "Active layout"
 msgid "active days"
-msgstr "Aktif düzen"
+msgstr "aktif gün"
 
 #: controls\deviceConfig.html:8
 msgid "Sync now"
@@ -13824,7 +13391,7 @@ msgstr "Şimdi eşitle"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:31
 msgid "ASCII"
-msgstr ""
+msgstr "ASCII"
 
 #: controls\serverConfig\content.html:4
 msgid "(global settings)"
@@ -13837,16 +13404,16 @@ msgstr "Scrobbling etkinse last.fm'e gönder"
 #: dialogs\dlgAddArtwork.html:59
 msgid "Sets the JPEG quality used when the image must be encoded or resized."
 msgstr ""
+"Resmin kodlanması veya yeniden boyutlandırılması gerektiğinde kullanılacak "
+"JPEG kalitesini ayarlar."
 
 #: dialogs\dlgConvertFormat.html:42
 msgid "Secure read (takes extra time)"
 msgstr "Güvenli okuma (daha uzun sürer)"
 
 #: dialogs\dlgManageArtistImages.html:22
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save online images to the artist folder"
-msgstr "Resmi dosya klasörüne kaydet"
+msgstr "Çevrimiçi resimleri sanatçı klasörüne kaydet"
 
 #: dialogs\dlgMovedFiles.html:16
 msgid "Unmoved files"
@@ -13931,10 +13498,8 @@ msgid "Broadcasts"
 msgstr "Yayınlar"
 
 #: controls\clockGraph.html:52
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last day"
-msgstr "Son Oynanan"
+msgstr "Son gün"
 
 #: controls\windowtitle.html:15
 msgid "Minimize window"
@@ -13981,19 +13546,15 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:20
 msgid "Audio content (identical hash or fingerprint)"
-msgstr ""
+msgstr "Ses içeriği (aynı karma veya parmak izi)"
 
 #: dialogs\dlgRemoveDuplicates.html:33
-#, fuzzy
-#| msgid "is not accessible"
 msgid "Files that are accessible"
-msgstr "erişilebilir değil"
+msgstr "Erişilebilir dosyalar"
 
 #: dialogs\dlgSupportedFormat.html:27
-#, fuzzy
-#| msgid "Audio format"
 msgid "Audio formats"
-msgstr "Ses formatı"
+msgstr "Ses biçimleri"
 
 #: dialogs\dlgSupportedFormat.html:51
 msgid "Min"
@@ -14008,14 +13569,12 @@ msgid "Show scan results dialog"
 msgstr "Tarama sonuçları iletişim kutusunu göster"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:14
-#, fuzzy
-#| msgid "Reading metadata"
 msgid "Save metadata"
-msgstr "Meta verileri okuma"
+msgstr "Meta verileri kaydet"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefers synced (timed) lyrics during lookup."
-msgstr ""
+msgstr "Arama sırasında senkronize (zamanlı) şarkı sözlerini tercih eder."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:130
 msgid "Replace existing information if confidence > "
@@ -14054,6 +13613,8 @@ msgid ""
 "Set the current line start and shift all following timestamps by the same "
 "amount (Alt+Shift+F8)"
 msgstr ""
+"Geçerli satırın başlangıcını ayarla ve sonraki tüm zaman damgalarını aynı "
+"miktarda kaydır (Alt+Shift+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48
 msgid "subdirectory for each playlist type"
@@ -14072,13 +13633,6 @@ msgstr ""
 "fazla Tür tek bir dize olarak senkronize edilirdi (örn. 'Rock;Pop;Akustik')"
 
 #: dialogs\dlgAutotag.html:10
-#, fuzzy
-#| msgid ""
-#| "Auto-tag looks up track metadata (e.g. Artist, Genre, Album) based on the "
-#| "Title and track length, and Album metadata (e.g. Album Artist, Date) "
-#| "based on the Album. If the Title is missing it's looked up via an audio "
-#| "fingerprint. Change the recommendations if needed, and select which "
-#| "tracks to tag."
 msgid ""
 "Auto-tag looks up track metadata (e.g. Artist, Genre, Album, Series) based "
 "on the Title and track length, and Album metadata (e.g. Album Artist, Date) "
@@ -14086,17 +13640,14 @@ msgid ""
 "fingerprint. Change the recommendations if needed, and select which tracks "
 "to update."
 msgstr ""
-"Otomatik etiketleme, Başlık ve parça uzunluğuna göre parça meta verilerini "
-"(örn. Sanatçı, Tür, Albüm) ve Albüme göre Albüm meta verilerini (örn. Albüm "
-"Sanatçısı, Tarih) arar. Başlık eksikse, bir ses parmak izi aracılığıyla "
-"aranır. Gerekirse önerileri değiştirin ve hangi parçaların etiketleneceğini "
-"seçin."
+"Otomatik etiketleme, parça meta verilerini (örn. Sanatçı, Tür, Albüm, Dizi) "
+"Başlık ve parça uzunluğuna göre, Albüm meta verilerini (örn. Albüm "
+"Sanatçısı, Tarih) ise Albüme göre arar. Başlık eksikse ses parmak izi ile "
+"aranır. Gerekirse önerileri değiştirin ve güncellenecek parçaları seçin."
 
 #: dialogs\dlgErrorLog.html:13
-#, fuzzy
-#| msgid "Skip counter"
 msgid "Stop countdown"
-msgstr "Atlama sayacı"
+msgstr "Geri sayımı durdur"
 
 #: dialogs\dlgMaintainLibrary.html:46
 msgid "Maintenance"
@@ -14127,6 +13678,8 @@ msgid ""
 "Shares these View settings across all Collections. Special nodes such as "
 "Folders and Playing have separate settings."
 msgstr ""
+"Bu Görünüm ayarlarını tüm Koleksiyonlarda paylaşır. Klasörler ve "
+"'Oynatılıyor' gibi özel düğümlerin ayrı ayarları vardır."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:2
 msgid ""
@@ -14214,7 +13767,7 @@ msgstr "Video Podcast’ler"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:32
 msgid "UTF-8 with BOM"
-msgstr ""
+msgstr "BOM'lu UTF-8"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:21
 msgid "Convert artwork to"
@@ -14246,6 +13799,10 @@ msgid ""
 "nodes per Collection, except that custom view settings apply globally and "
 "special nodes such as Folders and Playing have separate settings."
 msgstr ""
+"Görünüm ayarlarını (sütunlar, albüm kapağının yanındaki alanlar, sıralama) "
+"her Koleksiyon için tüm düğümlerde paylaşır; ancak özel görünüm ayarları "
+"genel olarak uygulanır ve Klasörler ile 'Oynatılıyor' gibi özel düğümlerin "
+"ayrı ayarları vardır."
 
 #: dialogs\dlgOptions\pnl_AutoDJ.html:7
 msgid "Automatically maintain at least"
@@ -14282,10 +13839,8 @@ msgid "Idle"
 msgstr "Boşta"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
-#, fuzzy
-#| msgid "Set as sync target"
 msgid "Set line start"
-msgstr "Eşitleme hedefi olarak ayarla"
+msgstr "Satır başlangıcını ayarla"
 
 #: dialogs\dlgWizard\pnlRegistration.html:11
 msgid "use custom Collections for sub-libraries"
@@ -14332,26 +13887,20 @@ msgid "View type"
 msgstr "Görünüm türü"
 
 #: dialogs\dlgManageArtwork.html:18
-#, fuzzy
-#| msgid "Select image files"
 msgid "Move tagged images to files"
-msgstr "Resim dosyalarını seçin"
+msgstr "Etiketteki resimleri dosyalara taşı"
 
 #: dialogs\dlgRemoveDuplicates.html:37
-#, fuzzy
-#| msgid "0 - Highest quality, very slow"
 msgid "Higher quality, in this order:"
-msgstr "0 - En yüksek kalite, çok yavaş"
+msgstr "Daha yüksek kalite, şu sırayla:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:35
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Display format"
-msgstr "Çalma listesi biçimi"
+msgstr "Görüntüleme biçimi"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:57
 msgid "Column, field, and sort configuration scope"
-msgstr ""
+msgstr "Sütun, alan ve sıralama yapılandırmasının kapsamı"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:9
 msgid "Choose the action for which a Hotkey should be created"
@@ -14386,10 +13935,8 @@ msgid "Sets the size of the gap or overlap between tracks"
 msgstr "Parçalar arası boşluk/örtüşme boyutunu ayarla"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
-#, fuzzy
-#| msgid "Crossfades during seek operation"
 msgid "Crossfade during manual skips"
-msgstr "Arama işlemi sırasında yumuşak geçişler"
+msgstr "Manuel atlamalarda yumuşak geçiş"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:7
 msgid "Level playback / sync volume:"
@@ -14421,20 +13968,16 @@ msgstr ""
 "erişim izni vermeniz istenecektir."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23
-#, fuzzy
-#| msgid "Audio streams"
 msgid "Audio sensitivity"
-msgstr "Ses akışları"
+msgstr "Ses hassasiyeti"
 
 #: controls\barGraph.html:12
-#, fuzzy
-#| msgid "1 month"
 msgid "Last month"
-msgstr "1 ay"
+msgstr "Son bir ay"
 
 #: controls\curveGraph.html:11
 msgid "Last"
-msgstr ""
+msgstr "Son"
 
 #: controls\deviceConfig\options\pnl_FileLocations.html:80
 msgid ""
@@ -14474,6 +14017,9 @@ msgid ""
 "MM, MMM, or MMMM for month, and yy or yyyy for year. This does not change "
 "the values stored in files."
 msgstr ""
+"Tarih ve Orijinal Tarih alanlarının nasıl görüntüleneceğini belirler. Gün "
+"için d veya dd, ay için M, MM, MMM veya MMMM, yıl için yy veya yyyy "
+"kullanın. Bu, dosyalarda saklanan değerleri değiştirmez."
 
 #: dialogs\dlgOptions\pnl_InputPlugins.html:10
 msgid "Download more input plug-ins..."
@@ -14521,11 +14067,11 @@ msgstr "Yer imi"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
 msgid "Set line start and shift the rest"
-msgstr ""
+msgstr "Satır başlangıcını ayarla ve sonrakileri kaydır"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:24
 msgid "0.5x - 4x"
-msgstr ""
+msgstr "0,5x - 4x"
 
 #: controls\deviceConfig\syncToDevice.html:18
 msgid ""
@@ -14563,6 +14109,8 @@ msgid ""
 "Replaces artwork on the selected tracks in each album using the first track "
 "with artwork, in disc and track order."
 msgstr ""
+"Her albümdeki seçili parçaların albüm kapağını, disk ve parça sırasına göre "
+"albüm kapağı olan ilk parçanınkiyle değiştirir."
 
 #: dialogs\videoConvSettings.html:102
 msgid "Preserve aspect ratio"
@@ -14593,10 +14141,8 @@ msgid "Also checks for addon updates."
 msgstr "Ayrıca eklenti güncellemelerini de kontrol eder."
 
 #: dialogs\dlgOptions\pnl_General.html:25
-#, fuzzy
-#| msgid "OS integration"
 msgid "YouTube integration"
-msgstr "İşletim sistemi entegrasyonu"
+msgstr "YouTube entegrasyonu"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:83
 msgid "Auto-tagging"
@@ -14625,7 +14171,7 @@ msgstr "Şef(ler)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:14
 msgid "Show lyrics earlier"
-msgstr ""
+msgstr "Şarkı sözlerini daha erken göster"
 
 #: dialogs\dlgWizard\pnlRegistration.html:3
 msgid ""
@@ -14636,10 +14182,8 @@ msgstr ""
 "Gold'a yükseltebilirsiniz:"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:18
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Large window resolution"
-msgstr "Maksimum çözünürlük"
+msgstr "Büyük pencere çözünürlüğü"
 
 #: controls\windowtitle.html:18
 msgid "Close window"
@@ -14686,7 +14230,7 @@ msgstr "Yeni sürüm"
 
 #: dialogs\dlgPadNumbersWithZeros.html:17
 msgid "Number of digits"
-msgstr ""
+msgstr "Basamak sayısı"
 
 #: dialogs\dlgPodcastSubscription.html:66
 msgid "Defines which episodes are to be deleted"
@@ -14710,6 +14254,9 @@ msgid ""
 "similar nodes per Collection. Exception: Each Custom view has separate "
 "settings that apply globally."
 msgstr ""
+"Görünüm ayarlarını (sütunlar, albüm kapağının yanındaki alanlar, sıralama) "
+"yalnızca her Koleksiyondaki benzer düğümler arasında paylaşır. İstisna: Her "
+"Özel görünümün, genel olarak uygulanan ayrı ayarları vardır."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:3
 msgid "Organize files according to the following rules"
@@ -14735,7 +14282,7 @@ msgstr "Kaynaklar"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:24
 msgid "Preferences"
-msgstr ""
+msgstr "Tercihler"
 
 #: dialogs\dlgOptions\pnl_OSIntegration.html:15
 msgid "Determines which actions are presented when a disk is inserted"
@@ -14751,7 +14298,7 @@ msgstr "Şeffaflık"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:114
 msgid "When both ordering rules are enabled, 'Cover (front)' takes priority."
-msgstr ""
+msgstr "Her iki sıralama kuralı da etkinse 'Kapak (ön)' önceliklidir."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:65
 msgid ""
@@ -14770,10 +14317,8 @@ msgid "When analyzing Track volume, also analyze Album volume"
 msgstr "Parça ses seviyesi analiz edilirken, Albüm ses seviyesini de analiz et"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:258
-#, fuzzy
-#| msgid "Audio channels"
 msgid "Audio hash"
-msgstr "Ses kanalları"
+msgstr "Ses karma değeri"
 
 #: samples\genreTextLayour.html:3
 msgid "Alternative Rock"
@@ -14808,7 +14353,7 @@ msgstr "Standart okuma"
 
 #: dialogs\dlgManageViews.html:11
 msgid "Choose a View to apply to the current node"
-msgstr ""
+msgstr "Geçerli düğüme uygulanacak bir Görünüm seçin"
 
 #: dialogs\dlgPodcastSubscription.html:96
 msgid ""
@@ -14820,7 +14365,7 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:65
 msgid "Copy missing metadata from deleted tracks"
-msgstr ""
+msgstr "Silinen parçalardaki eksik meta verileri kopyala"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:15
 msgid "when sorting by"
@@ -14828,7 +14373,7 @@ msgstr "şuna göre sıralarken"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:59
 msgid "Share column, field, and sort settings for each view across"
-msgstr ""
+msgstr "Her görünümün sütun, alan ve sıralama ayarlarını şu kapsamda paylaş"
 
 #: dialogs\dlgOptions\pnl_Download.html:21
 msgid "Every week"
@@ -14854,12 +14399,12 @@ msgstr "Açılır pencere"
 msgid ""
 "This determines the text encoding used when MediaMonkey saves .m3u files."
 msgstr ""
+"MediaMonkey'in .m3u dosyalarını kaydederken kullandığı metin kodlamasını "
+"belirler."
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Start time"
 msgid "Subtract time"
-msgstr "Başlangıç zamanı"
+msgstr "Zaman çıkar"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:25
 msgid "Choose which files to update"
@@ -14877,7 +14422,7 @@ msgstr ""
 
 #: controls\deviceConfig\options\pnl_Playlists.html:33
 msgid "UTF-8 without BOM"
-msgstr ""
+msgstr "BOM'suz UTF-8"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:10
 msgid "Remove artwork from tags if larger than:"
@@ -15068,10 +14613,8 @@ msgid "Use presets"
 msgstr "Ön ayarları kullan"
 
 #: dialogs\dlgRemoveDuplicates.html:17
-#, fuzzy
-#| msgid "Use %s for the next match"
 msgid "of these match:"
-msgstr "Sonraki eşleşme için %s kullanın"
+msgstr "eşleşirse yinelenenleri bul:"
 
 #: dialogs\videoConvSettings.html:49
 msgid "large"
@@ -15104,24 +14647,21 @@ msgid "Looks up artwork if it's missing"
 msgstr "Eksikse görseli arar"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Sync artwork to file folders"
 msgid "Save synced lyrics to the file's folder"
-msgstr "Albüm kapağını dosya klasörlerine eşitle"
+msgstr "Senkronize şarkı sözlerini dosyanın klasörüne kaydet"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
 msgid "Applies crossfading rules also when manually skipping tracks"
 msgstr ""
+"Parçalar manuel olarak atlandığında da yumuşak geçiş kurallarını uygular"
 
 #: dialogs\dlgOptions\pnl_Streaming.html:25
 msgid "Cache remote content when streaming:"
 msgstr "Akış sırasında uzak içeriği önbelleğe al:"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
-#, fuzzy
-#| msgid "Image location"
 msgid "Scan locations"
-msgstr "Resim konumu"
+msgstr "Konumları tara"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:182
 msgid "Skip counter"
@@ -15141,11 +14681,11 @@ msgstr "Yazma işlemi sonrası medyayı çıkar"
 
 #: dialogs\dlgManageArtwork.html:17
 msgid "Move external images to tags"
-msgstr ""
+msgstr "Harici resimleri etiketlere taşı"
 
 #: dialogs\dlgRemoveDuplicates.html:30
 msgid "Recommend which copy to keep, preferring (in priority order):"
-msgstr ""
+msgstr "Saklanacak kopyayı şu tercihlere göre öner (öncelik sırasıyla):"
 
 #: dialogs\dlgSupportedFormat.html:67
 msgid "Video format"
@@ -15153,26 +14693,21 @@ msgstr "Video formatı"
 
 #: dialogs\dlgUpdateTags.html:11
 msgid "Remove existing tags and embedded artwork before updating"
-msgstr ""
+msgstr "Güncellemeden önce mevcut etiketleri ve gömülü albüm kapaklarını kaldır"
 
 #: dialogs\videoConvSettings.html:97
 msgid "Fit size exactly"
 msgstr "Boyutu tam olarak sığdır"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:14
-#, fuzzy
-#| msgid ""
-#| "If enabled, MediaMonkey will prompt you whether to delete the currently "
-#| "playing file from the system, since doing so will cause an interruption "
-#| "of playback."
 msgid ""
 "If enabled, MediaMonkey will prompt you whether to remove the currently "
 "playing file from the 'Playing' list, since doing so will cause an "
 "interruption of playback."
 msgstr ""
-"Eğer etkinleştirilirse, MediaMonkey, şu anda çalan dosyanın sistemden "
-"silinip silinmeyeceğini sormanızı isteyecek, çünkü bunu yapmak çalma "
-"sırasında bir kesinti meydana getirecektir."
+"Etkinleştirilirse, MediaMonkey şu anda oynatılan dosyayı 'Oynatılıyor' "
+"listesinden kaldırmadan önce size sorar, çünkü bu işlem oynatmayı kesintiye "
+"uğratır."
 
 #: dialogs\dlgOptions\pnl_General.html:50
 msgid "Temporary directory:"
@@ -15183,10 +14718,8 @@ msgid ".nfo files, Path and Filenames"
 msgstr ".nfo dosyaları, Yol ve Dosya adları"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Saves synced (timed) lyrics to the file's folder"
-msgstr "Resmi dosya klasörüne kaydet"
+msgstr "Senkronize (zamanlı) şarkı sözlerini dosyanın klasörüne kaydeder"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:12
 msgid "Remove silence at the beginning / end of track"
@@ -15195,6 +14728,7 @@ msgstr "Parçanın başında/sonunda sessizliği kaldır"
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
 msgid "Avoids applying a second fade when the track already fades naturally"
 msgstr ""
+"Parça zaten doğal olarak kısılıyorsa ikinci bir kısılma efekti uygulamaz"
 
 #: dialogs\dlgWizard\pnlRegistration.html:5
 msgid ""
@@ -15231,10 +14765,8 @@ msgid "Selected Artist nodes"
 msgstr "Seçili Sanatçı düğümleri"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save synced lyrics to file folders"
-msgstr "Resmi dosya klasörüne kaydet"
+msgstr "Senkronize şarkı sözlerini dosya klasörlerine kaydet"
 
 #: controls\serverConfig\content.html:9
 msgid "Show index for categories with many items"
@@ -15250,17 +14782,15 @@ msgstr "Alt çizgileri kaldır"
 
 #: dialogs\dlgCollectionOptions.html:24
 msgid "This determines how content in the Collection is presented."
-msgstr ""
+msgstr "Koleksiyondaki içeriğin nasıl sunulacağını belirler."
 
 #: dialogs\dlgConvertFormat.html:46
 msgid "Add converted files to the library"
 msgstr "Dönüştürülen dosyaları kitaplığa ekle"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64
-#, fuzzy
-#| msgid "Each Collection"
 msgid "each Collection"
-msgstr "Her Koleksiyon"
+msgstr "her Koleksiyon"
 
 #: dialogs\dlgOptions\pnl_General.html:10
 msgid "Include beta builds"
@@ -15319,7 +14849,7 @@ msgstr "Son oynatılan"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26
 msgid "Set the current line start to the playback position (Alt+F8)"
-msgstr ""
+msgstr "Geçerli satırın başlangıcını oynatma konumuna ayarla (Alt+F8)"
 
 #: dialogs\dlgWizard\pnlRegistration.html:9
 msgid "organize files automatically"
@@ -15330,16 +14860,12 @@ msgid "Fix quotes and apostrophes"
 msgstr "Tırnak ve kesme işaretlerini düzelt"
 
 #: maincontent.html:61
-#, fuzzy
-#| msgid "Bottom panel"
 msgid "Bottom bar"
-msgstr "Alt panel"
+msgstr "Alt çubuk"
 
 #: controls\barGraph.html:13
-#, fuzzy
-#| msgid "Last check:"
 msgid "Last week"
-msgstr "Son kontrol:"
+msgstr "Son bir hafta"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:39
 msgid ""
@@ -15362,20 +14888,16 @@ msgid "When the format is"
 msgstr "Biçim şuyken"
 
 #: dialogs\dlgMaintainLibrary.html:13
-#, fuzzy
-#| msgid "Save to tag"
 msgid "Save to"
-msgstr "Etikete kaydet"
+msgstr "Şuraya kaydet"
 
 #: dialogs\dlgManageArtwork.html:15
 msgid "Move images between files and tags:"
-msgstr ""
+msgstr "Resimleri dosyalar ve etiketler arasında taşı:"
 
 #: dialogs\dlgManageArtwork.html:35
-#, fuzzy
-#| msgid "Configure..."
 msgid "Change..."
-msgstr "Yapılandırma..."
+msgstr "Değiştir..."
 
 #: dialogs\dlgRegisterGold.html:32
 msgid "If you don't have a license key, you can"
@@ -15440,6 +14962,8 @@ msgid ""
 "When enabled, numeric fields (Track #, Disc #) are displayed with leading "
 "zeros."
 msgstr ""
+"Etkinleştirilirse, sayısal alanlar (Parça #, Disk #) başında sıfırlarla "
+"görüntülenir."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:27
 msgid "Target volume for leveling tracks:"
@@ -15470,6 +14994,8 @@ msgid ""
 "Converts this image before saving it. This selection applies only to this "
 "Add cover operation."
 msgstr ""
+"Bu resmi kaydetmeden önce dönüştürür. Bu seçim yalnızca bu Kapak ekle işlemi "
+"için geçerlidir."
 
 #: dialogs\dlgBurn.html:26
 msgid "Cache files from network"
@@ -15504,10 +15030,8 @@ msgid "Maximum cache size"
 msgstr "Maksimum önbellek boyutu"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:3
-#, fuzzy
-#| msgid "Secure Party Mode with password:"
 msgid "Secure Party mode with password:"
-msgstr "Şifreli Güvenli Parti Modu:"
+msgstr "Parti modunu şifreyle koru:"
 
 #: dialogs\dlgOptions\pnl_Player.html:125
 msgid "Use default external videoplayer"
@@ -15526,6 +15050,8 @@ msgid ""
 "Converts newly added or changed images before saving them to tags or file "
 "folders."
 msgstr ""
+"Yeni eklenen veya değiştirilen resimleri etiketlere ya da dosya klasörlerine "
+"kaydetmeden önce dönüştürür."
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:36
 msgid "Lowercase common short words"
