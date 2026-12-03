@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 09:25\n"
-"PO-Revision-Date: 2025-09-18 14:50+0000\n"
-"Last-Translator: rusty <rs@mediamonkey.com>\n"
+"PO-Revision-Date: 2026-12-04 17:55+0000\n"
+"Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
+"bot@bots.noreply.weblate.org>\n"
 "Language-Team: Hindi <http://translations.mediamonkey.com/projects/"
 "mediamonkey-5-x/application/hi/>\n"
 "Language: hi\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Note: Added in 5.0.2
@@ -273,10 +274,8 @@ msgid "Close to tray"
 msgstr "ट्रे के लिए बंद करें"
 
 #: actions.js:860
-#, fuzzy
-#| msgid "Switch to mini/micro player"
 msgid "Switch to MiniPlayer"
-msgstr "मिनी/माइक्रो प्लेयर पर स्विच करें"
+msgstr "मिनीप्लेयर पर स्विच करें"
 
 #: actions.js:900
 msgid "MiniPlayer"
@@ -287,10 +286,8 @@ msgid "Menu bar"
 msgstr "मेनू बार"
 
 #: actions.js:931
-#, fuzzy
-#| msgid "Migration Wizard"
 msgid "Navigation bar"
-msgstr "माइग्रेशन विज़ार्ड"
+msgstr "नेविगेशन बार"
 
 #: actions.js:949 dialogs/dlgOptions.js:90
 msgid "Toolbar"
@@ -408,36 +405,32 @@ msgstr "फाइलें व्यवस्थित करें"
 
 #. whenLoaded promise is awaited directly in the dialog
 #: actions.js:1315
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Fill missing Album Artist"
-msgstr "एल्बम कलाकार"
+msgstr "गुम एल्बम कलाकार भरें"
 
 #: actions.js:1316
 msgid ""
 "Fills empty Album Artist fields from a unique existing Album Artist or a "
 "common track Artist."
 msgstr ""
+"खाली एल्बम कलाकार क्षेत्रों को एल्बम में मौजूद एकमात्र एल्बम कलाकार या सभी ट्रैक के साझा "
+"कलाकार से भरता है।"
 
 #: actions.js:1328
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Set compilation flag"
-msgstr "संकलनों की अनुमति दें"
+msgstr "संकलन फ़्लैग सेट करें"
 
 #: actions.js:1329
 msgid "Sets 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "चयनित ट्रैक के लिए 'संकलन का हिस्सा' सेट करता है।"
 
 #: actions.js:1341
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Clear compilation flag"
-msgstr "संकलनों की अनुमति दें"
+msgstr "संकलन फ़्लैग साफ़ करें"
 
 #: actions.js:1342
 msgid "Clears 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "चयनित ट्रैक के लिए 'संकलन का हिस्सा' साफ़ करता है।"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Measure the full content at the fixed CSS width, including the hidden warning.
@@ -459,21 +452,18 @@ msgid "&Clean ID3v1 and v2 tags"
 msgstr "ID3v1 और v2 टैग साफ़ करें"
 
 #: actions.js:1411
-#, fuzzy
-#| msgid "Remove image"
 msgid "&Remove tags"
-msgstr "छवि निकालें"
+msgstr "&टैग निकालें"
 
 #: actions.js:1414
 msgid ""
 "Removes tags and embedded artwork while retaining metadata in the database."
 msgstr ""
+"डेटाबेस में मेटाडेटा बनाए रखते हुए टैग और एम्बेड की गई कलाकृति निकालता है।"
 
 #: actions.js:1428
-#, fuzzy
-#| msgid "Copy to"
 msgid "Copy tags"
-msgstr "इसके लिए कॉपी करें"
+msgstr "टैग कॉपी करें"
 
 #: actions.js:1428 actions.js:1472 helpers/autoTagFramework.js:299
 msgid "artwork"
@@ -484,18 +474,19 @@ msgid ""
 "Copies metadata / artwork of a track so that it can be pasted into other "
 "tracks."
 msgstr ""
+"किसी ट्रैक का मेटाडेटा / कलाकृति कॉपी करता है ताकि उसे अन्य ट्रैक में चिपकाया जा सके।"
 
 #: actions.js:1472
-#, fuzzy
-#| msgid "Update tags"
 msgid "Paste tags"
-msgstr "टैग अपडेट करें"
+msgstr "टैग चिपकाएं"
 
 #: actions.js:1475
 msgid ""
 "Pastes copied metadata / artwork into the selected tracks, exactly as it was "
 "in the source track."
 msgstr ""
+"कॉपी किया गया मेटाडेटा / कलाकृति चयनित ट्रैक में ठीक वैसे ही चिपकाता है जैसा वह स्रोत "
+"ट्रैक में था।"
 
 #. A failed save must leave the controls and edited values available for retry.
 #: actions.js:1492 actions.js:1532 actions.js:3193 actions.js:8408
@@ -508,72 +499,58 @@ msgid "Error"
 msgstr "त्रुटि"
 
 #: actions.js:1521 dialogs/dlgManageArtwork.js:8
-#, fuzzy
-#| msgid "artwork"
 msgid "Manage artwork"
-msgstr "कलाकृति"
+msgstr "कलाकृति प्रबंधित करें"
 
 #. Keep the original selection and finish each operation before starting the next.
 #: actions.js:1560
 msgid "Remove missing external artwork"
-msgstr ""
+msgstr "गुम बाहरी कलाकृति निकालें"
 
 #: actions.js:1574
 msgid "Delete external artwork files if embedded artwork exists"
-msgstr ""
+msgstr "एम्बेड की गई कलाकृति मौजूद होने पर बाहरी कलाकृति फ़ाइलें हटाएं"
 
 #: actions.js:1588
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Move Cover (front) to top"
-msgstr "कवर (सामने)"
+msgstr "कवर (सामने) को ऊपर ले जाएं"
 
 #: actions.js:1602
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move embedded artwork to top"
-msgstr "कलाकृति में बदलें"
+msgstr "एम्बेड की गई कलाकृति को ऊपर ले जाएं"
 
 #: actions.js:1616
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move external artwork to top"
-msgstr "कलाकृति में बदलें"
+msgstr "बाहरी कलाकृति को ऊपर ले जाएं"
 
 #: actions.js:1630
 msgid "Embed external artwork"
-msgstr ""
+msgstr "बाहरी कलाकृति एम्बेड करें"
 
 #: actions.js:1644
 msgid "Extract embedded artwork to file"
-msgstr ""
+msgstr "एम्बेड की गई कलाकृति को फ़ाइल में निकालें"
 
 #: actions.js:1658 dialogs/dlgConvertArtwork.js:8
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Convert artwork"
-msgstr "कलाकृति में बदलें"
+msgstr "कलाकृति परिवर्तित करें"
 
 #: actions.js:1692
-#, fuzzy
-#| msgid "Rebuild database"
 msgid "Rebuild artwork cache"
-msgstr "डेटाबेस पुनर्निर्माण"
+msgstr "कलाकृति कैश का पुनर्निर्माण करें"
 
 #: actions.js:1706 dialogs/dlgPadNumbersWithZeros.js:8
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:39
 msgid "Pad numbers with leading zeros"
-msgstr ""
+msgstr "संख्याओं के आगे शून्य जोड़ें"
 
 #: actions.js:1735
 msgid "Con&vert format"
 msgstr "फॉर्मेट कन्वर्ट करें"
 
 #: actions.js:1758 actions.js:1765
-#, fuzzy
-#| msgid "&Open URL or File"
 msgid "&Open URL or file"
-msgstr "&ओपन यूआरएल या फ़ाइल"
+msgstr "&URL या फ़ाइल खोलें"
 
 #: actions.js:1766
 msgid ""
@@ -610,10 +587,8 @@ msgstr "लाइब्रेरी में फाइलें जोड़े
 
 #. #21447
 #: actions.js:1950
-#, fuzzy
-#| msgid "Open in Explorer"
 msgid "Open in Finder"
-msgstr "एक्सप्लोरर में खोलें"
+msgstr "Finder में खोलें"
 
 #: actions.js:1950
 msgid "Open in Explorer"
@@ -631,48 +606,43 @@ msgstr "नए फोल्डर का नाम"
 #. Native details toggles bypass the layout notifications used by ListView.
 #: actions.js:1991 actions.js:1998 actions.js:2025 actions.js:2030
 #: dialogs/dlgRemoveDuplicates.js:216
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Manage duplicates"
-msgstr "डुप्लिकेट निकालें"
+msgstr "डुप्लिकेट प्रबंधित करें"
 
 #: actions.js:2021
 msgid ""
 "Duplicates can be detected based on metadata (Title, Artist, Album, Length), "
 "but more accurately based on audio hashes/fingerprints."
 msgstr ""
+"डुप्लिकेट का पता मेटाडेटा (शीर्षक, कलाकार, एल्बम, लंबाई) के आधार पर लगाया जा सकता है, "
+"लेकिन ऑडियो हैश/फिंगरप्रिंट के आधार पर यह अधिक सटीक होता है।"
 
 #: actions.js:2022
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "%d of the selected files are missing audio hashes"
-msgstr "डेटाबेस में चयनित फाइलें अपडेट करें"
+msgstr "चयनित फ़ाइलों में से %d में ऑडियो हैश नहीं हैं"
 
 #: actions.js:2023
 msgid "%d of the selected files are missing fingerprints"
-msgstr ""
+msgstr "चयनित फ़ाइलों में से %d में फिंगरप्रिंट नहीं हैं"
 
 #: actions.js:2024
 msgid ""
 "Would you like to manage duplicates even though hashes/fingerprints are "
 "missing?"
 msgstr ""
+"क्या आप हैश/फिंगरप्रिंट न होने के बावजूद डुप्लिकेट प्रबंधित करना चाहेंगे?"
 
 #: actions.js:2026
-#, fuzzy
-#| msgid "Analyze files for duplicates (takes extra time)"
 msgid "Analyze files (takes time)"
-msgstr "डुप्लिकेट के लिए फ़ाइलों का विश्लेषण (अतिरिक्त समय लगता है)"
+msgstr "फ़ाइलों का विश्लेषण करें (समय लगता है)"
 
 #: actions.js:2029
 msgid "Include fingerprints (slow)"
-msgstr ""
+msgstr "फिंगरप्रिंट शामिल करें (धीमा)"
 
 #: actions.js:2030
-#, fuzzy
-#| msgid "Alert"
 msgid "Alert!"
-msgstr "अलर्ट"
+msgstr "चेतावनी!"
 
 #: actions.js:2072 controls/mediaTree.js:346
 msgid "Collapse the tree"
@@ -925,7 +895,7 @@ msgstr "सब"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Finder"
-msgstr ""
+msgstr "Finder"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Explorer"
@@ -1014,13 +984,15 @@ msgstr "URL कैश साफ़ करें"
 #. default
 #: actions.js:2651 MediaMonkeyApp.pas:15794 dialogs\dlgMaintainLibrary.html:50
 msgid "Convert mapped drives to UNC paths"
-msgstr ""
+msgstr "मैप की गई ड्राइव को UNC पथों में परिवर्तित करें"
 
 #: actions.js:2654
 msgid ""
 "Converts mapped network drives to their UNC (Universal Naming Convention) "
 "equivalents"
 msgstr ""
+"मैप की गई नेटवर्क ड्राइव को उनके UNC (Universal Naming Convention) समकक्षों में "
+"परिवर्तित करता है"
 
 #. default
 #: actions.js:2664 dialogs/dlgMaintainLibrary.js:8
@@ -1028,25 +1000,19 @@ msgid "Manage database"
 msgstr "डेटाबेस प्रबंधित करें"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure you want to rebuild the database?"
-msgstr "क्या आप वाकई हटाना चाहते हैं"
+msgstr "क्या आप वाकई डेटाबेस का पुनर्निर्माण करना चाहते हैं?"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "This will restore the database from a backup."
 msgid "This is only recommended if the database is corrupted."
-msgstr "यह बैकअप से डेटाबेस को पुनर्स्थापित करेगा।"
+msgstr "यह केवल तभी अनुशंसित है जब डेटाबेस दूषित हो।"
 
 #
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Maintenance can finish after the progress panel owner was cleaned up.
 #: actions.js:2719 dialogs\dlgMaintainLibrary.html:29
-#, fuzzy
-#| msgid "Backup"
 msgid "Back up now"
-msgstr "बैकअप"
+msgstr "अभी बैकअप लें"
 
 #: actions.js:2725
 msgid "This will create a backup of the current database"
@@ -1078,10 +1044,12 @@ msgid ""
 "Restoring a backup will replace your current database. MediaMonkey will "
 "restart when the restore is complete."
 msgstr ""
+"बैकअप पुनर्स्थापित करने से आपका वर्तमान डेटाबेस बदल जाएगा। पुनर्स्थापना पूरी होने पर "
+"MediaMonkey पुनः आरंभ होगा।"
 
 #: actions.js:2760
 msgid "Back up the current database before restoring"
-msgstr ""
+msgstr "पुनर्स्थापित करने से पहले वर्तमान डेटाबेस का बैकअप लें"
 
 #: actions.js:2770 Settings.pas:3525
 msgid "Restore FAILED!"
@@ -1141,10 +1109,8 @@ msgstr "नई प्लेलिस्ट"
 
 #. navigationHandlers['playlist'].navigate(newplaylist); // navigation is intentionally disabled, so that user can D&D tracks from the current view to the new playlist (#12355)
 #: actions.js:3003
-#, fuzzy
-#| msgid "playlist"
 msgid "Edit playlist"
-msgstr "प्ले लिस्ट"
+msgstr "प्लेलिस्ट संपादित करें"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. do not show in fullwindow mode
@@ -1312,11 +1278,9 @@ msgstr "&मदद"
 
 #: actions.js:3333
 msgid "Forum"
-msgstr ""
+msgstr "फ़ोरम"
 
 #: actions.js:3345
-#, fuzzy
-#| msgid "Technical Support"
 msgid "Technical support"
 msgstr "तकनीकी सहायता"
 
@@ -1334,10 +1298,8 @@ msgid "Debug"
 msgstr "डीबग"
 
 #: actions.js:3389
-#, fuzzy
-#| msgid "Open file"
 msgid "Open"
-msgstr "फाइल खोलें"
+msgstr "खोलें"
 
 #: actions.js:3395
 msgid "Send logs"
@@ -1383,22 +1345,16 @@ msgstr "गति समायोजित करें"
 
 #. Saving notifies the speed badge, which reads the live player values.
 #: actions.js:3572
-#, fuzzy
-#| msgid "Speed"
 msgid "Speed up"
-msgstr "गति"
+msgstr "गति बढ़ाएं"
 
 #: actions.js:3596
-#, fuzzy
-#| msgid "Move down"
 msgid "Slow down"
-msgstr "नीचे ले जाएँ"
+msgstr "गति घटाएं"
 
 #: actions.js:3620
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch up"
-msgstr "स्वर"
+msgstr "पिच बढ़ाएं"
 
 #: actions.js:3632 actions.js:3656 dialogs/dlgSpeedPitch.js:28
 msgid "Adjust pitch"
@@ -1409,20 +1365,16 @@ msgid "semitones"
 msgstr "अर्धस्वर"
 
 #: actions.js:3644
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch down"
-msgstr "स्वर"
+msgstr "पिच घटाएं"
 
 #: actions.js:3668
 msgid "Reset speed/pitch"
-msgstr ""
+msgstr "गति/पिच रीसेट करें"
 
 #: actions.js:3709
-#, fuzzy
-#| msgid "&Rip Audio CD"
 msgid "&Rip audio CD"
-msgstr "ऑडियो सीडी रिप करें"
+msgstr "ऑडियो सीडी &रिप करें"
 
 #. to break the loop (#19401)
 #: actions.js:3757 viewHandlers.js:5600 helpers/views.js:184 CDUtils.pas:829
@@ -1435,10 +1387,8 @@ msgid "Burn"
 msgstr "बर्न"
 
 #: actions.js:3780 dialogs/dlgCDDBResult.js:8 CDDBUtils.pas:1035
-#, fuzzy
-#| msgid "Lookup Audio CD metadata"
 msgid "Lookup audio CD metadata"
-msgstr "ऑडियो सीडी मेटाडेटा लुकअप"
+msgstr "ऑडियो सीडी मेटाडेटा खोजें"
 
 #. = check all drives
 #: actions.js:3797
@@ -1688,10 +1638,8 @@ msgid "New tab"
 msgstr "नया टैब"
 
 #: actions.js:4641
-#, fuzzy
-#| msgid "Close tab"
 msgid "Reopen closed tab"
-msgstr "टैब बंद करें"
+msgstr "बंद किया गया टैब फिर से खोलें"
 
 #. the initial refresh to hide the 'loading...' in case the players are loaded from the last time
 #. #22348: only new playlists need the editor opened by Send to
@@ -1736,10 +1684,8 @@ msgid "Playlist"
 msgstr "प्लेलिस्ट"
 
 #: actions.js:4825
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Playlist (export)"
-msgstr "प्लेलिस्ट प्रारूप"
+msgstr "प्लेलिस्ट (निर्यात)"
 
 #. if not uninstalled
 #: actions.js:4838
@@ -1764,21 +1710,16 @@ msgid "Anal&yze volume"
 msgstr "वॉल्यूम का विश्लेषण करें"
 
 #: actions.js:4919
-#, fuzzy
-#| msgid "&Level Track volume"
 msgid "&Level track volume"
-msgstr "ट्रैक वॉल्यूम स्तर"
+msgstr "ट्रैक वॉल्यूम &समतल करें"
 
 #: actions.js:4927
-#, fuzzy
-#| msgid ""
-#| "Leveling Track volume irreversibly modifies the track. Are you sure you "
-#| "want to level the volume of the selected Tracks?"
 msgid ""
 "Leveling track volume irreversibly modifies the track. Are you sure you want "
 "to level the volume of the selected tracks?"
 msgstr ""
-"स्तर ट्रैक मात्रा अचल ट्रैक को संशोधित करता है. क्या आप चयनित पटरियों के खंड स्तर चाहते हैं?"
+"ट्रैक वॉल्यूम समतल करने से ट्रैक स्थायी रूप से बदल जाता है। क्या आप वाकई चयनित ट्रैक का "
+"वॉल्यूम समतल करना चाहते हैं?"
 
 #. @ts-ignore
 #: actions.js:4951
@@ -1799,10 +1740,8 @@ msgstr "व्यू फ़िल्टर"
 
 #. Include the current filter before switching to another one (#22371).
 #: actions.js:5005
-#, fuzzy
-#| msgid "View filter"
 msgid "New filter"
-msgstr "व्यू फ़िल्टर"
+msgstr "नया फ़िल्टर"
 
 #. "Any text"
 #: actions.js:5070 QueryManage.pas:3000 QueryManage.pas:3004 ResStrings.pas:552
@@ -1818,7 +1757,7 @@ msgstr "उन्नत खोज"
 #. so that it is right most to the includeSubfolders action (with iconPriority 10)
 #: actions.js:5154 actions.js:5194 controls\mainTabContent.html:3
 msgid "Left sidebar"
-msgstr ""
+msgstr "बायां साइडबार"
 
 #: actions.js:5215 layouts/Touch/actions_add.js:7
 #: controls\mainTabContent.html:4
@@ -1827,7 +1766,7 @@ msgstr "मीडिया ट्री"
 
 #: actions.js:5300 actions.js:5329 maincontent.html:49
 msgid "Right sidebar"
-msgstr ""
+msgstr "दायां साइडबार"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. standard lyrics
@@ -1896,14 +1835,10 @@ msgstr "ताज़ा करे"
 
 #. @ts-ignore
 #: actions.js:5576
-#, fuzzy
-#| msgid "New AutoPlay&list"
 msgid "Refresh AutoPlaylist"
-msgstr "नई ऑटोप्ले लिस्ट"
+msgstr "ऑटोप्लेलिस्ट ताज़ा करें"
 
 #: actions.js:5599 dialogs/dlgOptions.js:16
-#, fuzzy
-#| msgid "Party Mode"
 msgid "Party mode"
 msgstr "पार्टी मोड"
 
@@ -2075,10 +2010,8 @@ msgid "Extra large"
 msgstr "अतिरिक्त बड़ा"
 
 #: actions.js:6337 viewHandlers.js:4098 controls\playlistHeader.html:8
-#, fuzzy
-#| msgid "Save new order"
 msgid "Play in order"
-msgstr "नया क्रम सहेजें"
+msgstr "क्रम से चलाएं"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. adds shuffle menu commands to button context menu
@@ -2155,10 +2088,8 @@ msgstr "टैग संपादित करें"
 
 #. some items placed by scripts here
 #: actions.js:7420 MediaMonkeyApp.pas:7646
-#, fuzzy
-#| msgid "Album Comment"
 msgid "Album metadata"
-msgstr "एल्बम टिप्पणी"
+msgstr "एल्बम मेटाडेटा"
 
 #: actions.js:7471
 msgid "&Tools"
@@ -2175,21 +2106,21 @@ msgstr "मीडियामंकी गोल्ड प्राप्त क
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:7931
 msgid "Check Local Network access"
-msgstr ""
+msgstr "स्थानीय नेटवर्क पहुंच जांचें"
 
 #. relevant System Settings panel instead.
 #: actions.js:7937
 msgid "The Local Network settings panel could not be opened."
-msgstr ""
+msgstr "स्थानीय नेटवर्क सेटिंग्स पैनल खोला नहीं जा सका।"
 
 #: actions.js:7943
 msgid "AirPlay speakers"
-msgstr ""
+msgstr "AirPlay स्पीकर"
 
 #. discovery and multi-speaker grouping.
 #: actions.js:7951
 msgid "The AirPlay route picker could not be opened. See the log for details."
-msgstr ""
+msgstr "AirPlay रूट पिकर खोला नहीं जा सका। विवरण के लिए लॉग देखें।"
 
 #. assume always called with this = action
 #. In OSX network connections are done using Finder
@@ -2215,29 +2146,23 @@ msgid ""
 "%d selected tracks were skipped because Album Artist could not be determined "
 "unambiguously."
 msgstr ""
+"%d चयनित ट्रैक छोड़ दिए गए क्योंकि एल्बम कलाकार स्पष्ट रूप से निर्धारित नहीं किया जा सका।"
 
 #: actions.js:8445
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to remove the %s tag(s) from the selected files "
-#| "(file properties will not be removed from the Library)?"
 msgid ""
 "This will remove all tags from the selected files (file properties will not "
 "be removed from the Library)."
 msgstr ""
-"क्या आप चयनित फ़ाइलें (फ़ाइल गुण लाइब्रेरी से नहीं निकाला जाएगा) से %s टैग (ओं) को हटाना "
-"चाहते हैं?"
+"इससे चयनित फ़ाइलों से सभी टैग निकल जाएंगे (फ़ाइल गुण लाइब्रेरी से नहीं निकाले जाएंगे)।"
 
 #: actions.js:8445 dialogs/dlgWizard/pnlScan.js:160
 msgid "Are you sure you want to proceed?"
 msgstr "क्या आप वाकई आगे बढ़ना चाहते हैं?"
 
 #: actions.js:8448
-#, fuzzy
-#| msgid "Are you sure you want to remove %d selected items?"
 msgid ""
 "Are you sure you want to run the artwork operation on %d selected files?"
-msgstr "क्या आप वाकई %d चयनित आइटम को हटाना चाहते हैं?"
+msgstr "क्या आप वाकई %d चयनित फ़ाइलों पर कलाकृति संबंधी क्रिया चलाना चाहते हैं?"
 
 #: actions.js:8451
 msgid ""
@@ -2260,27 +2185,26 @@ msgstr "स्थापना को पूरा करने के लिए 
 #. Store the persisted name, including .zip, rather than the addon's ID.
 #: mminit.js:1994
 msgid "The skin could not be loaded. MediaMonkey started in Safe mode."
-msgstr ""
+msgstr "स्किन लोड नहीं की जा सकी। MediaMonkey सुरक्षित मोड में शुरू हुआ।"
 
 #: mminit.js:1995
 msgid "The skin could not be loaded. A working skin has been restored."
 msgstr ""
+"स्किन लोड नहीं की जा सकी। एक काम करने वाली स्किन पुनर्स्थापित कर दी गई है।"
 
 #: mminit.js:2003
 msgid "The skin could not be updated. The previous appearance has been kept."
-msgstr ""
+msgstr "स्किन अपडेट नहीं की जा सकी। पिछला रूप बनाए रखा गया है।"
 
 #. Keep the recovery marker until a successful start; never restart in a loop.
 #: mminit.js:2013
 msgid "The skin could not be loaded even in Safe mode."
-msgstr ""
+msgstr "सुरक्षित मोड में भी स्किन लोड नहीं की जा सकी।"
 
 #. CSS is already usable. A disk/cache failure must not change skins.
 #: mminit.js:2303
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The skin was loaded, but its cache could not be saved."
-msgstr "लेआउट सेट नहीं किया जा सका।"
+msgstr "स्किन लोड हो गई, लेकिन उसका कैश सहेजा नहीं जा सका।"
 
 #. add remaining disabled stars
 #. LS: previsouly was as 'var utils = app.utils' in templateFormats.js
@@ -2485,10 +2409,8 @@ msgstr "खोज हो रही है"
 #: templates.js:752 controls/artWindow.js:1674 controls/artWindow.js:2591
 #: controls/artWindow.js:2859 DBStructure.pas:673
 #: dialogs\dlgTrackProperties\tabLyrics.html:7
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Synced lyrics"
-msgstr "गीत सहेजें"
+msgstr "सिंक किए गए बोल"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Prefer an unsaved synced result to plain lyrics, just as Preview does.
@@ -2501,10 +2423,8 @@ msgid "Lookup"
 msgstr "लुकअप"
 
 #: templates.js:1001 controls/artWindow.js:2606
-#, fuzzy
-#| msgid "sync"
 msgid "synced"
-msgstr "सिंक"
+msgstr "सिंक किए गए"
 
 #. online track not present in the library - toast message and add to the library
 #. online track not present in the library - toast message and add to the library
@@ -2553,10 +2473,8 @@ msgstr "लंबाई"
 #. to keep data loaded
 #: templates.js:3494 DatabaseManage.pas:5129 MediaMonkeyApp.pas:5908
 #: MediaMonkeyApp.pas:13674
-#, fuzzy
-#| msgid "Auto-conversion rule"
 msgid "Artwork conversion failed"
-msgstr "ऑटो रूपांतरण नियम"
+msgstr "कलाकृति रूपांतरण विफल"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. row node items used e.g. when showing sub-containers + items in "List view" mode (e.g. playlists, folders)
@@ -2575,18 +2493,16 @@ msgid "kbps"
 msgstr "केबीपीएस"
 
 #: templates.js:3889 controls/seriesViewHeader.js:70
-#, fuzzy
-#| msgid "Casting"
 msgid "Cast"
-msgstr "कास्टिंग"
+msgstr "कास्ट"
 
 #: templates.js:3906 templates.js:3920
 msgid "Less"
-msgstr ""
+msgstr "कम"
 
 #: templates.js:3906 templates.js:3920
 msgid "More"
-msgstr ""
+msgstr "अधिक"
 
 #. no image
 #: templates.js:3946 templates.js:4766
@@ -2595,22 +2511,16 @@ msgid "Season"
 msgstr "मौसम"
 
 #: templates.js:3948 dialogs/dlgTrackProperties/tabArtwork.js:36
-#, fuzzy
-#| msgid "Episodes"
 msgid "Episode"
 msgstr "एपिसोड"
 
 #: templates.js:3971
-#, fuzzy
-#| msgid "Criteria"
 msgid "Writer"
-msgstr "मापदंड"
+msgstr "लेखक"
 
 #: templates.js:3973 controls/seriesViewHeader.js:738
-#, fuzzy
-#| msgid "Audio"
 msgid "Studio"
-msgstr "ऑडियो"
+msgstr "स्टूडियो"
 
 #: templates.js:3974 viewHandlers.js:7854 controls/publisherViewHeader.js:353
 #: controls/seriesViewHeader.js:741
@@ -2623,10 +2533,8 @@ msgstr "देशीय"
 #: controls/trackListView.js:1384 helpers/trackDetails.js:79
 #: helpers/views.js:157 DBStructure.pas:673 MaskHelper.pas:3299
 #: MaskHelper.pas:4091 dialogs\dlgTrackProperties\tabDetails.html:14
-#, fuzzy
-#| msgid "Language(s)"
 msgid "Language"
-msgstr "भाषा(ओं)"
+msgstr "भाषा"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. don't save
@@ -2653,10 +2561,8 @@ msgid "fps"
 msgstr "एफपीएस"
 
 #: templates.js:4094
-#, fuzzy
-#| msgid "Loading"
 msgid "Loading..."
-msgstr "लोड हो रहा है"
+msgstr "लोड हो रहा है..।"
 
 #: templates.js:4769
 msgid "Disc"
@@ -2682,6 +2588,8 @@ msgid ""
 "Sorting the 'Playing' list or a playlist doesn't modify the play order. Use "
 "'Save new order' to update the play order."
 msgstr ""
+"'बज रहा' सूची या किसी प्लेलिस्ट को सॉर्ट करने से चलाने का क्रम नहीं बदलता। चलाने का क्रम "
+"अपडेट करने के लिए 'नया क्रम सहेजें' का उपयोग करें।"
 
 #: uitools.js:1424 viewHandlers.js:431 Devices.pas:12058
 #: dialogs\dlgScanResults.html:10
@@ -2695,15 +2603,11 @@ msgstr "%s सफलतापूर्वक स्थापित हो गय
 
 #. reload whole skin
 #: uitools.js:1612
-#, fuzzy
-#| msgid "Please restart MediaMonkey to finish the installation."
 msgid "Please restart MediaMonkey to apply the changes."
-msgstr "स्थापना को पूरा करने के लिए MediaMonkey पुनः प्रारंभ करें|"
+msgstr "परिवर्तन लागू करने के लिए कृपया MediaMonkey पुनः आरंभ करें।"
 
 #. we are entering party mode
 #: uitools.js:1941
-#, fuzzy
-#| msgid "Exit Party Mode"
 msgid "Exit Party mode"
 msgstr "पार्टी मोड से बाहर निकलें"
 
@@ -2757,25 +2661,23 @@ msgstr "वेबसाइट लिंक:"
 
 #: uitools.js:3403
 msgid "Please enter a valid website URL (http:// or https://)."
-msgstr ""
+msgstr "कृपया मान्य वेबसाइट URL दर्ज करें (http:// या https://)।"
 
 #: uitools.js:3408
 msgid "The website could not be found. Check the address and try again."
-msgstr ""
+msgstr "वेबसाइट नहीं मिली। पता जाँचें और पुनः प्रयास करें।"
 
 #. Leave canceled navigations, subframes, local UI and video players alone.
 #: uitools.js:3409 dialogs/dlgInputText.js:27 HTMLWindow.pas:3411
 #: HTMLWindow.pas:3413
 msgid "Unable to open website"
-msgstr ""
+msgstr "वेबसाइट खोली नहीं जा सकी"
 
 #: uitools.js:3411
-#, fuzzy
-#| msgid "There is a problem with your internet connection."
 msgid ""
 "The website could not be reached. Check the address and your internet "
 "connection."
-msgstr "आपके इंटरनेट कनेक्शन के साथ एक समस्या है|"
+msgstr "वेबसाइट तक नहीं पहुँचा जा सका। पता और अपना इंटरनेट कनेक्शन जाँचें।"
 
 #. if (app.dialogs.openedWindowsCount() > 1) { // reloading can always terminate some processes (even when all other windows are closed (e.g. media sync and all processes from JS code)
 #: uitools.js:3501
@@ -2871,16 +2773,12 @@ msgstr "सूची (सामग्री द्वारा)"
 
 #. Use the same collection scope for the count and analysis (#17227).
 #: viewHandlers.js:427
-#, fuzzy
-#| msgid ""
-#| "%d tracks in your library have not been analyzed for redundancy. Would "
-#| "you like to analyze them now (this takes a fair amount of time)?"
 msgid ""
 "%d tracks in this Collection have not been analyzed for redundancy. Would "
 "you like to analyze them now (this takes a fair amount of time)?"
 msgstr ""
-"अपने पुस्तकालय में %d ट्रैक अतिरेक के लिए विश्लेषण नहीं किया गया है| आप अब उन्हें विश्लेषण "
-"करना चाहते हैं (इस समय की एक निष्पक्ष राशि लेता है)?"
+"इस संग्रह के %d ट्रैक का अभी तक डुप्लिकेट के लिए विश्लेषण नहीं किया गया है। क्या आप अभी "
+"उनका विश्लेषण करना चाहेंगे (इसमें काफ़ी समय लगता है)?"
 
 #: viewHandlers.js:428
 msgid ""
@@ -2966,16 +2864,12 @@ msgid "Genres"
 msgstr "शैलियों"
 
 #: viewHandlers.js:703 viewHandlers.js:705 viewHandlers.js:1359
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Album details"
-msgstr "एल्बम कलाकार"
+msgstr "एल्बम विवरण"
 
 #: viewHandlers.js:710 viewHandlers.js:712
-#, fuzzy
-#| msgid "Series/Title"
 msgid "Series details"
-msgstr "सीरीज/शीर्षक"
+msgstr "श्रृंखला विवरण"
 
 #: viewHandlers.js:716
 msgid "Media Nodes"
@@ -2998,20 +2892,16 @@ msgid "In progress"
 msgstr "प्रगति में"
 
 #: viewHandlers.js:736 controls\tvCollectionView.html:3
-#, fuzzy
-#| msgid "Continue"
 msgid "Continue watching"
-msgstr "जारी"
+msgstr "देखना जारी रखें"
 
 #: viewHandlers.js:740 controls\videoCollectionView.html:10
 msgid "Recently watched"
 msgstr "हाल ही में देखी गई"
 
 #: viewHandlers.js:744 controls\tvCollectionView.html:17
-#, fuzzy
-#| msgid "Recently watched"
 msgid "Recently added (unwatched)"
-msgstr "हाल ही में देखी गई"
+msgstr "हाल ही में जोड़े गए (बिना देखे)"
 
 #: viewHandlers.js:748
 msgid "Column filter"
@@ -3060,37 +2950,31 @@ msgstr "टैब दृश्य"
 
 #: viewHandlers.js:1369
 msgid "Graphs"
-msgstr ""
+msgstr "ग्राफ़"
 
 #: viewHandlers.js:1376 controls/coolGraphView.js:398
 msgid "Listening clock"
-msgstr ""
+msgstr "सुनने की घड़ी"
 
 #: viewHandlers.js:1380 controls/coolGraphView.js:231
 msgid "Music played by decade"
-msgstr ""
+msgstr "दशक के अनुसार चलाया गया संगीत"
 
 #: viewHandlers.js:1384 controls/coolGraphView.js:323
-#, fuzzy
-#| msgid "Weekly"
 msgid "Weekly plays"
-msgstr "साप्ताहिक"
+msgstr "साप्ताहिक प्ले"
 
 #: viewHandlers.js:1388 controls/coolGraphView.js:162
-#, fuzzy
-#| msgid "Top %d Genres"
 msgid "Top 5 genres"
-msgstr "शीर्ष %d विधा"
+msgstr "शीर्ष 5 शैलियाँ"
 
 #: viewHandlers.js:1392 controls/coolGraphView.js:521
 msgid "Listening trends"
-msgstr ""
+msgstr "सुनने के रुझान"
 
 #: viewHandlers.js:1396 controls/coolGraphView.js:448
-#, fuzzy
-#| msgid "Top %d Artists"
 msgid "Top 5 artists"
-msgstr "शीर्ष %d कलाकार"
+msgstr "शीर्ष 5 कलाकार"
 
 #. UI.onlineartistlist.controlClass.oneRow = true;
 #. synchro so set as fast as possible
@@ -3141,14 +3025,12 @@ msgstr "&हटाना"
 
 #. LS: use copy (so that the original array in the handler is preserved)
 #: viewHandlers.js:3724
-#, fuzzy
-#| msgid "Open Link in New Tab"
 msgid "Open in new tab"
-msgstr "नए टैब में लिंक खोलें"
+msgstr "नए टैब में खोलें"
 
 #: viewHandlers.js:3726
 msgid "click"
-msgstr ""
+msgstr "क्लिक"
 
 #. removes the device profile from database
 #. cannot edit/add release of unknown album
@@ -3208,17 +3090,12 @@ msgid "Do you really want to copy '%s'?"
 msgstr "क्या आप वाकई '%s' को कॉपी करना चाहते हैं?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid "Do you really want to copy '%s'?"
 msgid "Do you really want to copy the selected folders?"
-msgstr "क्या आप वाकई '%s' को कॉपी करना चाहते हैं?"
+msgstr "क्या आप वाकई चयनित फ़ोल्डर कॉपी करना चाहते हैं?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to move the selected folders to the recycle bin?"
 msgid "Do you really want to move the selected folders?"
-msgstr "क्या आप वाकई चयनित फोल्डर्स को रीसायकल बिन में स्थानांतरित करना चाहते हैं?"
+msgstr "क्या आप वाकई चयनित फ़ोल्डर स्थानांतरित करना चाहते हैं?"
 
 #: viewHandlers.js:5035
 msgid "Copy Library content only"
@@ -3295,10 +3172,8 @@ msgid "Are you sure you want to move the folder \"%s\" to the recycle bin?"
 msgstr "क्या आप वाकई फोल्डर \"%s\" को रीसायकल बिन में स्थानांतरित करना चाहते हैं?"
 
 #: viewHandlers.js:5804
-#, fuzzy
-#| msgid "Image location"
 msgid "Saved network location"
-msgstr "छवि स्थान"
+msgstr "सहेजा गया नेटवर्क स्थान"
 
 #. ignore late results so a retry cannot be overwritten by the old load.
 #. for a detected server. Do not tell the user that the device does not exist.
@@ -3587,19 +3462,18 @@ msgstr "प्रारंभिक कुंजी"
 #: MaskHelper.pas:3287 ResStrings.pas:460 ResStrings.pas:532
 #: dialogs\dlgTrackProperties\tabDetails.html:43
 msgid "Energy"
-msgstr ""
+msgstr "ऊर्जा"
 
 #: viewHandlers.js:8359 dblistutils.pas:2604
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent Albums"
-msgstr "असंगत कलाकृति"
+msgstr "असंगत एल्बम"
 
 #: viewHandlers.js:8362
 msgid ""
 "Albums possibly split across different Album Artists, or albums with "
 "inconsistent compilation flags."
 msgstr ""
+"ऐसे एल्बम जो संभवतः अलग-अलग एल्बम कलाकारों में बँटे हैं, या जिनके संकलन फ़्लैग असंगत हैं।"
 
 #. #19480
 #: viewHandlers.js:8447
@@ -3624,10 +3498,12 @@ msgid ""
 "preferred location, image order, format, or maximum resolution in Options > "
 "Tags & Playlists."
 msgstr ""
+"एल्बम के ट्रैक में कलाकृति एक जैसी नहीं है या विकल्प > टैग और प्लेलिस्ट में निर्धारित पसंदीदा "
+"स्थान, छवि क्रम, प्रारूप या अधिकतम रिज़ॉल्यूशन से मेल नहीं खाती।"
 
 #: viewHandlers.js:8466
 msgid "Synced (timed) lyrics variant is not present."
-msgstr ""
+msgstr "सिंक किए गए (समयबद्ध) बोल मौजूद नहीं हैं।"
 
 #: viewHandlers.js:8469
 msgid "Files have been deleted or moved."
@@ -3707,18 +3583,16 @@ msgid ""
 "This addon cannot be disabled or uninstalled because it is currently "
 "providing core functionality."
 msgstr ""
+"इस ऐडऑन को अक्षम या अनइंस्टॉल नहीं किया जा सकता, क्योंकि यह वर्तमान में मुख्य कार्यक्षमता "
+"प्रदान कर रहा है।"
 
 #: controls/addonListView.js:112
-#, fuzzy
-#| msgid "Install"
 msgid "Uninstall"
-msgstr "स्थापित करें"
+msgstr "अनइंस्टॉल करें"
 
 #: controls/addonListView.js:120
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "स्थापित करें"
+msgstr "इंस्टॉल किया गया"
 
 #: controls/addonListView.js:132 controls/buttons.js:505
 msgid "Install"
@@ -3735,17 +3609,18 @@ msgstr "अपडेट इंस्टॉल हो रहा है"
 
 #: controls/albumIssuesHeader.js:18
 msgid "These settings apply to Inconsistent Albums and its album nodes."
-msgstr ""
+msgstr "ये सेटिंग्स असंगत एल्बम और उसके एल्बम नोड्स पर लागू होती हैं।"
 
 #: controls/albumIssuesHeader.js:30
 msgid "Match album year"
-msgstr ""
+msgstr "एल्बम वर्ष मिलाएं"
 
 #: controls/albumIssuesHeader.js:31
 msgid ""
 "Require the same album year when looking for albums split across different "
 "Album Artists."
 msgstr ""
+"अलग-अलग एल्बम कलाकारों में बंटे एल्बम खोजते समय एक ही एल्बम वर्ष होना ज़रूरी करता है।"
 
 #. to allow pasting artwork
 #. So that this div can be drawn above a scrollbar
@@ -3924,10 +3799,8 @@ msgstr "डाउनलोड त्रुटि"
 
 #. MusicBrainz data type
 #: controls/artistViewHeader.js:22
-#, fuzzy
-#| msgid "Website link:"
 msgid "Website"
-msgstr "वेबसाइट लिंक:"
+msgstr "वेबसाइट"
 
 #. so it always take this control for actions
 #: controls/artistViewHeader.js:387 controls/publisherViewHeader.js:194
@@ -4004,10 +3877,8 @@ msgstr "संपादन की अनुमति दें"
 #. to refresh also the layout (for the newly found lyrics)
 #: controls/artWindow.js:1730 controls/artWindow.js:1746
 #: controls/artWindow.js:2601 controls/lyricsWindow.js:97
-#, fuzzy
-#| msgid "Lyrics not found"
 msgid "Synced lyrics not found"
-msgstr "गीत नहीं मिला"
+msgstr "सिंक किए गए बोल नहीं मिले"
 
 #. search link is present only if searching artwork in album a not on web (when searchMissingArtwork is false)
 #. artwork was not loaded - file was already deleted or artwork removed from tag outside MM5, or file with artwork overwritten
@@ -4035,10 +3906,8 @@ msgstr "चयनित"
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. csFile
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:21
-#, fuzzy
-#| msgid "Fade to"
 msgid "Use for"
-msgstr "को फीका"
+msgstr "इसके लिए उपयोग करें"
 
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:25
 msgid "Image type"
@@ -4047,19 +3916,15 @@ msgstr "छवि प्रकार"
 #. #17514
 #: controls/artworkList.js:286
 msgid "Move external image(s) to tag"
-msgstr ""
+msgstr "बाहरी छवि(यों) को टैग में स्थानांतरित करें"
 
 #: controls/artworkList.js:295
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Move tagged image(s) to file"
-msgstr "फोल्डर फाइल करने के लिए छवि सहेजें"
+msgstr "टैग की गई छवि(यों) को फ़ाइल में स्थानांतरित करें"
 
 #: controls/artworkList.js:307
-#, fuzzy
-#| msgid "Con&vert format"
 msgid "Convert to preferred format"
-msgstr "फॉर्मेट कन्वर्ट करें"
+msgstr "पसंदीदा प्रारूप में परिवर्तित करें"
 
 #. needed, otherwise load event is not called sometimes
 #. source
@@ -4106,10 +3971,8 @@ msgid "Artwork (original)"
 msgstr "कलाकृति (मूल)"
 
 #: controls/backgroundImage.js:246 dialogs/dlgManageArtistImages.js:732
-#, fuzzy
-#| msgid "artist image"
 msgid "Manage artist images"
-msgstr "कलाकार की छवि"
+msgstr "कलाकार छवियाँ प्रबंधित करें"
 
 #. #16618
 #: controls/backgroundImage.js:283 controls/buttons.js:429
@@ -4119,10 +3982,8 @@ msgid "Ignore"
 msgstr "उपेक्षा"
 
 #: controls/backgroundImage.js:299 dialogs\dlgManageArtistImages.html:24
-#, fuzzy
-#| msgid "Open file"
 msgid "Open folder"
-msgstr "फाइल खोलें"
+msgstr "फ़ोल्डर खोलें"
 
 #
 #. this.typeActions = [this.showArtistsAction, this.showAlbumAction];
@@ -4133,7 +3994,7 @@ msgstr "पृष्ठभूमि छवि"
 #: controls/barGraph.js:58 controls/clockGraph.js:74
 #: controls/coolGraphView.js:195 controls/coolGraphView.js:483
 msgid "No data"
-msgstr ""
+msgstr "कोई डेटा नहीं"
 
 #. Tooltip functions
 #: controls/barGraph.js:65 controls/statusbar.js:156 controls/statusbar.js:163
@@ -4143,10 +4004,8 @@ msgid "file"
 msgstr "फ़ाइल"
 
 #: controls/baseVis.js:296
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Show synced lyrics"
-msgstr "गीत सहेजें"
+msgstr "सिंक किए गए बोल दिखाएं"
 
 #. F10 - toggle automatic preset change
 #: controls/baseVis.js:645 controls/baseVis.js:646
@@ -4257,13 +4116,11 @@ msgstr "ऑटो रूपांतरण"
 
 #: controls/clockGraph.js:78
 msgid "AM"
-msgstr ""
+msgstr "पूर्वाह्न"
 
 #: controls/clockGraph.js:78
-#, fuzzy
-#| msgid "BPM"
 msgid "PM"
-msgstr "बीपीएम"
+msgstr "अपराह्न"
 
 #: controls/clockGraph.js:89 controls/columnGraph.js:84
 #: controls/coolGraphView.js:182 controls/coolGraphView.js:183
@@ -4274,85 +4131,73 @@ msgstr "बीपीएम"
 #: controls/coolGraphView.js:471 controls/coolGraphView.js:472
 #: controls/coolGraphView.js:473 controls/coolGraphView.js:475
 #: controls/coolGraphView.js:483 controls/coolGraphView.js:484
-#, fuzzy
-#| msgid "playlist"
 msgid "plays"
-msgstr "प्ले लिस्ट"
+msgstr "प्ले"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Mono"
 msgid "Mon"
-msgstr "मोनो"
+msgstr "सोम"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "iTunes"
 msgid "Tue"
-msgstr "आइट्यून्स"
+msgstr "मंगल"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Web"
 msgid "Wed"
-msgstr "वेब"
+msgstr "बुध"
 
 #: controls/columnGraph.js:40
 msgid "Thu"
-msgstr ""
+msgstr "गुरु"
 
 #: controls/columnGraph.js:40
 msgid "Fri"
-msgstr ""
+msgstr "शुक्र"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Status"
 msgid "Sat"
-msgstr "स्थति"
+msgstr "शनि"
 
 #: controls/columnGraph.js:40
 msgid "Sun"
-msgstr ""
+msgstr "रवि"
 
 #: controls/columnGraph.js:41
 msgid "Monday"
-msgstr ""
+msgstr "सोमवार"
 
 #: controls/columnGraph.js:41
 msgid "Tuesday"
-msgstr ""
+msgstr "मंगलवार"
 
 #: controls/columnGraph.js:41
 msgid "Wednesday"
-msgstr ""
+msgstr "बुधवार"
 
 #: controls/columnGraph.js:41
 msgid "Thursday"
-msgstr ""
+msgstr "गुरुवार"
 
 #: controls/columnGraph.js:41
 msgid "Friday"
-msgstr ""
+msgstr "शुक्रवार"
 
 #: controls/columnGraph.js:41
 msgid "Saturday"
-msgstr ""
+msgstr "शनिवार"
 
 #: controls/columnGraph.js:41
 msgid "Sunday"
-msgstr ""
+msgstr "रविवार"
 
 #. Tooltip functions
 #: controls/columnGraph.js:84
 msgid "This year"
-msgstr ""
+msgstr "इस वर्ष"
 
 #: controls/columnGraph.js:84 controls\barGraph.html:11
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last year"
-msgstr "अंतिम बार खेला"
+msgstr "पिछला वर्ष"
 
 #. get parent listview
 #. Explicit edits also sort protected lists, just like a header click.
@@ -4403,30 +4248,22 @@ msgstr "Chrome में DevTools खोलें"
 
 #
 #: controls/coolGraphView.js:180 controls/coolGraphView.js:194
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played genres"
-msgstr "सबसे अधिक खेला गया (50)"
+msgstr "सबसे अधिक चलाई गई शैलियाँ"
 
 #
 #: controls/coolGraphView.js:467 controls/coolGraphView.js:482
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played artists"
-msgstr "सबसे अधिक खेला गया (50)"
+msgstr "सबसे अधिक चलाए गए कलाकार"
 
 #: controls/coolGraphView.js:534
-#, fuzzy
-#| msgid "Last access"
 msgid "Last active days"
-msgstr "आखिरी पहुंच"
+msgstr "हाल के सक्रिय दिन"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:153
-#, fuzzy
-#| msgid "playlist"
 msgid "play"
-msgstr "प्ले लिस्ट"
+msgstr "प्ले"
 
 #. so that is not used for another dataSource meanwhile (or destroyed)
 #: controls/deviceConfig.js:65
@@ -4439,10 +4276,8 @@ msgstr "आप इन परिवर्तनों को लागू कर�
 
 #. this.loadTab(key, true /*reload*/ );
 #: controls/deviceConfig.js:246
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not save the sync profile."
-msgstr "आवश्यक गति सेट नहीं की जा सकी"
+msgstr "सिंक प्रोफ़ाइल सहेजा नहीं जा सका।"
 
 #: controls/deviceConfig.js:301 controls/deviceConfig.js:306
 #: dialogs/dlgMigrateWizard.js:80 helpers/mediaSync.js:3432 ResStrings.pas:564
@@ -4603,11 +4438,11 @@ msgstr "खाली"
 #. this happened in crash log A14AD65E, why?
 #: controls/editors.js:662
 msgid "Read-only"
-msgstr ""
+msgstr "केवल-पढ़ने योग्य"
 
 #: controls/editors.js:663
 msgid "Ctrl+Enter to apply, Esc to cancel"
-msgstr ""
+msgstr "लागू करने के लिए Ctrl+Enter, रद्द करने के लिए Esc"
 
 #: controls/equalizer.js:111 MediaMonkeyApp.pas:13131 MediaMonkeyApp.pas:13133
 #: MusicUtils.pas:963 controls\autoConvertConfig.html:11
@@ -4644,16 +4479,12 @@ msgid "Balance:"
 msgstr "संतुलन:"
 
 #: controls/feedlistview.js:22
-#, fuzzy
-#| msgid "Unsubscribe"
 msgid "Subscribe"
-msgstr "ग्राहकी बंद करना"
+msgstr "सदस्यता लें"
 
 #: controls/feedlistview.js:33
-#, fuzzy
-#| msgid "Are you sure you want to unsubscribe"
 msgid "Are you sure you want to subscribe to %d podcast feeds?"
-msgstr "क्या आप सदस्यता समाप्त करने के लिए चाहते हैं"
+msgstr "क्या आप वाकई %d पॉडकास्ट फ़ीड की सदस्यता लेना चाहते हैं?"
 
 #: controls/feedlistview.js:83
 msgid "feed"
@@ -4731,11 +4562,11 @@ msgstr "दाएँ के टैब बंद करें"
 
 #: controls/maintabs.js:78 controls/maintabs.js:274
 msgid "Tabs"
-msgstr ""
+msgstr "टैब"
 
 #: controls/maintabs.js:324
 msgid "Tab"
-msgstr ""
+msgstr "टैब"
 
 #: controls/maskEditWizard.js:70
 msgid "Main directory:"
@@ -4784,10 +4615,8 @@ msgstr "वर्तमान में ट्रैक सामग्री �
 
 #. do not notify about focus of this LV
 #: controls/menuToggleButton.js:26 controls/menuToggleButton.js:27
-#, fuzzy
-#| msgid "Choose fields"
 msgid "Choose view"
-msgstr "खेतों चुनें"
+msgstr "दृश्य चुनें"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. data.subViews = oldPreset.subViews;
@@ -4857,10 +4686,8 @@ msgstr "दर्शनीय"
 
 #. to hide mutual exclusive sub-view before showing our sub-view
 #: controls/multiview.js:350
-#, fuzzy
-#| msgid "Elements"
 msgid "Sub-elements"
-msgstr "तत्व"
+msgstr "उप-तत्व"
 
 #: controls/multiview.js:363 helpers/views.js:573
 #: dialogs\dlgAutoConvertRule.html:39
@@ -4934,22 +4761,16 @@ msgid "Choose layout"
 msgstr "लेआउट चुनें"
 
 #: controls/partialDateEdit.js:80 QueryManage.pas:4446 QueryManage.pas:4455
-#, fuzzy
-#| msgid "Monthly"
 msgid "Month"
-msgstr "मासिक"
+msgstr "महीना"
 
 #: controls/partialDateEdit.js:81 QueryManage.pas:4464 QueryManage.pas:4473
-#, fuzzy
-#| msgid "Daily"
 msgid "Day"
-msgstr "प्रतिदिन"
+msgstr "दिन"
 
 #: controls/partialDateEdit.js:120 dialogs/dlgManageArtistImages.js:293
-#, fuzzy
-#| msgid "&Clear"
 msgid "Clear"
-msgstr "&साफ"
+msgstr "साफ़ करें"
 
 #. 401769 = 31.12.2999 23:59:59
 #. 401769 = 31.12.2999 23:59:59
@@ -4965,14 +4786,10 @@ msgstr "वर्तमान"
 
 #: controls/partialDateEdit.js:548 controls/partialDateEdit.js:554
 #: dialogs/dlgTrackProperties.js:1743 dialogs/dlgOptions/pnl_Appearance.js:25
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Invalid date"
-msgstr "अमान्य एडऑन!"
+msgstr "अमान्य तारीख"
 
 #: controls/pieGraph.js:163 Scripts/vis_artwork/vis_artwork.js:105
-#, fuzzy
-#| msgid "Totals"
 msgid "Total"
 msgstr "कुल"
 
@@ -5123,16 +4940,12 @@ msgid "Type"
 msgstr "टाइप"
 
 #: controls/publisherViewHeader.js:355
-#, fuzzy
-#| msgid "Label"
 msgid "Label code"
-msgstr "लेबल"
+msgstr "लेबल कोड"
 
 #: controls/publisherViewHeader.js:358
-#, fuzzy
-#| msgid "Activate"
 msgid "Active"
-msgstr "सक्रिय करें"
+msgstr "सक्रिय"
 
 #: controls/publisherViewHeader.js:516 dialogs/dlgSearchImage.js:201
 msgid "image"
@@ -5277,10 +5090,8 @@ msgid "Random album"
 msgstr "रैंडम एल्बम"
 
 #: controls/searchEditor.js:936
-#, fuzzy
-#| msgid "Refresh"
 msgid "%s to refresh"
-msgstr "ताज़ा करे"
+msgstr "ताज़ा करने के लिए %s"
 
 #: controls/searchEditor.js:942 dialogs/dlgEditView.js:492
 msgid "A..Z"
@@ -5291,10 +5102,8 @@ msgid "Z..A"
 msgstr "जेड..एक"
 
 #: controls/searchEditor.js:959 controls/searchEditor.js:988
-#, fuzzy
-#| msgid "Random album (auto-refresh)"
 msgid "Random (auto-refresh)"
-msgstr "रैंडम एल्बम (स्वतः-रीफ्रेश)"
+msgstr "रैंडम (स्वतः-रीफ्रेश)"
 
 #. set loaded flag
 #. show results immediatelly
@@ -5330,26 +5139,20 @@ msgid "episode"
 msgstr "एपिसोड"
 
 #: controls/seriesViewHeader.js:646
-#, fuzzy
-#| msgid "Library"
 msgid "in Library"
-msgstr "पुस्तकालय"
+msgstr "लाइब्रेरी में"
 
 #: controls/seriesViewHeader.js:744
-#, fuzzy
-#| msgid "File length"
 msgid "Episode length"
-msgstr "संचिका लंबाई"
+msgstr "एपिसोड की लंबाई"
 
 #: controls/seriesViewHeader.js:795
-#, fuzzy
-#| msgid "Edit series in TVDB"
 msgid "Open series on TVDB"
-msgstr "टीवीडीबी में श्रृंखला संपादित करें"
+msgstr "TVDB पर श्रृंखला खोलें"
 
 #: controls/seriesViewHeader.js:798
 msgid "Open series on IMDb"
-msgstr ""
+msgstr "IMDb पर श्रृंखला खोलें"
 
 #. load values:
 #: controls/serverConfig.js:80
@@ -5386,13 +5189,11 @@ msgstr "%d के %d चयनित"
 #. The toast animation changes bottom; position it inside a fixed host.
 #: controls/toastMessage.js:346
 msgid "MediaMonkey is not your default media player"
-msgstr ""
+msgstr "MediaMonkey आपका डिफ़ॉल्ट मीडिया प्लेयर नहीं है"
 
 #: controls/toastMessage.js:349
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Set as default"
-msgstr "डिफॉल्ट के लिए रीसेट करें"
+msgstr "डिफ़ॉल्ट के रूप में सेट करें"
 
 #. save as recently used
 #: controls/tracklistFilter.js:381
@@ -5467,10 +5268,8 @@ msgstr "समूह"
 #: controls/trackListView.js:162 MaskHelper.pas:3300 MaskHelper.pas:3932
 #: MaskHelper.pas:4092 QueryManage.pas:5229
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "Subtitles"
 msgid "Subtitle"
-msgstr "उपशीर्षक"
+msgstr "उप-शीर्षक"
 
 #: controls/trackListView.js:229 MaskHelper.pas:3272 ResStrings.pas:471
 #: ResStrings.pas:529
@@ -5583,10 +5382,8 @@ msgstr "विस्तार"
 
 #. this field should not be used for whole album, specific for each track
 #: controls/trackListView.js:1022 MaskHelper.pas:4090 ResStrings.pas:466
-#, fuzzy
-#| msgid "File Format"
 msgid "File created"
-msgstr "फ़ाइल प्रारूप"
+msgstr "फ़ाइल बनाई गई"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. this field should not be used for whole album, specific for each track
@@ -5655,10 +5452,8 @@ msgstr "मूल गीतकार"
 #: controls/trackListView.js:1405 dialogs/dlgAutotag.js:2414
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:215 DBStructure.pas:673
 #: MaskHelper.pas:3301 QueryManage.pas:5209
-#, fuzzy
-#| msgid "Confirmation"
 msgid "Compilation"
-msgstr "पुष्टि"
+msgstr "संकलन"
 
 #: controls/trackListView.js:1429 MaskHelper.pas:3302 MaskHelper.pas:3720
 #: MaskHelper.pas:4039 QueryManage.pas:5228 ResStrings.pas:499
@@ -6009,16 +5804,12 @@ msgid "Image download failed"
 msgstr "छवि डाउनलोड विफल रही"
 
 #: dialogs/dlgArtworkDetail.js:190
-#, fuzzy
-#| msgid "Previous file"
 msgid "Previous page"
-msgstr "पिछले फ़ाइल"
+msgstr "पिछला पृष्ठ"
 
 #: dialogs/dlgArtworkDetail.js:192
-#, fuzzy
-#| msgid "Next file"
 msgid "Next page"
-msgstr "अगले फाइल"
+msgstr "अगला पृष्ठ"
 
 #: dialogs/dlgAutoConvertRule.js:89 FormatsManage.pas:4789
 #: FormatsManage.pas:4823 FormatsManage.pas:4879 controls\searchEditor.html:12
@@ -6104,6 +5895,7 @@ msgid ""
 "No metadata source is enabled. Please enable a suitable metadata source for "
 "%s."
 msgstr ""
+"कोई मेटाडेटा स्रोत सक्षम नहीं है। कृपया %s के लिए कोई उपयुक्त मेटाडेटा स्रोत सक्षम करें।"
 
 #: dialogs/dlgAutotag.js:205 dialogs/dlgAutotag.js:225 DBStructure.pas:883
 #: DBStructure.pas:1747
@@ -6124,10 +5916,8 @@ msgid "Save"
 msgstr "बचाना"
 
 #: dialogs/dlgAutotag.js:504 dialogs\dlgAutotag.html:20
-#, fuzzy
-#| msgid "Tag & Continue"
 msgid "Save & Continue"
-msgstr "टैग करें और जारी रखें"
+msgstr "सहेजें और जारी रखें"
 
 #: dialogs/dlgAutotag.js:520
 msgid "Tracks %d to %d of %d"
@@ -6231,10 +6021,8 @@ msgid "Visible if content exists"
 msgstr "यदि सामग्री मौजूद हो तो दृश्यमान"
 
 #: dialogs/dlgCollectionOptions.js:94
-#, fuzzy
-#| msgid "Fixed"
 msgid "Mixed"
-msgstr "स्थिर"
+msgstr "मिश्रित"
 
 #: dialogs/dlgCollectionOptions.js:94 GlobVars.pas:2131
 msgid "Classical Music"
@@ -6377,10 +6165,8 @@ msgstr "समायोजित सेटिंग्स"
 
 #. grouped summary column rendered by templates.groupTotalTimeFunc.
 #: dialogs/dlgEditView.js:424
-#, fuzzy
-#| msgid "Total Files"
 msgid "Total time"
-msgstr "कुल फ़ाइलें"
+msgstr "कुल समय"
 
 #: dialogs/dlgEditView.js:747 dialogs/dlgOptions/pnl_VSTEffects.js:345
 #: dialogs\dlgOptions\pnl_LayoutToolbar.html:8
@@ -6393,22 +6179,20 @@ msgstr "दिखाया"
 
 #. Translate scope and View names as separate labels, with the scope first.
 #: dialogs/dlgEditView.js:799
-#, fuzzy
-#| msgid "Save to: %s"
 msgid "Applies to: %s"
-msgstr "%s में सहेजें"
+msgstr "इन पर लागू: %s"
 
 #: dialogs/dlgEditView.js:800
-#, fuzzy
-#| msgid "Views"
 msgid "Views: %s"
-msgstr "दृश्य"
+msgstr "दृश्य: %s"
 
 #: dialogs/dlgEditView.js:806
 msgid ""
 "Sorting is applied temporarily, and only affects display order (not play "
 "order) for this view."
 msgstr ""
+"छंटाई अस्थायी रूप से लागू होती है और इस दृश्य में केवल प्रदर्शन क्रम को प्रभावित करती है "
+"(चलाने के क्रम को नहीं)।"
 
 #: dialogs/dlgEditView.js:1277
 msgid "Everywhere"
@@ -6432,8 +6216,6 @@ msgid "Get more addons"
 msgstr "अधिक एडऑन प्राप्त करें"
 
 #: dialogs/dlgExtensions.js:14
-#, fuzzy
-#| msgid "Web"
 msgid "web"
 msgstr "वेब"
 
@@ -6499,10 +6281,8 @@ msgid "Monthly"
 msgstr "मासिक"
 
 #: dialogs/dlgManageArtistImages.js:483 dialogs/dlgManageArtistImages.js:734
-#, fuzzy
-#| msgid "Ignore"
 msgid "Ignored"
-msgstr "उपेक्षा"
+msgstr "उपेक्षित"
 
 #: dialogs/dlgManageArtistImages.js:491 dialogs/dlgManageArtistImages.js:596
 #: QueryManage.pas:4830
@@ -6511,10 +6291,8 @@ msgstr "स्थानीय"
 
 #: dialogs/dlgManageArtistImages.js:691 dialogs/dlgManageArtistImages.js:793
 #: dialogs/dlgTrackProperties/tabArtwork.js:76
-#, fuzzy
-#| msgid "Registration"
 msgid "The operation failed."
-msgstr "पंजीकरण"
+msgstr "ऑपरेशन विफल।"
 
 #: dialogs/dlgManageViews.js:17 helpers/views.js:574
 msgid "Manage views"
@@ -6790,10 +6568,8 @@ msgid "Install Now"
 msgstr "अब स्थापित"
 
 #: dialogs/dlgNewVersion.js:58
-#, fuzzy
-#| msgid "GPU Info"
 msgid "Info"
-msgstr "GPU जानकारी"
+msgstr "जानकारी"
 
 #: dialogs/dlgOptions.js:8
 msgid "Hotkeys"
@@ -6863,7 +6639,7 @@ msgstr "ओएस एकीकरण"
 
 #: dialogs/dlgOptions.js:151
 msgid "VST3 Effects"
-msgstr ""
+msgstr "VST3 इफ़ेक्ट"
 
 #: dialogs/dlgPodcastSubscription.js:55
 msgid "Please enter the Podcast's title and URL to subscribe."
@@ -6888,16 +6664,16 @@ msgstr "MediaMonkey गोल्ड रजिस्टर"
 
 #: dialogs/dlgRemoveDuplicates.js:232
 msgid "Duplicates: %d group found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "डुप्लिकेट: %d समूह मिला, हटाने के लिए %d/%d डुप्लिकेट चयनित"
 
 #: dialogs/dlgRemoveDuplicates.js:233
 msgid "Duplicates: %d groups found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "डुप्लिकेट: %d समूह मिले, हटाने के लिए %d/%d डुप्लिकेट चयनित"
 
 #. any (OR)
 #: dialogs/dlgRemoveDuplicates.js:266
 msgid "Metadata similarity"
-msgstr ""
+msgstr "मेटाडेटा समानता"
 
 #: dialogs/dlgRemoveDuplicates.js:328 dialogs/dlgRemoveDuplicates.js:617
 #: dialogs/dlgSupportedFormat.js:9 controls\autoConvertConfig.html:20
@@ -6905,21 +6681,17 @@ msgid "Set formats"
 msgstr "प्रारूप सेट करें"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs\dlgRemoveDuplicates.html:51
-#, fuzzy
-#| msgid "Image location"
 msgid "Set locations"
-msgstr "छवि स्थान"
+msgstr "स्थान सेट करें"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs/dlgRemoveDuplicates.js:428
 #: dialogs/dlgRemoveDuplicates.js:617
 msgid "Order"
-msgstr ""
+msgstr "क्रम"
 
 #: dialogs/dlgRemoveDuplicates.js:428 dialogs\dlgRemoveDuplicates.html:39
-#, fuzzy
-#| msgid "Output quality"
 msgid "Set quality"
-msgstr "आउटपुट गुणवत्ता"
+msgstr "गुणवत्ता सेट करें"
 
 #: dialogs/dlgScanResults.js:8
 msgid "Scan results"
@@ -6991,14 +6763,12 @@ msgid "File types"
 msgstr "फ़ाइल का प्रकार"
 
 #: dialogs/dlgSelectLocations.js:162
-#, fuzzy
-#| msgid "Select an Action"
 msgid "Select locations"
-msgstr "एक कार्रवाई का चयन"
+msgstr "स्थान चुनें"
 
 #: dialogs/dlgSelectLocations.js:170 dialogs\dlgSelectLocations.html:14
 msgid "Add..."
-msgstr ""
+msgstr "जोड़ें..।"
 
 #: dialogs/dlgSelectPlaylist.js:4 dialogs\dlgSelectPlaylist.html:10
 msgid "Select playlist"
@@ -7041,10 +6811,8 @@ msgid "Sleep timer can be used only with Gold!"
 msgstr "स्लीप टाइमर का उपयोग केवल गोल्ड के साथ किया जा सकता है!"
 
 #: dialogs/dlgSupportedFormat.js:15 dialogs/dlgSupportedFormat.js:20
-#, fuzzy
-#| msgid "Incompatible"
 msgid "Compatible"
-msgstr "असंगत"
+msgstr "संगत"
 
 #: dialogs/dlgSupportedFormats.js:9
 msgid "Compatible media formats"
@@ -7093,12 +6861,11 @@ msgid ""
 "Selected files contain multiple different values. Edits will replace the "
 "value for all files."
 msgstr ""
+"चयनित फ़ाइलों में अलग-अलग मान हैं। संपादन करने पर सभी फ़ाइलों का मान बदल जाएगा।"
 
 #: dialogs/dlgTrackProperties.js:548
-#, fuzzy
-#| msgid "Multiple Artist Albums"
 msgid "Multiple values"
-msgstr "एकाधिक कलाकार एलबम"
+msgstr "अनेक मान"
 
 #. track needs conversion
 #. e.g. online/cloud tracks that failed to download
@@ -7119,27 +6886,25 @@ msgid "File Properties"
 msgstr "फ़ाइल गुण"
 
 #: dialogs/dlgUpdateTags.js:12
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "Update tags in %d selected files to match the Library."
-msgstr "डेटाबेस में चयनित फाइलें अपडेट करें"
+msgstr "%d चयनित फ़ाइलों के टैग लाइब्रेरी के अनुसार अपडेट करें।"
 
 #: dialogs/dlgUpdateTags.js:13
 msgid ""
 "This will remove existing tags from the selected files, then rewrite "
 "metadata and artwork using current settings."
 msgstr ""
+"इससे चयनित फ़ाइलों से मौजूदा टैग निकाल दिए जाएंगे, फिर वर्तमान सेटिंग्स के अनुसार मेटाडेटा "
+"और कलाकृति दोबारा लिखी जाएगी।"
 
 #: dialogs/dlgUpdateTags.js:13
 msgid "Information not stored in the Library may be lost."
-msgstr ""
+msgstr "जो जानकारी लाइब्रेरी में संग्रहीत नहीं है, वह खो सकती है।"
 
 #. Keep the warning's space reserved so toggling does not resize the dialog.
 #: dialogs/dlgUpdateTags.js:21
-#, fuzzy
-#| msgid "Remove &duplicates"
 msgid "Remove & rewrite"
-msgstr "डुप्लिकेट निकालें"
+msgstr "निकालें और दोबारा लिखें"
 
 #: dialogs/dlgUpdateTags.js:21 dialogs\dlgMovedFiles.html:38
 msgid "Update"
@@ -7176,16 +6941,14 @@ msgstr "डेटाबेस खोलना"
 
 #. Menu callbacks can run in the popup window's native context.
 #: dialogs/miniPlayer.js:26
-#, fuzzy
-#| msgid "Always retain the"
 msgid "Always on top"
-msgstr "हमेशा बनाए रखने के"
+msgstr "हमेशा ऊपर"
 
 #: dialogs/dlgOptions/pnl_Appearance.js:7
 #: dialogs/dlgOptions/pnl_Appearance.js:34
 #: dialogs\dlgOptions\pnl_Appearance.html:37
 msgid "System"
-msgstr ""
+msgstr "सिस्टम"
 
 #: dialogs/dlgOptions/pnl_AutoOrganize.js:12
 msgid "Automatically organize files (during scans or edits)"
@@ -7431,10 +7194,8 @@ msgstr "संग्रह हटाएं"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:64
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:65
-#, fuzzy
-#| msgid "To automatically update tags, please upgrade to MediaMonkey Gold!"
 msgid "To automatically save metadata, please upgrade to MediaMonkey Gold!"
-msgstr "टैग को स्वचालित रूप से अपडेट करने के लिए, कृपया मीडियामंकी गोल्ड में अपग्रेड करें!"
+msgstr "मेटाडेटा स्वतः सहेजने के लिए, कृपया MediaMonkey Gold में अपग्रेड करें!"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:129
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:39
@@ -7443,10 +7204,8 @@ msgstr "गीत स्रोत"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:144
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:44
-#, fuzzy
-#| msgid "Lyrics sources"
 msgid "Synced lyrics sources"
-msgstr "गीत स्रोत"
+msgstr "सिंक किए गए बोल के स्रोत"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:158
 msgid "Auto-tag metadata sources"
@@ -7457,10 +7216,8 @@ msgid "Album Summary"
 msgstr "एल्बम सारांश"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:301
-#, fuzzy
-#| msgid "Tags to look up"
 msgid "Fields to look up"
-msgstr "खोजने के लिए टैग"
+msgstr "खोजे जाने वाले क्षेत्र"
 
 #. #20905
 #: dialogs/dlgOptions/pnl_OSIntegration.js:15 FileAssoc.pas:839
@@ -7514,16 +7271,12 @@ msgid "Unsupported by %s."
 msgstr "%s द्वारा असमर्थित।"
 
 #: dialogs/dlgOptions/pnl_Player.js:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "System default"
-msgstr "डिफॉल्ट के लिए रीसेट करें"
+msgstr "सिस्टम डिफ़ॉल्ट"
 
 #: dialogs/dlgOptions/pnl_Player.js:16
-#, fuzzy
-#| msgid "Available"
 msgid "Unavailable"
-msgstr "उपलब्ध"
+msgstr "अनुपलब्ध"
 
 #: dialogs/dlgOptions/pnl_Search.js:9
 msgid "When typing in a view:"
@@ -7583,56 +7336,52 @@ msgstr "पृष्ठभूमि प्रक्रिया के रूप
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:8
 msgid "32-bit"
-msgstr ""
+msgstr "32-बिट"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:7
 msgid "64-bit"
-msgstr ""
+msgstr "64-बिट"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Included in playback chain"
-msgstr ""
+msgstr "प्लेबैक श्रृंखला में शामिल"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Excluded from playback chain"
-msgstr ""
+msgstr "प्लेबैक श्रृंखला से बाहर"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:349
-#, fuzzy
-#| msgid "Check"
 msgid "Checking"
-msgstr "जांचें"
+msgstr "जाँच हो रही है"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:351
 msgid "Missing"
-msgstr ""
+msgstr "गुम"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:355
-#, fuzzy
-#| msgid "Metadata"
 msgid "Metadata only"
-msgstr "मेटाडाटा"
+msgstr "केवल मेटाडेटा"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:358
 msgid ""
 "This plug-in is no longer available. Use Rescan to remove it from the "
 "catalog."
 msgstr ""
+"यह प्लग-इन अब उपलब्ध नहीं है। इसे कैटलॉग से निकालने के लिए 'दोबारा स्कैन करें' का प्रयोग करें"
+"।"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:360
 msgid "Checking plug-in availability"
-msgstr ""
+msgstr "प्लग-इन की उपलब्धता जाँची जा रही है"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:362
-#, fuzzy
-#| msgid "Plug-in %s could not be opened."
 msgid "Plug-in availability could not be determined"
-msgstr "प्लग - इन %s खोला नहीं जा सका|"
+msgstr "प्लग-इन की उपलब्धता निर्धारित नहीं की जा सकी"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:364
 msgid "This entry has metadata only and cannot participate in playback."
-msgstr ""
+msgstr "इस प्रविष्टि में केवल मेटाडेटा है और यह प्लेबैक में भाग नहीं ले सकती।"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:574 helpers/mediaSync.js:826
 #: helpers/mediaSync.js:3357
@@ -7640,112 +7389,94 @@ msgid "Scanning"
 msgstr "स्कैनिंग"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:617
-#, fuzzy
-#| msgid "Image location"
 msgid "VST3 scan locations"
-msgstr "छवि स्थान"
+msgstr "VST3 स्कैन स्थान"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:618
-#, fuzzy
-#| msgid "Scan the following locations for media: "
 msgid "Scan these locations for VST3 effects:"
-msgstr "मीडिया के लिए निम्न स्थान को स्कैन करें: "
+msgstr "VST3 इफ़ेक्ट के लिए इन स्थानों को स्कैन करें:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:718
 msgid "Vendor"
-msgstr ""
+msgstr "विक्रेता"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "faster"
 msgid "Poster"
-msgstr "तेज"
+msgstr "पोस्टर"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Backup"
 msgid "Backdrop"
-msgstr "बैकअप"
+msgstr "बैकड्रॉप"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Dinner"
 msgid "Banner"
-msgstr "रात्रिभोज"
+msgstr "बैनर"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Logout"
 msgid "Logo"
-msgstr "लॉगआउट"
+msgstr "लोगो"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Save thumbnail"
 msgid "Thumbnail"
-msgstr "थंबनेल सहेजें"
+msgstr "थंबनेल"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "&Clear"
 msgid "ClearArt"
-msgstr "&साफ"
+msgstr "ClearArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
 msgid "KeyArt"
-msgstr ""
+msgstr "KeyArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
-#, fuzzy
-#| msgid "Disc"
 msgid "DiscArt"
-msgstr "डिस्क"
+msgstr "DiscArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:36
 msgid "Movie"
-msgstr ""
+msgstr "फ़िल्म"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:50
 msgid "Landscape"
-msgstr ""
+msgstr "लैंडस्केप"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:96
-#, fuzzy
-#| msgid "Standard read"
 msgid "Standard artwork"
-msgstr "स्टैंडर्ड पढ़ें"
+msgstr "मानक कलाकृति"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:110
 msgid ""
 "This image format is not supported for external video artwork. Convert it to "
 "JPG or PNG."
 msgstr ""
+"यह छवि प्रारूप बाहरी वीडियो कलाकृति के लिए समर्थित नहीं है। इसे JPG या PNG में "
+"परिवर्तित करें।"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:124
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The converted artwork could not be saved."
-msgstr "लेआउट सेट नहीं किया जा सका।"
+msgstr "परिवर्तित कलाकृति सहेजी नहीं जा सकी।"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:139
 msgid "This artwork can be used by other videos in the same series or season."
 msgstr ""
+"इस कलाकृति का उपयोग उसी श्रृंखला या सीज़न के अन्य वीडियो भी कर सकते हैं।"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:166
 msgid ""
 "This artwork file will be deleted when the changes are saved. Do you want to "
 "proceed?"
 msgstr ""
+"परिवर्तन सहेजे जाने पर यह कलाकृति फ़ाइल हटा दी जाएगी। क्या आप आगे बढ़ना चाहते हैं?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:193
 msgid "Change the role and standard filename of this artwork?"
-msgstr ""
+msgstr "इस कलाकृति की भूमिका और मानक फ़ाइल नाम बदलें?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:215
 msgid "This artwork file is already listed."
-msgstr ""
+msgstr "यह कलाकृति फ़ाइल पहले से सूची में है।"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:631
 msgid ""
@@ -7831,14 +7562,12 @@ msgid "period"
 msgstr "समयसीमा"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:383
-#, fuzzy
-#| msgid "Playlist name"
 msgid "Invalid tag name."
-msgstr "प्लेलिस्ट नाम"
+msgstr "अमान्य टैग नाम।"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:388
 msgid "Invalid CUESHEET."
-msgstr ""
+msgstr "अमान्य CUESHEET।"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:716
 msgid "Tag name"
@@ -7852,6 +7581,7 @@ msgstr "टैग का नाम"
 #: dialogs/dlgTrackProperties/tabCustom.js:1074
 msgid "CUESHEET cannot be edited for more than one physical file at a time."
 msgstr ""
+"CUESHEET को एक साथ एक से अधिक भौतिक फ़ाइलों के लिए संपादित नहीं किया जा सकता।"
 
 #. do not save
 #: dialogs/dlgTrackProperties/tabCustom.js:782
@@ -7861,19 +7591,17 @@ msgstr "टैग मूल्य"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:787
 msgid "The native FLAC CUESHEET is read-only."
-msgstr ""
+msgstr "FLAC का अंतर्निहित CUESHEET केवल-पढ़ने योग्य है।"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:866
-#, fuzzy
-#| msgid "Tag name"
 msgid "Raw name"
-msgstr "टैग का नाम"
+msgstr "आंतरिक नाम"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:969
 msgid ""
 "Removing CUESHEET will remove the track segmentation after the source is "
 "reloaded."
-msgstr ""
+msgstr "CUESHEET हटाने पर स्रोत दोबारा लोड होने के बाद ट्रैक विभाजन हट जाएगा।"
 
 #: dialogs/dlgTrackProperties/tabDetails.js:116
 #: dialogs/dlgTrackProperties/tabDetails.js:118 helpers/mediaSync.js:2894
@@ -7886,10 +7614,8 @@ msgid "Not calculated"
 msgstr "गणना नहीं"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:277
-#, fuzzy
-#| msgid "Search results"
 msgid "Search canceled"
-msgstr "खोज परिणाम"
+msgstr "खोज रद्द की गई"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:296
 #: dialogs/dlgTrackProperties/tabLyrics.js:302
@@ -7930,80 +7656,73 @@ msgstr "जानकारी न दिखाएं"
 
 #. Settle every path, but only the current request may publish or clear the cache.
 #: helpers/albumIssues.js:2
-#, fuzzy
-#| msgid "Albums - compilation"
 msgid "Album Artist / compilation inconsistencies"
-msgstr "एल्बम्स - संकलन"
+msgstr "एल्बम कलाकार / संकलन विसंगतियां"
 
 #: helpers/albumIssues.js:2
 msgid ""
 "Albums possibly split across different Album Artists, or with compilation "
 "flag set on only some tracks."
 msgstr ""
+"ऐसे एल्बम जो संभवतः अलग-अलग एल्बम कलाकारों में बंटे हैं, या जिनके केवल कुछ ट्रैक पर संकलन फ़्लैग "
+"सेट है।"
 
 #: helpers/albumIssues.js:3
-#, fuzzy
-#| msgid "Collapse albums"
 msgid "Ungrouped albums"
-msgstr "एल्बम संकुचित करें"
+msgstr "असमूहीकृत एल्बम"
 
 #: helpers/albumIssues.js:3
 msgid "One album name split across different Album Artists."
-msgstr ""
+msgstr "एक ही एल्बम नाम अलग-अलग एल्बम कलाकारों में बंटा हुआ।"
 
 #: helpers/albumIssues.js:4
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent compilation flags"
-msgstr "असंगत कलाकृति"
+msgstr "असंगत संकलन फ़्लैग"
 
 #: helpers/albumIssues.js:4
 msgid "Albums with compilation flag set on some tracks but not others."
-msgstr ""
+msgstr "ऐसे एल्बम जिनके कुछ ट्रैक पर संकलन फ़्लैग सेट है और कुछ पर नहीं।"
 
 #: helpers/albumIssues.js:5
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Missing Album Artist"
-msgstr "एल्बम कलाकार"
+msgstr "गुम एल्बम कलाकार"
 
 #: helpers/albumIssues.js:5
 msgid "Tracks with an album name and no Album Artist."
-msgstr ""
+msgstr "ऐसे ट्रैक जिनमें एल्बम नाम है पर एल्बम कलाकार नहीं।"
 
 #: helpers/albumIssues.js:6
 msgid "Various Artists without compilation flag"
-msgstr ""
+msgstr "संकलन फ़्लैग के बिना विभिन्न कलाकार"
 
 #: helpers/albumIssues.js:6 helpers/albumIssues.js:318
 msgid ""
 "Tracks with Album Artist set to Various Artists and compilation flag not set."
 msgstr ""
+"ऐसे ट्रैक जिनका एल्बम कलाकार विभिन्न कलाकार पर सेट है और संकलन फ़्लैग सेट नहीं है।"
 
 #. The last consumer releases listeners, pending work and the cached native list.
 #. Observe once per generation, including when only the track view uses it.
 #: helpers/albumIssues.js:101 helpers/albumIssues.js:120 dblistutils.pas:2471
 msgid "Album detection did not complete."
-msgstr ""
+msgstr "एल्बम पहचान पूरी नहीं हुई।"
 
 #. also reloads the focused tree node and can overlap these two loads.
 #: helpers/albumIssues.js:314
 msgid "Possible album split across different Album Artists."
-msgstr ""
+msgstr "संभवतः एल्बम अलग-अलग एल्बम कलाकारों में बंटा हुआ है।"
 
 #: helpers/albumIssues.js:316
 msgid "Compilation flag is set on %d of %d tracks."
-msgstr ""
+msgstr "%d ट्रैक पर संकलन फ़्लैग सेट है (कुल %d में से)।"
 
 #: helpers/albumIssues.js:320
 msgid "Album Artist is missing on %d of %d tracks."
-msgstr ""
+msgstr "%d ट्रैक में एल्बम कलाकार नहीं है (कुल %d में से)।"
 
 #: helpers/albumIssues.js:324
-#, fuzzy
-#| msgid "Album Artists"
 msgid "Album Artist \"%s\": %d tracks."
-msgstr "एल्बम कलाकार"
+msgstr "एल्बम कलाकार \"%s\": %d ट्रैक।"
 
 #: helpers/artistDataSource.js:18
 msgid "artist info"
@@ -8324,40 +8043,42 @@ msgid ""
 "will be added separately from the original library entries. To preserve "
 "those entries, use Media Properties or Locate moved/missing files instead."
 msgstr ""
+"%s पर अभी कनेक्ट ड्राइव को नए स्थान के रूप में मॉनिटर करें? इसकी फ़ाइलें मूल लाइब्रेरी "
+"प्रविष्टियों से अलग जोड़ी जाएंगी। उन प्रविष्टियों को सुरक्षित रखने के लिए, इसके बजाय "
+"'मीडिया गुण' या 'हटी/गुम फाइलों का पता लगाएं' का उपयोग करें।"
 
 #: helpers/monitoringMedia.js:40
 msgid "The drive changed or is unavailable. Monitoring remains paused."
-msgstr ""
+msgstr "ड्राइव बदल गई है या अनुपलब्ध है। मॉनिटरिंग पॉज़ ही रहेगी।"
 
 #: helpers/monitoringMedia.js:47
 msgid "Monitored media at %s is missing. Monitoring is paused."
-msgstr ""
+msgstr "%s पर मॉनिटर किया गया मीडिया गुम है। मॉनिटरिंग पॉज़ की गई है।"
 
 #: helpers/monitoringMedia.js:49
 msgid ""
 "A different drive is connected at %s. Monitoring is paused to protect your "
 "existing library."
 msgstr ""
+"%s पर एक अलग ड्राइव कनेक्ट है। आपकी मौजूदा लाइब्रेरी की सुरक्षा के लिए मॉनिटरिंग पॉज़ की "
+"गई है।"
 
 #: helpers/monitoringMedia.js:51
 msgid "The library media for %s could not be identified. Monitoring is paused."
 msgstr ""
+"%s के लिए लाइब्रेरी मीडिया की पहचान नहीं की जा सकी। मॉनिटरिंग पॉज़ की गई है।"
 
 #: helpers/monitoringMedia.js:54
 msgid "Monitor this drive as a new location"
-msgstr ""
+msgstr "इस ड्राइव को नए स्थान के रूप में मॉनिटर करें"
 
 #: helpers/monitoringMedia.js:59
-#, fuzzy
-#| msgid "Image location"
 msgid "Check locations"
-msgstr "छवि स्थान"
+msgstr "स्थान जांचें"
 
 #: helpers/publisherDataSource.js:97
-#, fuzzy
-#| msgid "publisher"
 msgid "publisher info"
-msgstr "प्रकाशक"
+msgstr "प्रकाशक जानकारी"
 
 #: helpers/searchCommon.js:380
 msgid "Pairing"
@@ -8382,58 +8103,44 @@ msgstr ""
 "चुनें।"
 
 #: helpers/views.js:145
-#, fuzzy
-#| msgid "Lyricist"
 msgid "Lyricists"
 msgstr "गीतकार"
 
 #: helpers/views.js:146
-#, fuzzy
-#| msgid "Screenwriter"
 msgid "Screenwriters"
-msgstr "लिखनेवाला"
+msgstr "पटकथा लेखक"
 
 #: helpers/views.js:154
 msgid "Decades"
-msgstr ""
+msgstr "दशक"
 
 #: helpers/views.js:162 dialogs\dlgChooseFields.html:10
 msgid "File type"
 msgstr "फाइल टाइप"
 
 #: helpers/views.js:166
-#, fuzzy
-#| msgid "all episodes"
 msgid "all nodes"
-msgstr "सभी प्रकरणों"
+msgstr "सभी नोड्स"
 
 #: helpers/views.js:167 helpers/views.js:168
-#, fuzzy
-#| msgid "File list"
 msgid "This list"
-msgstr "फाइल की सूची"
+msgstr "यह सूची"
 
 #: helpers/views.js:170
 msgid "Wherever this custom view is used"
-msgstr ""
+msgstr "जहां भी यह कस्टम दृश्य उपयोग किया जाता है"
 
 #: helpers/views.js:172 dialogs\dlgOptions\pnl_Appearance.html:62
-#, fuzzy
-#| msgid "From other applications..."
 msgid "the entire application"
-msgstr "अन्य अनुप्रयोगों से..।"
+msgstr "पूरा एप्लिकेशन"
 
 #: helpers/views.js:174 dialogs\dlgOptions\pnl_Appearance.html:63
-#, fuzzy
-#| msgid "All Collections"
 msgid "all Collections"
 msgstr "सभी संग्रह"
 
 #: helpers/views.js:176
-#, fuzzy
-#| msgid "Configure Collections and nodes"
 msgid "the Collection: %s > all nodes"
-msgstr "संग्रह और नोड्स को कॉन्फ़िगर करें"
+msgstr "संग्रह: %s > सभी नोड्स"
 
 #. prepare innerplayer object
 #: helpers/views.js:182 Scripts/youtube/controls/youtubeWindow.js:463
@@ -8443,12 +8150,11 @@ msgstr "खोज परिणाम"
 #: helpers/waveformData.js:669
 msgid "Preview: The audio device is unavailable. It may be in exclusive use."
 msgstr ""
+"पूर्वावलोकन: ऑडियो डिवाइस अनुपलब्ध है। संभवतः यह एक्सक्लूसिव उपयोग में है।"
 
 #: helpers/waveformData.js:670
-#, fuzzy
-#| msgid "Level playback volume"
 msgid "Preview playback failed."
-msgstr "प्लेबैक वॉल्यूम स्तर"
+msgstr "पूर्वावलोकन प्लेबैक विफल।"
 
 #: Scripts/artAndDetailsLayout/controls/artWindow_add.js:6
 msgid "Side by side"
@@ -8479,22 +8185,16 @@ msgid "Select tracks to be updated"
 msgstr "उन ट्रैकों का चयन करें जिन्हें अपडेट किया जाना है"
 
 #: Scripts/export/actions_add.js:9
-#, fuzzy
-#| msgid "Country"
 msgid "Count"
-msgstr "देशीय"
+msgstr "गिनती"
 
 #: Scripts/export/actions_add.js:75
-#, fuzzy
-#| msgid "is not accessible"
 msgid "File is not accessible for writing"
-msgstr "सुलभ नहीं है"
+msgstr "फ़ाइल लिखने के लिए सुलभ नहीं है"
 
 #: Scripts/export/actions_add.js:76
-#, fuzzy
-#| msgid "portable"
 msgid "Export failed"
-msgstr "पोर्टेबल"
+msgstr "निर्यात विफल"
 
 #: Scripts/export/actions_add.js:151 Scripts/export/actions_add.js:171
 #: Scripts/export/actions_add.js:183
@@ -8541,14 +8241,12 @@ msgid "Select where to export all M3U files"
 msgstr "सभी M3U फाइलों को कहाँ निर्यात करना है, चुनें"
 
 #: Scripts/exportPlaylists/actions_add.js:60
-#, fuzzy
-#| msgid "Image search"
 msgid "Save hierarchy"
-msgstr "छवि खोज"
+msgstr "पदानुक्रम सहेजें"
 
 #: Scripts/exportPlaylists/actions_add.js:61
 msgid "Saves child playlists in subfolders"
-msgstr ""
+msgstr "उप-प्लेलिस्ट को सबफ़ोल्डरों में सहेजता है"
 
 #: Scripts/exportPodcasts/actions_add.js:2
 msgid "Export subscribed podcasts"
@@ -8720,10 +8418,8 @@ msgstr "सिंक रूट"
 #: Scripts/undockControls/actions_add.js:105
 #: Scripts/undockControls/actions_add.js:145
 #: Scripts/undockControls/controls/nowPlayingView_add.js:29
-#, fuzzy
-#| msgid "&Undo"
 msgid "Undock"
-msgstr "&पूर्ववत् करें"
+msgstr "अनडॉक करें"
 
 #: Scripts/vis_artwork/vis_artwork.js:32 MediaMonkeyApp.pas:15233
 #: dialogs\dlgConvertFormat.html:31
@@ -8737,56 +8433,44 @@ msgid "Background"
 msgstr "पृष्ठभूमि"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "artwork"
 msgid "Blurred artwork"
-msgstr "कलाकृति"
+msgstr "धुंधली कलाकृति"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Artwork only"
 msgid "Artwork colors"
-msgstr "केवल कलाकृति"
+msgstr "कलाकृति के रंग"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
 msgid "Solid color"
-msgstr ""
+msgstr "ठोस रंग"
 
 #: Scripts/vis_artwork/vis_artwork.js:93
 msgid "Fill area (crop artwork)"
-msgstr ""
+msgstr "क्षेत्र भरें (कलाकृति क्रॉप करें)"
 
 #: Scripts/vis_artwork/vis_artwork.js:95
-#, fuzzy
-#| msgid "In progress"
 msgid "Show progress"
-msgstr "प्रगति में"
+msgstr "प्रगति दिखाएं"
 
 #: Scripts/vis_artwork/vis_artwork.js:103
-#, fuzzy
-#| msgid "Collapse"
 msgid "Elapsed"
-msgstr "संक्षेप करें"
+msgstr "बीता हुआ"
 
 #: Scripts/vis_artwork/vis_artwork.js:104
-#, fuzzy
-#| msgid "Remaining time"
 msgid "Remaining"
-msgstr "शेष समय"
+msgstr "शेष"
 
 #: Scripts/vis_goom/vis_goom.js:158
 msgid "Goom engine render failed"
-msgstr ""
+msgstr "Goom इंजन रेंडर विफल"
 
 #: Scripts/vis_goom/vis_goom.js:381
 msgid "Goom engine failed to initialize"
-msgstr ""
+msgstr "Goom इंजन आरंभ नहीं हो सका"
 
 #: Scripts/vis_goom/dialogs/dlgGoomConfig.js:15
-#, fuzzy
-#| msgid "&Visualization"
 msgid "Goom visualization"
-msgstr "&विज़ुअलाइज़ेशन"
+msgstr "Goom विज़ुअलाइज़ेशन"
 
 #: Scripts/vis_milkshake/vis_milkshake.js:142
 msgid "Milkshake requires Hardware Acceleration to be enabled"
@@ -8832,6 +8516,7 @@ msgstr "सभी शैलियों"
 #: AutoOrganize.pas:1455 MediaManage.pas:3250
 msgid "Some external video metadata files could not be moved along with %s."
 msgstr ""
+"कुछ बाहरी वीडियो मेटाडेटा फ़ाइलें %s के साथ स्थानांतरित नहीं की जा सकीं।"
 
 #: AutoOrganize.pas:1590
 msgid "All Collections"
@@ -8843,15 +8528,13 @@ msgstr "सभी प्लेलिस्ट"
 
 #. No queue, file or metadata lock is held while building/showing the log.
 #: BackgroundStuff.pas:230
-#, fuzzy
-#| msgid "There was a problem downloading the following file(s):"
 msgid "There was a problem updating tags for the following files:"
-msgstr "निम्न फ़ाइल (ओं) को डाउनलोड करने में कोई समस्या थी:"
+msgstr "निम्नलिखित फ़ाइलों के टैग अपडेट करते समय समस्या हुई:"
 
 #. Translation and exception handling must run outside the admission lock.
 #: BackgroundStuff.pas:345
 msgid "The application is closing. Changes were not saved."
-msgstr ""
+msgstr "ऐप्लिकेशन बंद हो रहा है। परिवर्तन सहेजे नहीं गए।"
 
 #: BackgroundStuff.pas:1424
 msgid "%d files to be tagged"
@@ -8864,6 +8547,8 @@ msgid ""
 "Metadata changes were requested while closing. Closing was canceled; please "
 "save your changes again."
 msgstr ""
+"बंद करते समय मेटाडेटा परिवर्तनों का अनुरोध किया गया। बंद करना रद्द कर दिया गया; कृपया "
+"अपने परिवर्तन फिर से सहेजें।"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. The transaction is still owned by another task.
@@ -8876,6 +8561,8 @@ msgid ""
 "The library database could not be saved. Closing was canceled; changes "
 "remain queued."
 msgstr ""
+"लाइब्रेरी डेटाबेस सहेजा नहीं जा सका। बंद करना रद्द कर दिया गया; परिवर्तन अभी भी कतार "
+"में हैं।"
 
 #. Missing consent must preserve the queued changes.
 #: BaseApp.pas:9161
@@ -8883,11 +8570,13 @@ msgid ""
 "Some tag changes could not be saved to the files. Retry, or ignore them and "
 "close?"
 msgstr ""
+"कुछ टैग परिवर्तन फ़ाइलों में सहेजे नहीं जा सके। 'पुन: प्रयास' करें, या उनकी 'उपेक्षा' करके बंद "
+"करें?"
 
 #. Discard is reachable only through the explicit Ignore choice.
 #: BaseApp.pas:9179
 msgid "Closing canceled."
-msgstr ""
+msgstr "बंद करना रद्द किया गया।"
 
 #. also releases this wait as soon as the background work settles.
 #: BaseApp.pas:9380
@@ -8899,6 +8588,8 @@ msgid ""
 "Saving tags to files is disabled. Click Enable to write these changes to the "
 "affected files."
 msgstr ""
+"फ़ाइलों में टैग सहेजना अक्षम है। प्रभावित फ़ाइलों में ये परिवर्तन लिखने के लिए 'सक्षम' पर क्लिक "
+"करें।"
 
 #. we don't know parent playlist id yet
 #: BaseMedia.pas:4904 Importers.pas:152 M3Umanage.pas:627 MP3Utils.pas:1856
@@ -8936,39 +8627,33 @@ msgid "Please try again later."
 msgstr "कृपया बाद में पुनः प्रयास करें।"
 
 #: CDDBUtils.pas:448
-#, fuzzy
-#| msgid "The feed is no longer available"
 msgid "The service is temporarily unavailable."
-msgstr "फ़ीड अब उपलब्ध नहीं है"
+msgstr "सेवा अस्थायी रूप से अनुपलब्ध है।"
 
 #: CDDBUtils.pas:450
 msgid "The service is receiving too many requests."
-msgstr ""
+msgstr "सेवा को बहुत अधिक अनुरोध मिल रहे हैं।"
 
 #: CDDBUtils.pas:453
-#, fuzzy
-#| msgid "The server is not running"
 msgid "The server did not respond in time."
-msgstr "सर्वर चालू नहीं है"
+msgstr "सर्वर ने समय पर जवाब नहीं दिया।"
 
 #: CDDBUtils.pas:457
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not connect to the server."
-msgstr "आवश्यक गति सेट नहीं की जा सकी"
+msgstr "सर्वर से कनेक्ट नहीं किया जा सका।"
 
 #: CDDBUtils.pas:458
 msgid "Check your internet connection and try again."
-msgstr ""
+msgstr "अपना इंटरनेट कनेक्शन जांचें और पुन: प्रयास करें।"
 
 #: CDDBUtils.pas:461
 msgid "The server returned incomplete or invalid information."
-msgstr ""
+msgstr "सर्वर ने अधूरी या अमान्य जानकारी लौटाई।"
 
 #. Toasts render HTML. Escape translated text and server names before adding markup.
 #: CDDBUtils.pas:468
 msgid "Could not retrieve CD information from %s."
-msgstr ""
+msgstr "%s से सीडी की जानकारी प्राप्त नहीं की जा सकी।"
 
 #: CDDBUtils.pas:893 CDDBUtils.pas:1375
 msgid "Retrieving result %d of %d"
@@ -8987,20 +8672,16 @@ msgid "The media for the Freedb query is unavailable."
 msgstr "Freedb क्वेरी के लिए मीडिया अनुपलब्ध है|"
 
 #: CDDBUtils.pas:2384
-#, fuzzy
-#| msgid "Please select an Audio CD before requesting information from Freedb."
 msgid "Please select an audio CD before requesting information from Freedb."
-msgstr "Freedb से जानकारी अनुरोध करने से पहले एक ऑडियो सीडी का चयन करें|"
+msgstr "Freedb से जानकारी का अनुरोध करने से पहले कृपया कोई ऑडियो सीडी चुनें।"
 
 #: CDDBUtils.pas:2401
 msgid "Requesting information for %s (%d of %d)"
 msgstr "%s के लिए जानकारी का अनुरोध (%d का %d)"
 
 #: CDDBUtils.pas:2449 CDDBUtils.pas:2474
-#, fuzzy
-#| msgid "This Audio CD was not found in Freedb."
 msgid "This audio CD was not found in Freedb."
-msgstr "इस ऑडियो सीडी freedb में नहीं मिला था|"
+msgstr "यह ऑडियो सीडी Freedb में नहीं मिली।"
 
 #. not found
 #: CDUtils.pas:1594 CDUtils.pas:1597 CDUtils.pas:1600 CDUtils.pas:1607
@@ -9218,10 +8899,8 @@ msgid "Inconsistent Artwork"
 msgstr "असंगत कलाकृति"
 
 #: dblistutils.pas:2599
-#, fuzzy
-#| msgid "Unknown Series"
 msgid "Unknown Synced Lyrics"
-msgstr "अज्ञात श्रृंखला"
+msgstr "अज्ञात सिंक किए गए बोल"
 
 #: dblistutils.pas:2600
 msgid "Multiple Artist Albums"
@@ -9277,16 +8956,12 @@ msgstr "अज्ञात गुणवत्ता"
 
 #. BPS was added in the past, check a offer rescan
 #: DBStructure.pas:672 DBStructure.pas:1716
-#, fuzzy
-#| msgid ""
-#| "This version of MediaMonkey supports new tag(s) (%s). Would you like to "
-#| "rescan files now in order to read these tags?"
 msgid ""
 "This version of MediaMonkey supports the following new tags: %s. Would you "
 "like to rescan files now to read these tags?"
 msgstr ""
-"मीडिया मंकी का यह संस्करण नया टैग(एस) (%s) समर्थन करता है। क्या आप इन टैग्स को पढ़ने के "
-"लिए फाइलों को फिर से स्कैन करना चाहेंगे?"
+"MediaMonkey का यह संस्करण निम्नलिखित नए टैग का समर्थन करता है: %s। क्या आप इन टैग को "
+"पढ़ने के लिए अभी फ़ाइलों को दोबारा स्कैन करना चाहेंगे?"
 
 #. in order to skip all -- when user canceled DB upgrade
 #: DBStructure.pas:1163
@@ -9339,17 +9014,13 @@ msgstr ""
 "क्या आप सुनिश्चित हैं कि आप इस प्रोफाइल को उसके डिफ़ॉल्ट सेटिंग्स में रीसेट करना चाहते हैं?"
 
 #: Devices.pas:7916
-#, fuzzy
-#| msgid "downloading"
 msgid "Downloading"
 msgstr "डाउनलोड हो रहा है"
 
 #. delete the old one
 #: Devices.pas:7930 Devices.pas:7952
-#, fuzzy
-#| msgid "Exporting"
 msgid "Extracting"
-msgstr "निर्यात हो रहा है"
+msgstr "एक्सट्रैक्ट हो रहा है"
 
 #: Devices.pas:9192
 msgid "The device '%s' cannot be stopped now as it appears to be in use."
@@ -9425,10 +9096,8 @@ msgid "File %s is not supported by the device"
 msgstr "फाइल %s डिवाइस के द्वारा समर्थित नहीं है"
 
 #: Devices.pas:16115
-#, fuzzy
-#| msgid "Select image files"
 msgid "Deleting files on \"%s\""
-msgstr "छवि फ़ाइलें चुनें"
+msgstr "\"%s\" पर फ़ाइलें हटा रहा है"
 
 #. no track being converted, see the tracks being downloaded from cloud
 #: Devices.pas:16167
@@ -9441,10 +9110,8 @@ msgid "Conversion of file %s failed"
 msgstr "फ़ाइल %s का रूपांतरण"
 
 #: ebur128.pas:165
-#, fuzzy
-#| msgid "%s cannot be reached"
 msgid "%s cannot be loaded"
-msgstr "%s तक नहीं पहुंचा जा सकता है"
+msgstr "%s लोड नहीं किया जा सकता"
 
 #: ErrHandlers.pas:118
 msgid "File %s is read-only. Do you want to change it?"
@@ -9496,26 +9163,16 @@ msgid "Result"
 msgstr "परिणाम"
 
 #: ErrHandlers.pas:390
-#, fuzzy
-#| msgid ""
-#| "One or more tracks could not be ripped or verified. Select track(s) you "
-#| "wish to retry:"
 msgid "One or more tracks could not be ripped or verified."
-msgstr ""
-"एक या एक से अधिक ट्रैक को रिप या सत्यापित नहीं किया जा सका। पुनः प्रयास करने के लिए "
-"ट्रैक (ओं) का चयन करें:"
+msgstr "एक या अधिक ट्रैक रिप या सत्यापित नहीं किए जा सके।"
 
 #: ErrHandlers.pas:391
-#, fuzzy
-#| msgid "There was a problem ripping or verifying the following track(s):"
 msgid "There was a problem ripping or verifying the following files:"
-msgstr "निम्न ट्रैक (ओं) को रिपिंग या सत्यापित करने में एक समस्या थी:"
+msgstr "निम्नलिखित फ़ाइलों को रिप या सत्यापित करते समय समस्या हुई:"
 
 #: ErrHandlers.pas:392
-#, fuzzy
-#| msgid "Select the folders you want to scan for media files:"
 msgid "Select the tracks you want to retry:"
-msgstr "मीडिया फाइलों के लिए स्कैन करने के लिए फ़ोल्डर्स चुनें:"
+msgstr "वे ट्रैक चुनें जिन्हें आप पुन: प्रयास करना चाहते हैं:"
 
 #: ErrHandlers.pas:393
 msgid ""
@@ -9655,20 +9312,16 @@ msgid "Sync device"
 msgstr "सिंक डिवाइस"
 
 #: FileAssoc.pas:843
-#, fuzzy
-#| msgid "Play Audio CD"
 msgid "Play audio CD"
-msgstr "ऑडियो सीडी प्ले"
+msgstr "ऑडियो सीडी चलाएं"
 
 #: FileAssoc.pas:844
 msgid "Burn CD/DVD/BD"
 msgstr "सीडी/डीवीडी/बीडी बर्न"
 
 #: FileAssoc.pas:846
-#, fuzzy
-#| msgid "Rip Audio CD"
 msgid "Rip audio CD"
-msgstr "चीर ऑडियो सीडी"
+msgstr "ऑडियो सीडी रिप करें"
 
 #: FileAssoc.pas:848
 msgid "&Install MediaMonkey package"
@@ -9969,10 +9622,8 @@ msgstr "प्लेबैक विफल रहा: %s सुलभ नही�
 
 #. The helper is gone after the failed seek, but the file can still play from the beginning.
 #: FullPlayer.pas:5961
-#, fuzzy
-#| msgid "Seek bar"
 msgid "Seek failed"
-msgstr "सीक बार"
+msgstr "सीक विफल"
 
 #. and DLL diagnostics in the log while presenting the source's reason.
 #: FullPlayer.pas:5984 FullPlayer.pas:5997
@@ -10024,22 +9675,17 @@ msgstr ""
 "सूची में परिवर्तनों को उलटें।"
 
 #: FullPlayer.pas:10140
-#, fuzzy
-#| msgid ""
-#| "File %s is now playing. Deleting it will interrupt playback. Are you sure "
-#| "you want to delete it?"
 msgid ""
 "File %s is now playing. Removing it from the Playing list will interrupt "
 "playback. Are you sure you want to proceed?"
 msgstr ""
-"फाइल %s अब खेल रहा है. इसे हटाने से प्लेबैक बीच में होगा| क्या आप इसे हटाना चाहते हैं?"
+"फ़ाइल %s अभी चल रही है। इसे 'बज रहा' सूची से निकालने पर प्लेबैक बाधित होगा। क्या आप "
+"वाकई आगे बढ़ना चाहते हैं?"
 
 #. prepare audio streams menu
 #: FullPlayer.pas:11160
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey is unable to switch audio streams."
-msgstr "MediaMonkey उपशीर्षक दिखाने में असमर्थ है|"
+msgstr "MediaMonkey ऑडियो स्ट्रीम नहीं बदल सकता।"
 
 #: FullPlayer.pas:11792
 msgid "Computing waveform for file %s"
@@ -10244,7 +9890,7 @@ msgstr ""
 #. Keep the sequence on this browser window so renderer reloads start fresh.
 #: HTMLWindow.pas:8045 HTMLWindow_OSX.pas:1173
 msgid "Ready to play"
-msgstr ""
+msgstr "चलाने के लिए तैयार"
 
 #. Do not show this message while the application is launching.
 #: HTMLWindow.pas:15986
@@ -10260,16 +9906,12 @@ msgid "Alert"
 msgstr "अलर्ट"
 
 #: HTMLWindow_OSX.pas:845 HTMLWindow_OSX.pas:850
-#, fuzzy
-#| msgid "Player controls"
 msgid "Player options"
-msgstr "प्लेयर नियंत्रण"
+msgstr "प्लेयर विकल्प"
 
 #: HTMLWindow_OSX.pas:853
-#, fuzzy
-#| msgid "Minimize to MiniPlayer"
 msgid "Minimize to miniplayer"
-msgstr "मिनी प्लेयर को छोटा करें"
+msgstr "मिनीप्लेयर में छोटा करें"
 
 #: Importers.pas:234
 msgid ""
@@ -10320,7 +9962,7 @@ msgstr "प्लेलिस्ट्स संसाधित कर रहा
 
 #: MacNetworkSmbDiscovery.pas:355
 msgid "Refresh after connecting to the network source"
-msgstr ""
+msgstr "नेटवर्क स्रोत से कनेक्ट करने के बाद ताज़ा करें"
 
 #: MaskHelper.pas:3275 ResStrings.pas:545
 msgid "Auto Number"
@@ -10397,7 +10039,7 @@ msgstr "छोड़ा गया#"
 #. This is a special case, the file isn't part of the filesystem, but can be downloaded from device using one of our device plug-ins
 #: MediaManage.pas:3281
 msgid "Some external video metadata files could not be copied with %s."
-msgstr ""
+msgstr "कुछ बाहरी वीडियो मेटाडेटा फ़ाइलें %s के साथ कॉपी नहीं की जा सकीं।"
 
 #: MediaManage.pas:3328
 msgid "An error occured while moving file %s to %s. Do you want to try again?"
@@ -10452,7 +10094,7 @@ msgstr "फ़ोल्डर \"%s\" बनाते समय विफल"
 
 #: MediaMonkeyApp.pas:8040
 msgid "Remove & rewrite tags & artwork"
-msgstr ""
+msgstr "टैग और कलाकृति निकालें और दोबारा लिखें"
 
 #. suppress calling handleUnusedItems with notifyCommonChange, will be called once at the end
 #: MediaMonkeyApp.pas:8443 MediaMonkeyApp.pas:8447
@@ -10589,21 +10231,17 @@ msgstr "प्लेलिस्ट %s को अपडेट करते स�
 #. Programmer's name for it: SUnbalancedOperation
 #: MMCollections.pas:32
 msgid "Unbalanced call to BeginUpdate/EndUpdate"
-msgstr ""
+msgstr "BeginUpdate/EndUpdate को असंतुलित कॉल"
 
 #. Programmer's name for it: SGenericItemNotFound
 #: MMCollections.pas:33
-#, fuzzy
-#| msgid "not found!"
 msgid "Item not found"
-msgstr "नहीं मिला!"
+msgstr "आइटम नहीं मिला"
 
 #. Programmer's name for it: SGenericDuplicateItem
 #: MMCollections.pas:34
-#, fuzzy
-#| msgid "Duplicate Titles"
 msgid "Duplicates not allowed"
-msgstr "टाइटल डुप्लिकेट"
+msgstr "डुप्लिकेट की अनुमति नहीं है"
 
 #: MP3Manage.pas:449
 msgid "Compatible: CBR   96 kbps - Fair Quality"
@@ -10659,10 +10297,8 @@ msgid "Updating file %d of %d."
 msgstr "अपडेट फाइल कर रहा है %d की %d"
 
 #: MP3Utils.pas:1770
-#, fuzzy
-#| msgid "Updating file %d of %d."
 msgid "Updating file creation date"
-msgstr "अपडेट फाइल कर रहा है %d की %d"
+msgstr "फ़ाइल निर्माण तारीख अपडेट हो रही है"
 
 #. fail of this isn't a reason for terminating scanning
 #: MP3Utils.pas:1960 MP3Utils.pas:3948 MP3Utils.pas:3971
@@ -10695,6 +10331,7 @@ msgid ""
 "Tag update failed: external video metadata for %s could not be safely "
 "updated."
 msgstr ""
+"टैग अपडेट विफल: %s का बाहरी वीडियो मेटाडेटा सुरक्षित रूप से अपडेट नहीं किया जा सका।"
 
 #. wrong file format, no neeed for next attempt
 #: MP3Utils.pas:4945
@@ -10703,22 +10340,16 @@ msgstr "टैग अपडेट विफल: %s में गलत प्र
 
 #. Repeat in case the track is only temporarily locked.
 #: MP3Utils.pas:5053
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Tag removal failed: %s is inaccessible."
-msgstr "टैग अपडेट विफल: %s सुलभ नहीं है।"
+msgstr "टैग हटाना विफल: %s सुलभ नहीं है।"
 
 #: MP3Utils.pas:5066
-#, fuzzy
-#| msgid "Tag update failed: %s has wrong format."
 msgid "Tag removal failed: %s has an invalid format."
-msgstr "टैग अपडेट विफल: %s में गलत प्रारूप है।"
+msgstr "टैग हटाना विफल: %s का प्रारूप अमान्य है।"
 
 #: MP3Utils.pas:5114
-#, fuzzy
-#| msgid "Removing %s tags %d of %d (%s)"
 msgid "Removing tags %d of %d (%s)"
-msgstr "हटा रहा है %s टैग%d की %d (%s)"
+msgstr "टैग निकाल रहा है %d/%d (%s)"
 
 #. No need to check
 #: MP3Utils.pas:5198
@@ -10743,10 +10374,8 @@ msgid "trial-expired"
 msgstr "परीक्षण समाप्त हो गई है"
 
 #: MusicUtils.pas:541 MusicUtils.pas:588
-#, fuzzy
-#| msgid "Calculating signatures..."
 msgid "Calculating hash/fingerprint..."
-msgstr "हस्ताक्षर गिना जा रहा है ..."
+msgstr "हैश/फिंगरप्रिंट की गणना हो रही है..।"
 
 #: MusicUtils.pas:992 Utils.pas:4610
 msgid "Yesterday"
@@ -10961,10 +10590,8 @@ msgid "It does not seem to be an OPML directory."
 msgstr "यह एक OPML निर्देशिका होना प्रतीत नहीं होता|"
 
 #: PodcastManage.pas:2982
-#, fuzzy
-#| msgid "Unsupported by %s."
 msgid "Unsupported file type"
-msgstr "%s द्वारा असमर्थित।"
+msgstr "असमर्थित फ़ाइल प्रकार"
 
 #. eliminate the word
 #. Replace OR operator by ; (it has the same meaning)
@@ -11048,11 +10675,11 @@ msgstr "< (पहले घंटे)"
 #. Regular playlist membership is stored directly in PlaylistSongs.
 #: QueryManage.pas:4779
 msgid "is any static playlist"
-msgstr ""
+msgstr "कोई भी स्थिर प्लेलिस्ट है"
 
 #: QueryManage.pas:4790
 msgid "is not any static playlist"
-msgstr ""
+msgstr "कोई भी स्थिर प्लेलिस्ट नहीं है"
 
 # #-#-#-#-#  htmladd.po (PACKAGE VERSION)  #-#-#-#-#
 # temporarily added here
@@ -11181,7 +10808,7 @@ msgstr ""
 
 #: RegManage.pas:638
 msgid "Your license is for a different product."
-msgstr ""
+msgstr "आपका लाइसेंस किसी अन्य उत्पाद के लिए है।"
 
 #: RegManage.pas:639
 msgid "Activation failed"
@@ -11341,10 +10968,8 @@ msgid "Analyzing volume"
 msgstr "वॉल्यूम का विश्लेषण कर रहा है"
 
 #: ResStrings.pas:566
-#, fuzzy
-#| msgid "No Audio CD was found. Please insert a CD."
 msgid "No audio CD was found. Please insert a CD."
-msgstr "कोई ऑडियो सीडी पाया गया था| एक सीडी डालें|"
+msgstr "कोई ऑडियो सीडी नहीं मिली। कृपया सीडी डालें।"
 
 #: ResStrings.pas:568
 msgid "Table of Contents of CD-ROM %s: was not read successfully."
@@ -11498,42 +11123,39 @@ msgstr "MediaMonkey प्लेयर"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1738
-#, fuzzy
-#| msgid "Reset settings"
 msgid "Cannot reset settings."
-msgstr "सेटिंग्स रीसेट करें"
+msgstr "सेटिंग्स रीसेट नहीं की जा सकीं।"
 
 #: Settings.pas:3482
 msgid ""
 "A backup of this installation was found. Do you want to restore the database "
 "and settings from it?"
 msgstr ""
+"इस इंस्टॉलेशन का बैकअप मिला है। क्या आप इससे डेटाबेस और सेटिंग्स पुनर्स्थापित करना चाहते हैं?"
 
 #: Settings.pas:3484
-#, fuzzy
-#| msgid ""
-#| "Do you want to use the database and settings from an existing "
-#| "installation of MediaMonkey?"
 msgid "Do you want to restore the database and settings from a backup?"
-msgstr ""
-"क्या आप मीडिया मंकी की मौजूदा स्थापना से डाटाबेस और सेटिंग्स को उपयोग करना चाहते हैं?"
+msgstr "क्या आप बैकअप से डेटाबेस और सेटिंग्स पुनर्स्थापित करना चाहते हैं?"
 
 #: Settings.pas:3510
 msgid ""
 "Restore database and settings from %s? This will replace the current "
 "database and settings."
 msgstr ""
+"%s से डेटाबेस और सेटिंग्स पुनर्स्थापित करें? इससे वर्तमान डेटाबेस और सेटिंग्स बदल दी जाएंगी।"
 
 #. Programming errors must retain their original exception and stack.
 #: Settings.pas:3553
 msgid "Cannot load settings from %s."
-msgstr ""
+msgstr "%s से सेटिंग्स लोड नहीं की जा सकीं।"
 
 #: Settings.pas:3559
 msgid ""
 "Click Retry to read the file again, or Cancel to restore from a backup or "
 "exit."
 msgstr ""
+"फ़ाइल को दोबारा पढ़ने के लिए 'पुन: प्रयास' क्लिक करें, या बैकअप से पुनर्स्थापित करने अथवा "
+"बाहर निकलने के लिए 'रद्द करें' क्लिक करें।"
 
 #: Shutdowner.pas:172
 msgid "Your computer is going to shutdown"
@@ -11644,10 +11266,8 @@ msgid "The %s player is turned off or inaccessible."
 msgstr "%s प्लेयर बंद कर दिया है या दुर्गम है|"
 
 #: UpNp.pas:9703
-#, fuzzy
-#| msgid "Buffering on"
 msgid "Buffering"
-msgstr "बफ़रिंग चालू है"
+msgstr "बफ़र हो रहा है"
 
 #: UpNp.pas:9901
 msgid "Multi-zone"
@@ -11679,14 +11299,12 @@ msgid "The link/URL entered does not point to a media server device"
 msgstr "दर्ज किया गया लिंक/यूआरएल एक मीडिया सर्वर डिवाइस को इंगित नहीं करता"
 
 #: UpNp.pas:12124
-#, fuzzy
-#| msgid "Play"
 msgid "AirPlay"
-msgstr "प्ले"
+msgstr "AirPlay"
 
 #: UpNp.pas:12124
 msgid "Select one or more AirPlay speakers."
-msgstr ""
+msgstr "एक या अधिक AirPlay स्पीकर चुनें।"
 
 #: UpNp.pas:13828
 msgid "Playing to %s has failed"
@@ -11801,10 +11419,8 @@ msgstr ""
 "कंप्यूटर सिस्टम से हटाना चाहेंगे।"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:15
-#, fuzzy
-#| msgid "Confirm desired options on removal of files from the 'Playing' list"
 msgid "Confirm removal of currently playing file from the 'Playing' list"
-msgstr "'बजाना' सूची से फ़ाइलों को हटाने पर वांछित विकल्पों की पुष्टि करें"
+msgstr "अभी चल रही फ़ाइल को 'बज रहा' सूची से निकालने की पुष्टि करें"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:22
 msgid "Applies the changes made to an existing Hotkey entry"
@@ -11826,18 +11442,14 @@ msgstr ""
 "मामले में 'फ़ाइलनाम + पथ', निर्देशिका संरचना का आयोजन बेहतर परिणाम निकलेगा|"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:2
-#, fuzzy
-#| msgid ""
-#| "If enabled, will prompt for a password when attempting to exit Party Mode."
 msgid ""
 "If enabled, will prompt for a password when attempting to exit Party mode."
-msgstr "यदि सक्षम किया गया, तो पार्टी मोड से बाहर निकलते समय पासवर्ड के लिए संकेत देगा।"
+msgstr ""
+"यदि सक्षम है, तो पार्टी मोड से बाहर निकलने का प्रयास करने पर पासवर्ड पूछा जाएगा।"
 
 #: dialogs\dlgOptions\pnl_Player.html:50
-#, fuzzy
-#| msgid "Volume"
 msgid "Volume:"
-msgstr "खंड"
+msgstr "वॉल्यूम:"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:21
 msgid "ID3v2 text encoding:"
@@ -11848,10 +11460,8 @@ msgid "ID3v2.3 tags"
 msgstr "आईडी3v2.3 टैग्स"
 
 #: controls\barGraph.html:8
-#, fuzzy
-#| msgid "period"
 msgid "Period"
-msgstr "समयसीमा"
+msgstr "अवधि"
 
 #: controls\devicesView.html:15
 msgid "Add"
@@ -11895,10 +11505,8 @@ msgid "Confirm All"
 msgstr "सभी की पुष्टि करें"
 
 #: dialogs\dlgCollectionOptions.html:21
-#, fuzzy
-#| msgid "Content"
 msgid "Content type"
-msgstr "सामग्री"
+msgstr "सामग्री प्रकार"
 
 #: dialogs\dlgConvertFormat.html:38
 msgid "Rip type"
@@ -11911,10 +11519,8 @@ msgstr ""
 "परिभाषित करता है हैं कि कितने नए एपिसोड पता चला रहे हैं नए एपिसोड डाउनलोड कर रहे"
 
 #: dialogs\dlgRemoveDuplicates.html:15
-#, fuzzy
-#| msgid "Small"
 msgid "all"
-msgstr "छोटा"
+msgstr "सभी"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:15
 msgid "Causes the Hotkey to function even when MediaMonkey isn't in focus"
@@ -11940,7 +11546,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:26
 msgid "MediaMonkey will recommend images closest to the chosen size"
-msgstr ""
+msgstr "MediaMonkey चुने गए आकार के सबसे निकट वाली छवियों की अनुशंसा करेगा"
 
 #: dialogs\dlgOptions\pnl_Performance.html:31
 msgid "Lower"
@@ -11974,17 +11580,15 @@ msgstr ""
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:14
 msgid "100px - 1440px"
-msgstr ""
+msgstr "100px - 1440px"
 
 #: controls\windowtitle.html:17
 msgid "Restore window"
 msgstr "विंडो पुनर्स्थापित करें"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:15
-#, fuzzy
-#| msgid "Remove artwork from tags if larger than:"
 msgid "Remove artwork from file folders if larger than:"
-msgstr "टैग से कलाकृति निकालें बड़ा की तुलना में अगर:"
+msgstr "फ़ाइल फ़ोल्डरों से कलाकृति निकालें, यदि इससे बड़ी हो:"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:29
 msgid "Max. resolution"
@@ -12022,13 +11626,14 @@ msgstr ""
 
 #: dialogs\dlgManageArtwork.html:12
 msgid "Remove external images if a tagged image exists"
-msgstr ""
+msgstr "टैग में छवि मौजूद होने पर बाहरी छवियाँ निकालें"
 
 #: dialogs\dlgPadNumbersWithZeros.html:9
 msgid ""
 "Pad number fields (Track #, Disc #) with leading zeros to make all numbers "
 "the same length."
 msgstr ""
+"सभी संख्याओं की लंबाई एक समान करने के लिए संख्या क्षेत्रों (ट्रैक #, डिस्क #) में आगे शून्य जोड़ें।"
 
 #: dialogs\dlgSleep.html:28
 msgid "Action at end:"
@@ -12055,10 +11660,8 @@ msgid "Only for files with changed timestamp or size"
 msgstr "केवल उन फ़ाइलों के लिए जिनका टाइमस्टैम्प या आकार बदला हुआ है"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:18
-#, fuzzy
-#| msgid "This locks the current configuration of Party Mode."
 msgid "This locks the current configuration of Party mode."
-msgstr "यह ताले पार्टी मोड के मौजूदा विन्यास"
+msgstr "यह पार्टी मोड के वर्तमान कॉन्फ़िगरेशन को लॉक करता है।"
 
 #: dialogs\dlgOptions\pnl_Performance.html:18
 msgid "Volume analysis"
@@ -12066,10 +11669,8 @@ msgstr "वॉल्यूम विश्लेषण"
 
 # string till 5.0.2 version only
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
-#, fuzzy
-#| msgid "Disable crossfading"
 msgid "Smart crossfading"
-msgstr "क्रॉसफेडिंग अक्षम करें"
+msgstr "स्मार्ट क्रॉसफेडिंग"
 
 #: dialogs\dlgOptions\pnl_Search.html:10
 msgid "Show results only after pressing ENTER"
@@ -12108,10 +11709,8 @@ msgid "1 week"
 msgstr "1 सप्ताह"
 
 #: dialogs\dlgRemoveDuplicates.html:43
-#, fuzzy
-#| msgid "Format on the target"
 msgid "Formats, in this order:"
-msgstr "लक्ष्य पर स्वरूप"
+msgstr "प्रारूप, इस क्रम में:"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:9
 msgid "Confirm desired options on removal of files from Playlist"
@@ -12122,12 +11721,6 @@ msgid "Check for updates (when connected)"
 msgstr "(जब जुड़ा) अद्यतन देखें"
 
 #: dialogs\dlgOptions\pnl_Library.html:76
-#, fuzzy
-#| msgid ""
-#| "This creates a digital signature, for the audio content of each track "
-#| "(tags are ignored), so that each track can be uniquely identified. If any "
-#| "two tracks are duplicates (i.e. they have matching signatures) they will "
-#| "appear in the Files to Edit - Duplicate Content view."
 msgid ""
 "This creates a digital signature (hash) of the audio stream of each track "
 "during scanning, and an audio fingerprint as each track is played, to "
@@ -12135,10 +11728,10 @@ msgid ""
 "fingerprints, they'll appear in the Duplicate manager and in the Files to "
 "Edit - Duplicate Content view."
 msgstr ""
-"यह प्रत्येक ट्रैक के ऑडियो सामग्री के लिए एक डिजिटल हस्ताक्षर उत्पन्न करता है (टैग अनदेखा "
-"किए जाते हैं), ताकि प्रत्येक ट्रैक को अनोखे रूप से पहचाना जा सके। यदि कोई दो ट्रैक डुप्लिकेट "
-"हैं (यानी कि उनके हस्ताक्षर मेल खाते हैं) तो वे संपादित करने के लिए फाइल्स में दिखाई देंगे - "
-"डुप्लिकेट कंटेंट दृश्य।"
+"यह स्कैन करते समय हर ट्रैक की ऑडियो स्ट्रीम का डिजिटल हस्ताक्षर (हैश), और हर ट्रैक चलाए "
+"जाने पर एक ऑडियो फिंगरप्रिंट बनाता है, ताकि ट्रैक की अद्वितीय पहचान हो सके। यदि किन्हीं "
+"दो ट्रैक के हैश/फिंगरप्रिंट मेल खाते हैं, तो वे डुप्लिकेट प्रबंधक में और 'संपादित करने के लिए "
+"फ़ाइलें - डुप्लिकेट सामग्री' दृश्य में दिखाई देंगे।"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:51
 msgid ""
@@ -12153,10 +11746,8 @@ msgid "Enable speed adjustment"
 msgstr "गति समायोजन सक्षम करें"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15
-#, fuzzy
-#| msgid "Show 'Playing' list"
 msgid "Show lyrics later"
-msgstr "'बजाना' सूची दिखाएँ"
+msgstr "बोल बाद में दिखाएं"
 
 #: dialogs\dlgWizard\pnlRegistration.html:8
 msgid ""
@@ -12169,10 +11760,8 @@ msgid "Customize case for these phrases mid-string"
 msgstr "मिड-स्ट्रिंग के लिए इन वाक्यांशों के लिए केस अनुकूलित करें"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:13
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Small window resolution"
-msgstr "अधिकतम रिज़ॉल्यूशन"
+msgstr "छोटी विंडो का रिज़ॉल्यूशन"
 
 #: controls\windowtitle.html:16
 msgid "Maximize window"
@@ -12211,7 +11800,7 @@ msgstr "छंटाई"
 
 #: dialogs\dlgEditView.html:71
 msgid "Applies to Browser and Grid views throughout the application"
-msgstr ""
+msgstr "पूरे एप्लिकेशन में ब्राउज़र और ग्रिड दृश्यों पर लागू होता है"
 
 #: dialogs\dlgMaintainLibrary.html:18
 msgid "Retain backups:"
@@ -12219,7 +11808,7 @@ msgstr "बैकअप बनाए रखना:"
 
 #: dialogs\dlgManageArtwork.html:10
 msgid "Make album artwork consistent with the first track that has artwork"
-msgstr ""
+msgstr "एल्बम कलाकृति को कलाकृति वाले पहले ट्रैक के अनुरूप बनाएं"
 
 #: dialogs\dlgMP3Settings.html:18
 msgid "Use manual settings"
@@ -12282,10 +11871,8 @@ msgid "Level ripped tracks:"
 msgstr "स्तर पटरियों फट:"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:247
-#, fuzzy
-#| msgid "Fingerprinting"
 msgid "Fingerprint"
-msgstr "फिंगरप्रिंटिंग"
+msgstr "फिंगरप्रिंट"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:37
 msgid "Capitalize common abbreviations"
@@ -12323,10 +11910,8 @@ msgid "Trim long paths/filenames"
 msgstr "लंबे पथ/फ़ाइल नामों को छांटें"
 
 #: dialogs\dlgMaintainLibrary.html:44
-#, fuzzy
-#| msgid "Manage views"
 msgid "Manage"
-msgstr "व्यूज़ प्रबंधित करें"
+msgstr "प्रबंधन"
 
 #: dialogs\dlgMovedFiles.html:9
 msgid "Update the Library with the new location for the following files:"
@@ -12338,7 +11923,7 @@ msgstr "जानकारी/खरीदें"
 
 #: dialogs\dlgRemoveDuplicates.html:49
 msgid "Locations, in this order:"
-msgstr ""
+msgstr "स्थान, इस क्रम में:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:11
 msgid ""
@@ -12381,10 +11966,8 @@ msgstr "अन्य अनुप्रयोगों से..।"
 
 # f_video plugin
 #: dialogs\dlgOptions\pnl_Player.html:44
-#, fuzzy
-#| msgid "Output audio device"
 msgid "Output device:"
-msgstr "ऑडियो आउटपुट डिवाइस"
+msgstr "आउटपुट डिवाइस:"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18
 msgid "Notify last.fm about playing tracks"
@@ -12427,10 +12010,8 @@ msgid "Only if rating is less than"
 msgstr "रेटिंग से भी कम है ही अगर"
 
 #: dialogs\dlgSelectLocations.html:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset to defaults"
-msgstr "डिफॉल्ट के लिए रीसेट करें"
+msgstr "डिफ़ॉल्ट पर रीसेट करें"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:62
 msgid ""
@@ -12438,6 +12019,9 @@ msgid ""
 "Playing, and Search results (though sort order is ignored for Playing and "
 "playlists, and the Playing panel's settings are separate)."
 msgstr ""
+"ये दृश्य सेटिंग्स सभी संग्रहों के साथ-साथ फ़ोल्डर, प्लेलिस्ट, 'बज रहा' और खोज परिणामों में भी "
+"साझा करता है (हालांकि 'बज रहा' और प्लेलिस्ट के लिए सॉर्ट क्रम की अनदेखी की जाती है, और "
+"'बज रहा' पैनल की सेटिंग्स अलग रहती हैं)।"
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:12
 msgid ""
@@ -12458,13 +12042,11 @@ msgid "Download podcasts to:"
 msgstr "पॉडकास्ट डाउनलोड करें:"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:12
-#, fuzzy
-#| msgid ""
-#| "Drag available elements to a panel to be displayed, or to re-order them."
 msgid ""
 "Drag elements to the area of the UI where they should display, or to re-"
 "order them."
-msgstr "दिखाने के लिए पैनल में उपलब्ध तत्वों को खींचें, या उन्हें फिर से क्रमबद्ध करें।"
+msgstr ""
+"तत्वों को UI के उस हिस्से में खींचें जहाँ उन्हें दिखना चाहिए, या उनका क्रम बदलने के लिए खींचें।"
 
 #: dialogs\dlgOptions\pnl_Performance.html:26
 msgid ""
@@ -12484,18 +12066,13 @@ msgid ""
 msgstr "बचाता है प्लेबैक स्थिति चयनित की फ़ाइलें (ऑडियो पुस्तकें के लिए महान)"
 
 #: dialogs\dlgOptions\pnl_Player.html:32
-#, fuzzy
-#| msgid ""
-#| "This determines what files are played when the 'Play now' command is run "
-#| "for a single file. Party Mode and Playback rule settings can override "
-#| "this default."
 msgid ""
 "This determines what files are played when the 'Play now' command is run for "
 "a single file. Party mode and Playback rule settings can override this "
 "default."
 msgstr ""
-"यह निर्धारित करता है कि कौन सी फ़ाइलें 'अब खेलें' कमांड के लिए बजाई जाती हैं। पार्टी मोड "
-"और प्लेबैक कायदा सेटिंग्स इस डिफ़ॉल्ट को बदल सकते हैं।"
+"यह तय करता है कि किसी एक फ़ाइल के लिए 'अभी प्ले करें' आदेश चलाने पर कौन-सी फ़ाइलें चलाई "
+"जाएंगी। पार्टी मोड और प्लेबैक नियम की सेटिंग्स इस डिफ़ॉल्ट को ओवरराइड कर सकती हैं।"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:11
 msgid "ID3v1 tags"
@@ -12522,10 +12099,8 @@ msgid "My Library"
 msgstr "मेरी लाइब्रेरी"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:34
-#, fuzzy
-#| msgid "Encoding quality"
 msgid "JPEG quality"
-msgstr "तय गुणवत्ता"
+msgstr "JPEG गुणवत्ता"
 
 #: dialogs\dlgAutoorganize.html:27
 msgid "Resulting directories and filenames:"
@@ -12618,10 +12193,8 @@ msgid "(Unknown)"
 msgstr "(अज्ञात)"
 
 #: maincontent.html:42
-#, fuzzy
-#| msgid "Top panel"
 msgid "Top bar"
-msgstr "शीर्ष पैनल"
+msgstr "ऊपरी बार"
 
 #: controls\artistAlbums.html:34
 msgid "EPs"
@@ -12667,16 +12240,12 @@ msgid "Verifies ripped tracks against the AccurateRip.com database"
 msgstr "सत्यापन करे AccurateRip.com डेटाबेस के खिलाफ पटरियों फट"
 
 #: dialogs\dlgMaintainLibrary.html:22
-#, fuzzy
-#| msgid "Include addons"
 msgid "Include"
-msgstr "ऐडऑन्स शामिल करें"
+msgstr "शामिल करें"
 
 #: dialogs\dlgManageArtwork.html:22
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Position 'Cover (front)' first"
-msgstr "कवर (सामने)"
+msgstr "'कवर (सामने)' को पहले रखें"
 
 #: dialogs\dlgMP3Settings.html:50
 msgid "Use advanced settings"
@@ -12738,10 +12307,8 @@ msgid "DLNA Settings"
 msgstr "DLNA सेटिंग्स"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:102
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Part of a compilation"
-msgstr "संकलनों की अनुमति दें"
+msgstr "संकलन का हिस्सा"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:32
 msgid "Scrobble content that"
@@ -12775,6 +12342,7 @@ msgstr "का वर्णन के लिए स्कैन किया ज
 #: controls\deviceConfig\options\pnl_Tagging.html:33
 msgid "Sets the JPEG quality used when an image must be encoded or resized."
 msgstr ""
+"छवि को एन्कोड करने या उसका आकार बदलने पर प्रयुक्त JPEG गुणवत्ता सेट करता है।"
 
 #: dialogs\dlgAutotagFromFilename.html:26
 msgid "Update empty fields only"
@@ -12785,10 +12353,8 @@ msgid "Encode tracks with volume leveled"
 msgstr "सांकेतिक शब्दों में बदलना लगाए मात्रा के साथ पटरियों"
 
 #: dialogs\dlgManageArtwork.html:24
-#, fuzzy
-#| msgid "Destination"
 msgid "Position"
-msgstr "गंतव्य"
+msgstr "क्रम में"
 
 #: dialogs\dlgPodcastSubscription.html:44
 msgid "Login"
@@ -12807,10 +12373,8 @@ msgid "Update & Previous song (Alt-Left)"
 msgstr "अद्यतन & पिछले गीत (ऑल्ट-बाएं)"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:65
-#, fuzzy
-#| msgid "Each Node in each Collection"
 msgid "each node type in each Collection"
-msgstr "प्रत्येक कलेक्शन में प्रत्येक नोड"
+msgstr "हर संग्रह का हर नोड प्रकार"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:3
 msgid "Confirm desired options on copy of Library folders"
@@ -12842,10 +12406,8 @@ msgid ""
 msgstr "MediaMonkey में सिस्टम के मूलभूत वीडियो प्लेयर के बजाय के माध्यम से वीडियो खेलता है|"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:110
-#, fuzzy
-#| msgid "Image search"
 msgid "Image order"
-msgstr "छवि खोज"
+msgstr "छवि क्रम"
 
 #: dialogs\dlgWizard\pnlRegistration.html:6
 msgid ""
@@ -12863,6 +12425,7 @@ msgstr "डिवाइस से पीसी पर नए फाइलों 
 msgid ""
 "This determines the text encoding used when MediaMonkey saves playlists."
 msgstr ""
+"यह तय करता है कि MediaMonkey प्लेलिस्ट सहेजते समय कौन-सी टेक्स्ट एन्कोडिंग प्रयोग करता है।"
 
 #: dialogs\dlgAddonInstall.html:48
 msgid "I accept the terms in the license agreement"
@@ -12922,7 +12485,7 @@ msgstr "पुष्टि के बिना परिवर्तन बच�
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefer synced lyrics"
-msgstr ""
+msgstr "सिंक किए गए बोल को प्राथमिकता दें"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:16
 msgid "Fade out"
@@ -12937,6 +12500,7 @@ msgid ""
 "Limits the longer edge of converted images. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"परिवर्तित छवियों के लंबे किनारे को सीमित करता है। मूल आयाम बनाए रखने के लिए खाली छोड़ें।"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:10
 msgid "Logout"
@@ -12947,6 +12511,8 @@ msgid ""
 "Set internal render resolutions. Higher values improve detail, but increase "
 "CPU usage significantly. "
 msgstr ""
+"आंतरिक रेंडर रिज़ॉल्यूशन सेट करें। अधिक मान से विवरण बेहतर होता है, लेकिन CPU उपयोग काफ़ी "
+"बढ़ जाता है। "
 
 #: controls\artistAlbums.html:28
 msgid "Albums - soundtrack"
@@ -12958,13 +12524,14 @@ msgstr "सिंगल्स"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:34
 msgid "UTF-16"
-msgstr ""
+msgstr "UTF-16"
 
 #: dialogs\dlgAddArtwork.html:54
 msgid ""
 "Limits the longer edge of the saved image. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"सहेजी गई छवि के लंबे किनारे को सीमित करता है। मूल आयाम बनाए रखने के लिए खाली छोड़ें।"
 
 #: dialogs\dlgAddonInstall.html:34
 msgid "Product type"
@@ -12980,13 +12547,11 @@ msgstr "फट पटरियों सत्यापित करें"
 
 #: dialogs\dlgConvertFormat.html:50
 msgid "Rip as single file (CUE)"
-msgstr ""
+msgstr "एकल फ़ाइल के रूप में रिप करें (CUE)"
 
 #: dialogs\dlgMaintainLibrary.html:63
-#, fuzzy
-#| msgid "Running"
 msgid "Run"
-msgstr "रनिंग"
+msgstr "रन करें"
 
 #: dialogs\dlgMovedFiles.html:17
 msgid "Unlocatable files"
@@ -13032,10 +12597,8 @@ msgstr ""
 "फिर से जोड़कर जिनका आकार या टाइमस्टैम्प बदल गया है।"
 
 #: dialogs\dlgOptions\pnl_Library.html:52
-#, fuzzy
-#| msgid "Ignore files smaller than"
 msgid "Ignore hidden files and folders"
-msgstr "छोटे से छोटे फाइलों को नजरअंदाज करें"
+msgstr "छिपी हुई फ़ाइलों और फ़ोल्डरों को अनदेखा करें"
 
 #: dialogs\dlgOptions\pnl_Library.html:70
 msgid "Update file info from tags when rescanning files"
@@ -13073,7 +12636,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:11
 msgid "Open VST editors in use when playback starts"
-msgstr ""
+msgstr "प्लेबैक शुरू होने पर उपयोग में आ रहे VST संपादक खोलें"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:153
 msgid "Start time"
@@ -13090,16 +12653,12 @@ msgid ""
 msgstr "असीमित स्ट्रीमिंग और कास्टिंग (निःशुल्क संस्करण एक बार में 30 मिनट तक सीमित है)।"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:27
-#, fuzzy
-#| msgid "Displayed"
 msgid "Display fps"
-msgstr "दिखाया"
+msgstr "fps दिखाएं"
 
 #: controls\barGraph.html:10
-#, fuzzy
-#| msgid "All files"
 msgid "All time"
-msgstr "सभी फाइलें"
+msgstr "शुरू से अब तक"
 
 #: controls\devicesView.html:18
 msgid "No storage configured."
@@ -13138,20 +12697,16 @@ msgid "On the fly audio burning"
 msgstr "उड़ान पर ऑडियो पुस्तकन"
 
 #: dialogs\dlgManageArtwork.html:26
-#, fuzzy
-#| msgid "Save image"
 msgid "tagged images"
-msgstr "छवि सहेजें"
+msgstr "टैग की गई छवियों को"
 
 #: dialogs\dlgMP3Settings.html:70
 msgid "Bitrate (min)"
 msgstr "बिटरेट (न्यूनतम)"
 
 #: dialogs\dlgRemoveDuplicates.html:14
-#, fuzzy
-#| msgid "Any"
 msgid "any"
-msgstr "कोई"
+msgstr "कोई भी"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:12
 msgid "Ignore prefixes:"
@@ -13248,20 +12803,16 @@ msgid "Create playlists of tracks newly added to the library"
 msgstr "ट्रैक के प्लेलिस्ट बनाएँ जो लाइब्रेरी में नए जोड़े गए हैं"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "course title"
 msgid "Secondary title"
-msgstr "कोर्स का शीर्षक"
+msgstr "द्वितीयक शीर्षक"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:145
 msgid "Producer(s)"
 msgstr "निर्माता(ओं)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Add new"
 msgid "Add time"
-msgstr "नया जोड़ें"
+msgstr "समय जोड़ें"
 
 #: controls\autoConvertConfig.html:9
 msgid "Target volume level"
@@ -13304,10 +12855,8 @@ msgid "Install addon from file"
 msgstr "फाइल से ऐडऑन इंस्टॉल करें"
 
 #: dialogs\dlgManageArtwork.html:27
-#, fuzzy
-#| msgid "Generated image"
 msgid "external images"
-msgstr "उत्पन्न छवि"
+msgstr "बाहरी छवियों को"
 
 #: dialogs\dlgMP3Settings.html:95
 msgid "Strict ISO compliance"
@@ -13346,10 +12895,8 @@ msgstr ""
 "करता है और इसे ट्रैक से जोड़ता है चूंकि यह लाइब्रेरी में जोड़ा जाता है।"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:27
-#, fuzzy
-#| msgid "Artwork"
 msgid "Artwork size"
-msgstr "कलाकृति"
+msgstr "कलाकृति आकार"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:126
 msgid ""
@@ -13377,10 +12924,8 @@ msgid "Search the following fields via the Search bar:"
 msgstr "खोज पट्टी के माध्यम से निम्नलिखित क्षेत्रों की खोज:"
 
 #: dialogs\dlgOptions\pnl_Search.html:26
-#, fuzzy
-#| msgid "Always show tray icon"
 msgid "Always show search bar"
-msgstr "हमेशा ट्रे आइकन दिखाने"
+msgstr "खोज बार हमेशा दिखाएं"
 
 #: dialogs\dlgTrackProperties\tabArtwork.html:8
 msgid "Apply to all selected"
@@ -13414,6 +12959,10 @@ msgid ""
 "Column filter, etc.), along with which columns to display and the associated "
 "sort order."
 msgstr ""
+"दृश्य से आप चुन सकते हैं कि विभिन्न प्रकार की सामग्री कैसे दिखाई जाए: सूची के रूप में, एल्बम के "
+"अनुसार समूहित, ग्रिड के रूप में आदि। दृश्य यह भी तय करते हैं कि कौन से 'तत्व' शामिल हों (जैसे "
+"Wikipedia से मेटाडेटा, संबंधित कलाकार, कॉलम फ़िल्टर आदि), साथ ही कौन से कॉलम दिखें और "
+"उनका सॉर्ट क्रम क्या हो।"
 
 #: dialogs\dlgMovedFiles.html:24
 msgid "Update selected files in the database"
@@ -13428,10 +12977,8 @@ msgid "This is not a valid RSS link and may not subscribe correctly. "
 msgstr "यह एक वैध RSS लिंक नहीं है और सही से सब्सक्राइब नहीं हो सकता। "
 
 #: dialogs\dlgRemoveDuplicates.html:12
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Find duplicates if"
-msgstr "डुप्लिकेट निकालें"
+msgstr "डुप्लिकेट खोजें यदि इनमें से"
 
 #: dialogs\dlgSleep.html:17
 msgid "Start fading in"
@@ -13535,18 +13082,16 @@ msgstr ""
 "गुणवत्ता को कम कर सकता है।"
 
 #: dialogs\dlgManageArtwork.html:29
-#, fuzzy
-#| msgid "highest"
 msgid "higher"
-msgstr "सबसे ऊंचा"
+msgstr "ऊपर रखें"
 
 #: dialogs\dlgManageArtwork.html:11
 msgid "Remove external images if inaccessible"
-msgstr ""
+msgstr "सुलभ न होने पर बाहरी छवियाँ निकालें"
 
 #: dialogs\dlgManageArtwork.html:33
 msgid "Convert images to the preferred format"
-msgstr ""
+msgstr "छवियों को पसंदीदा प्रारूप में परिवर्तित करें"
 
 #: dialogs\dlgSleep.html:24
 msgid "% of current volume"
@@ -13641,10 +13186,8 @@ msgid "Show confirmation dialog"
 msgstr "पुष्टिकरण संवाद दिखाएं"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:29
-#, fuzzy
-#| msgid "No playlist found"
 msgid "M3U playlist encoding"
-msgstr "कोई प्लेलिस्ट नहीं मिली"
+msgstr "M3U प्लेलिस्ट एन्कोडिंग"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:40
 msgid "Force files to resync whenever the source file has changed (slower)"
@@ -13672,10 +13215,8 @@ msgid "Only if they have been listened to"
 msgstr "वे बात सुनी गई तभी"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:32
-#, fuzzy
-#| msgid "Content to display"
 msgid "Date display"
-msgstr "प्रदर्शित करने के लिए सामग्री"
+msgstr "तारीख प्रदर्शन"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:18
 msgid "Confirm rename operations that exceed 64 character CD limit"
@@ -13707,7 +13248,7 @@ msgstr "केवल अज्ञात समतलन समायोजन �
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
 msgid "Rescan"
-msgstr ""
+msgstr "दोबारा स्कैन करें"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:173
 msgid "Play counter"
@@ -13718,10 +13259,8 @@ msgid "Scan the following locations for media: "
 msgstr "मीडिया के लिए निम्न स्थान को स्कैन करें: "
 
 #: controls\curveGraph.html:18
-#, fuzzy
-#| msgid "Active layout"
 msgid "active days"
-msgstr "सक्रिय लेआउट"
+msgstr "सक्रिय दिन"
 
 #: controls\deviceConfig.html:8
 msgid "Sync now"
@@ -13729,7 +13268,7 @@ msgstr "अभी सिंक करें"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:31
 msgid "ASCII"
-msgstr ""
+msgstr "ASCII"
 
 #: controls\serverConfig\content.html:4
 msgid "(global settings)"
@@ -13742,16 +13281,15 @@ msgstr "यदि स्क्रॉबलिंग सक्षम है त�
 #: dialogs\dlgAddArtwork.html:59
 msgid "Sets the JPEG quality used when the image must be encoded or resized."
 msgstr ""
+"छवि को एन्कोड या आकार बदलते समय उपयोग की जाने वाली JPEG गुणवत्ता सेट करता है।"
 
 #: dialogs\dlgConvertFormat.html:42
 msgid "Secure read (takes extra time)"
 msgstr "सुरक्षित पढ़ें (अतिरिक्त समय लगता है)"
 
 #: dialogs\dlgManageArtistImages.html:22
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save online images to the artist folder"
-msgstr "फोल्डर फाइल करने के लिए छवि सहेजें"
+msgstr "ऑनलाइन छवियाँ कलाकार फ़ोल्डर में सहेजें"
 
 #: dialogs\dlgMovedFiles.html:16
 msgid "Unmoved files"
@@ -13834,10 +13372,8 @@ msgid "Broadcasts"
 msgstr "प्रसारण"
 
 #: controls\clockGraph.html:52
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last day"
-msgstr "अंतिम बार खेला"
+msgstr "पिछला दिन"
 
 #: controls\windowtitle.html:15
 msgid "Minimize window"
@@ -13881,17 +13417,13 @@ msgstr "गोल्ड फीचर्स को अनलॉक करने �
 
 #: dialogs\dlgRemoveDuplicates.html:20
 msgid "Audio content (identical hash or fingerprint)"
-msgstr ""
+msgstr "ऑडियो सामग्री (समान हैश या फिंगरप्रिंट)"
 
 #: dialogs\dlgRemoveDuplicates.html:33
-#, fuzzy
-#| msgid "is not accessible"
 msgid "Files that are accessible"
-msgstr "सुलभ नहीं है"
+msgstr "सुलभ फ़ाइलें"
 
 #: dialogs\dlgSupportedFormat.html:27
-#, fuzzy
-#| msgid "Audio format"
 msgid "Audio formats"
 msgstr "ऑडियो प्रारूप"
 
@@ -13908,14 +13440,12 @@ msgid "Show scan results dialog"
 msgstr "स्कैन परिणाम संवाद दिखाएं"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:14
-#, fuzzy
-#| msgid "Reading metadata"
 msgid "Save metadata"
-msgstr "मेटाडेटा पढ़ना"
+msgstr "मेटाडेटा सहेजें"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefers synced (timed) lyrics during lookup."
-msgstr ""
+msgstr "लुकअप के दौरान सिंक किए गए (समयबद्ध) बोल को प्राथमिकता देता है।"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:130
 msgid "Replace existing information if confidence > "
@@ -13954,6 +13484,8 @@ msgid ""
 "Set the current line start and shift all following timestamps by the same "
 "amount (Alt+Shift+F8)"
 msgstr ""
+"वर्तमान पंक्ति का आरंभ सेट करें और आगे के सभी टाइमस्टैम्प उतने ही समय से खिसकाएं "
+"(Alt+Shift+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48
 msgid "subdirectory for each playlist type"
@@ -13972,13 +13504,6 @@ msgstr ""
 "(उदाहरण के लिए ', पॉप, ध्वनिक रॉक') के रूप में सिंक होगा"
 
 #: dialogs\dlgAutotag.html:10
-#, fuzzy
-#| msgid ""
-#| "Auto-tag looks up track metadata (e.g. Artist, Genre, Album) based on the "
-#| "Title and track length, and Album metadata (e.g. Album Artist, Date) "
-#| "based on the Album. If the Title is missing it's looked up via an audio "
-#| "fingerprint. Change the recommendations if needed, and select which "
-#| "tracks to tag."
 msgid ""
 "Auto-tag looks up track metadata (e.g. Artist, Genre, Album, Series) based "
 "on the Title and track length, and Album metadata (e.g. Album Artist, Date) "
@@ -13986,16 +13511,14 @@ msgid ""
 "fingerprint. Change the recommendations if needed, and select which tracks "
 "to update."
 msgstr ""
-"ऑटो-टैग ट्रैक मेटाडेटा (जैसे स्वत्वकार, जेनर, एल्बम) शीर्षक और ट्रैक की लंबाई के आधार पर "
-"देखता है, और एल्बम मेटाडेटा (जैसे एल्बम कलाकार, तिथि) एल्बम के आधार पर। यदि शीर्षक गायब "
-"है तो इसे ऑडियो फिंगरप्रिंट के माध्यम से देखा जाता है। यदि आवश्यक हो तो सिफारिशों को "
-"बदलें, और किस ट्रैक को टैग करना है वह चुनें।"
+"ऑटो-टैग शीर्षक और ट्रैक की लंबाई के आधार पर ट्रैक मेटाडेटा (जैसे कलाकार, शैली, एल्बम, "
+"श्रृंखला) और एल्बम के आधार पर एल्बम मेटाडेटा (जैसे एल्बम कलाकार, तारीख) खोजता है। शीर्षक "
+"न होने पर उसे ऑडियो फिंगरप्रिंट से खोजा जाता है। ज़रूरत हो तो सुझाव बदलें, और चुनें कि कौन "
+"से ट्रैक अपडेट करने हैं।"
 
 #: dialogs\dlgErrorLog.html:13
-#, fuzzy
-#| msgid "Skip counter"
 msgid "Stop countdown"
-msgstr "काउंटर छोड़ें"
+msgstr "उलटी गिनती रोकें"
 
 #: dialogs\dlgMaintainLibrary.html:46
 msgid "Maintenance"
@@ -14026,6 +13549,8 @@ msgid ""
 "Shares these View settings across all Collections. Special nodes such as "
 "Folders and Playing have separate settings."
 msgstr ""
+"इन दृश्य सेटिंग्स को सभी संग्रहों में साझा करता है। 'फ़ोल्डर' और 'बज रहा' जैसे विशेष नोड्स की "
+"सेटिंग्स अलग होती हैं।"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:2
 msgid ""
@@ -14112,7 +13637,7 @@ msgstr "वीडियो पॉडकास्ट"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:32
 msgid "UTF-8 with BOM"
-msgstr ""
+msgstr "BOM सहित UTF-8"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:21
 msgid "Convert artwork to"
@@ -14144,6 +13669,9 @@ msgid ""
 "nodes per Collection, except that custom view settings apply globally and "
 "special nodes such as Folders and Playing have separate settings."
 msgstr ""
+"दृश्य सेटिंग्स (कॉलम, कलाकृति के पास के क्षेत्र, सॉर्टिंग) को हर संग्रह के सभी नोड्स में साझा "
+"करता है, सिवाय इसके कि कस्टम दृश्य सेटिंग्स हर जगह लागू होती हैं और 'फ़ोल्डर' और 'बज रहा' "
+"जैसे विशेष नोड्स की सेटिंग्स अलग होती हैं।"
 
 #: dialogs\dlgOptions\pnl_AutoDJ.html:7
 msgid "Automatically maintain at least"
@@ -14178,10 +13706,8 @@ msgid "Idle"
 msgstr "बेकार"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
-#, fuzzy
-#| msgid "Set as sync target"
 msgid "Set line start"
-msgstr "सिंक लक्ष्य के रूप में सेट करें"
+msgstr "पंक्ति का आरंभ सेट करें"
 
 #: dialogs\dlgWizard\pnlRegistration.html:11
 msgid "use custom Collections for sub-libraries"
@@ -14226,26 +13752,20 @@ msgid "View type"
 msgstr "दृश्य प्रकार"
 
 #: dialogs\dlgManageArtwork.html:18
-#, fuzzy
-#| msgid "Select image files"
 msgid "Move tagged images to files"
-msgstr "छवि फ़ाइलें चुनें"
+msgstr "टैग की गई छवियाँ फ़ाइलों में स्थानांतरित करें"
 
 #: dialogs\dlgRemoveDuplicates.html:37
-#, fuzzy
-#| msgid "0 - Highest quality, very slow"
 msgid "Higher quality, in this order:"
-msgstr "0 - उच्चतम गुणवत्ता, बहुत धीमी गति से"
+msgstr "उच्चतर गुणवत्ता, इस क्रम में:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:35
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Display format"
-msgstr "प्लेलिस्ट प्रारूप"
+msgstr "प्रदर्शन प्रारूप"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:57
 msgid "Column, field, and sort configuration scope"
-msgstr ""
+msgstr "कॉलम, क्षेत्र और सॉर्ट कॉन्फ़िगरेशन का दायरा"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:9
 msgid "Choose the action for which a Hotkey should be created"
@@ -14280,10 +13800,8 @@ msgid "Sets the size of the gap or overlap between tracks"
 msgstr "ट्रैकों के बीच की गैप या ओवरलैप के आकार को सेट करता है"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
-#, fuzzy
-#| msgid "Crossfades during seek operation"
 msgid "Crossfade during manual skips"
-msgstr "सीक ऑपरेशन के दौरान क्रॉसफेड करता है"
+msgstr "मैन्युअल रूप से छोड़ने पर भी क्रॉसफेड करें"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:7
 msgid "Level playback / sync volume:"
@@ -14313,20 +13831,16 @@ msgstr ""
 "दूरस्थ युक्ति के लिए आपको पहुंच प्रदान करने के लिए प्रेरित किया जाएगा।"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23
-#, fuzzy
-#| msgid "Audio streams"
 msgid "Audio sensitivity"
-msgstr "ऑडियो स्ट्रीम"
+msgstr "ऑडियो संवेदनशीलता"
 
 #: controls\barGraph.html:12
-#, fuzzy
-#| msgid "1 month"
 msgid "Last month"
-msgstr "1 महीने"
+msgstr "पिछला महीना"
 
 #: controls\curveGraph.html:11
 msgid "Last"
-msgstr ""
+msgstr "पिछले"
 
 #: controls\deviceConfig\options\pnl_FileLocations.html:80
 msgid ""
@@ -14366,6 +13880,9 @@ msgid ""
 "MM, MMM, or MMMM for month, and yy or yyyy for year. This does not change "
 "the values stored in files."
 msgstr ""
+"तारीख और मूल तारीख का प्रदर्शन नियंत्रित करता है। दिन के लिए d या dd, महीने के लिए M, "
+"MM, MMM या MMMM, और वर्ष के लिए yy या yyyy का प्रयोग करें। इससे फ़ाइलों में संग्रहीत मान "
+"नहीं बदलते।"
 
 #: dialogs\dlgOptions\pnl_InputPlugins.html:10
 msgid "Download more input plug-ins..."
@@ -14412,11 +13929,11 @@ msgstr "बुकमार्क"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
 msgid "Set line start and shift the rest"
-msgstr ""
+msgstr "पंक्ति प्रारंभ सेट करें और बाकी को खिसकाएं"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:24
 msgid "0.5x - 4x"
-msgstr ""
+msgstr "0.5x - 4x"
 
 #: controls\deviceConfig\syncToDevice.html:18
 msgid ""
@@ -14452,6 +13969,8 @@ msgid ""
 "Replaces artwork on the selected tracks in each album using the first track "
 "with artwork, in disc and track order."
 msgstr ""
+"चयनित ट्रैक की कलाकृति को हर एल्बम में, डिस्क और ट्रैक क्रम के अनुसार, कलाकृति वाले पहले "
+"ट्रैक की कलाकृति से बदलता है।"
 
 #: dialogs\videoConvSettings.html:102
 msgid "Preserve aspect ratio"
@@ -14481,10 +14000,8 @@ msgid "Also checks for addon updates."
 msgstr "एडऑन अपडेट्स के लिए भी चेक करता है।"
 
 #: dialogs\dlgOptions\pnl_General.html:25
-#, fuzzy
-#| msgid "OS integration"
 msgid "YouTube integration"
-msgstr "ओएस एकीकरण"
+msgstr "YouTube एकीकरण"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:83
 msgid "Auto-tagging"
@@ -14513,7 +14030,7 @@ msgstr "कंडक्टर(ओं)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:14
 msgid "Show lyrics earlier"
-msgstr ""
+msgstr "बोल पहले दिखाएं"
 
 #: dialogs\dlgWizard\pnlRegistration.html:3
 msgid ""
@@ -14524,10 +14041,8 @@ msgstr ""
 "गोल्ड में नवीनीकृत कर सकते हैं:"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:18
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Large window resolution"
-msgstr "अधिकतम रिज़ॉल्यूशन"
+msgstr "बड़ी विंडो का रिज़ॉल्यूशन"
 
 #: controls\windowtitle.html:18
 msgid "Close window"
@@ -14573,7 +14088,7 @@ msgstr "नए संस्करण"
 
 #: dialogs\dlgPadNumbersWithZeros.html:17
 msgid "Number of digits"
-msgstr ""
+msgstr "अंकों की संख्या"
 
 #: dialogs\dlgPodcastSubscription.html:66
 msgid "Defines which episodes are to be deleted"
@@ -14597,6 +14112,8 @@ msgid ""
 "similar nodes per Collection. Exception: Each Custom view has separate "
 "settings that apply globally."
 msgstr ""
+"प्रति संग्रह समान नोड्स के बीच ही दृश्य सेटिंग्स (कॉलम, कलाकृति के पास वाले क्षेत्र, छंटाई) "
+"साझा करता है। अपवाद: हर कस्टम दृश्य की अलग सेटिंग्स होती हैं, जो हर जगह लागू होती हैं।"
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:3
 msgid "Organize files according to the following rules"
@@ -14622,7 +14139,7 @@ msgstr "स्रोत"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:24
 msgid "Preferences"
-msgstr ""
+msgstr "प्राथमिकताएं"
 
 #: dialogs\dlgOptions\pnl_OSIntegration.html:15
 msgid "Determines which actions are presented when a disk is inserted"
@@ -14638,7 +14155,7 @@ msgstr "पारदर्शिता"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:114
 msgid "When both ordering rules are enabled, 'Cover (front)' takes priority."
-msgstr ""
+msgstr "जब दोनों क्रम नियम सक्षम हों, तो 'कवर (सामने)' को प्राथमिकता मिलती है।"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:65
 msgid ""
@@ -14656,10 +14173,8 @@ msgid "When analyzing Track volume, also analyze Album volume"
 msgstr "ट्रैक मात्रा का विश्लेषण करते हैं, यह भी एल्बम मात्रा का विश्लेषण"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:258
-#, fuzzy
-#| msgid "Audio channels"
 msgid "Audio hash"
-msgstr "ऑडियो चैनल"
+msgstr "ऑडियो हैश"
 
 #: samples\genreTextLayour.html:3
 msgid "Alternative Rock"
@@ -14692,7 +14207,7 @@ msgstr "स्टैंडर्ड पढ़ें"
 
 #: dialogs\dlgManageViews.html:11
 msgid "Choose a View to apply to the current node"
-msgstr ""
+msgstr "वर्तमान नोड पर लागू करने के लिए दृश्य चुनें"
 
 #: dialogs\dlgPodcastSubscription.html:96
 msgid ""
@@ -14703,7 +14218,7 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:65
 msgid "Copy missing metadata from deleted tracks"
-msgstr ""
+msgstr "हटाए गए ट्रैक से लुप्त मेटाडेटा कॉपी करें"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:15
 msgid "when sorting by"
@@ -14711,7 +14226,7 @@ msgstr "द्वारा छँटाई करते समय"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:59
 msgid "Share column, field, and sort settings for each view across"
-msgstr ""
+msgstr "हर दृश्य की कॉलम, क्षेत्र और छंटाई सेटिंग्स इनमें साझा करें"
 
 #: dialogs\dlgOptions\pnl_Download.html:21
 msgid "Every week"
@@ -14737,12 +14252,11 @@ msgstr "पॉप-अप प्रदर्शन"
 msgid ""
 "This determines the text encoding used when MediaMonkey saves .m3u files."
 msgstr ""
+"MediaMonkey द्वारा .m3u फ़ाइलें सहेजते समय प्रयुक्त टेक्स्ट एन्कोडिंग निर्धारित करता है।"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Start time"
 msgid "Subtract time"
-msgstr "प्रारंभ समय"
+msgstr "समय घटाएं"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:25
 msgid "Choose which files to update"
@@ -14759,7 +14273,7 @@ msgstr "संकेतों की सूची प्रस्तुत क�
 
 #: controls\deviceConfig\options\pnl_Playlists.html:33
 msgid "UTF-8 without BOM"
-msgstr ""
+msgstr "UTF-8 (बिना BOM)"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:10
 msgid "Remove artwork from tags if larger than:"
@@ -14943,10 +14457,8 @@ msgid "Use presets"
 msgstr "presets का उपयोग"
 
 #: dialogs\dlgRemoveDuplicates.html:17
-#, fuzzy
-#| msgid "Use %s for the next match"
 msgid "of these match:"
-msgstr "अगले मिलान के लिए %s का उपयोग करें"
+msgstr "मानदंड मेल खाएं:"
 
 #: dialogs\videoConvSettings.html:49
 msgid "large"
@@ -14977,24 +14489,20 @@ msgid "Looks up artwork if it's missing"
 msgstr "लग रहा है यह तो कलाकृति याद आ रही है"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Sync artwork to file folders"
 msgid "Save synced lyrics to the file's folder"
-msgstr "कलाकृति को फाइल फ़ोल्डरों में सिंक करें"
+msgstr "सिंक किए गए बोल फ़ाइल के फ़ोल्डर में सहेजें"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
 msgid "Applies crossfading rules also when manually skipping tracks"
-msgstr ""
+msgstr "मैन्युअल रूप से ट्रैक छोड़ने पर भी क्रॉसफेड नियम लागू करता है"
 
 #: dialogs\dlgOptions\pnl_Streaming.html:25
 msgid "Cache remote content when streaming:"
 msgstr "स्ट्रीमिंग के दौरान दूरस्थ सामग्री को कैश करें:"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
-#, fuzzy
-#| msgid "Image location"
 msgid "Scan locations"
-msgstr "छवि स्थान"
+msgstr "स्थान स्कैन करें"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:182
 msgid "Skip counter"
@@ -15014,11 +14522,12 @@ msgstr "बर्न प्रक्रिया के बाद मीडि�
 
 #: dialogs\dlgManageArtwork.html:17
 msgid "Move external images to tags"
-msgstr ""
+msgstr "बाहरी छवियों को टैग में स्थानांतरित करें"
 
 #: dialogs\dlgRemoveDuplicates.html:30
 msgid "Recommend which copy to keep, preferring (in priority order):"
 msgstr ""
+"कौन-सी कॉपी रखी जाए, इसकी अनुशंसा करें; प्राथमिकता क्रम में इन्हें वरीयता दें:"
 
 #: dialogs\dlgSupportedFormat.html:67
 msgid "Video format"
@@ -15026,25 +14535,20 @@ msgstr "वीडियो प्रारूप"
 
 #: dialogs\dlgUpdateTags.html:11
 msgid "Remove existing tags and embedded artwork before updating"
-msgstr ""
+msgstr "अपडेट करने से पहले मौजूदा टैग और एम्बेड की गई कलाकृति निकालें"
 
 #: dialogs\videoConvSettings.html:97
 msgid "Fit size exactly"
 msgstr "फ़िट आकार बिल्कुल"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:14
-#, fuzzy
-#| msgid ""
-#| "If enabled, MediaMonkey will prompt you whether to delete the currently "
-#| "playing file from the system, since doing so will cause an interruption "
-#| "of playback."
 msgid ""
 "If enabled, MediaMonkey will prompt you whether to remove the currently "
 "playing file from the 'Playing' list, since doing so will cause an "
 "interruption of playback."
 msgstr ""
-"यदि सक्रिय है, MediaMonkey वर्तमान में नष्ट करने के लिए है कि क्या आप शीघ्र होगा ऐसा "
-"करने के बाद, सिस्टम से फाइल के खेलने में कोई व्यवधान का कारण होगा प्लेबैक"
+"यदि सक्षम है, तो MediaMonkey पूछेगा कि क्या अभी चल रही फ़ाइल को 'बज रहा' सूची से "
+"निकालना है, क्योंकि ऐसा करने से प्लेबैक रुक जाएगा।"
 
 #: dialogs\dlgOptions\pnl_General.html:50
 msgid "Temporary directory:"
@@ -15055,10 +14559,8 @@ msgid ".nfo files, Path and Filenames"
 msgstr ".nfo फाइलें, पथ और फाइल नाम"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Saves synced (timed) lyrics to the file's folder"
-msgstr "फोल्डर फाइल करने के लिए छवि सहेजें"
+msgstr "सिंक किए गए (समयबद्ध) बोल फ़ाइल के फ़ोल्डर में सहेजता है"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:12
 msgid "Remove silence at the beginning / end of track"
@@ -15066,7 +14568,7 @@ msgstr "ट्रैक की शुरुआत/अंत में मौन 
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
 msgid "Avoids applying a second fade when the track already fades naturally"
-msgstr ""
+msgstr "ट्रैक पहले से स्वाभाविक रूप से फेड होने पर दूसरा फेड लागू नहीं करता"
 
 #: dialogs\dlgWizard\pnlRegistration.html:5
 msgid ""
@@ -15101,10 +14603,8 @@ msgid "Selected Artist nodes"
 msgstr "चयनित कलाकार नोड्स"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save synced lyrics to file folders"
-msgstr "फोल्डर फाइल करने के लिए छवि सहेजें"
+msgstr "समय-सिंक बोल फ़ाइल फ़ोल्डरों में सहेजें"
 
 #: controls\serverConfig\content.html:9
 msgid "Show index for categories with many items"
@@ -15120,17 +14620,15 @@ msgstr "अंडरस्कोर निकालें"
 
 #: dialogs\dlgCollectionOptions.html:24
 msgid "This determines how content in the Collection is presented."
-msgstr ""
+msgstr "यह तय करता है कि संग्रह की सामग्री कैसे प्रस्तुत की जाती है।"
 
 #: dialogs\dlgConvertFormat.html:46
 msgid "Add converted files to the library"
 msgstr "लाइब्रेरी में परिवर्तित फ़ाइलें जोड़ें"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64
-#, fuzzy
-#| msgid "Each Collection"
 msgid "each Collection"
-msgstr "प्रत्येक कलेक्शन"
+msgstr "प्रत्येक संग्रह"
 
 #: dialogs\dlgOptions\pnl_General.html:10
 msgid "Include beta builds"
@@ -15187,7 +14685,7 @@ msgstr "अंतिम बार खेला गया"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26
 msgid "Set the current line start to the playback position (Alt+F8)"
-msgstr ""
+msgstr "वर्तमान पंक्ति का प्रारंभ प्लेबैक स्थिति पर सेट करें (Alt+F8)"
 
 #: dialogs\dlgWizard\pnlRegistration.html:9
 msgid "organize files automatically"
@@ -15198,16 +14696,12 @@ msgid "Fix quotes and apostrophes"
 msgstr "उद्धरण और अपोस्ट्रोफ सही करें"
 
 #: maincontent.html:61
-#, fuzzy
-#| msgid "Bottom panel"
 msgid "Bottom bar"
-msgstr "नीचे का पैनल"
+msgstr "निचला बार"
 
 #: controls\barGraph.html:13
-#, fuzzy
-#| msgid "Last check:"
 msgid "Last week"
-msgstr "अंतिम जांच:"
+msgstr "पिछला सप्ताह"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:39
 msgid ""
@@ -15230,20 +14724,16 @@ msgid "When the format is"
 msgstr "जब स्वरूप हो"
 
 #: dialogs\dlgMaintainLibrary.html:13
-#, fuzzy
-#| msgid "Save to tag"
 msgid "Save to"
-msgstr "टैग में सहेजें"
+msgstr "यहां सहेजें"
 
 #: dialogs\dlgManageArtwork.html:15
 msgid "Move images between files and tags:"
-msgstr ""
+msgstr "छवियों को फ़ाइलों और टैग के बीच स्थानांतरित करें:"
 
 #: dialogs\dlgManageArtwork.html:35
-#, fuzzy
-#| msgid "Configure..."
 msgid "Change..."
-msgstr "समायोजित करें..।"
+msgstr "बदलें..।"
 
 #: dialogs\dlgRegisterGold.html:32
 msgid "If you don't have a license key, you can"
@@ -15303,6 +14793,7 @@ msgid ""
 "When enabled, numeric fields (Track #, Disc #) are displayed with leading "
 "zeros."
 msgstr ""
+"सक्षम होने पर, संख्यात्मक क्षेत्र (ट्रैक #, डिस्क #) आगे शून्य लगाकर दिखाए जाते हैं।"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:27
 msgid "Target volume for leveling tracks:"
@@ -15333,6 +14824,8 @@ msgid ""
 "Converts this image before saving it. This selection applies only to this "
 "Add cover operation."
 msgstr ""
+"इस छवि को सहेजने से पहले परिवर्तित करता है। यह चयन केवल इसी 'कवर जोड़ें' कार्रवाई पर "
+"लागू होता है।"
 
 #: dialogs\dlgBurn.html:26
 msgid "Cache files from network"
@@ -15367,10 +14860,8 @@ msgid "Maximum cache size"
 msgstr "अधिकतम कैश आकार"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:3
-#, fuzzy
-#| msgid "Secure Party Mode with password:"
 msgid "Secure Party mode with password:"
-msgstr "पासवर्ड के साथ सुरक्षित पार्टी मोड:"
+msgstr "पार्टी मोड को पासवर्ड से सुरक्षित करें:"
 
 #: dialogs\dlgOptions\pnl_Player.html:125
 msgid "Use default external videoplayer"
@@ -15389,6 +14880,8 @@ msgid ""
 "Converts newly added or changed images before saving them to tags or file "
 "folders."
 msgstr ""
+"नई जोड़ी गई या बदली गई छवियों को टैग या फ़ाइल फ़ोल्डरों में सहेजने से पहले परिवर्तित करता है"
+"।"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:36
 msgid "Lowercase common short words"
