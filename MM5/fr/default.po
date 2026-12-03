@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 09:25\n"
-"PO-Revision-Date: 2025-09-17 07:50+0000\n"
-"Last-Translator: rusty <rs@mediamonkey.com>\n"
+"PO-Revision-Date: 2026-12-03 17:52+0000\n"
+"Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
+"bot@bots.noreply.weblate.org>\n"
 "Language-Team: French <http://translations.mediamonkey.com/projects/"
 "mediamonkey-5-x/application/fr/>\n"
 "Language: fr\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Note: Added in 5.0.2
@@ -273,10 +274,8 @@ msgid "Close to tray"
 msgstr "Fermer dans la zone de notification"
 
 #: actions.js:860
-#, fuzzy
-#| msgid "Switch to mini/micro player"
 msgid "Switch to MiniPlayer"
-msgstr "Basculer en mode Mini/MicroMonkey"
+msgstr "Passer en MiniMonkey"
 
 #: actions.js:900
 msgid "MiniPlayer"
@@ -287,10 +286,8 @@ msgid "Menu bar"
 msgstr "Barre de menu"
 
 #: actions.js:931
-#, fuzzy
-#| msgid "Migration Wizard"
 msgid "Navigation bar"
-msgstr "Assistant de migration"
+msgstr "Barre de navigation"
 
 #: actions.js:949 dialogs/dlgOptions.js:90
 msgid "Toolbar"
@@ -408,36 +405,32 @@ msgstr "O&rganiser les fichiers"
 
 #. whenLoaded promise is awaited directly in the dialog
 #: actions.js:1315
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Fill missing Album Artist"
-msgstr "Artiste de l'album"
+msgstr "Compléter l'artiste de l'album manquant"
 
 #: actions.js:1316
 msgid ""
 "Fills empty Album Artist fields from a unique existing Album Artist or a "
 "common track Artist."
 msgstr ""
+"Remplit les champs Artiste de l'album vides à partir d'un artiste de l'album "
+"unique déjà présent ou d'un artiste commun à toutes les pistes."
 
 #: actions.js:1328
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Set compilation flag"
-msgstr "Rechercher les compilations"
+msgstr "Activer l'indicateur de compilation"
 
 #: actions.js:1329
 msgid "Sets 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Coche 'Fait partie d'une compilation' pour les pistes sélectionnées."
 
 #: actions.js:1341
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Clear compilation flag"
-msgstr "Rechercher les compilations"
+msgstr "Désactiver l'indicateur de compilation"
 
 #: actions.js:1342
 msgid "Clears 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Décoche 'Fait partie d'une compilation' pour les pistes sélectionnées."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Measure the full content at the fixed CSS width, including the hidden warning.
@@ -459,21 +452,19 @@ msgid "&Clean ID3v1 and v2 tags"
 msgstr "&Effacer les tags ID3v1 et v2"
 
 #: actions.js:1411
-#, fuzzy
-#| msgid "Remove image"
 msgid "&Remove tags"
-msgstr "Retirer une jaquette"
+msgstr "&Retirer les tags"
 
 #: actions.js:1414
 msgid ""
 "Removes tags and embedded artwork while retaining metadata in the database."
 msgstr ""
+"Retire les tags et les jaquettes intégrées des fichiers tout en conservant "
+"les métadonnées dans la base de données."
 
 #: actions.js:1428
-#, fuzzy
-#| msgid "Copy to"
 msgid "Copy tags"
-msgstr "Copier vers"
+msgstr "Copier les tags"
 
 #: actions.js:1428 actions.js:1472 helpers/autoTagFramework.js:299
 msgid "artwork"
@@ -484,18 +475,20 @@ msgid ""
 "Copies metadata / artwork of a track so that it can be pasted into other "
 "tracks."
 msgstr ""
+"Copie les métadonnées / la jaquette d'une piste pour pouvoir les coller dans "
+"d'autres pistes."
 
 #: actions.js:1472
-#, fuzzy
-#| msgid "Update tags"
 msgid "Paste tags"
-msgstr "Mettre à jour les tags"
+msgstr "Coller les tags"
 
 #: actions.js:1475
 msgid ""
 "Pastes copied metadata / artwork into the selected tracks, exactly as it was "
 "in the source track."
 msgstr ""
+"Colle les métadonnées / la jaquette copiées dans les pistes sélectionnées, à "
+"l'identique de la piste source."
 
 #. A failed save must leave the controls and edited values available for retry.
 #: actions.js:1492 actions.js:1532 actions.js:3193 actions.js:8408
@@ -508,62 +501,51 @@ msgid "Error"
 msgstr "Erreur"
 
 #: actions.js:1521 dialogs/dlgManageArtwork.js:8
-#, fuzzy
-#| msgid "artwork"
 msgid "Manage artwork"
-msgstr "jaquette"
+msgstr "Gérer les jaquettes"
 
 #. Keep the original selection and finish each operation before starting the next.
 #: actions.js:1560
 msgid "Remove missing external artwork"
-msgstr ""
+msgstr "Retirer les jaquettes externes manquantes"
 
 #: actions.js:1574
 msgid "Delete external artwork files if embedded artwork exists"
 msgstr ""
+"Supprimer les fichiers de jaquettes externes si une jaquette intégrée existe"
 
 #: actions.js:1588
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Move Cover (front) to top"
-msgstr "Jaquette (avant)"
+msgstr "Placer Jaquette (avant) en premier"
 
 #: actions.js:1602
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move embedded artwork to top"
-msgstr "Convertir les images en"
+msgstr "Placer la jaquette intégrée en premier"
 
 #: actions.js:1616
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move external artwork to top"
-msgstr "Convertir les images en"
+msgstr "Placer la jaquette externe en premier"
 
 #: actions.js:1630
 msgid "Embed external artwork"
-msgstr ""
+msgstr "Intégrer la jaquette externe"
 
 #: actions.js:1644
 msgid "Extract embedded artwork to file"
-msgstr ""
+msgstr "Extraire la jaquette intégrée vers un fichier"
 
 #: actions.js:1658 dialogs/dlgConvertArtwork.js:8
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Convert artwork"
-msgstr "Convertir les images en"
+msgstr "Convertir les jaquettes"
 
 #: actions.js:1692
-#, fuzzy
-#| msgid "Rebuild database"
 msgid "Rebuild artwork cache"
-msgstr "Reconstruire la base de données"
+msgstr "Reconstruire le cache des jaquettes"
 
 #: actions.js:1706 dialogs/dlgPadNumbersWithZeros.js:8
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:39
 msgid "Pad numbers with leading zeros"
-msgstr ""
+msgstr "Compléter les numéros avec des zéros initiaux"
 
 #: actions.js:1735
 msgid "Con&vert format"
@@ -609,10 +591,8 @@ msgstr "&Ajouter des fichiers à la Bibliothèque"
 
 #. #21447
 #: actions.js:1950
-#, fuzzy
-#| msgid "Open in Explorer"
 msgid "Open in Finder"
-msgstr "Ouvrir dans l'explorateur"
+msgstr "Ouvrir dans le Finder"
 
 #: actions.js:1950
 msgid "Open in Explorer"
@@ -630,48 +610,44 @@ msgstr "Nouveau nom de répertoire"
 #. Native details toggles bypass the layout notifications used by ListView.
 #: actions.js:1991 actions.js:1998 actions.js:2025 actions.js:2030
 #: dialogs/dlgRemoveDuplicates.js:216
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Manage duplicates"
-msgstr "Retirer les doublons"
+msgstr "Gérer les doublons"
 
 #: actions.js:2021
 msgid ""
 "Duplicates can be detected based on metadata (Title, Artist, Album, Length), "
 "but more accurately based on audio hashes/fingerprints."
 msgstr ""
+"Les doublons peuvent être détectés à partir des métadonnées (Titre, Artiste, "
+"Album, Durée), mais plus précisément à partir des hachages/empreintes audio."
 
 #: actions.js:2022
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "%d of the selected files are missing audio hashes"
-msgstr "Mettre à jour les fichiers sélectionnés dans la base de données"
+msgstr "%d fichiers sélectionnés n'ont pas de hachage audio"
 
 #: actions.js:2023
 msgid "%d of the selected files are missing fingerprints"
-msgstr ""
+msgstr "%d des fichiers sélectionnés n'ont pas d'empreinte audio"
 
 #: actions.js:2024
 msgid ""
 "Would you like to manage duplicates even though hashes/fingerprints are "
 "missing?"
 msgstr ""
+"Voulez-vous gérer les doublons même si des hachages/empreintes audio sont "
+"manquants ?"
 
 #: actions.js:2026
-#, fuzzy
-#| msgid "Analyze files for duplicates (takes extra time)"
 msgid "Analyze files (takes time)"
-msgstr "Analyser les fichiers pour identifier des doublons (+ long)"
+msgstr "Analyser les fichiers (prend du temps)"
 
 #: actions.js:2029
 msgid "Include fingerprints (slow)"
-msgstr ""
+msgstr "Inclure les empreintes audio (lent)"
 
 #: actions.js:2030
-#, fuzzy
-#| msgid "Alert"
 msgid "Alert!"
-msgstr "Alerte"
+msgstr "Alerte !"
 
 #: actions.js:2072 controls/mediaTree.js:346
 msgid "Collapse the tree"
@@ -924,7 +900,7 @@ msgstr "Tous"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Finder"
-msgstr ""
+msgstr "Finder"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Explorer"
@@ -1013,13 +989,15 @@ msgstr "Effacer le cache d'URL"
 #. default
 #: actions.js:2651 MediaMonkeyApp.pas:15794 dialogs\dlgMaintainLibrary.html:50
 msgid "Convert mapped drives to UNC paths"
-msgstr ""
+msgstr "Convertir les lecteurs réseau mappés en chemins UNC"
 
 #: actions.js:2654
 msgid ""
 "Converts mapped network drives to their UNC (Universal Naming Convention) "
 "equivalents"
 msgstr ""
+"Convertit les lecteurs réseau mappés en leurs équivalents UNC (Universal "
+"Naming Convention)"
 
 #. default
 #: actions.js:2664 dialogs/dlgMaintainLibrary.js:8
@@ -1027,25 +1005,19 @@ msgid "Manage database"
 msgstr "Gérer la base de données"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure you want to rebuild the database?"
-msgstr "Etes-vous sûr de vouloir supprimer"
+msgstr "Êtes-vous sûr de vouloir reconstruire la base de données ?"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "This will restore the database from a backup."
 msgid "This is only recommended if the database is corrupted."
-msgstr "Cela restaurera la base de données à partir d'une sauvegarde."
+msgstr "Recommandé uniquement si la base de données est corrompue."
 
 #
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Maintenance can finish after the progress panel owner was cleaned up.
 #: actions.js:2719 dialogs\dlgMaintainLibrary.html:29
-#, fuzzy
-#| msgid "Backup"
 msgid "Back up now"
-msgstr "Sauvegarde"
+msgstr "Sauvegarder maintenant"
 
 #: actions.js:2725
 msgid "This will create a backup of the current database"
@@ -1077,10 +1049,12 @@ msgid ""
 "Restoring a backup will replace your current database. MediaMonkey will "
 "restart when the restore is complete."
 msgstr ""
+"La restauration d'une sauvegarde remplacera votre base de données actuelle. "
+"MediaMonkey redémarrera une fois la restauration terminée."
 
 #: actions.js:2760
 msgid "Back up the current database before restoring"
-msgstr ""
+msgstr "Sauvegarder la base de données actuelle avant la restauration"
 
 #: actions.js:2770 Settings.pas:3525
 msgid "Restore FAILED!"
@@ -1141,10 +1115,8 @@ msgstr "Nou&velle liste de lecture"
 
 #. navigationHandlers['playlist'].navigate(newplaylist); // navigation is intentionally disabled, so that user can D&D tracks from the current view to the new playlist (#12355)
 #: actions.js:3003
-#, fuzzy
-#| msgid "playlist"
 msgid "Edit playlist"
-msgstr "liste de lecture"
+msgstr "Modifier la liste de lecture"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. do not show in fullwindow mode
@@ -1317,11 +1289,9 @@ msgstr "A&ide"
 
 #: actions.js:3333
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: actions.js:3345
-#, fuzzy
-#| msgid "Technical Support"
 msgid "Technical support"
 msgstr "Support technique"
 
@@ -1339,10 +1309,8 @@ msgid "Debug"
 msgstr "Déboguer"
 
 #: actions.js:3389
-#, fuzzy
-#| msgid "Open file"
 msgid "Open"
-msgstr "Ouvrir un fichier"
+msgstr "Ouvrir"
 
 #: actions.js:3395
 msgid "Send logs"
@@ -1388,22 +1356,16 @@ msgstr "Régler la vitesse"
 
 #. Saving notifies the speed badge, which reads the live player values.
 #: actions.js:3572
-#, fuzzy
-#| msgid "Speed"
 msgid "Speed up"
-msgstr "Vitesse"
+msgstr "Accélérer"
 
 #: actions.js:3596
-#, fuzzy
-#| msgid "Move down"
 msgid "Slow down"
-msgstr "Déplacer vers le bas"
+msgstr "Ralentir"
 
 #: actions.js:3620
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch up"
-msgstr "Hauteur"
+msgstr "Hauteur +"
 
 #: actions.js:3632 actions.js:3656 dialogs/dlgSpeedPitch.js:28
 msgid "Adjust pitch"
@@ -1414,18 +1376,14 @@ msgid "semitones"
 msgstr "demi-tons"
 
 #: actions.js:3644
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch down"
-msgstr "Hauteur"
+msgstr "Hauteur -"
 
 #: actions.js:3668
 msgid "Reset speed/pitch"
-msgstr ""
+msgstr "Réinitialiser la vitesse/hauteur"
 
 #: actions.js:3709
-#, fuzzy
-#| msgid "&Rip Audio CD"
 msgid "&Rip audio CD"
 msgstr "&Extraire un CD audio"
 
@@ -1440,8 +1398,6 @@ msgid "Burn"
 msgstr "Graver"
 
 #: actions.js:3780 dialogs/dlgCDDBResult.js:8 CDDBUtils.pas:1035
-#, fuzzy
-#| msgid "Lookup Audio CD metadata"
 msgid "Lookup audio CD metadata"
 msgstr "Rechercher des métadonnées de CD audio"
 
@@ -1693,10 +1649,8 @@ msgid "New tab"
 msgstr "Nouvel onglet"
 
 #: actions.js:4641
-#, fuzzy
-#| msgid "Close tab"
 msgid "Reopen closed tab"
-msgstr "Fermer l'onglet"
+msgstr "Rouvrir l'onglet fermé"
 
 #. the initial refresh to hide the 'loading...' in case the players are loaded from the last time
 #. #22348: only new playlists need the editor opened by Send to
@@ -1741,10 +1695,8 @@ msgid "Playlist"
 msgstr "Liste de lecture"
 
 #: actions.js:4825
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Playlist (export)"
-msgstr "Format des listes de lecture"
+msgstr "Liste de lecture (export)"
 
 #. if not uninstalled
 #: actions.js:4838
@@ -1769,22 +1721,16 @@ msgid "Anal&yze volume"
 msgstr "Anal&yser le volume"
 
 #: actions.js:4919
-#, fuzzy
-#| msgid "&Level Track volume"
 msgid "&Level track volume"
 msgstr "Aj&uster le volume des pistes"
 
 #: actions.js:4927
-#, fuzzy
-#| msgid ""
-#| "Leveling Track volume irreversibly modifies the track. Are you sure you "
-#| "want to level the volume of the selected Tracks?"
 msgid ""
 "Leveling track volume irreversibly modifies the track. Are you sure you want "
 "to level the volume of the selected tracks?"
 msgstr ""
-"Appliquer l'ajusterment du volume modifie irréversiblement la piste. Etes-"
-"vous sûr de vouloir poursuivre ?"
+"L'ajustement du volume modifie irréversiblement la piste. Êtes-vous sûr de "
+"vouloir ajuster le volume des pistes sélectionnées ?"
 
 #. @ts-ignore
 #: actions.js:4951
@@ -1805,10 +1751,8 @@ msgstr "Filtre de vue"
 
 #. Include the current filter before switching to another one (#22371).
 #: actions.js:5005
-#, fuzzy
-#| msgid "View filter"
 msgid "New filter"
-msgstr "Filtre de vue"
+msgstr "Nouveau filtre"
 
 #. "Any text"
 #: actions.js:5070 QueryManage.pas:3000 QueryManage.pas:3004 ResStrings.pas:552
@@ -1824,7 +1768,7 @@ msgstr "Recherche avancée"
 #. so that it is right most to the includeSubfolders action (with iconPriority 10)
 #: actions.js:5154 actions.js:5194 controls\mainTabContent.html:3
 msgid "Left sidebar"
-msgstr ""
+msgstr "Panneau latéral gauche"
 
 #: actions.js:5215 layouts/Touch/actions_add.js:7
 #: controls\mainTabContent.html:4
@@ -1833,7 +1777,7 @@ msgstr "Arborescence Multimédia"
 
 #: actions.js:5300 actions.js:5329 maincontent.html:49
 msgid "Right sidebar"
-msgstr ""
+msgstr "Barre latérale droite"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. standard lyrics
@@ -1902,16 +1846,12 @@ msgstr "Rafraîchir"
 
 #. @ts-ignore
 #: actions.js:5576
-#, fuzzy
-#| msgid "New AutoPlay&list"
 msgid "Refresh AutoPlaylist"
-msgstr "Nou&velle liste-auto"
+msgstr "Rafraîchir la liste-auto"
 
 #: actions.js:5599 dialogs/dlgOptions.js:16
-#, fuzzy
-#| msgid "Party Mode"
 msgid "Party mode"
-msgstr "Mode \"Fiesta\""
+msgstr "Mode Fiesta"
 
 #. is listened e.g. by Player component to update player controls disabled state
 #: actions.js:5660
@@ -2081,10 +2021,8 @@ msgid "Extra large"
 msgstr "Très grand"
 
 #: actions.js:6337 viewHandlers.js:4098 controls\playlistHeader.html:8
-#, fuzzy
-#| msgid "Save new order"
 msgid "Play in order"
-msgstr "Enregistrer l'ordre de tri"
+msgstr "Lire dans l'ordre"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. adds shuffle menu commands to button context menu
@@ -2161,10 +2099,8 @@ msgstr "Editer les tags"
 
 #. some items placed by scripts here
 #: actions.js:7420 MediaMonkeyApp.pas:7646
-#, fuzzy
-#| msgid "Album Comment"
 msgid "Album metadata"
-msgstr "Commentaire sur l'album"
+msgstr "Métadonnées de l'album"
 
 #: actions.js:7471
 msgid "&Tools"
@@ -2181,21 +2117,23 @@ msgstr "Obtenir MediaMonkey Gold"
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:7931
 msgid "Check Local Network access"
-msgstr ""
+msgstr "Vérifier l'accès au réseau local"
 
 #. relevant System Settings panel instead.
 #: actions.js:7937
 msgid "The Local Network settings panel could not be opened."
-msgstr ""
+msgstr "Impossible d'ouvrir le panneau de réglages Réseau local."
 
 #: actions.js:7943
 msgid "AirPlay speakers"
-msgstr ""
+msgstr "Haut-parleurs AirPlay"
 
 #. discovery and multi-speaker grouping.
 #: actions.js:7951
 msgid "The AirPlay route picker could not be opened. See the log for details."
 msgstr ""
+"Impossible d'ouvrir le sélecteur de sortie AirPlay. Consultez le journal "
+"pour plus de détails."
 
 #. assume always called with this = action
 #. In OSX network connections are done using Finder
@@ -2221,29 +2159,27 @@ msgid ""
 "%d selected tracks were skipped because Album Artist could not be determined "
 "unambiguously."
 msgstr ""
+"%d pistes sélectionnées ont été ignorées, car l'artiste de l'album n'a pas "
+"pu être déterminé sans ambiguïté."
 
 #: actions.js:8445
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to remove the %s tag(s) from the selected files "
-#| "(file properties will not be removed from the Library)?"
 msgid ""
 "This will remove all tags from the selected files (file properties will not "
 "be removed from the Library)."
 msgstr ""
-"Etes-vous sûr de vouloir supprimer les tags %s des fichiers sélectionnés "
-"(les propriétés des fichiers ne seront pas retirés de la bibliothèque) ?"
+"Cette opération va retirer tous les tags des fichiers sélectionnés (les "
+"propriétés des fichiers ne seront pas retirées de la Bibliothèque)."
 
 #: actions.js:8445 dialogs/dlgWizard/pnlScan.js:160
 msgid "Are you sure you want to proceed?"
 msgstr "Êtes-vous sûr de vouloir continuer ?"
 
 #: actions.js:8448
-#, fuzzy
-#| msgid "Are you sure you want to remove %d selected items?"
 msgid ""
 "Are you sure you want to run the artwork operation on %d selected files?"
-msgstr "Êtes-vous sûr de vouloir retirer %d éléments sélectionnés ?"
+msgstr ""
+"Êtes-vous sûr de vouloir appliquer l'opération sur les jaquettes aux %d "
+"fichiers sélectionnés ?"
 
 #: actions.js:8451
 msgid ""
@@ -2267,26 +2203,26 @@ msgstr "Merci de redémarrer MediaMonkey pour terminer l'installation."
 #: mminit.js:1994
 msgid "The skin could not be loaded. MediaMonkey started in Safe mode."
 msgstr ""
+"Impossible de charger le thème. MediaMonkey a démarré en mode sans échec."
 
 #: mminit.js:1995
 msgid "The skin could not be loaded. A working skin has been restored."
-msgstr ""
+msgstr "Impossible de charger le thème. Un thème fonctionnel a été restauré."
 
 #: mminit.js:2003
 msgid "The skin could not be updated. The previous appearance has been kept."
 msgstr ""
+"Impossible de mettre à jour le thème. L'apparence précédente a été conservée."
 
 #. Keep the recovery marker until a successful start; never restart in a loop.
 #: mminit.js:2013
 msgid "The skin could not be loaded even in Safe mode."
-msgstr ""
+msgstr "Impossible de charger le thème, même en mode sans échec."
 
 #. CSS is already usable. A disk/cache failure must not change skins.
 #: mminit.js:2303
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The skin was loaded, but its cache could not be saved."
-msgstr "L'agencement ne peut pas être utilisé."
+msgstr "Le thème a été chargé, mais son cache n'a pas pu être enregistré."
 
 #. add remaining disabled stars
 #. LS: previsouly was as 'var utils = app.utils' in templateFormats.js
@@ -2491,10 +2427,8 @@ msgstr "Recherche"
 #: templates.js:752 controls/artWindow.js:1674 controls/artWindow.js:2591
 #: controls/artWindow.js:2859 DBStructure.pas:673
 #: dialogs\dlgTrackProperties\tabLyrics.html:7
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Synced lyrics"
-msgstr "Enregistrer les paroles"
+msgstr "Paroles synchronisées"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Prefer an unsaved synced result to plain lyrics, just as Preview does.
@@ -2507,10 +2441,8 @@ msgid "Lookup"
 msgstr "Rechercher"
 
 #: templates.js:1001 controls/artWindow.js:2606
-#, fuzzy
-#| msgid "sync"
 msgid "synced"
-msgstr "Synchroniser"
+msgstr "synchronisées"
 
 #. online track not present in the library - toast message and add to the library
 #. online track not present in the library - toast message and add to the library
@@ -2559,10 +2491,8 @@ msgstr "Durée"
 #. to keep data loaded
 #: templates.js:3494 DatabaseManage.pas:5129 MediaMonkeyApp.pas:5908
 #: MediaMonkeyApp.pas:13674
-#, fuzzy
-#| msgid "Auto-conversion rule"
 msgid "Artwork conversion failed"
-msgstr "Règle de conversion automatique"
+msgstr "Échec de la conversion de la jaquette"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. row node items used e.g. when showing sub-containers + items in "List view" mode (e.g. playlists, folders)
@@ -2581,18 +2511,16 @@ msgid "kbps"
 msgstr "kbps"
 
 #: templates.js:3889 controls/seriesViewHeader.js:70
-#, fuzzy
-#| msgid "Casting"
 msgid "Cast"
-msgstr "Diffusion"
+msgstr "Distribution"
 
 #: templates.js:3906 templates.js:3920
 msgid "Less"
-msgstr ""
+msgstr "Moins"
 
 #: templates.js:3906 templates.js:3920
 msgid "More"
-msgstr ""
+msgstr "Plus"
 
 #. no image
 #: templates.js:3946 templates.js:4766
@@ -2601,22 +2529,16 @@ msgid "Season"
 msgstr "Saison n°"
 
 #: templates.js:3948 dialogs/dlgTrackProperties/tabArtwork.js:36
-#, fuzzy
-#| msgid "Episodes"
 msgid "Episode"
-msgstr "Épisodes"
+msgstr "Épisode"
 
 #: templates.js:3971
-#, fuzzy
-#| msgid "Criteria"
 msgid "Writer"
-msgstr "Critères"
+msgstr "Scénariste"
 
 #: templates.js:3973 controls/seriesViewHeader.js:738
-#, fuzzy
-#| msgid "Audio"
 msgid "Studio"
-msgstr "Audio"
+msgstr "Studio"
 
 #: templates.js:3974 viewHandlers.js:7854 controls/publisherViewHeader.js:353
 #: controls/seriesViewHeader.js:741
@@ -2629,10 +2551,8 @@ msgstr "Country"
 #: controls/trackListView.js:1384 helpers/trackDetails.js:79
 #: helpers/views.js:157 DBStructure.pas:673 MaskHelper.pas:3299
 #: MaskHelper.pas:4091 dialogs\dlgTrackProperties\tabDetails.html:14
-#, fuzzy
-#| msgid "Language(s)"
 msgid "Language"
-msgstr "Langue(s)"
+msgstr "Langue"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. don't save
@@ -2659,10 +2579,8 @@ msgid "fps"
 msgstr "fps"
 
 #: templates.js:4094
-#, fuzzy
-#| msgid "Loading"
 msgid "Loading..."
-msgstr "Chargement"
+msgstr "Chargement..."
 
 #: templates.js:4769
 msgid "Disc"
@@ -2688,6 +2606,9 @@ msgid ""
 "Sorting the 'Playing' list or a playlist doesn't modify the play order. Use "
 "'Save new order' to update the play order."
 msgstr ""
+"Trier la liste 'Lecture en cours' ou une liste de lecture ne modifie pas "
+"l'ordre de lecture. Utilisez 'Enregistrer l'ordre de tri' pour mettre à jour "
+"l'ordre de lecture."
 
 #: uitools.js:1424 viewHandlers.js:431 Devices.pas:12058
 #: dialogs\dlgScanResults.html:10
@@ -2701,17 +2622,13 @@ msgstr "%s a été installé avec succès."
 
 #. reload whole skin
 #: uitools.js:1612
-#, fuzzy
-#| msgid "Please restart MediaMonkey to finish the installation."
 msgid "Please restart MediaMonkey to apply the changes."
-msgstr "Merci de redémarrer MediaMonkey pour terminer l'installation."
+msgstr "Veuillez redémarrer MediaMonkey pour appliquer les modifications."
 
 #. we are entering party mode
 #: uitools.js:1941
-#, fuzzy
-#| msgid "Exit Party Mode"
 msgid "Exit Party mode"
-msgstr "Quitter le mode \"Fiesta\""
+msgstr "Quitter le mode Fiesta"
 
 #: uitools.js:1948 uitools.js:1949
 msgid "Enter password"
@@ -2763,25 +2680,25 @@ msgstr "Lien du site Web :"
 
 #: uitools.js:3403
 msgid "Please enter a valid website URL (http:// or https://)."
-msgstr ""
+msgstr "Veuillez saisir une URL de site Web valide (http:// ou https://)."
 
 #: uitools.js:3408
 msgid "The website could not be found. Check the address and try again."
-msgstr ""
+msgstr "Site Web introuvable. Vérifiez l'adresse et réessayez."
 
 #. Leave canceled navigations, subframes, local UI and video players alone.
 #: uitools.js:3409 dialogs/dlgInputText.js:27 HTMLWindow.pas:3411
 #: HTMLWindow.pas:3413
 msgid "Unable to open website"
-msgstr ""
+msgstr "Impossible d'ouvrir le site Web"
 
 #: uitools.js:3411
-#, fuzzy
-#| msgid "There is a problem with your internet connection."
 msgid ""
 "The website could not be reached. Check the address and your internet "
 "connection."
-msgstr "Il y a un problème avec votre connection internet."
+msgstr ""
+"Impossible d'accéder au site Web. Vérifiez l'adresse et votre connexion "
+"Internet."
 
 #. if (app.dialogs.openedWindowsCount() > 1) { // reloading can always terminate some processes (even when all other windows are closed (e.g. media sync and all processes from JS code)
 #: uitools.js:3501
@@ -2877,16 +2794,13 @@ msgstr "Liste (par Contenu)"
 
 #. Use the same collection scope for the count and analysis (#17227).
 #: viewHandlers.js:427
-#, fuzzy
-#| msgid ""
-#| "%d tracks in your library have not been analyzed for redundancy. Would "
-#| "you like to analyze them now (this takes a fair amount of time)?"
 msgid ""
 "%d tracks in this Collection have not been analyzed for redundancy. Would "
 "you like to analyze them now (this takes a fair amount of time)?"
 msgstr ""
-"%d pistes de votre bibliothèque n'ont pas été analysées pour la duplication. "
-"Voulez-vous les analyser maintenant (ce qui prend un certain temps) ?"
+"%d pistes de cette Collection n'ont pas été analysées pour détecter les "
+"doublons. Voulez-vous les analyser maintenant (ce qui prend un certain temps)"
+" ?"
 
 #: viewHandlers.js:428
 msgid ""
@@ -2972,16 +2886,12 @@ msgid "Genres"
 msgstr "Genres"
 
 #: viewHandlers.js:703 viewHandlers.js:705 viewHandlers.js:1359
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Album details"
-msgstr "Artiste de l'album"
+msgstr "Détails de l'album"
 
 #: viewHandlers.js:710 viewHandlers.js:712
-#, fuzzy
-#| msgid "Series/Title"
 msgid "Series details"
-msgstr "Séries/Titre"
+msgstr "Détails de la série"
 
 #: viewHandlers.js:716
 msgid "Media Nodes"
@@ -3004,20 +2914,16 @@ msgid "In progress"
 msgstr "En cours"
 
 #: viewHandlers.js:736 controls\tvCollectionView.html:3
-#, fuzzy
-#| msgid "Continue"
 msgid "Continue watching"
-msgstr "Continuer"
+msgstr "Reprendre la lecture"
 
 #: viewHandlers.js:740 controls\videoCollectionView.html:10
 msgid "Recently watched"
 msgstr "Récemment regardé"
 
 #: viewHandlers.js:744 controls\tvCollectionView.html:17
-#, fuzzy
-#| msgid "Recently watched"
 msgid "Recently added (unwatched)"
-msgstr "Récemment regardé"
+msgstr "Ajoutés récemment (non regardés)"
 
 #: viewHandlers.js:748
 msgid "Column filter"
@@ -3066,37 +2972,31 @@ msgstr "Vue à onglets"
 
 #: viewHandlers.js:1369
 msgid "Graphs"
-msgstr ""
+msgstr "Graphiques"
 
 #: viewHandlers.js:1376 controls/coolGraphView.js:398
 msgid "Listening clock"
-msgstr ""
+msgstr "Horloge d'écoute"
 
 #: viewHandlers.js:1380 controls/coolGraphView.js:231
 msgid "Music played by decade"
-msgstr ""
+msgstr "Musique écoutée par décennie"
 
 #: viewHandlers.js:1384 controls/coolGraphView.js:323
-#, fuzzy
-#| msgid "Weekly"
 msgid "Weekly plays"
-msgstr "Hebdomadaire"
+msgstr "Lectures hebdomadaires"
 
 #: viewHandlers.js:1388 controls/coolGraphView.js:162
-#, fuzzy
-#| msgid "Top %d Genres"
 msgid "Top 5 genres"
-msgstr "Top %d des Genres"
+msgstr "Top 5 des genres"
 
 #: viewHandlers.js:1392 controls/coolGraphView.js:521
 msgid "Listening trends"
-msgstr ""
+msgstr "Tendances d'écoute"
 
 #: viewHandlers.js:1396 controls/coolGraphView.js:448
-#, fuzzy
-#| msgid "Top %d Artists"
 msgid "Top 5 artists"
-msgstr "Top %d des Artistes"
+msgstr "Top 5 des artistes"
 
 #. UI.onlineartistlist.controlClass.oneRow = true;
 #. synchro so set as fast as possible
@@ -3147,14 +3047,12 @@ msgstr "&Supprimer"
 
 #. LS: use copy (so that the original array in the handler is preserved)
 #: viewHandlers.js:3724
-#, fuzzy
-#| msgid "Open Link in New Tab"
 msgid "Open in new tab"
-msgstr "Ouvrir le lien dans un nouvel onglet"
+msgstr "Ouvrir dans un nouvel onglet"
 
 #: viewHandlers.js:3726
 msgid "click"
-msgstr ""
+msgstr "clic"
 
 #. removes the device profile from database
 #. cannot edit/add release of unknown album
@@ -3214,19 +3112,12 @@ msgid "Do you really want to copy '%s'?"
 msgstr "Voulez-vous vraiment copier \"%s\" ?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid "Do you really want to copy '%s'?"
 msgid "Do you really want to copy the selected folders?"
-msgstr "Voulez-vous vraiment copier \"%s\" ?"
+msgstr "Voulez-vous vraiment copier les répertoires sélectionnés ?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to move the selected folders to the recycle bin?"
 msgid "Do you really want to move the selected folders?"
-msgstr ""
-"Êtes-vous sûr de vouloir déplacer les répertoires sélectionnés vers la "
-"corbeille ?"
+msgstr "Voulez-vous vraiment déplacer les répertoires sélectionnés ?"
 
 #: viewHandlers.js:5035
 msgid "Copy Library content only"
@@ -3306,10 +3197,8 @@ msgstr ""
 "Êtes-vous sûr de vouloir déplacer le répertoire \"%s\" vers la corbeille ?"
 
 #: viewHandlers.js:5804
-#, fuzzy
-#| msgid "Image location"
 msgid "Saved network location"
-msgstr "Emplacement de l'image"
+msgstr "Emplacement réseau enregistré"
 
 #. ignore late results so a retry cannot be overwritten by the old load.
 #. for a detected server. Do not tell the user that the device does not exist.
@@ -3599,19 +3488,19 @@ msgstr "Clé Initiale"
 #: MaskHelper.pas:3287 ResStrings.pas:460 ResStrings.pas:532
 #: dialogs\dlgTrackProperties\tabDetails.html:43
 msgid "Energy"
-msgstr ""
+msgstr "Énergie"
 
 #: viewHandlers.js:8359 dblistutils.pas:2604
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent Albums"
-msgstr "Jaquette inconnue"
+msgstr "Albums incohérents"
 
 #: viewHandlers.js:8362
 msgid ""
 "Albums possibly split across different Album Artists, or albums with "
 "inconsistent compilation flags."
 msgstr ""
+"Albums potentiellement répartis entre différents artistes de l'album, ou "
+"dont l'indicateur de compilation est incohérent."
 
 #. #19480
 #: viewHandlers.js:8447
@@ -3640,10 +3529,13 @@ msgid ""
 "preferred location, image order, format, or maximum resolution in Options > "
 "Tags & Playlists."
 msgstr ""
+"La jaquette n'est pas la même sur toutes les pistes d'un album ou ne "
+"correspond pas à l'emplacement, à l'ordre des images, au format ou à la "
+"résolution max définis dans Options > Tags & listes de lecture."
 
 #: viewHandlers.js:8466
 msgid "Synced (timed) lyrics variant is not present."
-msgstr ""
+msgstr "La variante synchronisée (minutée) des paroles est absente."
 
 #: viewHandlers.js:8469
 msgid "Files have been deleted or moved."
@@ -3723,18 +3615,16 @@ msgid ""
 "This addon cannot be disabled or uninstalled because it is currently "
 "providing core functionality."
 msgstr ""
+"Cette extension ne peut être ni désactivée ni désinstallée, car elle fournit "
+"actuellement une fonctionnalité essentielle."
 
 #: controls/addonListView.js:112
-#, fuzzy
-#| msgid "Install"
 msgid "Uninstall"
-msgstr "Installer"
+msgstr "Désinstaller"
 
 #: controls/addonListView.js:120
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "Installer"
+msgstr "Date d'installation"
 
 #: controls/addonListView.js:132 controls/buttons.js:505
 msgid "Install"
@@ -3752,16 +3642,20 @@ msgstr "Mise à jour d'installation"
 #: controls/albumIssuesHeader.js:18
 msgid "These settings apply to Inconsistent Albums and its album nodes."
 msgstr ""
+"Ces paramètres s'appliquent à la branche 'Albums incohérents' et à ses "
+"branches d'album."
 
 #: controls/albumIssuesHeader.js:30
 msgid "Match album year"
-msgstr ""
+msgstr "Même année d'album"
 
 #: controls/albumIssuesHeader.js:31
 msgid ""
 "Require the same album year when looking for albums split across different "
 "Album Artists."
 msgstr ""
+"Exige la même année d'album pour repérer les albums répartis entre "
+"différents artistes de l'album."
 
 #. to allow pasting artwork
 #. So that this div can be drawn above a scrollbar
@@ -3940,10 +3834,8 @@ msgstr "Erreur de téléchargement"
 
 #. MusicBrainz data type
 #: controls/artistViewHeader.js:22
-#, fuzzy
-#| msgid "Website link:"
 msgid "Website"
-msgstr "Lien du site Web :"
+msgstr "Site Web"
 
 #. so it always take this control for actions
 #: controls/artistViewHeader.js:387 controls/publisherViewHeader.js:194
@@ -4020,10 +3912,8 @@ msgstr "Activer l'édition"
 #. to refresh also the layout (for the newly found lyrics)
 #: controls/artWindow.js:1730 controls/artWindow.js:1746
 #: controls/artWindow.js:2601 controls/lyricsWindow.js:97
-#, fuzzy
-#| msgid "Lyrics not found"
 msgid "Synced lyrics not found"
-msgstr "Paroles introuvables"
+msgstr "Paroles synchronisées introuvables"
 
 #. search link is present only if searching artwork in album a not on web (when searchMissingArtwork is false)
 #. artwork was not loaded - file was already deleted or artwork removed from tag outside MM5, or file with artwork overwritten
@@ -4051,10 +3941,8 @@ msgstr "Sélectionné"
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. csFile
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:21
-#, fuzzy
-#| msgid "Fade in"
 msgid "Use for"
-msgstr "Soulevé"
+msgstr "Utiliser pour"
 
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:25
 msgid "Image type"
@@ -4063,19 +3951,15 @@ msgstr "Type d'image"
 #. #17514
 #: controls/artworkList.js:286
 msgid "Move external image(s) to tag"
-msgstr ""
+msgstr "Déplacer l'image ou les images externes dans le tag"
 
 #: controls/artworkList.js:295
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Move tagged image(s) to file"
-msgstr "Enregistrer l'image dans le répertoire du fichier"
+msgstr "Déplacer l'image ou les images du tag vers un fichier"
 
 #: controls/artworkList.js:307
-#, fuzzy
-#| msgid "Con&vert format"
 msgid "Convert to preferred format"
-msgstr "&Conversion de format"
+msgstr "Convertir au format préféré"
 
 #. needed, otherwise load event is not called sometimes
 #. source
@@ -4123,10 +4007,8 @@ msgid "Artwork (original)"
 msgstr "Jaquette (originale)"
 
 #: controls/backgroundImage.js:246 dialogs/dlgManageArtistImages.js:732
-#, fuzzy
-#| msgid "artist image"
 msgid "Manage artist images"
-msgstr "image d'artiste"
+msgstr "Gérer les images d'artiste"
 
 #. #16618
 #: controls/backgroundImage.js:283 controls/buttons.js:429
@@ -4136,10 +4018,8 @@ msgid "Ignore"
 msgstr "Ignorer"
 
 #: controls/backgroundImage.js:299 dialogs\dlgManageArtistImages.html:24
-#, fuzzy
-#| msgid "Open file"
 msgid "Open folder"
-msgstr "Ouvrir un fichier"
+msgstr "Ouvrir le répertoire"
 
 #. this.typeActions = [this.showArtistsAction, this.showAlbumAction];
 #: controls/backgroundImage.js:315
@@ -4149,7 +4029,7 @@ msgstr "Image d'arrière-plan"
 #: controls/barGraph.js:58 controls/clockGraph.js:74
 #: controls/coolGraphView.js:195 controls/coolGraphView.js:483
 msgid "No data"
-msgstr ""
+msgstr "Aucune donnée"
 
 #. Tooltip functions
 #: controls/barGraph.js:65 controls/statusbar.js:156 controls/statusbar.js:163
@@ -4159,10 +4039,8 @@ msgid "file"
 msgstr "fichier"
 
 #: controls/baseVis.js:296
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Show synced lyrics"
-msgstr "Enregistrer les paroles"
+msgstr "Afficher les paroles synchronisées"
 
 #. F10 - toggle automatic preset change
 #: controls/baseVis.js:645 controls/baseVis.js:646
@@ -4273,13 +4151,11 @@ msgstr "Conversion automatique"
 
 #: controls/clockGraph.js:78
 msgid "AM"
-msgstr ""
+msgstr "AM"
 
 #: controls/clockGraph.js:78
-#, fuzzy
-#| msgid "BPM"
 msgid "PM"
-msgstr "BPM"
+msgstr "PM"
 
 #: controls/clockGraph.js:89 controls/columnGraph.js:84
 #: controls/coolGraphView.js:182 controls/coolGraphView.js:183
@@ -4290,85 +4166,73 @@ msgstr "BPM"
 #: controls/coolGraphView.js:471 controls/coolGraphView.js:472
 #: controls/coolGraphView.js:473 controls/coolGraphView.js:475
 #: controls/coolGraphView.js:483 controls/coolGraphView.js:484
-#, fuzzy
-#| msgid "playlist"
 msgid "plays"
-msgstr "liste de lecture"
+msgstr "lectures"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Mono"
 msgid "Mon"
-msgstr "Mono"
+msgstr "Lun"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "iTunes"
 msgid "Tue"
-msgstr "iTunes"
+msgstr "Mar"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Web"
 msgid "Wed"
-msgstr "Internet"
+msgstr "Mer"
 
 #: controls/columnGraph.js:40
 msgid "Thu"
-msgstr ""
+msgstr "Jeu"
 
 #: controls/columnGraph.js:40
 msgid "Fri"
-msgstr ""
+msgstr "Ven"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Status"
 msgid "Sat"
-msgstr "Statut"
+msgstr "Sam"
 
 #: controls/columnGraph.js:40
 msgid "Sun"
-msgstr ""
+msgstr "Dim"
 
 #: controls/columnGraph.js:41
 msgid "Monday"
-msgstr ""
+msgstr "Lundi"
 
 #: controls/columnGraph.js:41
 msgid "Tuesday"
-msgstr ""
+msgstr "Mardi"
 
 #: controls/columnGraph.js:41
 msgid "Wednesday"
-msgstr ""
+msgstr "Mercredi"
 
 #: controls/columnGraph.js:41
 msgid "Thursday"
-msgstr ""
+msgstr "Jeudi"
 
 #: controls/columnGraph.js:41
 msgid "Friday"
-msgstr ""
+msgstr "Vendredi"
 
 #: controls/columnGraph.js:41
 msgid "Saturday"
-msgstr ""
+msgstr "Samedi"
 
 #: controls/columnGraph.js:41
 msgid "Sunday"
-msgstr ""
+msgstr "Dimanche"
 
 #. Tooltip functions
 #: controls/columnGraph.js:84
 msgid "This year"
-msgstr ""
+msgstr "Cette année"
 
 #: controls/columnGraph.js:84 controls\barGraph.html:11
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last year"
-msgstr "Dernière lecture"
+msgstr "L'an dernier"
 
 #. get parent listview
 #. Explicit edits also sort protected lists, just like a header click.
@@ -4419,30 +4283,22 @@ msgstr "Ouvrir DevTools dans Chrome"
 
 #
 #: controls/coolGraphView.js:180 controls/coolGraphView.js:194
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played genres"
-msgstr "Plus jouées (50)"
+msgstr "Genres les plus écoutés"
 
 #
 #: controls/coolGraphView.js:467 controls/coolGraphView.js:482
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played artists"
-msgstr "Plus jouées (50)"
+msgstr "Artistes les plus écoutés"
 
 #: controls/coolGraphView.js:534
-#, fuzzy
-#| msgid "Last access"
 msgid "Last active days"
-msgstr "Dernier accès"
+msgstr "Derniers jours d'activité"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:153
-#, fuzzy
-#| msgid "playlist"
 msgid "play"
-msgstr "liste de lecture"
+msgstr "lecture"
 
 #. so that is not used for another dataSource meanwhile (or destroyed)
 #: controls/deviceConfig.js:65
@@ -4455,10 +4311,8 @@ msgstr "Voulez-vous appliquer ces modifications ?"
 
 #. this.loadTab(key, true /*reload*/ );
 #: controls/deviceConfig.js:246
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not save the sync profile."
-msgstr "Impossible de définir la vitesse requise"
+msgstr "Impossible d'enregistrer le profil de synchronisation."
 
 #: controls/deviceConfig.js:301 controls/deviceConfig.js:306
 #: dialogs/dlgMigrateWizard.js:80 helpers/mediaSync.js:3432 ResStrings.pas:564
@@ -4621,11 +4475,11 @@ msgstr "vide"
 #. this happened in crash log A14AD65E, why?
 #: controls/editors.js:662
 msgid "Read-only"
-msgstr ""
+msgstr "Lecture seule"
 
 #: controls/editors.js:663
 msgid "Ctrl+Enter to apply, Esc to cancel"
-msgstr ""
+msgstr "Ctrl+Entrée pour appliquer, Échap pour annuler"
 
 #: controls/equalizer.js:111 MediaMonkeyApp.pas:13131 MediaMonkeyApp.pas:13133
 #: MusicUtils.pas:963 controls\autoConvertConfig.html:11
@@ -4662,16 +4516,12 @@ msgid "Balance:"
 msgstr "Balance :"
 
 #: controls/feedlistview.js:22
-#, fuzzy
-#| msgid "Unsubscribe"
 msgid "Subscribe"
-msgstr "Désabonner"
+msgstr "S'abonner"
 
 #: controls/feedlistview.js:33
-#, fuzzy
-#| msgid "Are you sure you want to unsubscribe"
 msgid "Are you sure you want to subscribe to %d podcast feeds?"
-msgstr "Etes-vous sûr de vouloir vous désabonner"
+msgstr "Êtes-vous sûr de vouloir vous abonner à %d flux de podcasts ?"
 
 #: controls/feedlistview.js:83
 msgid "feed"
@@ -4749,11 +4599,11 @@ msgstr "Fermer les onglets à droite"
 
 #: controls/maintabs.js:78 controls/maintabs.js:274
 msgid "Tabs"
-msgstr ""
+msgstr "Onglets"
 
 #: controls/maintabs.js:324
 msgid "Tab"
-msgstr ""
+msgstr "Onglet"
 
 #: controls/maskEditWizard.js:70
 msgid "Main directory:"
@@ -4805,10 +4655,8 @@ msgstr ""
 
 #. do not notify about focus of this LV
 #: controls/menuToggleButton.js:26 controls/menuToggleButton.js:27
-#, fuzzy
-#| msgid "Choose fields"
 msgid "Choose view"
-msgstr "Choisir les champs"
+msgstr "Choisir la vue"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. data.subViews = oldPreset.subViews;
@@ -4878,10 +4726,8 @@ msgstr "Accessible"
 
 #. to hide mutual exclusive sub-view before showing our sub-view
 #: controls/multiview.js:350
-#, fuzzy
-#| msgid "Elements"
 msgid "Sub-elements"
-msgstr "Éléments"
+msgstr "Sous-éléments"
 
 #: controls/multiview.js:363 helpers/views.js:573
 #: dialogs\dlgAutoConvertRule.html:39
@@ -4955,22 +4801,16 @@ msgid "Choose layout"
 msgstr "Choisir la mise en page"
 
 #: controls/partialDateEdit.js:80 QueryManage.pas:4446 QueryManage.pas:4455
-#, fuzzy
-#| msgid "Monthly"
 msgid "Month"
-msgstr "Mensuel"
+msgstr "Mois"
 
 #: controls/partialDateEdit.js:81 QueryManage.pas:4464 QueryManage.pas:4473
-#, fuzzy
-#| msgid "Daily"
 msgid "Day"
-msgstr "Quotidien"
+msgstr "Jour"
 
 #: controls/partialDateEdit.js:120 dialogs/dlgManageArtistImages.js:293
-#, fuzzy
-#| msgid "&Clear"
 msgid "Clear"
-msgstr "&Vider"
+msgstr "Effacer"
 
 #. 401769 = 31.12.2999 23:59:59
 #. 401769 = 31.12.2999 23:59:59
@@ -4986,16 +4826,12 @@ msgstr "Actuel"
 
 #: controls/partialDateEdit.js:548 controls/partialDateEdit.js:554
 #: dialogs/dlgTrackProperties.js:1743 dialogs/dlgOptions/pnl_Appearance.js:25
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Invalid date"
-msgstr "Extension non valide !"
+msgstr "Date non valide"
 
 #: controls/pieGraph.js:163 Scripts/vis_artwork/vis_artwork.js:105
-#, fuzzy
-#| msgid "Totals"
 msgid "Total"
-msgstr "Totaux"
+msgstr "Total"
 
 #: controls/player.js:216 Scripts/vis_artwork/vis_artwork.js:96
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:86
@@ -5144,16 +4980,12 @@ msgid "Type"
 msgstr "Type de fichier"
 
 #: controls/publisherViewHeader.js:355
-#, fuzzy
-#| msgid "Label"
 msgid "Label code"
-msgstr "Label"
+msgstr "Code label"
 
 #: controls/publisherViewHeader.js:358
-#, fuzzy
-#| msgid "Activate"
 msgid "Active"
-msgstr "Activer"
+msgstr "Actif"
 
 #: controls/publisherViewHeader.js:516 dialogs/dlgSearchImage.js:201
 msgid "image"
@@ -5305,10 +5137,8 @@ msgid "Random album"
 msgstr "Album aléatoire"
 
 #: controls/searchEditor.js:936
-#, fuzzy
-#| msgid "Refresh"
 msgid "%s to refresh"
-msgstr "Rafraîchir"
+msgstr "%s pour rafraîchir"
 
 #: controls/searchEditor.js:942 dialogs/dlgEditView.js:492
 msgid "A..Z"
@@ -5319,10 +5149,8 @@ msgid "Z..A"
 msgstr "Z..A"
 
 #: controls/searchEditor.js:959 controls/searchEditor.js:988
-#, fuzzy
-#| msgid "Random album (auto-refresh)"
 msgid "Random (auto-refresh)"
-msgstr "Album aléatoire (rafraîchissement-auto)"
+msgstr "Aléatoire (rafraîchissement-auto)"
 
 #. set loaded flag
 #. show results immediatelly
@@ -5358,26 +5186,20 @@ msgid "episode"
 msgstr "épisode"
 
 #: controls/seriesViewHeader.js:646
-#, fuzzy
-#| msgid "Library"
 msgid "in Library"
-msgstr "Bibliothèque"
+msgstr "dans la Bibliothèque"
 
 #: controls/seriesViewHeader.js:744
-#, fuzzy
-#| msgid "File length"
 msgid "Episode length"
-msgstr "Durée du fichier"
+msgstr "Durée d'un épisode"
 
 #: controls/seriesViewHeader.js:795
-#, fuzzy
-#| msgid "Edit series in TVDB"
 msgid "Open series on TVDB"
-msgstr "Editer la série dans TVDB"
+msgstr "Ouvrir la série sur TVDB"
 
 #: controls/seriesViewHeader.js:798
 msgid "Open series on IMDb"
-msgstr ""
+msgstr "Ouvrir la série sur IMDb"
 
 #. load values:
 #: controls/serverConfig.js:80
@@ -5414,13 +5236,11 @@ msgstr "Sélectionné %d sur %d"
 #. The toast animation changes bottom; position it inside a fixed host.
 #: controls/toastMessage.js:346
 msgid "MediaMonkey is not your default media player"
-msgstr ""
+msgstr "MediaMonkey n'est pas votre lecteur multimédia par défaut"
 
 #: controls/toastMessage.js:349
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Set as default"
-msgstr "Reinitialiser"
+msgstr "Définir par défaut"
 
 #. save as recently used
 #: controls/tracklistFilter.js:381
@@ -5495,10 +5315,8 @@ msgstr "Groupes"
 #: controls/trackListView.js:162 MaskHelper.pas:3300 MaskHelper.pas:3932
 #: MaskHelper.pas:4092 QueryManage.pas:5229
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "Subtitles"
 msgid "Subtitle"
-msgstr "Sous-Titres"
+msgstr "Sous-titre"
 
 #: controls/trackListView.js:229 MaskHelper.pas:3272 ResStrings.pas:471
 #: ResStrings.pas:529
@@ -5611,10 +5429,8 @@ msgstr "Extension"
 
 #. this field should not be used for whole album, specific for each track
 #: controls/trackListView.js:1022 MaskHelper.pas:4090 ResStrings.pas:466
-#, fuzzy
-#| msgid "File Format"
 msgid "File created"
-msgstr "Format du fichier"
+msgstr "Fichier créé le"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. this field should not be used for whole album, specific for each track
@@ -5683,10 +5499,8 @@ msgstr "Parolier original"
 #: controls/trackListView.js:1405 dialogs/dlgAutotag.js:2414
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:215 DBStructure.pas:673
 #: MaskHelper.pas:3301 QueryManage.pas:5209
-#, fuzzy
-#| msgid "Confirmation"
 msgid "Compilation"
-msgstr "Confirmation"
+msgstr "Compilation"
 
 #: controls/trackListView.js:1429 MaskHelper.pas:3302 MaskHelper.pas:3720
 #: MaskHelper.pas:4039 QueryManage.pas:5228 ResStrings.pas:499
@@ -6043,16 +5857,12 @@ msgid "Image download failed"
 msgstr "Téléchargement de l'image échouée"
 
 #: dialogs/dlgArtworkDetail.js:190
-#, fuzzy
-#| msgid "Previous file"
 msgid "Previous page"
-msgstr "Fichier précédent"
+msgstr "Page précédente"
 
 #: dialogs/dlgArtworkDetail.js:192
-#, fuzzy
-#| msgid "Next file"
 msgid "Next page"
-msgstr "Fichier suivant"
+msgstr "Page suivante"
 
 #: dialogs/dlgAutoConvertRule.js:89 FormatsManage.pas:4789
 #: FormatsManage.pas:4823 FormatsManage.pas:4879 controls\searchEditor.html:12
@@ -6138,6 +5948,8 @@ msgid ""
 "No metadata source is enabled. Please enable a suitable metadata source for "
 "%s."
 msgstr ""
+"Aucune source de métadonnées n'est activée. Veuillez activer une source de "
+"métadonnées adaptée pour %s."
 
 #: dialogs/dlgAutotag.js:205 dialogs/dlgAutotag.js:225 DBStructure.pas:883
 #: DBStructure.pas:1747
@@ -6158,10 +5970,8 @@ msgid "Save"
 msgstr "Enregistrer"
 
 #: dialogs/dlgAutotag.js:504 dialogs\dlgAutotag.html:20
-#, fuzzy
-#| msgid "Tag & Continue"
 msgid "Save & Continue"
-msgstr "Tag & Continuer"
+msgstr "Enregistrer & continuer"
 
 #: dialogs/dlgAutotag.js:520
 msgid "Tracks %d to %d of %d"
@@ -6265,10 +6075,8 @@ msgid "Visible if content exists"
 msgstr "Visible si le contenu existe"
 
 #: dialogs/dlgCollectionOptions.js:94
-#, fuzzy
-#| msgid "Fixed"
 msgid "Mixed"
-msgstr "Fixe"
+msgstr "Mixte"
 
 #: dialogs/dlgCollectionOptions.js:94 GlobVars.pas:2131
 msgid "Classical Music"
@@ -6416,10 +6224,8 @@ msgstr "Paramètres de synchronisation"
 
 #. grouped summary column rendered by templates.groupTotalTimeFunc.
 #: dialogs/dlgEditView.js:424
-#, fuzzy
-#| msgid "Total Files"
 msgid "Total time"
-msgstr "Total de fichiers"
+msgstr "Durée totale"
 
 #: dialogs/dlgEditView.js:747 dialogs/dlgOptions/pnl_VSTEffects.js:345
 #: dialogs\dlgOptions\pnl_LayoutToolbar.html:8
@@ -6432,22 +6238,20 @@ msgstr "Affiché"
 
 #. Translate scope and View names as separate labels, with the scope first.
 #: dialogs/dlgEditView.js:799
-#, fuzzy
-#| msgid "Save to: %s"
 msgid "Applies to: %s"
-msgstr "Enregistrer dans : %s"
+msgstr "S'applique à : %s"
 
 #: dialogs/dlgEditView.js:800
-#, fuzzy
-#| msgid "Views"
 msgid "Views: %s"
-msgstr "Vues"
+msgstr "Vues : %s"
 
 #: dialogs/dlgEditView.js:806
 msgid ""
 "Sorting is applied temporarily, and only affects display order (not play "
 "order) for this view."
 msgstr ""
+"Le tri est temporaire et ne modifie que l'ordre d'affichage (pas l'ordre de "
+"lecture) de cette vue."
 
 #: dialogs/dlgEditView.js:1277
 msgid "Everywhere"
@@ -6471,10 +6275,8 @@ msgid "Get more addons"
 msgstr "Télécharger d'autres extensions"
 
 #: dialogs/dlgExtensions.js:14
-#, fuzzy
-#| msgid "Web"
 msgid "web"
-msgstr "Internet"
+msgstr "web"
 
 #: dialogs/dlgExtensions.js:29
 msgid "Find more addons"
@@ -6540,10 +6342,8 @@ msgid "Monthly"
 msgstr "Mensuel"
 
 #: dialogs/dlgManageArtistImages.js:483 dialogs/dlgManageArtistImages.js:734
-#, fuzzy
-#| msgid "Ignore"
 msgid "Ignored"
-msgstr "Ignorer"
+msgstr "Ignorées"
 
 #: dialogs/dlgManageArtistImages.js:491 dialogs/dlgManageArtistImages.js:596
 #: QueryManage.pas:4830
@@ -6552,10 +6352,8 @@ msgstr "Local"
 
 #: dialogs/dlgManageArtistImages.js:691 dialogs/dlgManageArtistImages.js:793
 #: dialogs/dlgTrackProperties/tabArtwork.js:76
-#, fuzzy
-#| msgid "Registration failed"
 msgid "The operation failed."
-msgstr "Échec de l’enregistrement"
+msgstr "L'opération a échoué."
 
 #: dialogs/dlgManageViews.js:17 helpers/views.js:574
 msgid "Manage views"
@@ -6835,10 +6633,8 @@ msgid "Install Now"
 msgstr "Installer maintenant"
 
 #: dialogs/dlgNewVersion.js:58
-#, fuzzy
-#| msgid "GPU Info"
 msgid "Info"
-msgstr "Infos GPU"
+msgstr "Infos"
 
 #: dialogs/dlgOptions.js:8
 msgid "Hotkeys"
@@ -6908,7 +6704,7 @@ msgstr "Intégration système"
 
 #: dialogs/dlgOptions.js:151
 msgid "VST3 Effects"
-msgstr ""
+msgstr "Effets VST3"
 
 #: dialogs/dlgPodcastSubscription.js:55
 msgid "Please enter the Podcast's title and URL to subscribe."
@@ -6934,15 +6730,17 @@ msgstr "Enregistrer MediaMonkey Gold"
 #: dialogs/dlgRemoveDuplicates.js:232
 msgid "Duplicates: %d group found, %d/%d duplicates selected for deletion"
 msgstr ""
+"Doublons : %d groupe trouvé, %d/%d doublons sélectionnés pour suppression"
 
 #: dialogs/dlgRemoveDuplicates.js:233
 msgid "Duplicates: %d groups found, %d/%d duplicates selected for deletion"
 msgstr ""
+"Doublons : %d groupes trouvés, %d/%d doublons sélectionnés pour suppression"
 
 #. any (OR)
 #: dialogs/dlgRemoveDuplicates.js:266
 msgid "Metadata similarity"
-msgstr ""
+msgstr "Similarité des métadonnées"
 
 #: dialogs/dlgRemoveDuplicates.js:328 dialogs/dlgRemoveDuplicates.js:617
 #: dialogs/dlgSupportedFormat.js:9 controls\autoConvertConfig.html:20
@@ -6950,21 +6748,17 @@ msgid "Set formats"
 msgstr "Définir les formats"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs\dlgRemoveDuplicates.html:51
-#, fuzzy
-#| msgid "Image location"
 msgid "Set locations"
-msgstr "Emplacement de l'image"
+msgstr "Définir les emplacements"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs/dlgRemoveDuplicates.js:428
 #: dialogs/dlgRemoveDuplicates.js:617
 msgid "Order"
-msgstr ""
+msgstr "Ordre"
 
 #: dialogs/dlgRemoveDuplicates.js:428 dialogs\dlgRemoveDuplicates.html:39
-#, fuzzy
-#| msgid "Output quality"
 msgid "Set quality"
-msgstr "Qualité de sortie"
+msgstr "Définir la qualité"
 
 #: dialogs/dlgScanResults.js:8
 msgid "Scan results"
@@ -7035,14 +6829,12 @@ msgid "File types"
 msgstr "Types de fichier"
 
 #: dialogs/dlgSelectLocations.js:162
-#, fuzzy
-#| msgid "Select an Action"
 msgid "Select locations"
-msgstr "Sélectionner une Action"
+msgstr "Sélectionner les emplacements"
 
 #: dialogs/dlgSelectLocations.js:170 dialogs\dlgSelectLocations.html:14
 msgid "Add..."
-msgstr ""
+msgstr "Ajouter..."
 
 #: dialogs/dlgSelectPlaylist.js:4 dialogs\dlgSelectPlaylist.html:10
 msgid "Select playlist"
@@ -7085,10 +6877,8 @@ msgid "Sleep timer can be used only with Gold!"
 msgstr "La minuterie de sommeil ne peut être utilisée qu'avec Gold !"
 
 #: dialogs/dlgSupportedFormat.js:15 dialogs/dlgSupportedFormat.js:20
-#, fuzzy
-#| msgid "Incompatible"
 msgid "Compatible"
-msgstr "Incompatible"
+msgstr "Compatibles"
 
 #: dialogs/dlgSupportedFormats.js:9
 msgid "Compatible media formats"
@@ -7141,12 +6931,12 @@ msgid ""
 "Selected files contain multiple different values. Edits will replace the "
 "value for all files."
 msgstr ""
+"Les fichiers sélectionnés contiennent des valeurs différentes. Vos "
+"modifications remplaceront la valeur pour tous les fichiers."
 
 #: dialogs/dlgTrackProperties.js:548
-#, fuzzy
-#| msgid "Multiple Artist Albums"
 msgid "Multiple values"
-msgstr "Albums multi-artistes"
+msgstr "Valeurs multiples"
 
 #. track needs conversion
 #. e.g. online/cloud tracks that failed to download
@@ -7167,27 +6957,29 @@ msgid "File Properties"
 msgstr "Propriétés du Fichier"
 
 #: dialogs/dlgUpdateTags.js:12
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "Update tags in %d selected files to match the Library."
-msgstr "Mettre à jour les fichiers sélectionnés dans la base de données"
+msgstr ""
+"Mettre à jour les tags des %d fichiers sélectionnés pour qu'ils "
+"correspondent à la Bibliothèque."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid ""
 "This will remove existing tags from the selected files, then rewrite "
 "metadata and artwork using current settings."
 msgstr ""
+"Cette opération va retirer les tags existants des fichiers sélectionnés, "
+"puis réécrire les métadonnées et les jaquettes selon les paramètres actuels."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid "Information not stored in the Library may be lost."
 msgstr ""
+"Les informations non enregistrées dans la Bibliothèque risquent d'être "
+"perdues."
 
 #. Keep the warning's space reserved so toggling does not resize the dialog.
 #: dialogs/dlgUpdateTags.js:21
-#, fuzzy
-#| msgid "Remove &duplicates"
 msgid "Remove & rewrite"
-msgstr "Retirer les &doublons"
+msgstr "Retirer & réécrire"
 
 #: dialogs/dlgUpdateTags.js:21 dialogs\dlgMovedFiles.html:38
 msgid "Update"
@@ -7224,16 +7016,14 @@ msgstr "Ouverture de la base de données"
 
 #. Menu callbacks can run in the popup window's native context.
 #: dialogs/miniPlayer.js:26
-#, fuzzy
-#| msgid "Always retain the"
 msgid "Always on top"
-msgstr "Toujours maintenir les"
+msgstr "Toujours au premier plan"
 
 #: dialogs/dlgOptions/pnl_Appearance.js:7
 #: dialogs/dlgOptions/pnl_Appearance.js:34
 #: dialogs\dlgOptions\pnl_Appearance.html:37
 msgid "System"
-msgstr ""
+msgstr "Système"
 
 #: dialogs/dlgOptions/pnl_AutoOrganize.js:12
 msgid "Automatically organize files (during scans or edits)"
@@ -7489,12 +7279,10 @@ msgstr "Supprimer la Collection"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:64
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:65
-#, fuzzy
-#| msgid "To automatically update tags, please upgrade to MediaMonkey Gold!"
 msgid "To automatically save metadata, please upgrade to MediaMonkey Gold!"
 msgstr ""
-"Pour mettre à jour automatiquement les tags, merci de passer à MediaMonkey "
-"Gold !"
+"Pour enregistrer automatiquement les métadonnées, merci de passer à "
+"MediaMonkey Gold !"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:129
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:39
@@ -7503,10 +7291,8 @@ msgstr "Sources de paroles"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:144
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:44
-#, fuzzy
-#| msgid "Lyrics sources"
 msgid "Synced lyrics sources"
-msgstr "Sources de paroles"
+msgstr "Sources de paroles synchronisées"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:158
 msgid "Auto-tag metadata sources"
@@ -7517,10 +7303,8 @@ msgid "Album Summary"
 msgstr "Résumé de l'album"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:301
-#, fuzzy
-#| msgid "Tags to look up"
 msgid "Fields to look up"
-msgstr "Tags à rechercher"
+msgstr "Champs à rechercher"
 
 #. #20905
 #: dialogs/dlgOptions/pnl_OSIntegration.js:15 FileAssoc.pas:839
@@ -7574,16 +7358,12 @@ msgid "Unsupported by %s."
 msgstr "Non pris en charge par %s."
 
 #: dialogs/dlgOptions/pnl_Player.js:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "System default"
-msgstr "Reinitialiser"
+msgstr "Par défaut du système"
 
 #: dialogs/dlgOptions/pnl_Player.js:16
-#, fuzzy
-#| msgid "Available"
 msgid "Unavailable"
-msgstr "Disponible"
+msgstr "Indisponible"
 
 #: dialogs/dlgOptions/pnl_Search.js:9
 msgid "When typing in a view:"
@@ -7643,56 +7423,54 @@ msgstr "Analyse automatiquement le volume des pistes en tâche de fond"
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:8
 msgid "32-bit"
-msgstr ""
+msgstr "32 bits"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:7
 msgid "64-bit"
-msgstr ""
+msgstr "64 bits"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Included in playback chain"
-msgstr ""
+msgstr "Inclus dans la chaîne de lecture"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Excluded from playback chain"
-msgstr ""
+msgstr "Exclu de la chaîne de lecture"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:349
-#, fuzzy
-#| msgid "Check"
 msgid "Checking"
-msgstr "Vérifier"
+msgstr "Vérification"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:351
 msgid "Missing"
-msgstr ""
+msgstr "Manquant"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:355
-#, fuzzy
-#| msgid "Metadata"
 msgid "Metadata only"
-msgstr "Métadonnées"
+msgstr "Métadonnées uniquement"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:358
 msgid ""
 "This plug-in is no longer available. Use Rescan to remove it from the "
 "catalog."
 msgstr ""
+"Ce plug-in n'est plus disponible. Utilisez 'Rescanner' pour le retirer du "
+"catalogue."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:360
 msgid "Checking plug-in availability"
-msgstr ""
+msgstr "Vérification de la disponibilité du plug-in"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:362
-#, fuzzy
-#| msgid "Plug-in %s could not be opened."
 msgid "Plug-in availability could not be determined"
-msgstr "Impossible d'ouvrir le plug-in %s."
+msgstr "Impossible de déterminer la disponibilité du plug-in"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:364
 msgid "This entry has metadata only and cannot participate in playback."
 msgstr ""
+"Cette entrée ne contient que des métadonnées et ne peut pas être utilisée "
+"pour la lecture."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:574 helpers/mediaSync.js:826
 #: helpers/mediaSync.js:3357
@@ -7700,112 +7478,96 @@ msgid "Scanning"
 msgstr "Recherche"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:617
-#, fuzzy
-#| msgid "Image location"
 msgid "VST3 scan locations"
-msgstr "Emplacement de l'image"
+msgstr "Emplacements de scan VST3"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:618
-#, fuzzy
-#| msgid "Scan the following locations for media: "
 msgid "Scan these locations for VST3 effects:"
-msgstr "Recherchez les médias dans les emplacements suivants : "
+msgstr "Emplacements à scanner pour les effets VST3 :"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:718
 msgid "Vendor"
-msgstr ""
+msgstr "Fabricant"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "faster"
 msgid "Poster"
-msgstr "plus rapide"
+msgstr "Affiche"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Backup"
 msgid "Backdrop"
-msgstr "Sauvegarde"
+msgstr "Arrière-plan"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Dinner"
 msgid "Banner"
-msgstr "Dîner"
+msgstr "Bannière"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Logout"
 msgid "Logo"
-msgstr "Déconnexion"
+msgstr "Logo"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Save thumbnail"
 msgid "Thumbnail"
-msgstr "Sauvegarder une vignette"
+msgstr "Vignette"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "&Clear"
 msgid "ClearArt"
-msgstr "&Vider"
+msgstr "ClearArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
 msgid "KeyArt"
-msgstr ""
+msgstr "KeyArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
-#, fuzzy
-#| msgid "Disc"
 msgid "DiscArt"
-msgstr "Disque n°"
+msgstr "DiscArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:36
 msgid "Movie"
-msgstr ""
+msgstr "Film"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:50
 msgid "Landscape"
-msgstr ""
+msgstr "Paysage"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:96
-#, fuzzy
-#| msgid "Standard read"
 msgid "Standard artwork"
-msgstr "Standard"
+msgstr "Jaquette standard"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:110
 msgid ""
 "This image format is not supported for external video artwork. Convert it to "
 "JPG or PNG."
 msgstr ""
+"Ce format d'image n'est pas pris en charge pour les jaquettes vidéo "
+"externes. Convertissez-la en JPG ou PNG."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:124
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The converted artwork could not be saved."
-msgstr "L'agencement ne peut pas être utilisé."
+msgstr "Impossible d'enregistrer la jaquette convertie."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:139
 msgid "This artwork can be used by other videos in the same series or season."
 msgstr ""
+"Cette jaquette peut être utilisée par d'autres vidéos de la même série ou "
+"saison."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:166
 msgid ""
 "This artwork file will be deleted when the changes are saved. Do you want to "
 "proceed?"
 msgstr ""
+"Ce fichier de jaquette sera supprimé à l'enregistrement des modifications. "
+"Voulez-vous continuer ?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:193
 msgid "Change the role and standard filename of this artwork?"
-msgstr ""
+msgstr "Modifier le rôle et le nom de fichier standard de cette jaquette ?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:215
 msgid "This artwork file is already listed."
-msgstr ""
+msgstr "Ce fichier de jaquette figure déjà dans la liste."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:631
 msgid ""
@@ -7893,14 +7655,12 @@ msgid "period"
 msgstr "période"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:383
-#, fuzzy
-#| msgid "Image size"
 msgid "Invalid tag name."
-msgstr "Taille de l'image"
+msgstr "Nom de tag non valide."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:388
 msgid "Invalid CUESHEET."
-msgstr ""
+msgstr "CUESHEET non valide."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:716
 msgid "Tag name"
@@ -7914,6 +7674,7 @@ msgstr "Nom du tag"
 #: dialogs/dlgTrackProperties/tabCustom.js:1074
 msgid "CUESHEET cannot be edited for more than one physical file at a time."
 msgstr ""
+"Impossible de modifier CUESHEET pour plusieurs fichiers physiques à la fois."
 
 #. do not save
 #: dialogs/dlgTrackProperties/tabCustom.js:782
@@ -7923,19 +7684,19 @@ msgstr "Valeur du tag"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:787
 msgid "The native FLAC CUESHEET is read-only."
-msgstr ""
+msgstr "Le CUESHEET natif FLAC est en lecture seule."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:866
-#, fuzzy
-#| msgid "Tag name"
 msgid "Raw name"
-msgstr "Nom du tag"
+msgstr "Nom brut"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:969
 msgid ""
 "Removing CUESHEET will remove the track segmentation after the source is "
 "reloaded."
 msgstr ""
+"Supprimer CUESHEET supprimera le découpage en pistes après le rechargement "
+"de la source."
 
 #: dialogs/dlgTrackProperties/tabDetails.js:116
 #: dialogs/dlgTrackProperties/tabDetails.js:118 helpers/mediaSync.js:2894
@@ -7948,10 +7709,8 @@ msgid "Not calculated"
 msgstr "Non-calculé"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:277
-#, fuzzy
-#| msgid "Search results"
 msgid "Search canceled"
-msgstr "Résultats de la recherche"
+msgstr "Recherche annulée"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:296
 #: dialogs/dlgTrackProperties/tabLyrics.js:302
@@ -7994,80 +7753,76 @@ msgstr "N'afficher pas l'info"
 
 #. Settle every path, but only the current request may publish or clear the cache.
 #: helpers/albumIssues.js:2
-#, fuzzy
-#| msgid "Albums - compilation"
 msgid "Album Artist / compilation inconsistencies"
-msgstr "Albums - compilation"
+msgstr "Incohérences d'artiste de l'album / compilation"
 
 #: helpers/albumIssues.js:2
 msgid ""
 "Albums possibly split across different Album Artists, or with compilation "
 "flag set on only some tracks."
 msgstr ""
+"Albums peut-être répartis entre plusieurs artistes de l'album, ou dont "
+"l'indicateur de compilation n'est défini que sur certaines pistes."
 
 #: helpers/albumIssues.js:3
-#, fuzzy
-#| msgid "Collapse albums"
 msgid "Ungrouped albums"
-msgstr "Réduire les albums"
+msgstr "Albums non groupés"
 
 #: helpers/albumIssues.js:3
 msgid "One album name split across different Album Artists."
-msgstr ""
+msgstr "Un même nom d'album réparti entre plusieurs artistes de l'album."
 
 #: helpers/albumIssues.js:4
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent compilation flags"
-msgstr "Jaquette inconnue"
+msgstr "Indicateurs de compilation incohérents"
 
 #: helpers/albumIssues.js:4
 msgid "Albums with compilation flag set on some tracks but not others."
 msgstr ""
+"Albums dont l'indicateur de compilation est défini sur certaines pistes "
+"seulement."
 
 #: helpers/albumIssues.js:5
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Missing Album Artist"
-msgstr "Artiste de l'album"
+msgstr "Artiste de l'album manquant"
 
 #: helpers/albumIssues.js:5
 msgid "Tracks with an album name and no Album Artist."
-msgstr ""
+msgstr "Pistes avec un nom d'album mais sans artiste de l'album."
 
 #: helpers/albumIssues.js:6
 msgid "Various Artists without compilation flag"
-msgstr ""
+msgstr "Artistes divers sans indicateur de compilation"
 
 #: helpers/albumIssues.js:6 helpers/albumIssues.js:318
 msgid ""
 "Tracks with Album Artist set to Various Artists and compilation flag not set."
 msgstr ""
+"Pistes dont l'artiste de l'album est Artistes divers et sans indicateur de "
+"compilation."
 
 #. The last consumer releases listeners, pending work and the cached native list.
 #. Observe once per generation, including when only the track view uses it.
 #: helpers/albumIssues.js:101 helpers/albumIssues.js:120 dblistutils.pas:2471
 msgid "Album detection did not complete."
-msgstr ""
+msgstr "La détection des albums n'a pas abouti."
 
 #. also reloads the focused tree node and can overlap these two loads.
 #: helpers/albumIssues.js:314
 msgid "Possible album split across different Album Artists."
-msgstr ""
+msgstr "Album peut-être réparti entre plusieurs artistes de l'album."
 
 #: helpers/albumIssues.js:316
 msgid "Compilation flag is set on %d of %d tracks."
-msgstr ""
+msgstr "Indicateur de compilation défini sur %d pistes sur %d."
 
 #: helpers/albumIssues.js:320
 msgid "Album Artist is missing on %d of %d tracks."
-msgstr ""
+msgstr "Artiste de l'album manquant sur %d pistes sur %d."
 
 #: helpers/albumIssues.js:324
-#, fuzzy
-#| msgid "Album Artists"
 msgid "Album Artist \"%s\": %d tracks."
-msgstr "Artiste de l'album"
+msgstr "Artiste de l'album \"%s\" : %d pistes."
 
 #: helpers/artistDataSource.js:18
 msgid "artist info"
@@ -8402,40 +8157,45 @@ msgid ""
 "will be added separately from the original library entries. To preserve "
 "those entries, use Media Properties or Locate moved/missing files instead."
 msgstr ""
+"Surveiller le lecteur actuellement connecté sur %s comme nouvel "
+"emplacement ? Ses fichiers seront ajoutés séparément des entrées d'origine "
+"de la bibliothèque. Pour conserver ces entrées, utilisez plutôt 'Propriétés "
+"du média' ou 'Repérer les fichiers déplacés/manquants'."
 
 #: helpers/monitoringMedia.js:40
 msgid "The drive changed or is unavailable. Monitoring remains paused."
 msgstr ""
+"Le lecteur a changé ou est indisponible. La surveillance reste suspendue."
 
 #: helpers/monitoringMedia.js:47
 msgid "Monitored media at %s is missing. Monitoring is paused."
-msgstr ""
+msgstr "Le média surveillé sur %s est absent. La surveillance est suspendue."
 
 #: helpers/monitoringMedia.js:49
 msgid ""
 "A different drive is connected at %s. Monitoring is paused to protect your "
 "existing library."
 msgstr ""
+"Un autre lecteur est connecté sur %s. La surveillance est suspendue pour "
+"protéger votre bibliothèque existante."
 
 #: helpers/monitoringMedia.js:51
 msgid "The library media for %s could not be identified. Monitoring is paused."
 msgstr ""
+"Impossible d'identifier le média de la bibliothèque pour %s. La surveillance "
+"est suspendue."
 
 #: helpers/monitoringMedia.js:54
 msgid "Monitor this drive as a new location"
-msgstr ""
+msgstr "Surveiller ce lecteur comme nouvel emplacement"
 
 #: helpers/monitoringMedia.js:59
-#, fuzzy
-#| msgid "Image location"
 msgid "Check locations"
-msgstr "Emplacement de l'image"
+msgstr "Vérifier les emplacements"
 
 #: helpers/publisherDataSource.js:97
-#, fuzzy
-#| msgid "publisher"
 msgid "publisher info"
-msgstr "éditeur"
+msgstr "infos de l'éditeur"
 
 #: helpers/searchCommon.js:380
 msgid "Pairing"
@@ -8460,58 +8220,44 @@ msgstr ""
 "illisible. Veuillez choisir une combinaison de couleurs différente."
 
 #: helpers/views.js:145
-#, fuzzy
-#| msgid "Lyricist"
 msgid "Lyricists"
-msgstr "Parolier"
+msgstr "Paroliers"
 
 #: helpers/views.js:146
-#, fuzzy
-#| msgid "Screenwriter"
 msgid "Screenwriters"
-msgstr "Scénariste"
+msgstr "Scénaristes"
 
 #: helpers/views.js:154
 msgid "Decades"
-msgstr ""
+msgstr "Décennies"
 
 #: helpers/views.js:162 dialogs\dlgChooseFields.html:10
 msgid "File type"
 msgstr "Type de fichier"
 
 #: helpers/views.js:166
-#, fuzzy
-#| msgid "all episodes"
 msgid "all nodes"
-msgstr "tous les épisodes"
+msgstr "toutes les branches"
 
 #: helpers/views.js:167 helpers/views.js:168
-#, fuzzy
-#| msgid "File list"
 msgid "This list"
-msgstr "Liste des fichiers"
+msgstr "Cette liste"
 
 #: helpers/views.js:170
 msgid "Wherever this custom view is used"
-msgstr ""
+msgstr "Partout où cette vue personnalisée est utilisée"
 
 #: helpers/views.js:172 dialogs\dlgOptions\pnl_Appearance.html:62
-#, fuzzy
-#| msgid "From other applications..."
 msgid "the entire application"
-msgstr "D'autres applications..."
+msgstr "toute l'application"
 
 #: helpers/views.js:174 dialogs\dlgOptions\pnl_Appearance.html:63
-#, fuzzy
-#| msgid "All Collections"
 msgid "all Collections"
-msgstr "Toutes les Collections"
+msgstr "toutes les Collections"
 
 #: helpers/views.js:176
-#, fuzzy
-#| msgid "Configure Collections and nodes"
 msgid "the Collection: %s > all nodes"
-msgstr "Configurer les Collections et les branches"
+msgstr "la Collection : %s > toutes les branches"
 
 #. prepare innerplayer object
 #: helpers/views.js:182 Scripts/youtube/controls/youtubeWindow.js:463
@@ -8521,12 +8267,12 @@ msgstr "Résultats de la recherche"
 #: helpers/waveformData.js:669
 msgid "Preview: The audio device is unavailable. It may be in exclusive use."
 msgstr ""
+"Extrait : le périphérique audio est indisponible. Il est peut-être utilisé "
+"en mode exclusif."
 
 #: helpers/waveformData.js:670
-#, fuzzy
-#| msgid "Level playback volume"
 msgid "Preview playback failed."
-msgstr "Ajustement du volume"
+msgstr "La lecture de l'extrait a échoué."
 
 #: Scripts/artAndDetailsLayout/controls/artWindow_add.js:6
 msgid "Side by side"
@@ -8559,22 +8305,16 @@ msgid "Select tracks to be updated"
 msgstr "Sélectionner les pistes à mettre a jour"
 
 #: Scripts/export/actions_add.js:9
-#, fuzzy
-#| msgid "Country"
 msgid "Count"
-msgstr "Country"
+msgstr "Nombre"
 
 #: Scripts/export/actions_add.js:75
-#, fuzzy
-#| msgid "is not accessible"
 msgid "File is not accessible for writing"
-msgstr "n'est pas accessible"
+msgstr "Fichier inaccessible en écriture"
 
 #: Scripts/export/actions_add.js:76
-#, fuzzy
-#| msgid "portable"
 msgid "Export failed"
-msgstr "portable"
+msgstr "Échec de l'export"
 
 #: Scripts/export/actions_add.js:151 Scripts/export/actions_add.js:171
 #: Scripts/export/actions_add.js:183
@@ -8621,14 +8361,12 @@ msgid "Select where to export all M3U files"
 msgstr "Sélectionnez l'endroit où exporter tous les fichiers M3U"
 
 #: Scripts/exportPlaylists/actions_add.js:60
-#, fuzzy
-#| msgid "Image search"
 msgid "Save hierarchy"
-msgstr "Recherche d'images"
+msgstr "Enregistrer la hiérarchie"
 
 #: Scripts/exportPlaylists/actions_add.js:61
 msgid "Saves child playlists in subfolders"
-msgstr ""
+msgstr "Enregistre les listes de lecture enfants dans des sous-répertoires"
 
 #: Scripts/exportPodcasts/actions_add.js:2
 msgid "Export subscribed podcasts"
@@ -8802,10 +8540,8 @@ msgstr "Racine de synchronisation"
 #: Scripts/undockControls/actions_add.js:105
 #: Scripts/undockControls/actions_add.js:145
 #: Scripts/undockControls/controls/nowPlayingView_add.js:29
-#, fuzzy
-#| msgid "&Undo"
 msgid "Undock"
-msgstr "&Annuler"
+msgstr "Détacher"
 
 #: Scripts/vis_artwork/vis_artwork.js:32 MediaMonkeyApp.pas:15233
 #: dialogs\dlgConvertFormat.html:31
@@ -8819,58 +8555,44 @@ msgid "Background"
 msgstr "Ambiance"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "artwork"
 msgid "Blurred artwork"
-msgstr "jaquette"
+msgstr "Jaquette floue"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Artwork only"
 msgid "Artwork colors"
-msgstr "Jaquette uniquement"
+msgstr "Couleurs de la jaquette"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Solid color"
-msgstr "Extension non valide !"
+msgstr "Couleur unie"
 
 #: Scripts/vis_artwork/vis_artwork.js:93
 msgid "Fill area (crop artwork)"
-msgstr ""
+msgstr "Remplir la zone (rogner la jaquette)"
 
 #: Scripts/vis_artwork/vis_artwork.js:95
-#, fuzzy
-#| msgid "In progress"
 msgid "Show progress"
-msgstr "En cours"
+msgstr "Afficher la progression"
 
 #: Scripts/vis_artwork/vis_artwork.js:103
-#, fuzzy
-#| msgid "Collapse"
 msgid "Elapsed"
-msgstr "Réduire"
+msgstr "Écoulé"
 
 #: Scripts/vis_artwork/vis_artwork.js:104
-#, fuzzy
-#| msgid "Remaining time"
 msgid "Remaining"
-msgstr "Temps restant"
+msgstr "Restant"
 
 #: Scripts/vis_goom/vis_goom.js:158
 msgid "Goom engine render failed"
-msgstr ""
+msgstr "Échec du rendu du moteur Goom"
 
 #: Scripts/vis_goom/vis_goom.js:381
 msgid "Goom engine failed to initialize"
-msgstr ""
+msgstr "Échec de l'initialisation du moteur Goom"
 
 #: Scripts/vis_goom/dialogs/dlgGoomConfig.js:15
-#, fuzzy
-#| msgid "&Visualization"
 msgid "Goom visualization"
-msgstr "&Visualisation"
+msgstr "Visualisation Goom"
 
 #: Scripts/vis_milkshake/vis_milkshake.js:142
 msgid "Milkshake requires Hardware Acceleration to be enabled"
@@ -8916,6 +8638,8 @@ msgstr "Tous les genres"
 #: AutoOrganize.pas:1455 MediaManage.pas:3250
 msgid "Some external video metadata files could not be moved along with %s."
 msgstr ""
+"Certains fichiers externes de métadonnées vidéo n'ont pas pu être déplacés "
+"avec %s."
 
 #: AutoOrganize.pas:1590
 msgid "All Collections"
@@ -8927,15 +8651,16 @@ msgstr "Toutes les listes de lecture"
 
 #. No queue, file or metadata lock is held while building/showing the log.
 #: BackgroundStuff.pas:230
-#, fuzzy
-#| msgid "There was a problem downloading the following file(s):"
 msgid "There was a problem updating tags for the following files:"
-msgstr "Il y a eu un problème dans le téléchargement des pistes suivantes :"
+msgstr ""
+"Il y a eu un problème lors de la mise à jour des tags des fichiers suivants :"
 
 #. Translation and exception handling must run outside the admission lock.
 #: BackgroundStuff.pas:345
 msgid "The application is closing. Changes were not saved."
 msgstr ""
+"L'application est en cours de fermeture. Les modifications n'ont pas été "
+"enregistrées."
 
 #: BackgroundStuff.pas:1424
 msgid "%d files to be tagged"
@@ -8948,6 +8673,8 @@ msgid ""
 "Metadata changes were requested while closing. Closing was canceled; please "
 "save your changes again."
 msgstr ""
+"Des modifications de métadonnées ont été demandées pendant la fermeture. La "
+"fermeture a été annulée ; veuillez enregistrer à nouveau vos modifications."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. The transaction is still owned by another task.
@@ -8960,6 +8687,8 @@ msgid ""
 "The library database could not be saved. Closing was canceled; changes "
 "remain queued."
 msgstr ""
+"Impossible d'enregistrer la base de données de la bibliothèque. La fermeture "
+"a été annulée ; les modifications restent en file d'attente."
 
 #. Missing consent must preserve the queued changes.
 #: BaseApp.pas:9161
@@ -8967,11 +8696,13 @@ msgid ""
 "Some tag changes could not be saved to the files. Retry, or ignore them and "
 "close?"
 msgstr ""
+"Certaines modifications de tags n'ont pas pu être enregistrées dans les "
+"fichiers. Réessayer, ou les ignorer et fermer ?"
 
 #. Discard is reachable only through the explicit Ignore choice.
 #: BaseApp.pas:9179
 msgid "Closing canceled."
-msgstr ""
+msgstr "Fermeture annulée."
 
 #. also releases this wait as soon as the background work settles.
 #: BaseApp.pas:9380
@@ -8983,6 +8714,8 @@ msgid ""
 "Saving tags to files is disabled. Click Enable to write these changes to the "
 "affected files."
 msgstr ""
+"L'enregistrement des tags dans les fichiers est désactivé. Cliquez sur "
+"Activer pour écrire ces modifications dans les fichiers concernés."
 
 #. we don't know parent playlist id yet
 #: BaseMedia.pas:4904 Importers.pas:152 M3Umanage.pas:627 MP3Utils.pas:1856
@@ -9020,39 +8753,33 @@ msgid "Please try again later."
 msgstr "Veuillez réessayer plus tard."
 
 #: CDDBUtils.pas:448
-#, fuzzy
-#| msgid "The feed is no longer available"
 msgid "The service is temporarily unavailable."
-msgstr "Le flux n'est plus disponible"
+msgstr "Le service est temporairement indisponible."
 
 #: CDDBUtils.pas:450
 msgid "The service is receiving too many requests."
-msgstr ""
+msgstr "Le service reçoit trop de requêtes."
 
 #: CDDBUtils.pas:453
-#, fuzzy
-#| msgid "The server is not running"
 msgid "The server did not respond in time."
-msgstr "Le serveur ne fonctionne pas"
+msgstr "Le serveur n'a pas répondu à temps."
 
 #: CDDBUtils.pas:457
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not connect to the server."
-msgstr "Impossible de définir la vitesse requise"
+msgstr "Impossible de se connecter au serveur."
 
 #: CDDBUtils.pas:458
 msgid "Check your internet connection and try again."
-msgstr ""
+msgstr "Vérifiez votre connexion Internet et réessayez."
 
 #: CDDBUtils.pas:461
 msgid "The server returned incomplete or invalid information."
-msgstr ""
+msgstr "Le serveur a renvoyé des informations incomplètes ou non valides."
 
 #. Toasts render HTML. Escape translated text and server names before adding markup.
 #: CDDBUtils.pas:468
 msgid "Could not retrieve CD information from %s."
-msgstr ""
+msgstr "Impossible de récupérer les informations du CD depuis %s."
 
 #: CDDBUtils.pas:893 CDDBUtils.pas:1375
 msgid "Retrieving result %d of %d"
@@ -9071,20 +8798,18 @@ msgid "The media for the Freedb query is unavailable."
 msgstr "Le média pour la requête Freedb est indisponible."
 
 #: CDDBUtils.pas:2384
-#, fuzzy
-#| msgid "Please select an Audio CD before requesting information from Freedb."
 msgid "Please select an audio CD before requesting information from Freedb."
-msgstr "Sélectionnez un CD audio avant de demander les informations de Freedb."
+msgstr ""
+"Veuillez sélectionner un CD audio avant de demander les informations de "
+"Freedb."
 
 #: CDDBUtils.pas:2401
 msgid "Requesting information for %s (%d of %d)"
 msgstr "Demande d'informations pour %s (%d sur %d)"
 
 #: CDDBUtils.pas:2449 CDDBUtils.pas:2474
-#, fuzzy
-#| msgid "This Audio CD was not found in Freedb."
 msgid "This audio CD was not found in Freedb."
-msgstr "Ce CD Audio n'a pas été trouvé dans Freedb."
+msgstr "Ce CD audio n'a pas été trouvé dans Freedb."
 
 #. not found
 #: CDUtils.pas:1594 CDUtils.pas:1597 CDUtils.pas:1600 CDUtils.pas:1607
@@ -9307,10 +9032,8 @@ msgid "Inconsistent Artwork"
 msgstr "Jaquette inconnue"
 
 #: dblistutils.pas:2599
-#, fuzzy
-#| msgid "Unknown Series"
 msgid "Unknown Synced Lyrics"
-msgstr "Séries inconnues"
+msgstr "Paroles synchronisées inconnues"
 
 #: dblistutils.pas:2600
 msgid "Multiple Artist Albums"
@@ -9366,16 +9089,12 @@ msgstr "Qualité inconnue"
 
 #. BPS was added in the past, check a offer rescan
 #: DBStructure.pas:672 DBStructure.pas:1716
-#, fuzzy
-#| msgid ""
-#| "This version of MediaMonkey supports new tag(s) (%s). Would you like to "
-#| "rescan files now in order to read these tags?"
 msgid ""
 "This version of MediaMonkey supports the following new tags: %s. Would you "
 "like to rescan files now to read these tags?"
 msgstr ""
-"Cette version de MediaMonkey prend en charge des nouveaux tags (%s). "
-"Souhaitez-vous ré-ajuster les fichiers maintenant afin de lire ces tags ?"
+"Cette version de MediaMonkey prend en charge les nouveaux tags suivants : "
+"%s. Souhaitez-vous réanalyser les fichiers maintenant afin de lire ces tags ?"
 
 #. in order to skip all -- when user canceled DB upgrade
 #: DBStructure.pas:1163
@@ -9430,17 +9149,13 @@ msgstr ""
 "défaut ?"
 
 #: Devices.pas:7916
-#, fuzzy
-#| msgid "downloading"
 msgid "Downloading"
-msgstr "téléchargement"
+msgstr "Téléchargement"
 
 #. delete the old one
 #: Devices.pas:7930 Devices.pas:7952
-#, fuzzy
-#| msgid "Exporting"
 msgid "Extracting"
-msgstr "Export en cours"
+msgstr "Extraction"
 
 #: Devices.pas:9192
 msgid "The device '%s' cannot be stopped now as it appears to be in use."
@@ -9522,10 +9237,8 @@ msgid "File %s is not supported by the device"
 msgstr "Le fichier %s n'est pas supporté par le périphérique"
 
 #: Devices.pas:16115
-#, fuzzy
-#| msgid "Select image files"
 msgid "Deleting files on \"%s\""
-msgstr "Sélectionner les fichiers image"
+msgstr "Suppression des fichiers sur \"%s\""
 
 #. no track being converted, see the tracks being downloaded from cloud
 #: Devices.pas:16167
@@ -9538,10 +9251,8 @@ msgid "Conversion of file %s failed"
 msgstr "Conversion du fichier %s échouée"
 
 #: ebur128.pas:165
-#, fuzzy
-#| msgid "%s cannot be reached"
 msgid "%s cannot be loaded"
-msgstr "%s n'a pas pu être connecté"
+msgstr "Impossible de charger %s"
 
 #: ErrHandlers.pas:118
 msgid "File %s is read-only. Do you want to change it?"
@@ -9593,28 +9304,18 @@ msgid "Result"
 msgstr "Résultats"
 
 #: ErrHandlers.pas:390
-#, fuzzy
-#| msgid ""
-#| "One or more tracks could not be ripped or verified. Select track(s) you "
-#| "wish to retry:"
 msgid "One or more tracks could not be ripped or verified."
-msgstr ""
-"Une ou plusieurs pistes n'ont pas pu être extraites ou vérifiées. "
-"Sélectionnez les pistes que vous souhaitez réessayer :"
+msgstr "Une ou plusieurs pistes n'ont pas pu être extraites ou vérifiées."
 
 #: ErrHandlers.pas:391
-#, fuzzy
-#| msgid "There was a problem ripping or verifying the following track(s):"
 msgid "There was a problem ripping or verifying the following files:"
 msgstr ""
-"Il y a eu un problème dans l'extraction ou la vérification des pistes "
-"suivantes :"
+"Il y a eu un problème lors de l'extraction ou de la vérification des "
+"fichiers suivants :"
 
 #: ErrHandlers.pas:392
-#, fuzzy
-#| msgid "Select the folders you want to scan for media files:"
 msgid "Select the tracks you want to retry:"
-msgstr "Sélectionnez les dossiers à analyser maintenant:"
+msgstr "Sélectionnez les pistes à réessayer :"
 
 #: ErrHandlers.pas:393
 msgid ""
@@ -9756,18 +9457,14 @@ msgid "Sync device"
 msgstr "Synchroniser le périphérique"
 
 #: FileAssoc.pas:843
-#, fuzzy
-#| msgid "Play Audio CD"
 msgid "Play audio CD"
-msgstr "Lire un CD Audio"
+msgstr "Lire un CD audio"
 
 #: FileAssoc.pas:844
 msgid "Burn CD/DVD/BD"
 msgstr "Graver un CD/DVD/BD"
 
 #: FileAssoc.pas:846
-#, fuzzy
-#| msgid "Rip Audio CD"
 msgid "Rip audio CD"
 msgstr "Extraire un CD audio"
 
@@ -10076,10 +9773,8 @@ msgstr "La lecture a échoué : %s est inaccessible."
 
 #. The helper is gone after the failed seek, but the file can still play from the beginning.
 #: FullPlayer.pas:5961
-#, fuzzy
-#| msgid "Seek bar"
 msgid "Seek failed"
-msgstr "Barre de parcours"
+msgstr "Échec du déplacement dans la piste"
 
 #. and DLL diagnostics in the log while presenting the source's reason.
 #: FullPlayer.pas:5984 FullPlayer.pas:5997
@@ -10133,23 +9828,17 @@ msgstr ""
 "au 'Lecture' en cours."
 
 #: FullPlayer.pas:10140
-#, fuzzy
-#| msgid ""
-#| "File %s is now playing. Deleting it will interrupt playback. Are you sure "
-#| "you want to delete it?"
 msgid ""
 "File %s is now playing. Removing it from the Playing list will interrupt "
 "playback. Are you sure you want to proceed?"
 msgstr ""
-"Le fichier %s est en cours de lecture. L'effacer va interrompre la lecture. "
-"Etes-vous sûr de vouloir l'effacer ?"
+"Le fichier %s est en cours de lecture. Le retirer de la liste 'Lecture en "
+"cours' va interrompre la lecture. Êtes-vous sûr de vouloir continuer ?"
 
 #. prepare audio streams menu
 #: FullPlayer.pas:11160
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey is unable to switch audio streams."
-msgstr "MediaMonkey ne peut pas afficher les sous-titres."
+msgstr "MediaMonkey ne peut pas changer de flux audio."
 
 #: FullPlayer.pas:11792
 msgid "Computing waveform for file %s"
@@ -10356,7 +10045,7 @@ msgstr ""
 #. Keep the sequence on this browser window so renderer reloads start fresh.
 #: HTMLWindow.pas:8045 HTMLWindow_OSX.pas:1173
 msgid "Ready to play"
-msgstr ""
+msgstr "Prêt pour la lecture"
 
 #. Do not show this message while the application is launching.
 #: HTMLWindow.pas:15986
@@ -10372,14 +10061,10 @@ msgid "Alert"
 msgstr "Alerte"
 
 #: HTMLWindow_OSX.pas:845 HTMLWindow_OSX.pas:850
-#, fuzzy
-#| msgid "Player controls"
 msgid "Player options"
-msgstr "Contrôles du lecteur"
+msgstr "Options du lecteur"
 
 #: HTMLWindow_OSX.pas:853
-#, fuzzy
-#| msgid "Minimize to MiniPlayer"
 msgid "Minimize to miniplayer"
 msgstr "Minimiser en MiniMonkey"
 
@@ -10433,7 +10118,7 @@ msgstr "Traitement des listes de lecture"
 
 #: MacNetworkSmbDiscovery.pas:355
 msgid "Refresh after connecting to the network source"
-msgstr ""
+msgstr "Actualisez après la connexion à la source réseau"
 
 #: MaskHelper.pas:3275 ResStrings.pas:545
 msgid "Auto Number"
@@ -10511,6 +10196,8 @@ msgstr "Passé #"
 #: MediaManage.pas:3281
 msgid "Some external video metadata files could not be copied with %s."
 msgstr ""
+"Certains fichiers externes de métadonnées vidéo n'ont pas pu être copiés "
+"avec %s."
 
 #: MediaManage.pas:3328
 msgid "An error occured while moving file %s to %s. Do you want to try again?"
@@ -10567,7 +10254,7 @@ msgstr "La création du dossier \"%s\" a échoué"
 
 #: MediaMonkeyApp.pas:8040
 msgid "Remove & rewrite tags & artwork"
-msgstr ""
+msgstr "Suppression et réécriture des tags et jaquettes"
 
 #. suppress calling handleUnusedItems with notifyCommonChange, will be called once at the end
 #: MediaMonkeyApp.pas:8443 MediaMonkeyApp.pas:8447
@@ -10703,21 +10390,17 @@ msgstr "Problème lors de la mise à jour de la liste de lecture %s : %s"
 #. Programmer's name for it: SUnbalancedOperation
 #: MMCollections.pas:32
 msgid "Unbalanced call to BeginUpdate/EndUpdate"
-msgstr ""
+msgstr "Appel non équilibré à BeginUpdate/EndUpdate"
 
 #. Programmer's name for it: SGenericItemNotFound
 #: MMCollections.pas:33
-#, fuzzy
-#| msgid "not found!"
 msgid "Item not found"
-msgstr "introuvable !"
+msgstr "Élément introuvable"
 
 #. Programmer's name for it: SGenericDuplicateItem
 #: MMCollections.pas:34
-#, fuzzy
-#| msgid "Duplicate Titles"
 msgid "Duplicates not allowed"
-msgstr "Titres dupliqués"
+msgstr "Doublons non autorisés"
 
 #: MP3Manage.pas:449
 msgid "Compatible: CBR   96 kbps - Fair Quality"
@@ -10774,10 +10457,8 @@ msgid "Updating file %d of %d."
 msgstr "Mise à jour du fichier %d sur %d."
 
 #: MP3Utils.pas:1770
-#, fuzzy
-#| msgid "Updating file %d of %d."
 msgid "Updating file creation date"
-msgstr "Mise à jour du fichier %d sur %d."
+msgstr "Mise à jour de la date de création des fichiers"
 
 #. fail of this isn't a reason for terminating scanning
 #: MP3Utils.pas:1960 MP3Utils.pas:3948 MP3Utils.pas:3971
@@ -10810,6 +10491,8 @@ msgid ""
 "Tag update failed: external video metadata for %s could not be safely "
 "updated."
 msgstr ""
+"Échec de la mise à jour du tag : les métadonnées vidéo externes de %s n'ont "
+"pas pu être mises à jour en toute sécurité."
 
 #. wrong file format, no neeed for next attempt
 #: MP3Utils.pas:4945
@@ -10818,22 +10501,16 @@ msgstr "Echec de la mise à jour du tag : %s a un format incorrect."
 
 #. Repeat in case the track is only temporarily locked.
 #: MP3Utils.pas:5053
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Tag removal failed: %s is inaccessible."
-msgstr "Echec de la mise à jour du tag : %s est inaccessible."
+msgstr "Échec de la suppression des tags : %s est inaccessible."
 
 #: MP3Utils.pas:5066
-#, fuzzy
-#| msgid "Tag update failed: %s has wrong format."
 msgid "Tag removal failed: %s has an invalid format."
-msgstr "Echec de la mise à jour du tag : %s a un format incorrect."
+msgstr "Échec de la suppression des tags : %s a un format non valide."
 
 #: MP3Utils.pas:5114
-#, fuzzy
-#| msgid "Removing %s tags %d of %d (%s)"
 msgid "Removing tags %d of %d (%s)"
-msgstr "Retrait des tags %s, %d sur %d (%s)"
+msgstr "Suppression des tags %d sur %d (%s)"
 
 #. No need to check
 #: MP3Utils.pas:5198
@@ -10859,10 +10536,8 @@ msgid "trial-expired"
 msgstr "Evaluation expirée"
 
 #: MusicUtils.pas:541 MusicUtils.pas:588
-#, fuzzy
-#| msgid "Calculating signatures..."
 msgid "Calculating hash/fingerprint..."
-msgstr "Calcul des signatures..."
+msgstr "Calcul des hachages/empreintes audio..."
 
 #: MusicUtils.pas:992 Utils.pas:4610
 msgid "Yesterday"
@@ -11079,10 +10754,8 @@ msgid "It does not seem to be an OPML directory."
 msgstr "Ce répertoire ne semble pas être un OPML."
 
 #: PodcastManage.pas:2982
-#, fuzzy
-#| msgid "Unsupported by %s."
 msgid "Unsupported file type"
-msgstr "Non pris en charge par %s."
+msgstr "Type de fichier non pris en charge"
 
 #. eliminate the word
 #. Replace OR operator by ; (it has the same meaning)
@@ -11166,11 +10839,11 @@ msgstr "< (heures)"
 #. Regular playlist membership is stored directly in PlaylistSongs.
 #: QueryManage.pas:4779
 msgid "is any static playlist"
-msgstr ""
+msgstr "est dans une liste de lecture statique"
 
 #: QueryManage.pas:4790
 msgid "is not any static playlist"
-msgstr ""
+msgstr "n'est dans aucune liste de lecture statique"
 
 # #-#-#-#-#  htmladd.po (PACKAGE VERSION)  #-#-#-#-#
 # temporarily added here
@@ -11299,7 +10972,7 @@ msgstr ""
 
 #: RegManage.pas:638
 msgid "Your license is for a different product."
-msgstr ""
+msgstr "Votre licence concerne un autre produit."
 
 #: RegManage.pas:639
 msgid "Activation failed"
@@ -11459,10 +11132,8 @@ msgid "Analyzing volume"
 msgstr "Analyse du volume"
 
 #: ResStrings.pas:566
-#, fuzzy
-#| msgid "No Audio CD was found. Please insert a CD."
 msgid "No audio CD was found. Please insert a CD."
-msgstr "Pas de CD audio trouvé. Insérez un CD."
+msgstr "Aucun CD audio trouvé. Insérez un CD."
 
 #: ResStrings.pas:568
 msgid "Table of Contents of CD-ROM %s: was not read successfully."
@@ -11618,43 +11289,43 @@ msgstr "Lecteur MediaMonkey"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1738
-#, fuzzy
-#| msgid "Reset settings"
 msgid "Cannot reset settings."
-msgstr "Réinitialiser les paramètres"
+msgstr "Impossible de réinitialiser les paramètres."
 
 #: Settings.pas:3482
 msgid ""
 "A backup of this installation was found. Do you want to restore the database "
 "and settings from it?"
 msgstr ""
+"Une sauvegarde de cette installation a été trouvée. Voulez-vous restaurer la "
+"base de données et les paramètres à partir de celle-ci ?"
 
 #: Settings.pas:3484
-#, fuzzy
-#| msgid ""
-#| "Do you want to use the database and settings from an existing "
-#| "installation of MediaMonkey?"
 msgid "Do you want to restore the database and settings from a backup?"
 msgstr ""
-"Voulez-vous utiliser la base de données et les paramètres d'une installation "
-"existante de MediaMonkey ?"
+"Voulez-vous restaurer la base de données et les paramètres à partir d'une "
+"sauvegarde ?"
 
 #: Settings.pas:3510
 msgid ""
 "Restore database and settings from %s? This will replace the current "
 "database and settings."
 msgstr ""
+"Restaurer la base de données et les paramètres à partir de %s ? Les "
+"paramètres et la base de données actuels seront remplacés."
 
 #. Programming errors must retain their original exception and stack.
 #: Settings.pas:3553
 msgid "Cannot load settings from %s."
-msgstr ""
+msgstr "Impossible de charger les paramètres depuis %s."
 
 #: Settings.pas:3559
 msgid ""
 "Click Retry to read the file again, or Cancel to restore from a backup or "
 "exit."
 msgstr ""
+"Cliquez sur Réessayer pour relire le fichier, ou sur Annuler pour restaurer "
+"une sauvegarde ou quitter."
 
 #: Shutdowner.pas:172
 msgid "Your computer is going to shutdown"
@@ -11767,10 +11438,8 @@ msgid "The %s player is turned off or inaccessible."
 msgstr "Le %s lecteur est éteint ou inaccessible."
 
 #: UpNp.pas:9703
-#, fuzzy
-#| msgid "Buffering on"
 msgid "Buffering"
-msgstr "Mise en tampon activée"
+msgstr "Mise en tampon"
 
 #: UpNp.pas:9901
 msgid "Multi-zone"
@@ -11802,14 +11471,12 @@ msgid "The link/URL entered does not point to a media server device"
 msgstr "Le lien/URL saisie ne dirige pas vers un périphérique multimédia"
 
 #: UpNp.pas:12124
-#, fuzzy
-#| msgid "Play"
 msgid "AirPlay"
-msgstr "Lecture"
+msgstr "AirPlay"
 
 #: UpNp.pas:12124
 msgid "Select one or more AirPlay speakers."
-msgstr ""
+msgstr "Sélectionnez un ou plusieurs haut-parleurs AirPlay."
 
 #: UpNp.pas:13828
 msgid "Playing to %s has failed"
@@ -11926,11 +11593,10 @@ msgstr ""
 "la liste de 'Lecture' en cours, de la bibliothèque et de l'ordinateur."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:15
-#, fuzzy
-#| msgid "Confirm desired options on removal of files from the 'Playing' list"
 msgid "Confirm removal of currently playing file from the 'Playing' list"
 msgstr ""
-"Confirmer les options lors du retrait de fichiers de 'Lecture' en cours"
+"Confirmer le retrait du fichier en cours de lecture de la liste 'Lecture en "
+"cours'"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:22
 msgid "Applies the changes made to an existing Hotkey entry"
@@ -11955,20 +11621,15 @@ msgstr ""
 "meilleurs résultats."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:2
-#, fuzzy
-#| msgid ""
-#| "If enabled, will prompt for a password when attempting to exit Party Mode."
 msgid ""
 "If enabled, will prompt for a password when attempting to exit Party mode."
 msgstr ""
 "Si cette option est activée, MediaMonkey demandera un mot de passe pour "
-"sortir du Mode Fiesta."
+"quitter le mode Fiesta."
 
 #: dialogs\dlgOptions\pnl_Player.html:50
-#, fuzzy
-#| msgid "Volume"
 msgid "Volume:"
-msgstr "Volume"
+msgstr "Volume :"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:21
 msgid "ID3v2 text encoding:"
@@ -11979,10 +11640,8 @@ msgid "ID3v2.3 tags"
 msgstr "Les tags ID3v2"
 
 #: controls\barGraph.html:8
-#, fuzzy
-#| msgid "period"
 msgid "Period"
-msgstr "période"
+msgstr "Période"
 
 #: controls\devicesView.html:15
 msgid "Add"
@@ -12028,10 +11687,8 @@ msgid "Confirm All"
 msgstr "Confirmer tout"
 
 #: dialogs\dlgCollectionOptions.html:21
-#, fuzzy
-#| msgid "Content"
 msgid "Content type"
-msgstr "Contenu"
+msgstr "Type de contenu"
 
 #: dialogs\dlgConvertFormat.html:38
 msgid "Rip type"
@@ -12045,10 +11702,8 @@ msgstr ""
 "détectés"
 
 #: dialogs\dlgRemoveDuplicates.html:15
-#, fuzzy
-#| msgid "Small"
 msgid "all"
-msgstr "Petit"
+msgstr "chacun"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:15
 msgid "Causes the Hotkey to function even when MediaMonkey isn't in focus"
@@ -12076,6 +11731,7 @@ msgstr ""
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:26
 msgid "MediaMonkey will recommend images closest to the chosen size"
 msgstr ""
+"MediaMonkey recommandera les images les plus proches de la taille choisie"
 
 #: dialogs\dlgOptions\pnl_Performance.html:31
 msgid "Lower"
@@ -12109,17 +11765,15 @@ msgstr ""
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:14
 msgid "100px - 1440px"
-msgstr ""
+msgstr "100px - 1440px"
 
 #: controls\windowtitle.html:17
 msgid "Restore window"
 msgstr "Restaurer la fenêtre"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:15
-#, fuzzy
-#| msgid "Remove artwork from tags if larger than:"
 msgid "Remove artwork from file folders if larger than:"
-msgstr "Retirer les images des tags si supérieur à :"
+msgstr "Retirer les jaquettes des répertoires si supérieures à :"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:29
 msgid "Max. resolution"
@@ -12157,13 +11811,15 @@ msgstr ""
 
 #: dialogs\dlgManageArtwork.html:12
 msgid "Remove external images if a tagged image exists"
-msgstr ""
+msgstr "Retirer les images externes si une image existe dans le tag"
 
 #: dialogs\dlgPadNumbersWithZeros.html:9
 msgid ""
 "Pad number fields (Track #, Disc #) with leading zeros to make all numbers "
 "the same length."
 msgstr ""
+"Complète les champs numériques (Piste n°, Disque n°) avec des zéros initiaux "
+"pour que tous les nombres aient la même longueur."
 
 #: dialogs\dlgSleep.html:28
 msgid "Action at end:"
@@ -12190,20 +11846,16 @@ msgid "Only for files with changed timestamp or size"
 msgstr "Seulement pour les fichiers de date ou de taille modifiée"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:18
-#, fuzzy
-#| msgid "This locks the current configuration of Party Mode."
 msgid "This locks the current configuration of Party mode."
-msgstr "Cette option verrouille la configuration actuelle du Mode Fiesta."
+msgstr "Cette option verrouille la configuration actuelle du mode Fiesta."
 
 #: dialogs\dlgOptions\pnl_Performance.html:18
 msgid "Volume analysis"
 msgstr "Analyse du Volume"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
-#, fuzzy
-#| msgid "Disable crossfading"
 msgid "Smart crossfading"
-msgstr "Désactiver le fondu"
+msgstr "Fondu intelligent"
 
 #: dialogs\dlgOptions\pnl_Search.html:10
 msgid "Show results only after pressing ENTER"
@@ -12242,10 +11894,8 @@ msgid "1 week"
 msgstr "1 semaine"
 
 #: dialogs\dlgRemoveDuplicates.html:43
-#, fuzzy
-#| msgid "Format on the target"
 msgid "Formats, in this order:"
-msgstr "Format sur la cible"
+msgstr "Formats, dans cet ordre :"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:9
 msgid "Confirm desired options on removal of files from Playlist"
@@ -12257,12 +11907,6 @@ msgid "Check for updates (when connected)"
 msgstr "Vérifier les mises à jour (si connecté)"
 
 #: dialogs\dlgOptions\pnl_Library.html:76
-#, fuzzy
-#| msgid ""
-#| "This creates a digital signature, for the audio content of each track "
-#| "(tags are ignored), so that each track can be uniquely identified. If any "
-#| "two tracks are duplicates (i.e. they have matching signatures) they will "
-#| "appear in the Files to Edit - Duplicate Content view."
 msgid ""
 "This creates a digital signature (hash) of the audio stream of each track "
 "during scanning, and an audio fingerprint as each track is played, to "
@@ -12270,11 +11914,11 @@ msgid ""
 "fingerprints, they'll appear in the Duplicate manager and in the Files to "
 "Edit - Duplicate Content view."
 msgstr ""
-"Cela crée une signature numérique, correspondant au contenu audio de chaque "
-"piste (les tags sont ignorées), ainsi chaque piste est identifiée de manière "
-"unique. Si les pistes sont dupliquées (donc si elles ont la même signature), "
-"elles apparaîtront alors dans la branche de l'arbre 'Fichiers à éditer > "
-"Contenu dupliqué'."
+"Crée une signature numérique (hachage) du flux audio de chaque piste lors du "
+"scan, et une empreinte audio lors de la lecture de chaque piste, afin "
+"d'identifier chaque piste de manière unique. Si deux pistes ont des hachages/"
+"empreintes identiques, elles apparaîtront dans le gestionnaire de doublons "
+"et dans la vue 'Fichiers à éditer > Contenu dupliqué'."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:51
 msgid ""
@@ -12290,10 +11934,8 @@ msgid "Enable speed adjustment"
 msgstr "Activer le réglage de la vitesse"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15
-#, fuzzy
-#| msgid "Show 'Playing' list"
 msgid "Show lyrics later"
-msgstr "Afficher 'Lecture' en cours"
+msgstr "Afficher les paroles plus tard"
 
 #: dialogs\dlgWizard\pnlRegistration.html:8
 msgid ""
@@ -12308,10 +11950,8 @@ msgid "Customize case for these phrases mid-string"
 msgstr "Personnalisez les majuscules pour ces phrases au milieu de la chaîne"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:13
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Small window resolution"
-msgstr "Résolution max"
+msgstr "Résolution en petite fenêtre"
 
 #: controls\windowtitle.html:16
 msgid "Maximize window"
@@ -12351,7 +11991,7 @@ msgstr "Tri"
 
 #: dialogs\dlgEditView.html:71
 msgid "Applies to Browser and Grid views throughout the application"
-msgstr ""
+msgstr "S'applique aux vues Navigateur et Grille dans toute l'application"
 
 #: dialogs\dlgMaintainLibrary.html:18
 msgid "Retain backups:"
@@ -12360,6 +12000,8 @@ msgstr "Conserver les sauvegardes :"
 #: dialogs\dlgManageArtwork.html:10
 msgid "Make album artwork consistent with the first track that has artwork"
 msgstr ""
+"Uniformiser la jaquette de l'album d'après la première piste qui en possède "
+"une"
 
 #: dialogs\dlgMP3Settings.html:18
 msgid "Use manual settings"
@@ -12426,10 +12068,8 @@ msgid "Level ripped tracks:"
 msgstr "Niveler les pistes extraites :"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:247
-#, fuzzy
-#| msgid "Fingerprinting"
 msgid "Fingerprint"
-msgstr "Empreintes digitales"
+msgstr "Empreinte audio"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:37
 msgid "Capitalize common abbreviations"
@@ -12469,10 +12109,8 @@ msgid "Trim long paths/filenames"
 msgstr "Couper les longs chemins/noms de fichiers"
 
 #: dialogs\dlgMaintainLibrary.html:44
-#, fuzzy
-#| msgid "Manage views"
 msgid "Manage"
-msgstr "Gérer les vues"
+msgstr "Gestion"
 
 #: dialogs\dlgMovedFiles.html:9
 msgid "Update the Library with the new location for the following files:"
@@ -12486,7 +12124,7 @@ msgstr "Info/Acheter"
 
 #: dialogs\dlgRemoveDuplicates.html:49
 msgid "Locations, in this order:"
-msgstr ""
+msgstr "Emplacements, dans cet ordre :"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:11
 msgid ""
@@ -12531,10 +12169,8 @@ msgstr "D'autres applications..."
 
 # f_video plugin
 #: dialogs\dlgOptions\pnl_Player.html:44
-#, fuzzy
-#| msgid "Output audio device"
 msgid "Output device:"
-msgstr "Périphérique de sortie audio"
+msgstr "Périphérique de sortie :"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18
 msgid "Notify last.fm about playing tracks"
@@ -12577,10 +12213,8 @@ msgid "Only if rating is less than"
 msgstr "Seulement si l'évaluation est inférieure à"
 
 #: dialogs\dlgSelectLocations.html:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset to defaults"
-msgstr "Reinitialiser"
+msgstr "Rétablir les valeurs par défaut"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:62
 msgid ""
@@ -12588,6 +12222,11 @@ msgid ""
 "Playing, and Search results (though sort order is ignored for Playing and "
 "playlists, and the Playing panel's settings are separate)."
 msgstr ""
+"Partage ces paramètres de vue entre toutes les Collections, ainsi que "
+"Répertoires, Listes de lecture, 'Lecture en cours' et Résultats de la "
+"recherche (l'ordre de tri est toutefois ignoré pour 'Lecture en cours' et "
+"les listes de lecture, et le panneau 'Lecture en cours' a ses propres "
+"paramètres)."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:12
 msgid ""
@@ -12608,15 +12247,12 @@ msgid "Download podcasts to:"
 msgstr "Télécharger les podcasts vers :"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:12
-#, fuzzy
-#| msgid ""
-#| "Drag available elements to a panel to be displayed, or to re-order them."
 msgid ""
 "Drag elements to the area of the UI where they should display, or to re-"
 "order them."
 msgstr ""
-"Faites glisser les éléments disponibles vers un panneau à afficher ou pour "
-"les réorganiser."
+"Faites glisser les éléments vers la zone de l'interface où ils doivent "
+"s'afficher ou pour les réorganiser."
 
 #: dialogs\dlgOptions\pnl_Performance.html:26
 msgid ""
@@ -12640,18 +12276,13 @@ msgstr ""
 "fichiers du type sélectionné."
 
 #: dialogs\dlgOptions\pnl_Player.html:32
-#, fuzzy
-#| msgid ""
-#| "This determines what files are played when the 'Play now' command is run "
-#| "for a single file. Party Mode and Playback rule settings can override "
-#| "this default."
 msgid ""
 "This determines what files are played when the 'Play now' command is run for "
 "a single file. Party mode and Playback rule settings can override this "
 "default."
 msgstr ""
 "Cette option détermine quels fichiers sont lus lorsque la commande 'Lire "
-"Maintenant' est activée pour un seul fichier. Les paramètres du mode Fiesta "
+"maintenant' est activée pour un seul fichier. Les paramètres du mode Fiesta "
 "et des Règles de lecture peuvent remplacer ce paramètre."
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:11
@@ -12679,10 +12310,8 @@ msgid "My Library"
 msgstr "Ma Bibliothèque"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:34
-#, fuzzy
-#| msgid "Encoding quality"
 msgid "JPEG quality"
-msgstr "Qualité d'encodage"
+msgstr "Qualité JPEG"
 
 #: dialogs\dlgAutoorganize.html:27
 msgid "Resulting directories and filenames:"
@@ -12778,10 +12407,8 @@ msgid "(Unknown)"
 msgstr "(Inconnu)"
 
 #: maincontent.html:42
-#, fuzzy
-#| msgid "Top panel"
 msgid "Top bar"
-msgstr "Panneau supérieur"
+msgstr "Barre supérieure"
 
 #: controls\artistAlbums.html:34
 msgid "EPs"
@@ -12831,16 +12458,12 @@ msgid "Verifies ripped tracks against the AccurateRip.com database"
 msgstr "Comparer les pistes extraites avec la base de donnée AccurateRip.com"
 
 #: dialogs\dlgMaintainLibrary.html:22
-#, fuzzy
-#| msgid "Include addons"
 msgid "Include"
-msgstr "Inclure les extensions"
+msgstr "Inclure"
 
 #: dialogs\dlgManageArtwork.html:22
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Position 'Cover (front)' first"
-msgstr "Jaquette (avant)"
+msgstr "Placer 'Jaquette (avant)' en premier"
 
 #: dialogs\dlgMP3Settings.html:50
 msgid "Use advanced settings"
@@ -12904,10 +12527,8 @@ msgid "DLNA Settings"
 msgstr "Paramètres DLNA"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:102
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Part of a compilation"
-msgstr "Rechercher les compilations"
+msgstr "Fait partie d'une compilation"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:32
 msgid "Scrobble content that"
@@ -12945,6 +12566,8 @@ msgstr ""
 #: controls\deviceConfig\options\pnl_Tagging.html:33
 msgid "Sets the JPEG quality used when an image must be encoded or resized."
 msgstr ""
+"Définit la qualité JPEG utilisée lorsqu'une image doit être encodée ou "
+"redimensionnée."
 
 #: dialogs\dlgAutotagFromFilename.html:26
 msgid "Update empty fields only"
@@ -12955,10 +12578,8 @@ msgid "Encode tracks with volume leveled"
 msgstr "Encoder les pistes avec un volume constant"
 
 #: dialogs\dlgManageArtwork.html:24
-#, fuzzy
-#| msgid "Destination"
 msgid "Position"
-msgstr "Destination"
+msgstr "Placer"
 
 #: dialogs\dlgPodcastSubscription.html:44
 msgid "Login"
@@ -12978,10 +12599,8 @@ msgid "Update & Previous song (Alt-Left)"
 msgstr "Mettre à jour et passer à la piste précédente (Alt-Gauche)"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:65
-#, fuzzy
-#| msgid "Each Node in each Collection"
 msgid "each node type in each Collection"
-msgstr "Chaque Nœud de chaque Collection"
+msgstr "chaque type de branche de chaque Collection"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:3
 msgid "Confirm desired options on copy of Library folders"
@@ -13016,10 +12635,8 @@ msgstr ""
 "MediaMonkey"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:110
-#, fuzzy
-#| msgid "Image search"
 msgid "Image order"
-msgstr "Recherche d'images"
+msgstr "Ordre des images"
 
 #: dialogs\dlgWizard\pnlRegistration.html:6
 msgid ""
@@ -13039,6 +12656,8 @@ msgstr ""
 msgid ""
 "This determines the text encoding used when MediaMonkey saves playlists."
 msgstr ""
+"Cette option détermine l'encodage du texte utilisé par MediaMonkey pour "
+"enregistrer les listes de lecture."
 
 #: dialogs\dlgAddonInstall.html:48
 msgid "I accept the terms in the license agreement"
@@ -13099,7 +12718,7 @@ msgstr "Enregistre la modification sans confirmation."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefer synced lyrics"
-msgstr ""
+msgstr "Privilégier les paroles synchronisées"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:16
 msgid "Fade out"
@@ -13114,6 +12733,8 @@ msgid ""
 "Limits the longer edge of converted images. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Limite le plus grand côté des images converties. Laisser vide pour conserver "
+"les dimensions d'origine."
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:10
 msgid "Logout"
@@ -13124,6 +12745,9 @@ msgid ""
 "Set internal render resolutions. Higher values improve detail, but increase "
 "CPU usage significantly. "
 msgstr ""
+"Définit les résolutions de rendu internes. Des valeurs plus élevées "
+"améliorent les détails, mais augmentent fortement l'utilisation du "
+"processeur. "
 
 #: controls\artistAlbums.html:28
 msgid "Albums - soundtrack"
@@ -13135,13 +12759,15 @@ msgstr "Singles"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:34
 msgid "UTF-16"
-msgstr ""
+msgstr "UTF-16"
 
 #: dialogs\dlgAddArtwork.html:54
 msgid ""
 "Limits the longer edge of the saved image. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Limite le plus grand côté de l'image enregistrée. Laisser vide pour "
+"conserver les dimensions d'origine."
 
 #: dialogs\dlgAddonInstall.html:34
 msgid "Product type"
@@ -13157,13 +12783,11 @@ msgstr "Verifier les pistes extraites"
 
 #: dialogs\dlgConvertFormat.html:50
 msgid "Rip as single file (CUE)"
-msgstr ""
+msgstr "Extraire en un seul fichier (CUE)"
 
 #: dialogs\dlgMaintainLibrary.html:63
-#, fuzzy
-#| msgid "Running"
 msgid "Run"
-msgstr "En cours"
+msgstr "Exécuter"
 
 #: dialogs\dlgMovedFiles.html:17
 msgid "Unlocatable files"
@@ -13211,10 +12835,8 @@ msgstr ""
 "changé."
 
 #: dialogs\dlgOptions\pnl_Library.html:52
-#, fuzzy
-#| msgid "Ignore files smaller than"
 msgid "Ignore hidden files and folders"
-msgstr "Ignorer les fichiers plus petits que"
+msgstr "Ignorer les fichiers et répertoires cachés"
 
 #: dialogs\dlgOptions\pnl_Library.html:70
 msgid "Update file info from tags when rescanning files"
@@ -13257,7 +12879,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:11
 msgid "Open VST editors in use when playback starts"
-msgstr ""
+msgstr "Ouvrir les éditeurs VST utilisés au démarrage de la lecture"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:153
 msgid "Start time"
@@ -13276,16 +12898,12 @@ msgstr ""
 "fois)."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:27
-#, fuzzy
-#| msgid "Displayed"
 msgid "Display fps"
-msgstr "Affiché"
+msgstr "Afficher les fps"
 
 #: controls\barGraph.html:10
-#, fuzzy
-#| msgid "All files"
 msgid "All time"
-msgstr "Tous les fichiers"
+msgstr "Depuis le début"
 
 #: controls\devicesView.html:18
 msgid "No storage configured."
@@ -13324,20 +12942,16 @@ msgid "On the fly audio burning"
 msgstr "Gravure audio à la volée"
 
 #: dialogs\dlgManageArtwork.html:26
-#, fuzzy
-#| msgid "Save image"
 msgid "tagged images"
-msgstr "Enregistrer l'image"
+msgstr "les images des tags"
 
 #: dialogs\dlgMP3Settings.html:70
 msgid "Bitrate (min)"
 msgstr "Débit min"
 
 #: dialogs\dlgRemoveDuplicates.html:14
-#, fuzzy
-#| msgid "Any"
 msgid "any"
-msgstr "Quelconque"
+msgstr "l'un"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:12
 msgid "Ignore prefixes:"
@@ -13445,20 +13059,16 @@ msgstr ""
 "bibliothèque"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "course title"
 msgid "Secondary title"
-msgstr "titre du cours"
+msgstr "Titre secondaire"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:145
 msgid "Producer(s)"
 msgstr "Producteur(s)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Add new"
 msgid "Add time"
-msgstr "Ajouter un nouveau"
+msgstr "Ajouter du temps"
 
 #: controls\autoConvertConfig.html:9
 msgid "Target volume level"
@@ -13504,10 +13114,8 @@ msgid "Install addon from file"
 msgstr "Installer d'un fichier"
 
 #: dialogs\dlgManageArtwork.html:27
-#, fuzzy
-#| msgid "Generated image"
 msgid "external images"
-msgstr "Image générée"
+msgstr "les images externes"
 
 #: dialogs\dlgMP3Settings.html:95
 msgid "Strict ISO compliance"
@@ -13548,10 +13156,8 @@ msgstr ""
 "jaquettes d'album et les reliera aux pistes."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:27
-#, fuzzy
-#| msgid "Artwork"
 msgid "Artwork size"
-msgstr "Jaquette"
+msgstr "Taille de la jaquette"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:126
 msgid ""
@@ -13584,10 +13190,8 @@ msgstr ""
 "Rechercher les champs suivants par l'intermédiaire de la barre de recherche :"
 
 #: dialogs\dlgOptions\pnl_Search.html:26
-#, fuzzy
-#| msgid "Always show tray icon"
 msgid "Always show search bar"
-msgstr "Toujours afficher l'icone réduite"
+msgstr "Toujours afficher la barre de recherche"
 
 #: dialogs\dlgTrackProperties\tabArtwork.html:8
 msgid "Apply to all selected"
@@ -13622,6 +13226,11 @@ msgid ""
 "Column filter, etc.), along with which columns to display and the associated "
 "sort order."
 msgstr ""
+"Les vues permettent de choisir comment afficher les différents types de "
+"contenu : sous forme de liste, groupé par album, en grille, etc. Elles "
+"déterminent aussi les 'Éléments' inclus (par exemple les métadonnées de "
+"Wikipédia, les Artistes associés, un Filtre de colonne, etc.), ainsi que les "
+"colonnes à afficher et l'ordre de tri associé."
 
 #: dialogs\dlgMovedFiles.html:24
 msgid "Update selected files in the database"
@@ -13636,10 +13245,8 @@ msgid "This is not a valid RSS link and may not subscribe correctly. "
 msgstr "Ce lien RSS n'est pas valide et peut ne pas s'abonner correctement. "
 
 #: dialogs\dlgRemoveDuplicates.html:12
-#, fuzzy
-#| msgid "Find updates"
 msgid "Find duplicates if"
-msgstr "Chercher des mises à jour"
+msgstr "Rechercher les doublons si"
 
 #: dialogs\dlgSleep.html:17
 msgid "Start fading in"
@@ -13747,18 +13354,16 @@ msgstr ""
 "qualité d'encodage des fichiers."
 
 #: dialogs\dlgManageArtwork.html:29
-#, fuzzy
-#| msgid "highest"
 msgid "higher"
-msgstr "la plus haute"
+msgstr "plus haut"
 
 #: dialogs\dlgManageArtwork.html:11
 msgid "Remove external images if inaccessible"
-msgstr ""
+msgstr "Retirer les images externes inaccessibles"
 
 #: dialogs\dlgManageArtwork.html:33
 msgid "Convert images to the preferred format"
-msgstr ""
+msgstr "Convertir les images au format préféré"
 
 #: dialogs\dlgSleep.html:24
 msgid "% of current volume"
@@ -13857,10 +13462,8 @@ msgid "Show confirmation dialog"
 msgstr "Afficher la boîte de dialogue de confirmation"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:29
-#, fuzzy
-#| msgid "No playlist found"
 msgid "M3U playlist encoding"
-msgstr "Aucune liste de lecture trouvée"
+msgstr "Encodage des listes de lecture M3U"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:40
 msgid "Force files to resync whenever the source file has changed (slower)"
@@ -13891,10 +13494,8 @@ msgid "Only if they have been listened to"
 msgstr "Seulement si déjà écoutés"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:32
-#, fuzzy
-#| msgid "Content to display"
 msgid "Date display"
-msgstr "Contenu à afficher"
+msgstr "Affichage des dates"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:18
 msgid "Confirm rename operations that exceed 64 character CD limit"
@@ -13929,7 +13530,7 @@ msgstr "Analyser uniquement les pistes dont le Niveau du Volume est inconnu"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
 msgid "Rescan"
-msgstr ""
+msgstr "Rescanner"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:173
 msgid "Play counter"
@@ -13940,10 +13541,8 @@ msgid "Scan the following locations for media: "
 msgstr "Recherchez les médias dans les emplacements suivants : "
 
 #: controls\curveGraph.html:18
-#, fuzzy
-#| msgid "Active layout"
 msgid "active days"
-msgstr "Mise en page active"
+msgstr "jours actifs"
 
 #: controls\deviceConfig.html:8
 msgid "Sync now"
@@ -13951,7 +13550,7 @@ msgstr "Synchroniser maintenant"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:31
 msgid "ASCII"
-msgstr ""
+msgstr "ASCII"
 
 #: controls\serverConfig\content.html:4
 msgid "(global settings)"
@@ -13964,16 +13563,16 @@ msgstr "Scrobble à last.fm si Scrobbling est activé"
 #: dialogs\dlgAddArtwork.html:59
 msgid "Sets the JPEG quality used when the image must be encoded or resized."
 msgstr ""
+"Définit la qualité JPEG utilisée lorsque l'image doit être encodée ou "
+"redimensionnée."
 
 #: dialogs\dlgConvertFormat.html:42
 msgid "Secure read (takes extra time)"
 msgstr "Lecture sécurisée (prend plus de temps)"
 
 #: dialogs\dlgManageArtistImages.html:22
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save online images to the artist folder"
-msgstr "Enregistrer l'image dans le répertoire du fichier"
+msgstr "Enregistrer les images en ligne dans le répertoire de l'artiste"
 
 #: dialogs\dlgMovedFiles.html:16
 msgid "Unmoved files"
@@ -14059,10 +13658,8 @@ msgid "Broadcasts"
 msgstr "Émissions"
 
 #: controls\clockGraph.html:52
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last day"
-msgstr "Dernière lecture"
+msgstr "Dernier jour"
 
 #: controls\windowtitle.html:15
 msgid "Minimize window"
@@ -14110,19 +13707,15 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:20
 msgid "Audio content (identical hash or fingerprint)"
-msgstr ""
+msgstr "Contenu audio (hachage ou empreinte audio identique)"
 
 #: dialogs\dlgRemoveDuplicates.html:33
-#, fuzzy
-#| msgid "is not accessible"
 msgid "Files that are accessible"
-msgstr "n'est pas accessible"
+msgstr "Fichiers accessibles"
 
 #: dialogs\dlgSupportedFormat.html:27
-#, fuzzy
-#| msgid "Audio format"
 msgid "Audio formats"
-msgstr "Format audio"
+msgstr "Formats audio"
 
 #: dialogs\dlgSupportedFormat.html:51
 msgid "Min"
@@ -14137,14 +13730,12 @@ msgid "Show scan results dialog"
 msgstr "Afficher la boîte de dialogue des résultats de la recherche"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:14
-#, fuzzy
-#| msgid "Reading metadata"
 msgid "Save metadata"
-msgstr "Lecture des métadonnées"
+msgstr "Enregistrer les métadonnées"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefers synced (timed) lyrics during lookup."
-msgstr ""
+msgstr "Privilégie les paroles synchronisées (horodatées) lors de la recherche."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:130
 msgid "Replace existing information if confidence > "
@@ -14183,6 +13774,8 @@ msgid ""
 "Set the current line start and shift all following timestamps by the same "
 "amount (Alt+Shift+F8)"
 msgstr ""
+"Définir le début de la ligne actuelle et décaler tous les horodatages "
+"suivants d'autant (Alt+Shift+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48
 msgid "subdirectory for each playlist type"
@@ -14202,13 +13795,6 @@ msgstr ""
 "(ex: \"Rock;Pop;Accoustic\")"
 
 #: dialogs\dlgAutotag.html:10
-#, fuzzy
-#| msgid ""
-#| "Auto-tag looks up track metadata (e.g. Artist, Genre, Album) based on the "
-#| "Title and track length, and Album metadata (e.g. Album Artist, Date) "
-#| "based on the Album. If the Title is missing it's looked up via an audio "
-#| "fingerprint. Change the recommendations if needed, and select which "
-#| "tracks to tag."
 msgid ""
 "Auto-tag looks up track metadata (e.g. Artist, Genre, Album, Series) based "
 "on the Title and track length, and Album metadata (e.g. Album Artist, Date) "
@@ -14217,17 +13803,15 @@ msgid ""
 "to update."
 msgstr ""
 "Tag-auto recherche les métadonnées de la piste (par exemple Artiste, Genre, "
-"Album) en fonction du Titre et de la longueur de la piste, et les "
+"Album, Série) en fonction du Titre et de la durée de la piste, et les "
 "métadonnées de l'album (par exemple Artiste de l'album, Date) en fonction de "
 "l'album. Si le Titre est manquant, il est recherché via une empreinte audio. "
 "Modifiez les recommandations si nécessaire et sélectionnez les pistes à "
-"tagger."
+"mettre à jour."
 
 #: dialogs\dlgErrorLog.html:13
-#, fuzzy
-#| msgid "Skip counter"
 msgid "Stop countdown"
-msgstr "Compteur de sauts"
+msgstr "Arrêter le compte à rebours"
 
 #: dialogs\dlgMaintainLibrary.html:46
 msgid "Maintenance"
@@ -14258,6 +13842,9 @@ msgid ""
 "Shares these View settings across all Collections. Special nodes such as "
 "Folders and Playing have separate settings."
 msgstr ""
+"Partage ces paramètres de vue entre toutes les Collections. Les branches "
+"spéciales comme Répertoires et 'Lecture en cours' ont leurs propres "
+"paramètres."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:2
 msgid ""
@@ -14345,7 +13932,7 @@ msgstr "Podcasts Vidéo"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:32
 msgid "UTF-8 with BOM"
-msgstr ""
+msgstr "UTF-8 avec BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:21
 msgid "Convert artwork to"
@@ -14377,6 +13964,10 @@ msgid ""
 "nodes per Collection, except that custom view settings apply globally and "
 "special nodes such as Folders and Playing have separate settings."
 msgstr ""
+"Partage les paramètres de vue (colonnes, champs à côté de la jaquette, tri) "
+"entre toutes les branches d'une même Collection ; toutefois, les paramètres "
+"des vues personnalisées s'appliquent globalement et les branches spéciales "
+"comme Répertoires et 'Lecture en cours' ont leurs propres paramètres."
 
 #: dialogs\dlgOptions\pnl_AutoDJ.html:7
 msgid "Automatically maintain at least"
@@ -14413,10 +14004,8 @@ msgid "Idle"
 msgstr "Quand inoccupé"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
-#, fuzzy
-#| msgid "Set as sync target"
 msgid "Set line start"
-msgstr "Définir comme cible de synchronisation"
+msgstr "Définir le début de ligne"
 
 #: dialogs\dlgWizard\pnlRegistration.html:11
 msgid "use custom Collections for sub-libraries"
@@ -14463,26 +14052,20 @@ msgid "View type"
 msgstr "Type de vue"
 
 #: dialogs\dlgManageArtwork.html:18
-#, fuzzy
-#| msgid "Select image files"
 msgid "Move tagged images to files"
-msgstr "Sélectionner les fichiers image"
+msgstr "Déplacer les images des tags vers des fichiers"
 
 #: dialogs\dlgRemoveDuplicates.html:37
-#, fuzzy
-#| msgid "0 - Highest quality, very slow"
 msgid "Higher quality, in this order:"
-msgstr "0 - La meilleure qualité, très lent"
+msgstr "Meilleure qualité, dans cet ordre :"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:35
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Display format"
-msgstr "Format des listes de lecture"
+msgstr "Format d'affichage"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:57
 msgid "Column, field, and sort configuration scope"
-msgstr ""
+msgstr "Portée de la configuration des colonnes, champs et tri"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:9
 msgid "Choose the action for which a Hotkey should be created"
@@ -14517,10 +14100,8 @@ msgid "Sets the size of the gap or overlap between tracks"
 msgstr "Définit la taille de l'écart ou du chevauchement entre les pistes"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
-#, fuzzy
-#| msgid "Crossfades during seek operation"
 msgid "Crossfade during manual skips"
-msgstr "Fondu pendant le parcours de la piste"
+msgstr "Fondu lors des sauts manuels"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:7
 msgid "Level playback / sync volume:"
@@ -14552,20 +14133,16 @@ msgstr ""
 "qui tente de se connecter."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23
-#, fuzzy
-#| msgid "Audio streams"
 msgid "Audio sensitivity"
-msgstr "Flux audio"
+msgstr "Sensibilité audio"
 
 #: controls\barGraph.html:12
-#, fuzzy
-#| msgid "1 month"
 msgid "Last month"
-msgstr "1 mois"
+msgstr "Mois dernier"
 
 #: controls\curveGraph.html:11
 msgid "Last"
-msgstr ""
+msgstr "Derniers"
 
 #: controls\deviceConfig\options\pnl_FileLocations.html:80
 msgid ""
@@ -14606,6 +14183,9 @@ msgid ""
 "MM, MMM, or MMMM for month, and yy or yyyy for year. This does not change "
 "the values stored in files."
 msgstr ""
+"Définit l'affichage des champs Date et Date originale. Utilisez d ou dd pour "
+"le jour, M, MM, MMM ou MMMM pour le mois, et yy ou yyyy pour l'année. Les "
+"valeurs enregistrées dans les fichiers ne sont pas modifiées."
 
 #: dialogs\dlgOptions\pnl_InputPlugins.html:10
 msgid "Download more input plug-ins..."
@@ -14654,11 +14234,11 @@ msgstr "Signet"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
 msgid "Set line start and shift the rest"
-msgstr ""
+msgstr "Définir le début de ligne et décaler la suite"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:24
 msgid "0.5x - 4x"
-msgstr ""
+msgstr "0,5x - 4x"
 
 #: controls\deviceConfig\syncToDevice.html:18
 msgid ""
@@ -14699,6 +14279,8 @@ msgid ""
 "Replaces artwork on the selected tracks in each album using the first track "
 "with artwork, in disc and track order."
 msgstr ""
+"Remplace la jaquette des pistes sélectionnées de chaque album par celle de "
+"la première piste qui en possède une, dans l'ordre des disques et des pistes."
 
 #: dialogs\videoConvSettings.html:102
 msgid "Preserve aspect ratio"
@@ -14729,10 +14311,8 @@ msgid "Also checks for addon updates."
 msgstr "Vérifie également les mises à jour d'addons."
 
 #: dialogs\dlgOptions\pnl_General.html:25
-#, fuzzy
-#| msgid "OS integration"
 msgid "YouTube integration"
-msgstr "Intégration système"
+msgstr "Intégration YouTube"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:83
 msgid "Auto-tagging"
@@ -14764,7 +14344,7 @@ msgstr "Chef(s) d'orchestre"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:14
 msgid "Show lyrics earlier"
-msgstr ""
+msgstr "Afficher les paroles plus tôt"
 
 #: dialogs\dlgWizard\pnlRegistration.html:3
 msgid ""
@@ -14775,10 +14355,8 @@ msgstr ""
 "Gold pour obtenir des fonctions supplémentaires :"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:18
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Large window resolution"
-msgstr "Résolution max"
+msgstr "Résolution en grande fenêtre"
 
 #: controls\windowtitle.html:18
 msgid "Close window"
@@ -14826,7 +14404,7 @@ msgstr "Nouvelle version"
 
 #: dialogs\dlgPadNumbersWithZeros.html:17
 msgid "Number of digits"
-msgstr ""
+msgstr "Nombre de chiffres"
 
 #: dialogs\dlgPodcastSubscription.html:66
 msgid "Defines which episodes are to be deleted"
@@ -14850,6 +14428,9 @@ msgid ""
 "similar nodes per Collection. Exception: Each Custom view has separate "
 "settings that apply globally."
 msgstr ""
+"Partage les paramètres de vue (colonnes, champs à côté de la jaquette, tri) "
+"uniquement entre branches similaires d'une même Collection. Exception : "
+"chaque vue personnalisée a ses propres paramètres, appliqués globalement."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:3
 msgid "Organize files according to the following rules"
@@ -14875,7 +14456,7 @@ msgstr "Sources"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:24
 msgid "Preferences"
-msgstr ""
+msgstr "Préférences"
 
 #: dialogs\dlgOptions\pnl_OSIntegration.html:15
 msgid "Determines which actions are presented when a disk is inserted"
@@ -14894,6 +14475,7 @@ msgstr "Transparence"
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:114
 msgid "When both ordering rules are enabled, 'Cover (front)' takes priority."
 msgstr ""
+"Si les deux règles d'ordre sont activées, 'Jaquette (avant)' est prioritaire."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:65
 msgid ""
@@ -14912,10 +14494,8 @@ msgid "When analyzing Track volume, also analyze Album volume"
 msgstr "Lors de l'analyse du volume de piste, analyser le volume de l'album"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:258
-#, fuzzy
-#| msgid "Audio channels"
 msgid "Audio hash"
-msgstr "Canaux audio"
+msgstr "Hachage audio"
 
 #: samples\genreTextLayour.html:3
 msgid "Alternative Rock"
@@ -14952,7 +14532,7 @@ msgstr "Standard"
 
 #: dialogs\dlgManageViews.html:11
 msgid "Choose a View to apply to the current node"
-msgstr ""
+msgstr "Choisir une vue à appliquer à la branche actuelle"
 
 #: dialogs\dlgPodcastSubscription.html:96
 msgid ""
@@ -14964,7 +14544,7 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:65
 msgid "Copy missing metadata from deleted tracks"
-msgstr ""
+msgstr "Copier les métadonnées manquantes depuis les pistes supprimées"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:15
 msgid "when sorting by"
@@ -14973,6 +14553,7 @@ msgstr "lors du tri par"
 #: dialogs\dlgOptions\pnl_Appearance.html:59
 msgid "Share column, field, and sort settings for each view across"
 msgstr ""
+"Partager les paramètres de colonnes, de champs et de tri de chaque vue entre"
 
 #: dialogs\dlgOptions\pnl_Download.html:21
 msgid "Every week"
@@ -15000,12 +14581,12 @@ msgstr "Info piste"
 msgid ""
 "This determines the text encoding used when MediaMonkey saves .m3u files."
 msgstr ""
+"Cette option détermine l'encodage du texte utilisé par MediaMonkey pour "
+"enregistrer les fichiers .m3u."
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Start time"
 msgid "Subtract time"
-msgstr "Début"
+msgstr "Soustraire du temps"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:25
 msgid "Choose which files to update"
@@ -15024,7 +14605,7 @@ msgstr ""
 
 #: controls\deviceConfig\options\pnl_Playlists.html:33
 msgid "UTF-8 without BOM"
-msgstr ""
+msgstr "UTF-8 sans BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:10
 msgid "Remove artwork from tags if larger than:"
@@ -15219,10 +14800,8 @@ msgid "Use presets"
 msgstr "Utiliser les préréglages"
 
 #: dialogs\dlgRemoveDuplicates.html:17
-#, fuzzy
-#| msgid "Use %s for the next match"
 msgid "of these match:"
-msgstr "Utiliser %s pour le prochain match"
+msgstr "de ces critères correspond :"
 
 #: dialogs\videoConvSettings.html:49
 msgid "large"
@@ -15255,24 +14834,20 @@ msgid "Looks up artwork if it's missing"
 msgstr "Recherche la jaquette si elle est manquante"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Sync artwork to file folders"
 msgid "Save synced lyrics to the file's folder"
-msgstr "Synchroniser les jaquettes aux dossiers des fichiers"
+msgstr "Enregistrer les paroles synchronisées dans le répertoire du fichier"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
 msgid "Applies crossfading rules also when manually skipping tracks"
-msgstr ""
+msgstr "Applique les règles de fondu également lors des sauts manuels de piste"
 
 #: dialogs\dlgOptions\pnl_Streaming.html:25
 msgid "Cache remote content when streaming:"
 msgstr "Mettre en cache le contenu distant lors du streaming :"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
-#, fuzzy
-#| msgid "Image location"
 msgid "Scan locations"
-msgstr "Emplacement de l'image"
+msgstr "Emplacements à scanner"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:182
 msgid "Skip counter"
@@ -15292,11 +14867,12 @@ msgstr "Ejecter le média après une gravure réussie"
 
 #: dialogs\dlgManageArtwork.html:17
 msgid "Move external images to tags"
-msgstr ""
+msgstr "Déplacer les images externes vers les tags"
 
 #: dialogs\dlgRemoveDuplicates.html:30
 msgid "Recommend which copy to keep, preferring (in priority order):"
 msgstr ""
+"Recommander la copie à conserver, en privilégiant (par ordre de priorité) :"
 
 #: dialogs\dlgSupportedFormat.html:67
 msgid "Video format"
@@ -15305,25 +14881,21 @@ msgstr "Format vidéo"
 #: dialogs\dlgUpdateTags.html:11
 msgid "Remove existing tags and embedded artwork before updating"
 msgstr ""
+"Supprimer les tags et jaquettes intégrées existants avant la mise à jour"
 
 #: dialogs\videoConvSettings.html:97
 msgid "Fit size exactly"
 msgstr "Adapter exactement la taille"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:14
-#, fuzzy
-#| msgid ""
-#| "If enabled, MediaMonkey will prompt you whether to delete the currently "
-#| "playing file from the system, since doing so will cause an interruption "
-#| "of playback."
 msgid ""
 "If enabled, MediaMonkey will prompt you whether to remove the currently "
 "playing file from the 'Playing' list, since doing so will cause an "
 "interruption of playback."
 msgstr ""
-"Si cette option est cochée, MediaMonkey vous demandera de confirmer "
-"l'effacement du fichier en cours de lecture, car cela provoquera une "
-"interruption de la lecture."
+"Si cette option est cochée, MediaMonkey vous demandera de confirmer le "
+"retrait du fichier en cours de lecture de la liste 'Lecture en cours', car "
+"cela provoquera une interruption de la lecture."
 
 #: dialogs\dlgOptions\pnl_General.html:50
 msgid "Temporary directory:"
@@ -15334,10 +14906,10 @@ msgid ".nfo files, Path and Filenames"
 msgstr "Fichiers .nfo, chemin et noms de fichiers"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Saves synced (timed) lyrics to the file's folder"
-msgstr "Enregistrer l'image dans le répertoire du fichier"
+msgstr ""
+"Enregistre les paroles synchronisées (horodatées) dans le répertoire du "
+"fichier"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:12
 msgid "Remove silence at the beginning / end of track"
@@ -15346,6 +14918,8 @@ msgstr "Retirer les silence au début et à la fin des pistes"
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
 msgid "Avoids applying a second fade when the track already fades naturally"
 msgstr ""
+"Évite d'appliquer un second fondu si la piste se termine déjà par un fondu "
+"naturel"
 
 #: dialogs\dlgWizard\pnlRegistration.html:5
 msgid ""
@@ -15386,10 +14960,8 @@ msgid "Selected Artist nodes"
 msgstr "Branches d'artiste sélectionnés"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save synced lyrics to file folders"
-msgstr "Enregistrer l'image dans le répertoire du fichier"
+msgstr "Enregistrer les paroles synchronisées dans les répertoires des fichiers"
 
 #: controls\serverConfig\content.html:9
 msgid "Show index for categories with many items"
@@ -15406,17 +14978,15 @@ msgstr "Retirer les soulignés (\"_\")"
 
 #: dialogs\dlgCollectionOptions.html:24
 msgid "This determines how content in the Collection is presented."
-msgstr ""
+msgstr "Cette option détermine la présentation du contenu de la Collection."
 
 #: dialogs\dlgConvertFormat.html:46
 msgid "Add converted files to the library"
 msgstr "Ajouter les fichiers convertis à la bibliothèque"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64
-#, fuzzy
-#| msgid "Each Collection"
 msgid "each Collection"
-msgstr "Chaque Collection"
+msgstr "chaque Collection"
 
 #: dialogs\dlgOptions\pnl_General.html:10
 msgid "Include beta builds"
@@ -15476,6 +15046,7 @@ msgstr "Dernière lecture"
 #: dialogs\dlgTrackProperties\tabLyrics.html:26
 msgid "Set the current line start to the playback position (Alt+F8)"
 msgstr ""
+"Définir le début de la ligne actuelle sur la position de lecture (Alt+F8)"
 
 #: dialogs\dlgWizard\pnlRegistration.html:9
 msgid "organize files automatically"
@@ -15486,16 +15057,12 @@ msgid "Fix quotes and apostrophes"
 msgstr "Corriger les guillemets et les apostrophes"
 
 #: maincontent.html:61
-#, fuzzy
-#| msgid "Bottom panel"
 msgid "Bottom bar"
-msgstr "Panneau inférieur"
+msgstr "Barre inférieure"
 
 #: controls\barGraph.html:13
-#, fuzzy
-#| msgid "Last check:"
 msgid "Last week"
-msgstr "Dernière vérification :"
+msgstr "Semaine dernière"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:39
 msgid ""
@@ -15520,20 +15087,16 @@ msgid "When the format is"
 msgstr "Quand le format est"
 
 #: dialogs\dlgMaintainLibrary.html:13
-#, fuzzy
-#| msgid "Save to tag"
 msgid "Save to"
-msgstr "Enregistrer au tag"
+msgstr "Enregistrer dans"
 
 #: dialogs\dlgManageArtwork.html:15
 msgid "Move images between files and tags:"
-msgstr ""
+msgstr "Déplacer les images entre fichiers et tags :"
 
 #: dialogs\dlgManageArtwork.html:35
-#, fuzzy
-#| msgid "Configure..."
 msgid "Change..."
-msgstr "Configurer..."
+msgstr "Modifier..."
 
 #: dialogs\dlgRegisterGold.html:32
 msgid "If you don't have a license key, you can"
@@ -15600,6 +15163,8 @@ msgid ""
 "When enabled, numeric fields (Track #, Disc #) are displayed with leading "
 "zeros."
 msgstr ""
+"Si cette option est cochée, les champs numériques (Piste n°, Disque n°) sont "
+"affichés avec des zéros initiaux."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:27
 msgid "Target volume for leveling tracks:"
@@ -15630,6 +15195,8 @@ msgid ""
 "Converts this image before saving it. This selection applies only to this "
 "Add cover operation."
 msgstr ""
+"Convertit l'image avant de l'enregistrer. Ce choix s'applique uniquement à "
+"cet ajout de jaquette."
 
 #: dialogs\dlgBurn.html:26
 msgid "Cache files from network"
@@ -15664,10 +15231,8 @@ msgid "Maximum cache size"
 msgstr "Taille maximale du cache"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:3
-#, fuzzy
-#| msgid "Secure Party Mode with password:"
 msgid "Secure Party mode with password:"
-msgstr "Sécuriser le Mode Fiesta avec un mot de passe:"
+msgstr "Sécuriser le mode Fiesta avec un mot de passe :"
 
 #: dialogs\dlgOptions\pnl_Player.html:125
 msgid "Use default external videoplayer"
@@ -15686,6 +15251,8 @@ msgid ""
 "Converts newly added or changed images before saving them to tags or file "
 "folders."
 msgstr ""
+"Convertit les images nouvellement ajoutées ou modifiées avant de les "
+"enregistrer dans les tags ou les répertoires des fichiers."
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:36
 msgid "Lowercase common short words"
