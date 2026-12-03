@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 09:25\n"
-"PO-Revision-Date: 2026-03-13 16:53+0000\n"
-"Last-Translator: Sato Kazuyuki <tmks@pc5.so-net.ne.jp>\n"
+"PO-Revision-Date: 2026-12-04 17:55+0000\n"
+"Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
+"bot@bots.noreply.weblate.org>\n"
 "Language-Team: Japanese <http://translations.mediamonkey.com/projects/"
 "mediamonkey-5-x/application/ja/>\n"
 "Language: ja\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Note: Added in 5.0.2
@@ -273,10 +274,8 @@ msgid "Close to tray"
 msgstr "トレイに格納して閉じる"
 
 #: actions.js:860
-#, fuzzy
-#| msgid "Switch to mini/micro player"
 msgid "Switch to MiniPlayer"
-msgstr "ミニ/マイクロプレイヤーに切り替える"
+msgstr "ミニプレイヤーに切り替える"
 
 #: actions.js:900
 msgid "MiniPlayer"
@@ -287,10 +286,8 @@ msgid "Menu bar"
 msgstr "メニューバー"
 
 #: actions.js:931
-#, fuzzy
-#| msgid "Migration Wizard"
 msgid "Navigation bar"
-msgstr "移行ウィザード"
+msgstr "ナビゲーションバー"
 
 #: actions.js:949 dialogs/dlgOptions.js:90
 msgid "Toolbar"
@@ -408,36 +405,32 @@ msgstr "ファイルの整理(&Z)"
 
 #. whenLoaded promise is awaited directly in the dialog
 #: actions.js:1315
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Fill missing Album Artist"
-msgstr "アルバムアーティスト"
+msgstr "空のアルバムアーティストを補完"
 
 #: actions.js:1316
 msgid ""
 "Fills empty Album Artist fields from a unique existing Album Artist or a "
 "common track Artist."
 msgstr ""
+"空のアルバムアーティスト項目を、既存の唯一のアルバムアーティスト、または全"
+"トラック共通のアーティストで補完します。"
 
 #: actions.js:1328
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Set compilation flag"
-msgstr "コンピレーションを許可"
+msgstr "コンピレーションフラグを設定"
 
 #: actions.js:1329
 msgid "Sets 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "選択したトラックに「コンピレーションの一部」を設定します。"
 
 #: actions.js:1341
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Clear compilation flag"
-msgstr "コンピレーションを許可"
+msgstr "コンピレーションフラグを解除"
 
 #: actions.js:1342
 msgid "Clears 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "選択したトラックの「コンピレーションの一部」を解除します。"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Measure the full content at the fixed CSS width, including the hidden warning.
@@ -459,21 +452,19 @@ msgid "&Clean ID3v1 and v2 tags"
 msgstr "ID3v1／v2タグのクリーンアップ(&C)"
 
 #: actions.js:1411
-#, fuzzy
-#| msgid "Remove image"
 msgid "&Remove tags"
-msgstr "画像を削除"
+msgstr "タグを削除(&R)"
 
 #: actions.js:1414
 msgid ""
 "Removes tags and embedded artwork while retaining metadata in the database."
 msgstr ""
+"データベース内のメタデータを保持したまま、タグと埋め込みアートワークを削除し"
+"ます。"
 
 #: actions.js:1428
-#, fuzzy
-#| msgid "Copy to"
 msgid "Copy tags"
-msgstr "コピー先"
+msgstr "タグをコピー"
 
 #: actions.js:1428 actions.js:1472 helpers/autoTagFramework.js:299
 msgid "artwork"
@@ -484,18 +475,20 @@ msgid ""
 "Copies metadata / artwork of a track so that it can be pasted into other "
 "tracks."
 msgstr ""
+"トラックのメタデータ／アートワークをコピーして、他のトラックに貼り付けられる"
+"ようにします。"
 
 #: actions.js:1472
-#, fuzzy
-#| msgid "Update tags"
 msgid "Paste tags"
-msgstr "タグを更新"
+msgstr "タグを貼り付け"
 
 #: actions.js:1475
 msgid ""
 "Pastes copied metadata / artwork into the selected tracks, exactly as it was "
 "in the source track."
 msgstr ""
+"コピーしたメタデータ／アートワークを、コピー元のトラックのまま選択した"
+"トラックに貼り付けます。"
 
 #. A failed save must leave the controls and edited values available for retry.
 #: actions.js:1492 actions.js:1532 actions.js:3193 actions.js:8408
@@ -508,70 +501,56 @@ msgid "Error"
 msgstr "エラー"
 
 #: actions.js:1521 dialogs/dlgManageArtwork.js:8
-#, fuzzy
-#| msgid "artwork"
 msgid "Manage artwork"
-msgstr "アートワーク"
+msgstr "アートワークを管理"
 
 #. Keep the original selection and finish each operation before starting the next.
 #: actions.js:1560
 msgid "Remove missing external artwork"
-msgstr ""
+msgstr "存在しない外部アートワークを取り除く"
 
 #: actions.js:1574
 msgid "Delete external artwork files if embedded artwork exists"
-msgstr ""
+msgstr "埋め込みアートワークがある場合は外部アートワークファイルを削除"
 
 #: actions.js:1588
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Move Cover (front) to top"
-msgstr "カバー （表）"
+msgstr "「カバー （表）」を先頭へ移動"
 
 #: actions.js:1602
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move embedded artwork to top"
-msgstr "アートワークを変換"
+msgstr "埋め込みアートワークを先頭へ移動"
 
 #: actions.js:1616
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move external artwork to top"
-msgstr "アートワークを変換"
+msgstr "外部アートワークを先頭へ移動"
 
 #: actions.js:1630
 msgid "Embed external artwork"
-msgstr ""
+msgstr "外部アートワークを埋め込む"
 
 #: actions.js:1644
 msgid "Extract embedded artwork to file"
-msgstr ""
+msgstr "埋め込みアートワークをファイルに抽出"
 
 #: actions.js:1658 dialogs/dlgConvertArtwork.js:8
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Convert artwork"
 msgstr "アートワークを変換"
 
 #: actions.js:1692
-#, fuzzy
-#| msgid "Rebuild database"
 msgid "Rebuild artwork cache"
-msgstr "データベースを再構築"
+msgstr "アートワークキャッシュを再構築"
 
 #: actions.js:1706 dialogs/dlgPadNumbersWithZeros.js:8
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:39
 msgid "Pad numbers with leading zeros"
-msgstr ""
+msgstr "数値の先頭をゼロで埋める"
 
 #: actions.js:1735
 msgid "Con&vert format"
 msgstr "形式の変換(&V)"
 
 #: actions.js:1758 actions.js:1765
-#, fuzzy
-#| msgid "&Open URL or File"
 msgid "&Open URL or file"
 msgstr "URLまたはファイルを開く(&O)"
 
@@ -610,10 +589,8 @@ msgstr "ライブラリにファイルを追加／再スキャン(&A)"
 
 #. #21447
 #: actions.js:1950
-#, fuzzy
-#| msgid "Open in Explorer"
 msgid "Open in Finder"
-msgstr "エクスプローラーで開く"
+msgstr "Finderで開く"
 
 #: actions.js:1950
 msgid "Open in Explorer"
@@ -631,48 +608,42 @@ msgstr "新しいフォルダー名"
 #. Native details toggles bypass the layout notifications used by ListView.
 #: actions.js:1991 actions.js:1998 actions.js:2025 actions.js:2030
 #: dialogs/dlgRemoveDuplicates.js:216
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Manage duplicates"
-msgstr "重複を削除"
+msgstr "重複を管理"
 
 #: actions.js:2021
 msgid ""
 "Duplicates can be detected based on metadata (Title, Artist, Album, Length), "
 "but more accurately based on audio hashes/fingerprints."
 msgstr ""
+"重複はメタデータ（タイトル、アーティスト、アルバム、長さ）で検出できますが、"
+"オーディオハッシュ／フィンガープリントを使うとより正確に検出できます。"
 
 #: actions.js:2022
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "%d of the selected files are missing audio hashes"
-msgstr "選択したファイルをデータベースで更新"
+msgstr "選択したファイルのうち%d個にオーディオハッシュがありません"
 
 #: actions.js:2023
 msgid "%d of the selected files are missing fingerprints"
-msgstr ""
+msgstr "選択したファイルのうち%d個にフィンガープリントがありません"
 
 #: actions.js:2024
 msgid ""
 "Would you like to manage duplicates even though hashes/fingerprints are "
 "missing?"
-msgstr ""
+msgstr "ハッシュ／フィンガープリントがありませんが、重複の管理を続けますか？"
 
 #: actions.js:2026
-#, fuzzy
-#| msgid "Analyze files for duplicates (takes extra time)"
 msgid "Analyze files (takes time)"
-msgstr "重複を検出するためにファイルを解析（時間がかかります）"
+msgstr "ファイルを解析（時間がかかります）"
 
 #: actions.js:2029
 msgid "Include fingerprints (slow)"
-msgstr ""
+msgstr "フィンガープリントを含める（低速）"
 
 #: actions.js:2030
-#, fuzzy
-#| msgid "Alert"
 msgid "Alert!"
-msgstr "アラート"
+msgstr "警告！"
 
 #: actions.js:2072 controls/mediaTree.js:346
 msgid "Collapse the tree"
@@ -925,7 +896,7 @@ msgstr "すべて"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Finder"
-msgstr ""
+msgstr "Finder"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Explorer"
@@ -1014,13 +985,15 @@ msgstr "URLキャッシュをクリア"
 #. default
 #: actions.js:2651 MediaMonkeyApp.pas:15794 dialogs\dlgMaintainLibrary.html:50
 msgid "Convert mapped drives to UNC paths"
-msgstr ""
+msgstr "マップされたドライブをUNCパスに変換"
 
 #: actions.js:2654
 msgid ""
 "Converts mapped network drives to their UNC (Universal Naming Convention) "
 "equivalents"
 msgstr ""
+"マップされたネットワークドライブを、対応するUNC（Universal Naming Convention"
+"）パスに変換します"
 
 #. default
 #: actions.js:2664 dialogs/dlgMaintainLibrary.js:8
@@ -1028,25 +1001,19 @@ msgid "Manage database"
 msgstr "データベースを管理"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure you want to rebuild the database?"
-msgstr "本当に削除しますか"
+msgstr "データベースを再構築してもよろしいですか？"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "This will restore the database from a backup."
 msgid "This is only recommended if the database is corrupted."
-msgstr "バックアップからデータベースを復元します。"
+msgstr "データベースが破損している場合にのみ推奨されます。"
 
 #
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Maintenance can finish after the progress panel owner was cleaned up.
 #: actions.js:2719 dialogs\dlgMaintainLibrary.html:29
-#, fuzzy
-#| msgid "Backup"
 msgid "Back up now"
-msgstr "バックアップ"
+msgstr "今すぐバックアップ"
 
 #: actions.js:2725
 msgid "This will create a backup of the current database"
@@ -1078,10 +1045,12 @@ msgid ""
 "Restoring a backup will replace your current database. MediaMonkey will "
 "restart when the restore is complete."
 msgstr ""
+"バックアップを復元すると、現在のデータベースが置き換えられます。復元が完了す"
+"ると、MediaMonkeyは再起動します。"
 
 #: actions.js:2760
 msgid "Back up the current database before restoring"
-msgstr ""
+msgstr "復元する前に現在のデータベースをバックアップする"
 
 #: actions.js:2770 Settings.pas:3525
 msgid "Restore FAILED!"
@@ -1141,10 +1110,8 @@ msgstr "新しいプレイリスト(&Y)"
 
 #. navigationHandlers['playlist'].navigate(newplaylist); // navigation is intentionally disabled, so that user can D&D tracks from the current view to the new playlist (#12355)
 #: actions.js:3003
-#, fuzzy
-#| msgid "playlist"
 msgid "Edit playlist"
-msgstr "プレイリスト"
+msgstr "プレイリストを編集"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. do not show in fullwindow mode
@@ -1310,11 +1277,9 @@ msgstr "ヘルプ(&H)"
 
 #: actions.js:3333
 msgid "Forum"
-msgstr ""
+msgstr "フォーラム"
 
 #: actions.js:3345
-#, fuzzy
-#| msgid "Technical Support"
 msgid "Technical support"
 msgstr "テクニカルサポート"
 
@@ -1332,10 +1297,8 @@ msgid "Debug"
 msgstr "デバッグ"
 
 #: actions.js:3389
-#, fuzzy
-#| msgid "Open file"
 msgid "Open"
-msgstr "ファイルを開く"
+msgstr "開く"
 
 #: actions.js:3395
 msgid "Send logs"
@@ -1381,22 +1344,16 @@ msgstr "速度を調整"
 
 #. Saving notifies the speed badge, which reads the live player values.
 #: actions.js:3572
-#, fuzzy
-#| msgid "Speed"
 msgid "Speed up"
-msgstr "速度"
+msgstr "速度を上げる"
 
 #: actions.js:3596
-#, fuzzy
-#| msgid "Move down"
 msgid "Slow down"
-msgstr "下へ移動"
+msgstr "速度を下げる"
 
 #: actions.js:3620
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch up"
-msgstr "ピッチ"
+msgstr "ピッチを上げる"
 
 #: actions.js:3632 actions.js:3656 dialogs/dlgSpeedPitch.js:28
 msgid "Adjust pitch"
@@ -1407,20 +1364,16 @@ msgid "semitones"
 msgstr "半音"
 
 #: actions.js:3644
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch down"
-msgstr "ピッチ"
+msgstr "ピッチを下げる"
 
 #: actions.js:3668
 msgid "Reset speed/pitch"
-msgstr ""
+msgstr "速度／ピッチをリセット"
 
 #: actions.js:3709
-#, fuzzy
-#| msgid "&Rip Audio CD"
 msgid "&Rip audio CD"
-msgstr "オーディオCDのリッピング(&R)"
+msgstr "オーディオCDをリッピング(&R)"
 
 #. to break the loop (#19401)
 #: actions.js:3757 viewHandlers.js:5600 helpers/views.js:184 CDUtils.pas:829
@@ -1433,10 +1386,8 @@ msgid "Burn"
 msgstr "ディスク書き込み"
 
 #: actions.js:3780 dialogs/dlgCDDBResult.js:8 CDDBUtils.pas:1035
-#, fuzzy
-#| msgid "Lookup Audio CD metadata"
 msgid "Lookup audio CD metadata"
-msgstr "オーディオCDのメタデータを照会します"
+msgstr "オーディオCDのメタデータを検索"
 
 #. = check all drives
 #: actions.js:3797
@@ -1686,10 +1637,8 @@ msgid "New tab"
 msgstr "新しいタブ"
 
 #: actions.js:4641
-#, fuzzy
-#| msgid "Close tab"
 msgid "Reopen closed tab"
-msgstr "タブを閉じる"
+msgstr "閉じたタブを再度開く"
 
 #. the initial refresh to hide the 'loading...' in case the players are loaded from the last time
 #. #22348: only new playlists need the editor opened by Send to
@@ -1734,10 +1683,8 @@ msgid "Playlist"
 msgstr "プレイリスト"
 
 #: actions.js:4825
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Playlist (export)"
-msgstr "プレイリスト形式"
+msgstr "プレイリスト（エクスポート）"
 
 #. if not uninstalled
 #: actions.js:4838
@@ -1762,22 +1709,16 @@ msgid "Anal&yze volume"
 msgstr "音量の解析(&Y)"
 
 #: actions.js:4919
-#, fuzzy
-#| msgid "&Level Track volume"
 msgid "&Level track volume"
-msgstr "トラック音量を揃える(&L)"
+msgstr "トラックの音量を揃える(&L)"
 
 #: actions.js:4927
-#, fuzzy
-#| msgid ""
-#| "Leveling Track volume irreversibly modifies the track. Are you sure you "
-#| "want to level the volume of the selected Tracks?"
 msgid ""
 "Leveling track volume irreversibly modifies the track. Are you sure you want "
 "to level the volume of the selected tracks?"
 msgstr ""
-"トラックの音量揃えは元に戻せない変更です。選択したトラックの音量を揃えてもよ"
-"ろしいですか？"
+"トラックの音量を揃えると、トラックは元に戻せない形で変更されます。選択した"
+"トラックの音量を揃えてもよろしいですか？"
 
 #. @ts-ignore
 #: actions.js:4951
@@ -1798,10 +1739,8 @@ msgstr "ビューフィルター"
 
 #. Include the current filter before switching to another one (#22371).
 #: actions.js:5005
-#, fuzzy
-#| msgid "View filter"
 msgid "New filter"
-msgstr "ビューフィルター"
+msgstr "新しいフィルター"
 
 #. "Any text"
 #: actions.js:5070 QueryManage.pas:3000 QueryManage.pas:3004 ResStrings.pas:552
@@ -1817,7 +1756,7 @@ msgstr "詳細検索"
 #. so that it is right most to the includeSubfolders action (with iconPriority 10)
 #: actions.js:5154 actions.js:5194 controls\mainTabContent.html:3
 msgid "Left sidebar"
-msgstr ""
+msgstr "左サイドバー"
 
 #: actions.js:5215 layouts/Touch/actions_add.js:7
 #: controls\mainTabContent.html:4
@@ -1826,7 +1765,7 @@ msgstr "メディアツリー"
 
 #: actions.js:5300 actions.js:5329 maincontent.html:49
 msgid "Right sidebar"
-msgstr ""
+msgstr "右サイドバー"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. standard lyrics
@@ -1895,14 +1834,10 @@ msgstr "更新"
 
 #. @ts-ignore
 #: actions.js:5576
-#, fuzzy
-#| msgid "New AutoPlay&list"
 msgid "Refresh AutoPlaylist"
-msgstr "新しい自動プレイリスト(&L)"
+msgstr "自動プレイリストを更新"
 
 #: actions.js:5599 dialogs/dlgOptions.js:16
-#, fuzzy
-#| msgid "Party Mode"
 msgid "Party mode"
 msgstr "パーティーモード"
 
@@ -2074,10 +2009,8 @@ msgid "Extra large"
 msgstr "特大"
 
 #: actions.js:6337 viewHandlers.js:4098 controls\playlistHeader.html:8
-#, fuzzy
-#| msgid "Save new order"
 msgid "Play in order"
-msgstr "新しい順序を保存"
+msgstr "順番に再生"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. adds shuffle menu commands to button context menu
@@ -2154,10 +2087,8 @@ msgstr "タグを編集"
 
 #. some items placed by scripts here
 #: actions.js:7420 MediaMonkeyApp.pas:7646
-#, fuzzy
-#| msgid "Album Comment"
 msgid "Album metadata"
-msgstr "アルバムコメント"
+msgstr "アルバムのメタデータ"
 
 #: actions.js:7471
 msgid "&Tools"
@@ -2174,21 +2105,21 @@ msgstr "MediaMonkey Goldにアップグレード"
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:7931
 msgid "Check Local Network access"
-msgstr ""
+msgstr "「ローカルネットワーク」へのアクセスを確認"
 
 #. relevant System Settings panel instead.
 #: actions.js:7937
 msgid "The Local Network settings panel could not be opened."
-msgstr ""
+msgstr "「ローカルネットワーク」の設定パネルを開けませんでした。"
 
 #: actions.js:7943
 msgid "AirPlay speakers"
-msgstr ""
+msgstr "AirPlayスピーカー"
 
 #. discovery and multi-speaker grouping.
 #: actions.js:7951
 msgid "The AirPlay route picker could not be opened. See the log for details."
-msgstr ""
+msgstr "AirPlayの出力先選択画面を開けませんでした。詳細はログを参照してください。"
 
 #. assume always called with this = action
 #. In OSX network connections are done using Finder
@@ -2214,29 +2145,25 @@ msgid ""
 "%d selected tracks were skipped because Album Artist could not be determined "
 "unambiguously."
 msgstr ""
+"アルバムアーティストを一意に特定できなかったため、選択したトラックのうち%d件"
+"をスキップしました。"
 
 #: actions.js:8445
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to remove the %s tag(s) from the selected files "
-#| "(file properties will not be removed from the Library)?"
 msgid ""
 "This will remove all tags from the selected files (file properties will not "
 "be removed from the Library)."
 msgstr ""
-"選択したファイルから%sのタグを削除してもよろしいですか（ファイルプロパティは"
-"ライブラリから削除されません）？"
+"選択したファイルからすべてのタグを削除します（ファイルプロパティはライブラリ"
+"から削除されません）。"
 
 #: actions.js:8445 dialogs/dlgWizard/pnlScan.js:160
 msgid "Are you sure you want to proceed?"
 msgstr "続行してもよろしいですか？"
 
 #: actions.js:8448
-#, fuzzy
-#| msgid "Are you sure you want to remove %d selected items?"
 msgid ""
 "Are you sure you want to run the artwork operation on %d selected files?"
-msgstr "選択した%d個の項目を削除してもよろしいですか？"
+msgstr "選択した%d個のファイルにアートワーク処理を実行してもよろしいですか？"
 
 #: actions.js:8451
 msgid ""
@@ -2259,27 +2186,25 @@ msgstr "インストールを完了するには、MediaMonkeyを再起動して�
 #. Store the persisted name, including .zip, rather than the addon's ID.
 #: mminit.js:1994
 msgid "The skin could not be loaded. MediaMonkey started in Safe mode."
-msgstr ""
+msgstr "スキンを読み込めませんでした。MediaMonkeyをセーフモードで起動しました。"
 
 #: mminit.js:1995
 msgid "The skin could not be loaded. A working skin has been restored."
-msgstr ""
+msgstr "スキンを読み込めませんでした。正常に動作するスキンに戻しました。"
 
 #: mminit.js:2003
 msgid "The skin could not be updated. The previous appearance has been kept."
-msgstr ""
+msgstr "スキンを更新できませんでした。以前の外観を維持しています。"
 
 #. Keep the recovery marker until a successful start; never restart in a loop.
 #: mminit.js:2013
 msgid "The skin could not be loaded even in Safe mode."
-msgstr ""
+msgstr "セーフモードでもスキンを読み込めませんでした。"
 
 #. CSS is already usable. A disk/cache failure must not change skins.
 #: mminit.js:2303
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The skin was loaded, but its cache could not be saved."
-msgstr "レイアウトを設定できませんでした。"
+msgstr "スキンは読み込まれましたが、キャッシュを保存できませんでした。"
 
 #. add remaining disabled stars
 #. LS: previsouly was as 'var utils = app.utils' in templateFormats.js
@@ -2484,10 +2409,8 @@ msgstr "検索中"
 #: templates.js:752 controls/artWindow.js:1674 controls/artWindow.js:2591
 #: controls/artWindow.js:2859 DBStructure.pas:673
 #: dialogs\dlgTrackProperties\tabLyrics.html:7
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Synced lyrics"
-msgstr "歌詞を保存"
+msgstr "同期歌詞"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Prefer an unsaved synced result to plain lyrics, just as Preview does.
@@ -2500,8 +2423,6 @@ msgid "Lookup"
 msgstr "検索"
 
 #: templates.js:1001 controls/artWindow.js:2606
-#, fuzzy
-#| msgid "sync"
 msgid "synced"
 msgstr "同期"
 
@@ -2552,10 +2473,8 @@ msgstr "長さ"
 #. to keep data loaded
 #: templates.js:3494 DatabaseManage.pas:5129 MediaMonkeyApp.pas:5908
 #: MediaMonkeyApp.pas:13674
-#, fuzzy
-#| msgid "Auto-conversion rule"
 msgid "Artwork conversion failed"
-msgstr "自動変換ルール"
+msgstr "アートワークの変換に失敗しました"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. row node items used e.g. when showing sub-containers + items in "List view" mode (e.g. playlists, folders)
@@ -2574,18 +2493,16 @@ msgid "kbps"
 msgstr "kbps"
 
 #: templates.js:3889 controls/seriesViewHeader.js:70
-#, fuzzy
-#| msgid "Casting"
 msgid "Cast"
-msgstr "キャスティング(Casting)"
+msgstr "出演者"
 
 #: templates.js:3906 templates.js:3920
 msgid "Less"
-msgstr ""
+msgstr "折りたたむ"
 
 #: templates.js:3906 templates.js:3920
 msgid "More"
-msgstr ""
+msgstr "さらに表示"
 
 #. no image
 #: templates.js:3946 templates.js:4766
@@ -2594,22 +2511,16 @@ msgid "Season"
 msgstr "シーズン"
 
 #: templates.js:3948 dialogs/dlgTrackProperties/tabArtwork.js:36
-#, fuzzy
-#| msgid "Episodes"
 msgid "Episode"
 msgstr "エピソード"
 
 #: templates.js:3971
-#, fuzzy
-#| msgid "Criteria"
 msgid "Writer"
-msgstr "条件"
+msgstr "脚本家"
 
 #: templates.js:3973 controls/seriesViewHeader.js:738
-#, fuzzy
-#| msgid "Audio"
 msgid "Studio"
-msgstr "オーディオ"
+msgstr "制作会社"
 
 #: templates.js:3974 viewHandlers.js:7854 controls/publisherViewHeader.js:353
 #: controls/seriesViewHeader.js:741
@@ -2622,8 +2533,6 @@ msgstr "カントリー"
 #: controls/trackListView.js:1384 helpers/trackDetails.js:79
 #: helpers/views.js:157 DBStructure.pas:673 MaskHelper.pas:3299
 #: MaskHelper.pas:4091 dialogs\dlgTrackProperties\tabDetails.html:14
-#, fuzzy
-#| msgid "Language(s)"
 msgid "Language"
 msgstr "言語"
 
@@ -2652,10 +2561,8 @@ msgid "fps"
 msgstr "FPS"
 
 #: templates.js:4094
-#, fuzzy
-#| msgid "Loading"
 msgid "Loading..."
-msgstr "読み込み中"
+msgstr "読み込み中..."
 
 #: templates.js:4769
 msgid "Disc"
@@ -2681,6 +2588,8 @@ msgid ""
 "Sorting the 'Playing' list or a playlist doesn't modify the play order. Use "
 "'Save new order' to update the play order."
 msgstr ""
+"「再生中」リストやプレイリストを並べ替えても再生順は変わりません。再生順を更"
+"新するには「新しい順序を保存」を使用してください。"
 
 #: uitools.js:1424 viewHandlers.js:431 Devices.pas:12058
 #: dialogs\dlgScanResults.html:10
@@ -2694,15 +2603,11 @@ msgstr "%sが正常にインストールされました。"
 
 #. reload whole skin
 #: uitools.js:1612
-#, fuzzy
-#| msgid "Please restart MediaMonkey to finish the installation."
 msgid "Please restart MediaMonkey to apply the changes."
-msgstr "インストールを完了するには、MediaMonkeyを再起動してください。"
+msgstr "変更を適用するには、MediaMonkeyを再起動してください。"
 
 #. we are entering party mode
 #: uitools.js:1941
-#, fuzzy
-#| msgid "Exit Party Mode"
 msgid "Exit Party mode"
 msgstr "パーティーモードを終了"
 
@@ -2756,25 +2661,27 @@ msgstr "ウェブサイトのリンク:"
 
 #: uitools.js:3403
 msgid "Please enter a valid website URL (http:// or https://)."
-msgstr ""
+msgstr "有効なウェブサイトのURL（http://またはhttps://）を入力してください。"
 
 #: uitools.js:3408
 msgid "The website could not be found. Check the address and try again."
 msgstr ""
+"ウェブサイトが見つかりませんでした。アドレスを確認して、もう一度お試しくださ"
+"い。"
 
 #. Leave canceled navigations, subframes, local UI and video players alone.
 #: uitools.js:3409 dialogs/dlgInputText.js:27 HTMLWindow.pas:3411
 #: HTMLWindow.pas:3413
 msgid "Unable to open website"
-msgstr ""
+msgstr "ウェブサイトを開けません"
 
 #: uitools.js:3411
-#, fuzzy
-#| msgid "There is a problem with your internet connection."
 msgid ""
 "The website could not be reached. Check the address and your internet "
 "connection."
-msgstr "インターネット接続に問題があります。"
+msgstr ""
+"ウェブサイトに接続できませんでした。アドレスとインターネット接続を確認してく"
+"ださい。"
 
 #. if (app.dialogs.openedWindowsCount() > 1) { // reloading can always terminate some processes (even when all other windows are closed (e.g. media sync and all processes from JS code)
 #: uitools.js:3501
@@ -2870,16 +2777,12 @@ msgstr "リスト（コンテンツ別）"
 
 #. Use the same collection scope for the count and analysis (#17227).
 #: viewHandlers.js:427
-#, fuzzy
-#| msgid ""
-#| "%d tracks in your library have not been analyzed for redundancy. Would "
-#| "you like to analyze them now (this takes a fair amount of time)?"
 msgid ""
 "%d tracks in this Collection have not been analyzed for redundancy. Would "
 "you like to analyze them now (this takes a fair amount of time)?"
 msgstr ""
-"ライブラリ内の%d件のトラックは、まだ重複解析が行われていません。今すぐ解析し"
-"ますか？（処理にはかなり時間がかかります）"
+"このコレクション内の%d件のトラックは、まだ重複解析が行われていません。今すぐ"
+"解析しますか（処理にはかなり時間がかかります）？"
 
 #: viewHandlers.js:428
 msgid ""
@@ -2965,16 +2868,12 @@ msgid "Genres"
 msgstr "ジャンル"
 
 #: viewHandlers.js:703 viewHandlers.js:705 viewHandlers.js:1359
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Album details"
-msgstr "アルバムアーティスト"
+msgstr "アルバムの詳細"
 
 #: viewHandlers.js:710 viewHandlers.js:712
-#, fuzzy
-#| msgid "Series/Title"
 msgid "Series details"
-msgstr "シリーズ／タイトル"
+msgstr "シリーズの詳細"
 
 #: viewHandlers.js:716
 msgid "Media Nodes"
@@ -2997,20 +2896,16 @@ msgid "In progress"
 msgstr "進行中"
 
 #: viewHandlers.js:736 controls\tvCollectionView.html:3
-#, fuzzy
-#| msgid "Continue"
 msgid "Continue watching"
-msgstr "続ける"
+msgstr "視聴を続ける"
 
 #: viewHandlers.js:740 controls\videoCollectionView.html:10
 msgid "Recently watched"
 msgstr "最近視聴"
 
 #: viewHandlers.js:744 controls\tvCollectionView.html:17
-#, fuzzy
-#| msgid "Recently watched"
 msgid "Recently added (unwatched)"
-msgstr "最近視聴"
+msgstr "最近追加（未視聴）"
 
 #: viewHandlers.js:748
 msgid "Column filter"
@@ -3059,37 +2954,31 @@ msgstr "タブビュー"
 
 #: viewHandlers.js:1369
 msgid "Graphs"
-msgstr ""
+msgstr "グラフ"
 
 #: viewHandlers.js:1376 controls/coolGraphView.js:398
 msgid "Listening clock"
-msgstr ""
+msgstr "時間帯別の再生"
 
 #: viewHandlers.js:1380 controls/coolGraphView.js:231
 msgid "Music played by decade"
-msgstr ""
+msgstr "年代別の再生"
 
 #: viewHandlers.js:1384 controls/coolGraphView.js:323
-#, fuzzy
-#| msgid "Weekly"
 msgid "Weekly plays"
-msgstr "毎週"
+msgstr "週別の再生回数"
 
 #: viewHandlers.js:1388 controls/coolGraphView.js:162
-#, fuzzy
-#| msgid "Top %d Genres"
 msgid "Top 5 genres"
-msgstr "ジャンルトップ%d"
+msgstr "ジャンル トップ5"
 
 #: viewHandlers.js:1392 controls/coolGraphView.js:521
 msgid "Listening trends"
-msgstr ""
+msgstr "再生の推移"
 
 #: viewHandlers.js:1396 controls/coolGraphView.js:448
-#, fuzzy
-#| msgid "Top %d Artists"
 msgid "Top 5 artists"
-msgstr "アーティスト トップ %d"
+msgstr "アーティスト トップ5"
 
 #. UI.onlineartistlist.controlClass.oneRow = true;
 #. synchro so set as fast as possible
@@ -3140,14 +3029,12 @@ msgstr "削除(&R)"
 
 #. LS: use copy (so that the original array in the handler is preserved)
 #: viewHandlers.js:3724
-#, fuzzy
-#| msgid "Open Link in New Tab"
 msgid "Open in new tab"
-msgstr "リンクを新しいタブで開く"
+msgstr "新しいタブで開く"
 
 #: viewHandlers.js:3726
 msgid "click"
-msgstr ""
+msgstr "クリック"
 
 #. removes the device profile from database
 #. cannot edit/add release of unknown album
@@ -3207,17 +3094,12 @@ msgid "Do you really want to copy '%s'?"
 msgstr "'%s'をコピーしてよろしいですか？"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid "Do you really want to copy '%s'?"
 msgid "Do you really want to copy the selected folders?"
-msgstr "'%s'をコピーしてよろしいですか？"
+msgstr "選択したフォルダーをコピーしてもよろしいですか？"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to move the selected folders to the recycle bin?"
 msgid "Do you really want to move the selected folders?"
-msgstr "選択したフォルダーをごみ箱に移動してもよろしいですか？"
+msgstr "選択したフォルダーを移動してもよろしいですか？"
 
 #: viewHandlers.js:5035
 msgid "Copy Library content only"
@@ -3294,10 +3176,8 @@ msgid "Are you sure you want to move the folder \"%s\" to the recycle bin?"
 msgstr "フォルダー「%s」をごみ箱に移動してもよろしいですか？"
 
 #: viewHandlers.js:5804
-#, fuzzy
-#| msgid "Image location"
 msgid "Saved network location"
-msgstr "画像の場所"
+msgstr "保存済みのネットワークの場所"
 
 #. ignore late results so a retry cannot be overwritten by the old load.
 #. for a detected server. Do not tell the user that the device does not exist.
@@ -3586,19 +3466,19 @@ msgstr "初期キー"
 #: MaskHelper.pas:3287 ResStrings.pas:460 ResStrings.pas:532
 #: dialogs\dlgTrackProperties\tabDetails.html:43
 msgid "Energy"
-msgstr ""
+msgstr "エネルギー"
 
 #: viewHandlers.js:8359 dblistutils.pas:2604
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent Albums"
-msgstr "不整合なアートワーク"
+msgstr "不整合なアルバム"
 
 #: viewHandlers.js:8362
 msgid ""
 "Albums possibly split across different Album Artists, or albums with "
 "inconsistent compilation flags."
 msgstr ""
+"異なるアルバムアーティストに分かれている可能性のあるアルバム、または"
+"コンピレーションフラグが不整合なアルバムです。"
 
 #. #19480
 #: viewHandlers.js:8447
@@ -3625,10 +3505,13 @@ msgid ""
 "preferred location, image order, format, or maximum resolution in Options > "
 "Tags & Playlists."
 msgstr ""
+"アートワークがアルバム内のトラック間で一致していないか、設定＞タグと"
+"プレイリストで指定した保存場所、画像の順序、形式、最大解像度と一致していませ"
+"ん。"
 
 #: viewHandlers.js:8466
 msgid "Synced (timed) lyrics variant is not present."
-msgstr ""
+msgstr "同期（タイムスタンプ付き）歌詞がありません。"
 
 #: viewHandlers.js:8469
 msgid "Files have been deleted or moved."
@@ -3708,18 +3591,16 @@ msgid ""
 "This addon cannot be disabled or uninstalled because it is currently "
 "providing core functionality."
 msgstr ""
+"このアドオンは現在コア機能を提供しているため、無効化やアンインストールはでき"
+"ません。"
 
 #: controls/addonListView.js:112
-#, fuzzy
-#| msgid "Install"
 msgid "Uninstall"
-msgstr "インストール"
+msgstr "アンインストール"
 
 #: controls/addonListView.js:120
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "インストール"
+msgstr "インストール日時"
 
 #: controls/addonListView.js:132 controls/buttons.js:505
 msgid "Install"
@@ -3736,17 +3617,19 @@ msgstr "更新をインストールしています"
 
 #: controls/albumIssuesHeader.js:18
 msgid "These settings apply to Inconsistent Albums and its album nodes."
-msgstr ""
+msgstr "これらの設定は、「不整合なアルバム」とそのアルバムノードに適用されます。"
 
 #: controls/albumIssuesHeader.js:30
 msgid "Match album year"
-msgstr ""
+msgstr "アルバムの年が一致"
 
 #: controls/albumIssuesHeader.js:31
 msgid ""
 "Require the same album year when looking for albums split across different "
 "Album Artists."
 msgstr ""
+"異なるアルバムアーティストに分かれたアルバムを検索する際に、アルバムの年が同"
+"じであることを条件にします。"
 
 #. to allow pasting artwork
 #. So that this div can be drawn above a scrollbar
@@ -3925,10 +3808,8 @@ msgstr "ダウンロードエラー"
 
 #. MusicBrainz data type
 #: controls/artistViewHeader.js:22
-#, fuzzy
-#| msgid "Website link:"
 msgid "Website"
-msgstr "ウェブサイトのリンク:"
+msgstr "ウェブサイト"
 
 #. so it always take this control for actions
 #: controls/artistViewHeader.js:387 controls/publisherViewHeader.js:194
@@ -4005,10 +3886,8 @@ msgstr "編集を許可"
 #. to refresh also the layout (for the newly found lyrics)
 #: controls/artWindow.js:1730 controls/artWindow.js:1746
 #: controls/artWindow.js:2601 controls/lyricsWindow.js:97
-#, fuzzy
-#| msgid "Lyrics not found"
 msgid "Synced lyrics not found"
-msgstr "歌詞が見つかりません"
+msgstr "同期歌詞が見つかりません"
 
 #. search link is present only if searching artwork in album a not on web (when searchMissingArtwork is false)
 #. artwork was not loaded - file was already deleted or artwork removed from tag outside MM5, or file with artwork overwritten
@@ -4036,10 +3915,8 @@ msgstr "選択済み"
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. csFile
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:21
-#, fuzzy
-#| msgid "Use in"
 msgid "Use for"
-msgstr "使用場所"
+msgstr "用途"
 
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:25
 msgid "Image type"
@@ -4048,19 +3925,15 @@ msgstr "画像の種類:"
 #. #17514
 #: controls/artworkList.js:286
 msgid "Move external image(s) to tag"
-msgstr ""
+msgstr "外部画像をタグに移動"
 
 #: controls/artworkList.js:295
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Move tagged image(s) to file"
-msgstr "画像をファイルのフォルダーに保存"
+msgstr "タグ内の画像をファイルに移動"
 
 #: controls/artworkList.js:307
-#, fuzzy
-#| msgid "Con&vert format"
 msgid "Convert to preferred format"
-msgstr "形式の変換(&V)"
+msgstr "優先形式に変換"
 
 #. needed, otherwise load event is not called sometimes
 #. source
@@ -4107,10 +3980,8 @@ msgid "Artwork (original)"
 msgstr "アートワーク（オリジナル）"
 
 #: controls/backgroundImage.js:246 dialogs/dlgManageArtistImages.js:732
-#, fuzzy
-#| msgid "artist image"
 msgid "Manage artist images"
-msgstr "アーティスト画像"
+msgstr "アーティスト画像を管理"
 
 #. #16618
 #: controls/backgroundImage.js:283 controls/buttons.js:429
@@ -4120,10 +3991,8 @@ msgid "Ignore"
 msgstr "無視"
 
 #: controls/backgroundImage.js:299 dialogs\dlgManageArtistImages.html:24
-#, fuzzy
-#| msgid "Open file"
 msgid "Open folder"
-msgstr "ファイルを開く"
+msgstr "フォルダーを開く"
 
 #
 #. this.typeActions = [this.showArtistsAction, this.showAlbumAction];
@@ -4134,7 +4003,7 @@ msgstr "背景画像"
 #: controls/barGraph.js:58 controls/clockGraph.js:74
 #: controls/coolGraphView.js:195 controls/coolGraphView.js:483
 msgid "No data"
-msgstr ""
+msgstr "データなし"
 
 #. Tooltip functions
 #: controls/barGraph.js:65 controls/statusbar.js:156 controls/statusbar.js:163
@@ -4144,10 +4013,8 @@ msgid "file"
 msgstr "ファイル"
 
 #: controls/baseVis.js:296
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Show synced lyrics"
-msgstr "歌詞を保存"
+msgstr "同期歌詞を表示"
 
 #. F10 - toggle automatic preset change
 #: controls/baseVis.js:645 controls/baseVis.js:646
@@ -4258,13 +4125,11 @@ msgstr "自動変換"
 
 #: controls/clockGraph.js:78
 msgid "AM"
-msgstr ""
+msgstr "午前"
 
 #: controls/clockGraph.js:78
-#, fuzzy
-#| msgid "BPM"
 msgid "PM"
-msgstr "BPM"
+msgstr "午後"
 
 #: controls/clockGraph.js:89 controls/columnGraph.js:84
 #: controls/coolGraphView.js:182 controls/coolGraphView.js:183
@@ -4275,85 +4140,73 @@ msgstr "BPM"
 #: controls/coolGraphView.js:471 controls/coolGraphView.js:472
 #: controls/coolGraphView.js:473 controls/coolGraphView.js:475
 #: controls/coolGraphView.js:483 controls/coolGraphView.js:484
-#, fuzzy
-#| msgid "playlist"
 msgid "plays"
-msgstr "プレイリスト"
+msgstr "回再生"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Mono"
 msgid "Mon"
-msgstr "モノラル"
+msgstr "月"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "iTunes"
 msgid "Tue"
-msgstr "iTunes"
+msgstr "火"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Web"
 msgid "Wed"
-msgstr "Web"
+msgstr "水"
 
 #: controls/columnGraph.js:40
 msgid "Thu"
-msgstr ""
+msgstr "木"
 
 #: controls/columnGraph.js:40
 msgid "Fri"
-msgstr ""
+msgstr "金"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Status"
 msgid "Sat"
-msgstr "状態"
+msgstr "土"
 
 #: controls/columnGraph.js:40
 msgid "Sun"
-msgstr ""
+msgstr "日"
 
 #: controls/columnGraph.js:41
 msgid "Monday"
-msgstr ""
+msgstr "月曜日"
 
 #: controls/columnGraph.js:41
 msgid "Tuesday"
-msgstr ""
+msgstr "火曜日"
 
 #: controls/columnGraph.js:41
 msgid "Wednesday"
-msgstr ""
+msgstr "水曜日"
 
 #: controls/columnGraph.js:41
 msgid "Thursday"
-msgstr ""
+msgstr "木曜日"
 
 #: controls/columnGraph.js:41
 msgid "Friday"
-msgstr ""
+msgstr "金曜日"
 
 #: controls/columnGraph.js:41
 msgid "Saturday"
-msgstr ""
+msgstr "土曜日"
 
 #: controls/columnGraph.js:41
 msgid "Sunday"
-msgstr ""
+msgstr "日曜日"
 
 #. Tooltip functions
 #: controls/columnGraph.js:84
 msgid "This year"
-msgstr ""
+msgstr "今年"
 
 #: controls/columnGraph.js:84 controls\barGraph.html:11
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last year"
-msgstr "最終再生"
+msgstr "昨年"
 
 #. get parent listview
 #. Explicit edits also sort protected lists, just like a header click.
@@ -4404,30 +4257,22 @@ msgstr "ChromeでDevToolsを開く"
 
 #
 #: controls/coolGraphView.js:180 controls/coolGraphView.js:194
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played genres"
-msgstr "最多再生(50)"
+msgstr "最も再生されたジャンル"
 
 #
 #: controls/coolGraphView.js:467 controls/coolGraphView.js:482
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played artists"
-msgstr "最多再生(50)"
+msgstr "最も再生されたアーティスト"
 
 #: controls/coolGraphView.js:534
-#, fuzzy
-#| msgid "Last access"
 msgid "Last active days"
-msgstr "最終アクセス"
+msgstr "最近のアクティブな日"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:153
-#, fuzzy
-#| msgid "playlist"
 msgid "play"
-msgstr "プレイリスト"
+msgstr "回"
 
 #. so that is not used for another dataSource meanwhile (or destroyed)
 #: controls/deviceConfig.js:65
@@ -4440,10 +4285,8 @@ msgstr "これらの変更を適用しますか？"
 
 #. this.loadTab(key, true /*reload*/ );
 #: controls/deviceConfig.js:246
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not save the sync profile."
-msgstr "要求された速度を設定できませんでした。"
+msgstr "同期プロファイルを保存できませんでした。"
 
 #: controls/deviceConfig.js:301 controls/deviceConfig.js:306
 #: dialogs/dlgMigrateWizard.js:80 helpers/mediaSync.js:3432 ResStrings.pas:564
@@ -4604,11 +4447,11 @@ msgstr "空"
 #. this happened in crash log A14AD65E, why?
 #: controls/editors.js:662
 msgid "Read-only"
-msgstr ""
+msgstr "読み取り専用"
 
 #: controls/editors.js:663
 msgid "Ctrl+Enter to apply, Esc to cancel"
-msgstr ""
+msgstr "Ctrl+Enterで適用、Escでキャンセル"
 
 #: controls/equalizer.js:111 MediaMonkeyApp.pas:13131 MediaMonkeyApp.pas:13133
 #: MusicUtils.pas:963 controls\autoConvertConfig.html:11
@@ -4645,16 +4488,12 @@ msgid "Balance:"
 msgstr "バランス:"
 
 #: controls/feedlistview.js:22
-#, fuzzy
-#| msgid "Unsubscribe"
 msgid "Subscribe"
-msgstr "購読を解除"
+msgstr "購読する"
 
 #: controls/feedlistview.js:33
-#, fuzzy
-#| msgid "Are you sure you want to unsubscribe"
 msgid "Are you sure you want to subscribe to %d podcast feeds?"
-msgstr "本当に購読を解除しますか"
+msgstr "%d件のポッドキャストフィードを購読してもよろしいですか？"
 
 #: controls/feedlistview.js:83
 msgid "feed"
@@ -4732,11 +4571,11 @@ msgstr "右側のタブを閉じる"
 
 #: controls/maintabs.js:78 controls/maintabs.js:274
 msgid "Tabs"
-msgstr ""
+msgstr "タブ"
 
 #: controls/maintabs.js:324
 msgid "Tab"
-msgstr ""
+msgstr "タブ"
 
 #: controls/maskEditWizard.js:70
 msgid "Main directory:"
@@ -4787,10 +4626,8 @@ msgstr "コンテンツをブラウズするときにツリーノードへフォ
 
 #. do not notify about focus of this LV
 #: controls/menuToggleButton.js:26 controls/menuToggleButton.js:27
-#, fuzzy
-#| msgid "Choose fields"
 msgid "Choose view"
-msgstr "項目を選択"
+msgstr "ビューを選択"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. data.subViews = oldPreset.subViews;
@@ -4860,10 +4697,8 @@ msgstr "表示"
 
 #. to hide mutual exclusive sub-view before showing our sub-view
 #: controls/multiview.js:350
-#, fuzzy
-#| msgid "Elements"
 msgid "Sub-elements"
-msgstr "要素"
+msgstr "サブ要素"
 
 #: controls/multiview.js:363 helpers/views.js:573
 #: dialogs\dlgAutoConvertRule.html:39
@@ -4937,22 +4772,16 @@ msgid "Choose layout"
 msgstr "レイアウトを選択"
 
 #: controls/partialDateEdit.js:80 QueryManage.pas:4446 QueryManage.pas:4455
-#, fuzzy
-#| msgid "Monthly"
 msgid "Month"
-msgstr "毎月"
+msgstr "月"
 
 #: controls/partialDateEdit.js:81 QueryManage.pas:4464 QueryManage.pas:4473
-#, fuzzy
-#| msgid "Daily"
 msgid "Day"
-msgstr "毎日"
+msgstr "日"
 
 #: controls/partialDateEdit.js:120 dialogs/dlgManageArtistImages.js:293
-#, fuzzy
-#| msgid "&Clear"
 msgid "Clear"
-msgstr "クリア(&C)"
+msgstr "クリア"
 
 #. 401769 = 31.12.2999 23:59:59
 #. 401769 = 31.12.2999 23:59:59
@@ -4968,14 +4797,10 @@ msgstr "現在"
 
 #: controls/partialDateEdit.js:548 controls/partialDateEdit.js:554
 #: dialogs/dlgTrackProperties.js:1743 dialogs/dlgOptions/pnl_Appearance.js:25
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Invalid date"
-msgstr "無効なアドオンです！"
+msgstr "無効な日付"
 
 #: controls/pieGraph.js:163 Scripts/vis_artwork/vis_artwork.js:105
-#, fuzzy
-#| msgid "Totals"
 msgid "Total"
 msgstr "合計"
 
@@ -5127,16 +4952,12 @@ msgid "Type"
 msgstr "種類"
 
 #: controls/publisherViewHeader.js:355
-#, fuzzy
-#| msgid "Label"
 msgid "Label code"
-msgstr "ラベル"
+msgstr "レーベルコード"
 
 #: controls/publisherViewHeader.js:358
-#, fuzzy
-#| msgid "Activate"
 msgid "Active"
-msgstr "アクティベート"
+msgstr "活動期間"
 
 #: controls/publisherViewHeader.js:516 dialogs/dlgSearchImage.js:201
 msgid "image"
@@ -5281,10 +5102,8 @@ msgid "Random album"
 msgstr "ランダムアルバム"
 
 #: controls/searchEditor.js:936
-#, fuzzy
-#| msgid "Refresh"
 msgid "%s to refresh"
-msgstr "更新"
+msgstr "%sで更新"
 
 #: controls/searchEditor.js:942 dialogs/dlgEditView.js:492
 msgid "A..Z"
@@ -5295,10 +5114,8 @@ msgid "Z..A"
 msgstr "Z..A"
 
 #: controls/searchEditor.js:959 controls/searchEditor.js:988
-#, fuzzy
-#| msgid "Random album (auto-refresh)"
 msgid "Random (auto-refresh)"
-msgstr "ランダムなアルバム（自動更新）"
+msgstr "ランダム（自動更新）"
 
 #. set loaded flag
 #. show results immediatelly
@@ -5334,26 +5151,20 @@ msgid "episode"
 msgstr "エピソード"
 
 #: controls/seriesViewHeader.js:646
-#, fuzzy
-#| msgid "Library"
 msgid "in Library"
-msgstr "ライブラリ"
+msgstr "件（ライブラリ内）"
 
 #: controls/seriesViewHeader.js:744
-#, fuzzy
-#| msgid "File length"
 msgid "Episode length"
-msgstr "ファイルの長さ"
+msgstr "エピソードの長さ"
 
 #: controls/seriesViewHeader.js:795
-#, fuzzy
-#| msgid "Edit series in TVDB"
 msgid "Open series on TVDB"
-msgstr "TVDBでシリーズを編集"
+msgstr "TVDBでシリーズを開く"
 
 #: controls/seriesViewHeader.js:798
 msgid "Open series on IMDb"
-msgstr ""
+msgstr "IMDbでシリーズを開く"
 
 #. load values:
 #: controls/serverConfig.js:80
@@ -5390,13 +5201,11 @@ msgstr "%d/%d を選択"
 #. The toast animation changes bottom; position it inside a fixed host.
 #: controls/toastMessage.js:346
 msgid "MediaMonkey is not your default media player"
-msgstr ""
+msgstr "MediaMonkeyは既定のメディアプレイヤーではありません"
 
 #: controls/toastMessage.js:349
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Set as default"
-msgstr "既定にリセット"
+msgstr "既定に設定"
 
 #. save as recently used
 #: controls/tracklistFilter.js:381
@@ -5471,10 +5280,8 @@ msgstr "グループ"
 #: controls/trackListView.js:162 MaskHelper.pas:3300 MaskHelper.pas:3932
 #: MaskHelper.pas:4092 QueryManage.pas:5229
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "Subtitles"
 msgid "Subtitle"
-msgstr "字幕"
+msgstr "サブタイトル"
 
 #: controls/trackListView.js:229 MaskHelper.pas:3272 ResStrings.pas:471
 #: ResStrings.pas:529
@@ -5587,10 +5394,8 @@ msgstr "拡張子"
 
 #. this field should not be used for whole album, specific for each track
 #: controls/trackListView.js:1022 MaskHelper.pas:4090 ResStrings.pas:466
-#, fuzzy
-#| msgid "File Format"
 msgid "File created"
-msgstr "ファイル形式"
+msgstr "ファイル作成日時"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. this field should not be used for whole album, specific for each track
@@ -5659,10 +5464,8 @@ msgstr "オリジナル作詞者"
 #: controls/trackListView.js:1405 dialogs/dlgAutotag.js:2414
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:215 DBStructure.pas:673
 #: MaskHelper.pas:3301 QueryManage.pas:5209
-#, fuzzy
-#| msgid "Confirmation"
 msgid "Compilation"
-msgstr "確認"
+msgstr "コンピレーション"
 
 #: controls/trackListView.js:1429 MaskHelper.pas:3302 MaskHelper.pas:3720
 #: MaskHelper.pas:4039 QueryManage.pas:5228 ResStrings.pas:499
@@ -6013,16 +5816,12 @@ msgid "Image download failed"
 msgstr "画像のダウンロードに失敗しました"
 
 #: dialogs/dlgArtworkDetail.js:190
-#, fuzzy
-#| msgid "Previous file"
 msgid "Previous page"
-msgstr "前のファイル"
+msgstr "前のページ"
 
 #: dialogs/dlgArtworkDetail.js:192
-#, fuzzy
-#| msgid "Next file"
 msgid "Next page"
-msgstr "次のファイル"
+msgstr "次のページ"
 
 #: dialogs/dlgAutoConvertRule.js:89 FormatsManage.pas:4789
 #: FormatsManage.pas:4823 FormatsManage.pas:4879 controls\searchEditor.html:12
@@ -6108,6 +5907,8 @@ msgid ""
 "No metadata source is enabled. Please enable a suitable metadata source for "
 "%s."
 msgstr ""
+"有効なメタデータソースがありません。%sに適したメタデータソースを有効にしてく"
+"ださい。"
 
 #: dialogs/dlgAutotag.js:205 dialogs/dlgAutotag.js:225 DBStructure.pas:883
 #: DBStructure.pas:1747
@@ -6128,10 +5929,8 @@ msgid "Save"
 msgstr "保存"
 
 #: dialogs/dlgAutotag.js:504 dialogs\dlgAutotag.html:20
-#, fuzzy
-#| msgid "Tag & Continue"
 msgid "Save & Continue"
-msgstr "タグを付けて続行"
+msgstr "保存して続行"
 
 #: dialogs/dlgAutotag.js:520
 msgid "Tracks %d to %d of %d"
@@ -6235,10 +6034,8 @@ msgid "Visible if content exists"
 msgstr "コンテンツがある場合に表示"
 
 #: dialogs/dlgCollectionOptions.js:94
-#, fuzzy
-#| msgid "Fixed"
 msgid "Mixed"
-msgstr "据え付け"
+msgstr "混在"
 
 #: dialogs/dlgCollectionOptions.js:94 GlobVars.pas:2131
 msgid "Classical Music"
@@ -6381,10 +6178,8 @@ msgstr "設定を同期"
 
 #. grouped summary column rendered by templates.groupTotalTimeFunc.
 #: dialogs/dlgEditView.js:424
-#, fuzzy
-#| msgid "Total Files"
 msgid "Total time"
-msgstr "総ファイル数"
+msgstr "合計時間"
 
 #: dialogs/dlgEditView.js:747 dialogs/dlgOptions/pnl_VSTEffects.js:345
 #: dialogs\dlgOptions\pnl_LayoutToolbar.html:8
@@ -6397,22 +6192,20 @@ msgstr "表示"
 
 #. Translate scope and View names as separate labels, with the scope first.
 #: dialogs/dlgEditView.js:799
-#, fuzzy
-#| msgid "Save to: %s"
 msgid "Applies to: %s"
-msgstr "保存先: %s"
+msgstr "適用先: %s"
 
 #: dialogs/dlgEditView.js:800
-#, fuzzy
-#| msgid "Views"
 msgid "Views: %s"
-msgstr "ビュー"
+msgstr "ビュー: %s"
 
 #: dialogs/dlgEditView.js:806
 msgid ""
 "Sorting is applied temporarily, and only affects display order (not play "
 "order) for this view."
 msgstr ""
+"並べ替えは一時的なもので、このビューの表示順にのみ影響します（再生順には影響"
+"しません）。"
 
 #: dialogs/dlgEditView.js:1277
 msgid "Everywhere"
@@ -6436,8 +6229,6 @@ msgid "Get more addons"
 msgstr "アドオンを追加取得"
 
 #: dialogs/dlgExtensions.js:14
-#, fuzzy
-#| msgid "Web"
 msgid "web"
 msgstr "Web"
 
@@ -6503,10 +6294,8 @@ msgid "Monthly"
 msgstr "毎月"
 
 #: dialogs/dlgManageArtistImages.js:483 dialogs/dlgManageArtistImages.js:734
-#, fuzzy
-#| msgid "Ignore"
 msgid "Ignored"
-msgstr "無視"
+msgstr "無視済み"
 
 #: dialogs/dlgManageArtistImages.js:491 dialogs/dlgManageArtistImages.js:596
 #: QueryManage.pas:4830
@@ -6515,10 +6304,8 @@ msgstr "ローカル"
 
 #: dialogs/dlgManageArtistImages.js:691 dialogs/dlgManageArtistImages.js:793
 #: dialogs/dlgTrackProperties/tabArtwork.js:76
-#, fuzzy
-#| msgid "Registration failed"
 msgid "The operation failed."
-msgstr "登録に失敗しました"
+msgstr "処理に失敗しました。"
 
 #: dialogs/dlgManageViews.js:17 helpers/views.js:574
 msgid "Manage views"
@@ -6795,10 +6582,8 @@ msgid "Install Now"
 msgstr "今すぐインストール"
 
 #: dialogs/dlgNewVersion.js:58
-#, fuzzy
-#| msgid "GPU Info"
 msgid "Info"
-msgstr "GPU情報"
+msgstr "情報"
 
 #: dialogs/dlgOptions.js:8
 msgid "Hotkeys"
@@ -6868,7 +6653,7 @@ msgstr "OS統合"
 
 #: dialogs/dlgOptions.js:151
 msgid "VST3 Effects"
-msgstr ""
+msgstr "VST3エフェクト"
 
 #: dialogs/dlgPodcastSubscription.js:55
 msgid "Please enter the Podcast's title and URL to subscribe."
@@ -6894,15 +6679,19 @@ msgstr "MediaMonkey Goldを登録"
 #: dialogs/dlgRemoveDuplicates.js:232
 msgid "Duplicates: %d group found, %d/%d duplicates selected for deletion"
 msgstr ""
+"重複: %d個のグループが見つかりました。%d/%d個の重複が削除対象として選択されて"
+"います"
 
 #: dialogs/dlgRemoveDuplicates.js:233
 msgid "Duplicates: %d groups found, %d/%d duplicates selected for deletion"
 msgstr ""
+"重複: %d個のグループが見つかりました。%d/%d個の重複が削除対象として選択されて"
+"います"
 
 #. any (OR)
 #: dialogs/dlgRemoveDuplicates.js:266
 msgid "Metadata similarity"
-msgstr ""
+msgstr "メタデータの類似度"
 
 #: dialogs/dlgRemoveDuplicates.js:328 dialogs/dlgRemoveDuplicates.js:617
 #: dialogs/dlgSupportedFormat.js:9 controls\autoConvertConfig.html:20
@@ -6910,21 +6699,17 @@ msgid "Set formats"
 msgstr "形式の設定"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs\dlgRemoveDuplicates.html:51
-#, fuzzy
-#| msgid "Image location"
 msgid "Set locations"
-msgstr "画像の場所"
+msgstr "場所を設定"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs/dlgRemoveDuplicates.js:428
 #: dialogs/dlgRemoveDuplicates.js:617
 msgid "Order"
-msgstr ""
+msgstr "順序"
 
 #: dialogs/dlgRemoveDuplicates.js:428 dialogs\dlgRemoveDuplicates.html:39
-#, fuzzy
-#| msgid "Output quality"
 msgid "Set quality"
-msgstr "出力品質"
+msgstr "品質を設定"
 
 #: dialogs/dlgScanResults.js:8
 msgid "Scan results"
@@ -6995,14 +6780,12 @@ msgid "File types"
 msgstr "ファイルの種類"
 
 #: dialogs/dlgSelectLocations.js:162
-#, fuzzy
-#| msgid "Select an Action"
 msgid "Select locations"
-msgstr "動作を選択"
+msgstr "場所の選択"
 
 #: dialogs/dlgSelectLocations.js:170 dialogs\dlgSelectLocations.html:14
 msgid "Add..."
-msgstr ""
+msgstr "追加..."
 
 #: dialogs/dlgSelectPlaylist.js:4 dialogs\dlgSelectPlaylist.html:10
 msgid "Select playlist"
@@ -7045,10 +6828,8 @@ msgid "Sleep timer can be used only with Gold!"
 msgstr "スリープタイマーはGoldバージョンでのみ利用できます"
 
 #: dialogs/dlgSupportedFormat.js:15 dialogs/dlgSupportedFormat.js:20
-#, fuzzy
-#| msgid "Incompatible"
 msgid "Compatible"
-msgstr "非互換"
+msgstr "対応"
 
 #: dialogs/dlgSupportedFormats.js:9
 msgid "Compatible media formats"
@@ -7097,12 +6878,12 @@ msgid ""
 "Selected files contain multiple different values. Edits will replace the "
 "value for all files."
 msgstr ""
+"選択したファイルの値が異なります。編集すると、すべてのファイルの値が置き換え"
+"られます。"
 
 #: dialogs/dlgTrackProperties.js:548
-#, fuzzy
-#| msgid "Multiple Artist Albums"
 msgid "Multiple values"
-msgstr "複数アーティストのアルバム"
+msgstr "複数の値"
 
 #. track needs conversion
 #. e.g. online/cloud tracks that failed to download
@@ -7123,27 +6904,25 @@ msgid "File Properties"
 msgstr "ファイルのプロパティ"
 
 #: dialogs/dlgUpdateTags.js:12
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "Update tags in %d selected files to match the Library."
-msgstr "選択したファイルをデータベースで更新"
+msgstr "選択した%d個のファイルのタグをライブラリに合わせて更新します。"
 
 #: dialogs/dlgUpdateTags.js:13
 msgid ""
 "This will remove existing tags from the selected files, then rewrite "
 "metadata and artwork using current settings."
 msgstr ""
+"選択したファイルの既存のタグを削除してから、現在の設定でメタデータと"
+"アートワークを再書き込みします。"
 
 #: dialogs/dlgUpdateTags.js:13
 msgid "Information not stored in the Library may be lost."
-msgstr ""
+msgstr "ライブラリに保存されていない情報は失われる可能性があります。"
 
 #. Keep the warning's space reserved so toggling does not resize the dialog.
 #: dialogs/dlgUpdateTags.js:21
-#, fuzzy
-#| msgid "Remove &duplicates"
 msgid "Remove & rewrite"
-msgstr "重複を削除(&D)"
+msgstr "削除して再書き込み"
 
 #: dialogs/dlgUpdateTags.js:21 dialogs\dlgMovedFiles.html:38
 msgid "Update"
@@ -7180,16 +6959,14 @@ msgstr "データベースを開いています"
 
 #. Menu callbacks can run in the popup window's native context.
 #: dialogs/miniPlayer.js:26
-#, fuzzy
-#| msgid "Always retain the"
 msgid "Always on top"
-msgstr "…を常に保持"
+msgstr "常に手前に表示"
 
 #: dialogs/dlgOptions/pnl_Appearance.js:7
 #: dialogs/dlgOptions/pnl_Appearance.js:34
 #: dialogs\dlgOptions\pnl_Appearance.html:37
 msgid "System"
-msgstr ""
+msgstr "システム"
 
 #: dialogs/dlgOptions/pnl_AutoOrganize.js:12
 msgid "Automatically organize files (during scans or edits)"
@@ -7437,10 +7214,8 @@ msgstr "コレクションを削除"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:64
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:65
-#, fuzzy
-#| msgid "To automatically update tags, please upgrade to MediaMonkey Gold!"
 msgid "To automatically save metadata, please upgrade to MediaMonkey Gold!"
-msgstr "タグを自動更新するには、MediaMonkey Goldへアップグレードしてください！"
+msgstr "メタデータを自動保存するには、MediaMonkey Goldにアップグレードしてください！"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:129
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:39
@@ -7449,10 +7224,8 @@ msgstr "歌詞の出典"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:144
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:44
-#, fuzzy
-#| msgid "Lyrics sources"
 msgid "Synced lyrics sources"
-msgstr "歌詞の出典"
+msgstr "同期歌詞の出典"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:158
 msgid "Auto-tag metadata sources"
@@ -7463,10 +7236,8 @@ msgid "Album Summary"
 msgstr "アルバムの概要"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:301
-#, fuzzy
-#| msgid "Tags to look up"
 msgid "Fields to look up"
-msgstr "検索するタグ"
+msgstr "照会する項目"
 
 #. #20905
 #: dialogs/dlgOptions/pnl_OSIntegration.js:15 FileAssoc.pas:839
@@ -7520,16 +7291,12 @@ msgid "Unsupported by %s."
 msgstr "%sはサポートされていません。"
 
 #: dialogs/dlgOptions/pnl_Player.js:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "System default"
-msgstr "既定にリセット"
+msgstr "システムの既定"
 
 #: dialogs/dlgOptions/pnl_Player.js:16
-#, fuzzy
-#| msgid "Available"
 msgid "Unavailable"
-msgstr "利用可能"
+msgstr "利用不可"
 
 #: dialogs/dlgOptions/pnl_Search.js:9
 msgid "When typing in a view:"
@@ -7589,56 +7356,52 @@ msgstr "バックグラウンドでトラックの音量を自動解析します
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:8
 msgid "32-bit"
-msgstr ""
+msgstr "32ビット"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:7
 msgid "64-bit"
-msgstr ""
+msgstr "64ビット"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Included in playback chain"
-msgstr ""
+msgstr "再生チェーンに含まれています"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Excluded from playback chain"
-msgstr ""
+msgstr "再生チェーンから除外されています"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:349
-#, fuzzy
-#| msgid "Check"
 msgid "Checking"
-msgstr "確認"
+msgstr "確認中"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:351
 msgid "Missing"
-msgstr ""
+msgstr "見つかりません"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:355
-#, fuzzy
-#| msgid "Metadata"
 msgid "Metadata only"
-msgstr "メタデータ"
+msgstr "メタデータのみ"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:358
 msgid ""
 "This plug-in is no longer available. Use Rescan to remove it from the "
 "catalog."
 msgstr ""
+"このプラグインは利用できなくなりました。「再スキャン」を実行するとカタログか"
+"ら取り除かれます。"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:360
 msgid "Checking plug-in availability"
-msgstr ""
+msgstr "プラグインが利用可能か確認中"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:362
-#, fuzzy
-#| msgid "Plug-in %s could not be opened."
 msgid "Plug-in availability could not be determined"
-msgstr "プラグイン%sを開けませんでした。"
+msgstr "プラグインが利用可能か判断できませんでした"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:364
 msgid "This entry has metadata only and cannot participate in playback."
-msgstr ""
+msgstr "このエントリはメタデータのみのため、再生には使用できません。"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:574 helpers/mediaSync.js:826
 #: helpers/mediaSync.js:3357
@@ -7646,112 +7409,94 @@ msgid "Scanning"
 msgstr "スキャン中"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:617
-#, fuzzy
-#| msgid "Image location"
 msgid "VST3 scan locations"
-msgstr "画像の場所"
+msgstr "VST3のスキャン場所"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:618
-#, fuzzy
-#| msgid "Scan the following locations for media: "
 msgid "Scan these locations for VST3 effects:"
-msgstr "以下の場所をメディア用にスキャン: "
+msgstr "VST3エフェクトをスキャンする場所:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:718
 msgid "Vendor"
-msgstr ""
+msgstr "ベンダー"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "faster"
 msgid "Poster"
-msgstr "速い"
+msgstr "ポスター"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Backup"
 msgid "Backdrop"
-msgstr "バックアップ"
+msgstr "背景"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Dinner"
 msgid "Banner"
-msgstr "ディナー"
+msgstr "バナー"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Logout"
 msgid "Logo"
-msgstr "ログアウト"
+msgstr "ロゴ"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Save thumbnail"
 msgid "Thumbnail"
-msgstr "サムネイルを保存"
+msgstr "サムネイル"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "&Clear"
 msgid "ClearArt"
-msgstr "クリア(&C)"
+msgstr "ClearArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
 msgid "KeyArt"
-msgstr ""
+msgstr "KeyArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
-#, fuzzy
-#| msgid "Disc"
 msgid "DiscArt"
-msgstr "ディスク"
+msgstr "DiscArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:36
 msgid "Movie"
-msgstr ""
+msgstr "映画"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:50
 msgid "Landscape"
-msgstr ""
+msgstr "横長"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:96
-#, fuzzy
-#| msgid "Standard read"
 msgid "Standard artwork"
-msgstr "標準読み取り"
+msgstr "標準のアートワーク"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:110
 msgid ""
 "This image format is not supported for external video artwork. Convert it to "
 "JPG or PNG."
 msgstr ""
+"この画像形式は外部の動画アートワークとしてサポートされていません。JPGまたは"
+"PNGに変換してください。"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:124
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The converted artwork could not be saved."
-msgstr "レイアウトを設定できませんでした。"
+msgstr "変換したアートワークを保存できませんでした。"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:139
 msgid "This artwork can be used by other videos in the same series or season."
 msgstr ""
+"このアートワークは、同じシリーズまたはシーズンの他の動画でも使用される場合が"
+"あります。"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:166
 msgid ""
 "This artwork file will be deleted when the changes are saved. Do you want to "
 "proceed?"
-msgstr ""
+msgstr "変更を保存すると、このアートワークファイルは削除されます。続行しますか？"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:193
 msgid "Change the role and standard filename of this artwork?"
-msgstr ""
+msgstr "このアートワークの役割と標準ファイル名を変更しますか？"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:215
 msgid "This artwork file is already listed."
-msgstr ""
+msgstr "このアートワークファイルはすでにリストにあります。"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:631
 msgid ""
@@ -7839,14 +7584,12 @@ msgid "period"
 msgstr "時代"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:383
-#, fuzzy
-#| msgid "Playlist name"
 msgid "Invalid tag name."
-msgstr "プレイリスト名"
+msgstr "無効なタグ名です。"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:388
 msgid "Invalid CUESHEET."
-msgstr ""
+msgstr "無効なCUESHEETです。"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:716
 msgid "Tag name"
@@ -7859,7 +7602,7 @@ msgstr "タグ名"
 #: dialogs/dlgTrackProperties/tabCustom.js:810
 #: dialogs/dlgTrackProperties/tabCustom.js:1074
 msgid "CUESHEET cannot be edited for more than one physical file at a time."
-msgstr ""
+msgstr "CUESHEETは、複数の物理ファイルに対して同時に編集できません。"
 
 #. do not save
 #: dialogs/dlgTrackProperties/tabCustom.js:782
@@ -7869,19 +7612,17 @@ msgstr "タグの値"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:787
 msgid "The native FLAC CUESHEET is read-only."
-msgstr ""
+msgstr "FLACネイティブのCUESHEETは読み取り専用です。"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:866
-#, fuzzy
-#| msgid "Tag name"
 msgid "Raw name"
-msgstr "タグ名"
+msgstr "内部名"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:969
 msgid ""
 "Removing CUESHEET will remove the track segmentation after the source is "
 "reloaded."
-msgstr ""
+msgstr "CUESHEETを削除すると、ソースの再読み込み後にトラックの分割が解除されます。"
 
 #: dialogs/dlgTrackProperties/tabDetails.js:116
 #: dialogs/dlgTrackProperties/tabDetails.js:118 helpers/mediaSync.js:2894
@@ -7894,10 +7635,8 @@ msgid "Not calculated"
 msgstr "未計算"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:277
-#, fuzzy
-#| msgid "Search results"
 msgid "Search canceled"
-msgstr "検索結果"
+msgstr "検索をキャンセルしました"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:296
 #: dialogs/dlgTrackProperties/tabLyrics.js:302
@@ -7939,80 +7678,74 @@ msgstr "オンライン情報を表示しない"
 
 #. Settle every path, but only the current request may publish or clear the cache.
 #: helpers/albumIssues.js:2
-#, fuzzy
-#| msgid "Albums - compilation"
 msgid "Album Artist / compilation inconsistencies"
-msgstr "アルバム - コンピレーション"
+msgstr "アルバムアーティスト／コンピレーションの不整合"
 
 #: helpers/albumIssues.js:2
 msgid ""
 "Albums possibly split across different Album Artists, or with compilation "
 "flag set on only some tracks."
 msgstr ""
+"異なるアルバムアーティストに分かれている可能性のあるアルバム、または一部の"
+"トラックにのみコンピレーションフラグが設定されたアルバムです。"
 
 #: helpers/albumIssues.js:3
-#, fuzzy
-#| msgid "Collapse albums"
 msgid "Ungrouped albums"
-msgstr "アルバムを折りたたむ"
+msgstr "未グループ化のアルバム"
 
 #: helpers/albumIssues.js:3
 msgid "One album name split across different Album Artists."
-msgstr ""
+msgstr "同じアルバム名が異なるアルバムアーティストに分かれています。"
 
 #: helpers/albumIssues.js:4
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent compilation flags"
-msgstr "不整合なアートワーク"
+msgstr "コンピレーションフラグの不整合"
 
 #: helpers/albumIssues.js:4
 msgid "Albums with compilation flag set on some tracks but not others."
-msgstr ""
+msgstr "一部のトラックにのみコンピレーションフラグが設定されたアルバムです。"
 
 #: helpers/albumIssues.js:5
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Missing Album Artist"
-msgstr "アルバムアーティスト"
+msgstr "アルバムアーティストなし"
 
 #: helpers/albumIssues.js:5
 msgid "Tracks with an album name and no Album Artist."
-msgstr ""
+msgstr "アルバム名があり、アルバムアーティストがないトラックです。"
 
 #: helpers/albumIssues.js:6
 msgid "Various Artists without compilation flag"
-msgstr ""
+msgstr "コンピレーションフラグのない様々なアーティスト"
 
 #: helpers/albumIssues.js:6 helpers/albumIssues.js:318
 msgid ""
 "Tracks with Album Artist set to Various Artists and compilation flag not set."
 msgstr ""
+"アルバムアーティストが「様々なアーティスト」で、コンピレーションフラグが設定"
+"されていないトラックです。"
 
 #. The last consumer releases listeners, pending work and the cached native list.
 #. Observe once per generation, including when only the track view uses it.
 #: helpers/albumIssues.js:101 helpers/albumIssues.js:120 dblistutils.pas:2471
 msgid "Album detection did not complete."
-msgstr ""
+msgstr "アルバムの検出が完了しませんでした。"
 
 #. also reloads the focused tree node and can overlap these two loads.
 #: helpers/albumIssues.js:314
 msgid "Possible album split across different Album Artists."
-msgstr ""
+msgstr "アルバムが異なるアルバムアーティストに分かれている可能性があります。"
 
 #: helpers/albumIssues.js:316
 msgid "Compilation flag is set on %d of %d tracks."
-msgstr ""
+msgstr "%d/%d件のトラックにコンピレーションフラグが設定されています。"
 
 #: helpers/albumIssues.js:320
 msgid "Album Artist is missing on %d of %d tracks."
-msgstr ""
+msgstr "%d/%d件のトラックにアルバムアーティストがありません。"
 
 #: helpers/albumIssues.js:324
-#, fuzzy
-#| msgid "Album Artists"
 msgid "Album Artist \"%s\": %d tracks."
-msgstr "アルバムアーティスト"
+msgstr "アルバムアーティスト「%s」: %d件のトラック。"
 
 #: helpers/artistDataSource.js:18
 msgid "artist info"
@@ -8336,40 +8069,42 @@ msgid ""
 "will be added separately from the original library entries. To preserve "
 "those entries, use Media Properties or Locate moved/missing files instead."
 msgstr ""
+"現在%sに接続されているドライブを新しい場所として監視しますか？そのファイルは"
+"、元のライブラリのエントリとは別に追加されます。元のエントリを保持するには、"
+"代わりに「メディアのプロパティ」または「移動／欠落したファイルを検索」を使用"
+"してください。"
 
 #: helpers/monitoringMedia.js:40
 msgid "The drive changed or is unavailable. Monitoring remains paused."
-msgstr ""
+msgstr "ドライブが変更されたか、利用できません。監視は一時停止したままです。"
 
 #: helpers/monitoringMedia.js:47
 msgid "Monitored media at %s is missing. Monitoring is paused."
-msgstr ""
+msgstr "%sの監視対象メディアが見つかりません。監視を一時停止しています。"
 
 #: helpers/monitoringMedia.js:49
 msgid ""
 "A different drive is connected at %s. Monitoring is paused to protect your "
 "existing library."
 msgstr ""
+"%sに別のドライブが接続されています。既存のライブラリを保護するため、監視を一"
+"時停止しています。"
 
 #: helpers/monitoringMedia.js:51
 msgid "The library media for %s could not be identified. Monitoring is paused."
-msgstr ""
+msgstr "%sのライブラリメディアを識別できませんでした。監視を一時停止しています。"
 
 #: helpers/monitoringMedia.js:54
 msgid "Monitor this drive as a new location"
-msgstr ""
+msgstr "このドライブを新しい場所として監視する"
 
 #: helpers/monitoringMedia.js:59
-#, fuzzy
-#| msgid "Image location"
 msgid "Check locations"
-msgstr "画像の場所"
+msgstr "場所を確認"
 
 #: helpers/publisherDataSource.js:97
-#, fuzzy
-#| msgid "publisher"
 msgid "publisher info"
-msgstr "出版社"
+msgstr "出版社情報"
 
 #: helpers/searchCommon.js:380
 msgid "Pairing"
@@ -8394,58 +8129,44 @@ msgstr ""
 "選択してください。"
 
 #: helpers/views.js:145
-#, fuzzy
-#| msgid "Lyricist"
 msgid "Lyricists"
 msgstr "作詞者"
 
 #: helpers/views.js:146
-#, fuzzy
-#| msgid "Screenwriter"
 msgid "Screenwriters"
 msgstr "脚本家"
 
 #: helpers/views.js:154
 msgid "Decades"
-msgstr ""
+msgstr "年代"
 
 #: helpers/views.js:162 dialogs\dlgChooseFields.html:10
 msgid "File type"
 msgstr "ファイルの種類"
 
 #: helpers/views.js:166
-#, fuzzy
-#| msgid "all episodes"
 msgid "all nodes"
-msgstr "すべてのエピソード"
+msgstr "すべてのノード"
 
 #: helpers/views.js:167 helpers/views.js:168
-#, fuzzy
-#| msgid "File list"
 msgid "This list"
-msgstr "ファイルリスト"
+msgstr "このリスト"
 
 #: helpers/views.js:170
 msgid "Wherever this custom view is used"
-msgstr ""
+msgstr "このカスタムビューを使用するすべての場所"
 
 #: helpers/views.js:172 dialogs\dlgOptions\pnl_Appearance.html:62
-#, fuzzy
-#| msgid "From other applications..."
 msgid "the entire application"
-msgstr "他のアプリケーションから..."
+msgstr "アプリケーション全体"
 
 #: helpers/views.js:174 dialogs\dlgOptions\pnl_Appearance.html:63
-#, fuzzy
-#| msgid "All Collections"
 msgid "all Collections"
 msgstr "すべてのコレクション"
 
 #: helpers/views.js:176
-#, fuzzy
-#| msgid "Configure Collections and nodes"
 msgid "the Collection: %s > all nodes"
-msgstr "コレクションとノードを設定"
+msgstr "コレクション: %s > すべてのノード"
 
 #. prepare innerplayer object
 #: helpers/views.js:182 Scripts/youtube/controls/youtubeWindow.js:463
@@ -8455,12 +8176,12 @@ msgstr "検索結果"
 #: helpers/waveformData.js:669
 msgid "Preview: The audio device is unavailable. It may be in exclusive use."
 msgstr ""
+"プレビュー: オーディオデバイスを利用できません。排他モードで使用中の可能性が"
+"あります。"
 
 #: helpers/waveformData.js:670
-#, fuzzy
-#| msgid "Level playback volume"
 msgid "Preview playback failed."
-msgstr "再生音量を揃える"
+msgstr "プレビューの再生に失敗しました。"
 
 #: Scripts/artAndDetailsLayout/controls/artWindow_add.js:6
 msgid "Side by side"
@@ -8491,22 +8212,16 @@ msgid "Select tracks to be updated"
 msgstr "更新するトラックの選択"
 
 #: Scripts/export/actions_add.js:9
-#, fuzzy
-#| msgid "Country"
 msgid "Count"
-msgstr "カントリー"
+msgstr "数"
 
 #: Scripts/export/actions_add.js:75
-#, fuzzy
-#| msgid "is not accessible"
 msgid "File is not accessible for writing"
-msgstr "アクセスできません"
+msgstr "ファイルに書き込みできません"
 
 #: Scripts/export/actions_add.js:76
-#, fuzzy
-#| msgid "portable"
 msgid "Export failed"
-msgstr "ポータブル版"
+msgstr "エクスポートに失敗しました"
 
 #: Scripts/export/actions_add.js:151 Scripts/export/actions_add.js:171
 #: Scripts/export/actions_add.js:183
@@ -8553,14 +8268,12 @@ msgid "Select where to export all M3U files"
 msgstr "すべてのM3Uファイルのエクスポート先を選択"
 
 #: Scripts/exportPlaylists/actions_add.js:60
-#, fuzzy
-#| msgid "Image search"
 msgid "Save hierarchy"
-msgstr "画像検索"
+msgstr "階層を保存"
 
 #: Scripts/exportPlaylists/actions_add.js:61
 msgid "Saves child playlists in subfolders"
-msgstr ""
+msgstr "子プレイリストをサブフォルダーに保存します"
 
 #: Scripts/exportPodcasts/actions_add.js:2
 msgid "Export subscribed podcasts"
@@ -8735,10 +8448,8 @@ msgstr "同期ルート"
 #: Scripts/undockControls/actions_add.js:105
 #: Scripts/undockControls/actions_add.js:145
 #: Scripts/undockControls/controls/nowPlayingView_add.js:29
-#, fuzzy
-#| msgid "&Undo"
 msgid "Undock"
-msgstr "元に戻す(&U)"
+msgstr "ドッキング解除"
 
 #: Scripts/vis_artwork/vis_artwork.js:32 MediaMonkeyApp.pas:15233
 #: dialogs\dlgConvertFormat.html:31
@@ -8752,56 +8463,44 @@ msgid "Background"
 msgstr "BGM"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "artwork"
 msgid "Blurred artwork"
-msgstr "アートワーク"
+msgstr "ぼかしたアートワーク"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Artwork only"
 msgid "Artwork colors"
-msgstr "アートワークのみ"
+msgstr "アートワークの色"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
 msgid "Solid color"
-msgstr ""
+msgstr "単色"
 
 #: Scripts/vis_artwork/vis_artwork.js:93
 msgid "Fill area (crop artwork)"
-msgstr ""
+msgstr "領域を埋める（アートワークを切り抜き）"
 
 #: Scripts/vis_artwork/vis_artwork.js:95
-#, fuzzy
-#| msgid "In progress"
 msgid "Show progress"
-msgstr "進行中"
+msgstr "再生位置を表示"
 
 #: Scripts/vis_artwork/vis_artwork.js:103
-#, fuzzy
-#| msgid "Collapse"
 msgid "Elapsed"
-msgstr "折りたたむ"
+msgstr "経過時間"
 
 #: Scripts/vis_artwork/vis_artwork.js:104
-#, fuzzy
-#| msgid "Remaining time"
 msgid "Remaining"
 msgstr "残り時間"
 
 #: Scripts/vis_goom/vis_goom.js:158
 msgid "Goom engine render failed"
-msgstr ""
+msgstr "Goomエンジンの描画に失敗しました"
 
 #: Scripts/vis_goom/vis_goom.js:381
 msgid "Goom engine failed to initialize"
-msgstr ""
+msgstr "Goomエンジンの初期化に失敗しました"
 
 #: Scripts/vis_goom/dialogs/dlgGoomConfig.js:15
-#, fuzzy
-#| msgid "&Visualization"
 msgid "Goom visualization"
-msgstr "視覚効果(&V)"
+msgstr "Goom視覚効果"
 
 #: Scripts/vis_milkshake/vis_milkshake.js:142
 msgid "Milkshake requires Hardware Acceleration to be enabled"
@@ -8848,7 +8547,7 @@ msgstr "すべてのジャンル"
 #. This is a special case, the file isn't part of the filesystem, but can be downloaded from device using one of our device plug-ins
 #: AutoOrganize.pas:1455 MediaManage.pas:3250
 msgid "Some external video metadata files could not be moved along with %s."
-msgstr ""
+msgstr "%sと一緒に、一部の外部動画メタデータファイルを移動できませんでした。"
 
 #: AutoOrganize.pas:1590
 msgid "All Collections"
@@ -8860,15 +8559,13 @@ msgstr "すべてのプレイリスト"
 
 #. No queue, file or metadata lock is held while building/showing the log.
 #: BackgroundStuff.pas:230
-#, fuzzy
-#| msgid "There was a problem downloading the following file(s):"
 msgid "There was a problem updating tags for the following files:"
-msgstr "次のファイルのダウンロード中に問題が発生しました:"
+msgstr "次のファイルのタグの更新中に問題が発生しました:"
 
 #. Translation and exception handling must run outside the admission lock.
 #: BackgroundStuff.pas:345
 msgid "The application is closing. Changes were not saved."
-msgstr ""
+msgstr "アプリケーションの終了中のため、変更は保存されませんでした。"
 
 #: BackgroundStuff.pas:1424
 msgid "%d files to be tagged"
@@ -8881,6 +8578,8 @@ msgid ""
 "Metadata changes were requested while closing. Closing was canceled; please "
 "save your changes again."
 msgstr ""
+"終了中にメタデータの変更が要求されたため、終了を中止しました。変更をもう一度"
+"保存してください。"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. The transaction is still owned by another task.
@@ -8893,6 +8592,8 @@ msgid ""
 "The library database could not be saved. Closing was canceled; changes "
 "remain queued."
 msgstr ""
+"ライブラリデータベースを保存できなかったため、終了を中止しました。変更は保存"
+"待ちのままです。"
 
 #. Missing consent must preserve the queued changes.
 #: BaseApp.pas:9161
@@ -8900,11 +8601,13 @@ msgid ""
 "Some tag changes could not be saved to the files. Retry, or ignore them and "
 "close?"
 msgstr ""
+"一部のタグの変更をファイルに保存できませんでした。再試行しますか？それとも無"
+"視して終了しますか？"
 
 #. Discard is reachable only through the explicit Ignore choice.
 #: BaseApp.pas:9179
 msgid "Closing canceled."
-msgstr ""
+msgstr "終了を中止しました。"
 
 #. also releases this wait as soon as the background work settles.
 #: BaseApp.pas:9380
@@ -8916,6 +8619,8 @@ msgid ""
 "Saving tags to files is disabled. Click Enable to write these changes to the "
 "affected files."
 msgstr ""
+"ファイルへのタグの保存は無効になっています。「有効にする」をクリックすると、"
+"これらの変更を対象のファイルに書き込みます。"
 
 #. we don't know parent playlist id yet
 #: BaseMedia.pas:4904 Importers.pas:152 M3Umanage.pas:627 MP3Utils.pas:1856
@@ -8953,39 +8658,33 @@ msgid "Please try again later."
 msgstr "後でもう一度お試しください。"
 
 #: CDDBUtils.pas:448
-#, fuzzy
-#| msgid "The feed is no longer available"
 msgid "The service is temporarily unavailable."
-msgstr "フィードは利用できません"
+msgstr "サービスは一時的に利用できません。"
 
 #: CDDBUtils.pas:450
 msgid "The service is receiving too many requests."
-msgstr ""
+msgstr "サービスへのリクエストが多すぎます。"
 
 #: CDDBUtils.pas:453
-#, fuzzy
-#| msgid "The server is not running"
 msgid "The server did not respond in time."
-msgstr "サーバーが稼働していません"
+msgstr "サーバーが時間内に応答しませんでした。"
 
 #: CDDBUtils.pas:457
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not connect to the server."
-msgstr "要求された速度を設定できませんでした。"
+msgstr "サーバーに接続できませんでした。"
 
 #: CDDBUtils.pas:458
 msgid "Check your internet connection and try again."
-msgstr ""
+msgstr "インターネット接続を確認して、もう一度お試しください。"
 
 #: CDDBUtils.pas:461
 msgid "The server returned incomplete or invalid information."
-msgstr ""
+msgstr "サーバーから不完全または無効な情報が返されました。"
 
 #. Toasts render HTML. Escape translated text and server names before adding markup.
 #: CDDBUtils.pas:468
 msgid "Could not retrieve CD information from %s."
-msgstr ""
+msgstr "%sからCD情報を取得できませんでした。"
 
 #: CDDBUtils.pas:893 CDDBUtils.pas:1375
 msgid "Retrieving result %d of %d"
@@ -9004,18 +8703,14 @@ msgid "The media for the Freedb query is unavailable."
 msgstr "Freedb照会用のメディアが利用できません。"
 
 #: CDDBUtils.pas:2384
-#, fuzzy
-#| msgid "Please select an Audio CD before requesting information from Freedb."
 msgid "Please select an audio CD before requesting information from Freedb."
-msgstr "Freedbに問い合わせる前に、オーディオCDを選択してください。"
+msgstr "Freedbに情報を要求する前に、オーディオCDを選択してください。"
 
 #: CDDBUtils.pas:2401
 msgid "Requesting information for %s (%d of %d)"
 msgstr "%sの情報を要求しています(%d/%d)"
 
 #: CDDBUtils.pas:2449 CDDBUtils.pas:2474
-#, fuzzy
-#| msgid "This Audio CD was not found in Freedb."
 msgid "This audio CD was not found in Freedb."
 msgstr "このオーディオCDはFreedbに見つかりませんでした。"
 
@@ -9240,10 +8935,8 @@ msgid "Inconsistent Artwork"
 msgstr "不整合なアートワーク"
 
 #: dblistutils.pas:2599
-#, fuzzy
-#| msgid "Unknown Series"
 msgid "Unknown Synced Lyrics"
-msgstr "不明なシリーズ"
+msgstr "不明な同期歌詞"
 
 #: dblistutils.pas:2600
 msgid "Multiple Artist Albums"
@@ -9299,16 +8992,12 @@ msgstr "不明な品質"
 
 #. BPS was added in the past, check a offer rescan
 #: DBStructure.pas:672 DBStructure.pas:1716
-#, fuzzy
-#| msgid ""
-#| "This version of MediaMonkey supports new tag(s) (%s). Would you like to "
-#| "rescan files now in order to read these tags?"
 msgid ""
 "This version of MediaMonkey supports the following new tags: %s. Would you "
 "like to rescan files now to read these tags?"
 msgstr ""
-"このバージョンのMediaMonkeyは新しいタグ（%s）に対応しています。これらのタグを"
-"読み取るために、今すぐファイルを再スキャンしますか？"
+"このバージョンのMediaMonkeyは次の新しいタグに対応しています: %s。これらのタグ"
+"を読み込むため、今すぐファイルを再スキャンしますか？"
 
 #. in order to skip all -- when user canceled DB upgrade
 #: DBStructure.pas:1163
@@ -9361,17 +9050,13 @@ msgid "Are you sure you want to reset this profile to its default settings?"
 msgstr "このプロファイルを初期設定にリセットしてもよろしいですか？"
 
 #: Devices.pas:7916
-#, fuzzy
-#| msgid "downloading"
 msgid "Downloading"
 msgstr "ダウンロード中"
 
 #. delete the old one
 #: Devices.pas:7930 Devices.pas:7952
-#, fuzzy
-#| msgid "Exporting"
 msgid "Extracting"
-msgstr "エクスポート中"
+msgstr "展開中"
 
 #: Devices.pas:9192
 msgid "The device '%s' cannot be stopped now as it appears to be in use."
@@ -9447,10 +9132,8 @@ msgid "File %s is not supported by the device"
 msgstr "ファイル%sはこのデバイスでサポートされていません"
 
 #: Devices.pas:16115
-#, fuzzy
-#| msgid "Select image files"
 msgid "Deleting files on \"%s\""
-msgstr "画像ファイルの選択"
+msgstr "「%s」上のファイルを削除中"
 
 #. no track being converted, see the tracks being downloaded from cloud
 #: Devices.pas:16167
@@ -9463,10 +9146,8 @@ msgid "Conversion of file %s failed"
 msgstr "ファイル%sの変換に失敗しました"
 
 #: ebur128.pas:165
-#, fuzzy
-#| msgid "%s cannot be reached"
 msgid "%s cannot be loaded"
-msgstr "%sに接続できません"
+msgstr "%sを読み込めません"
 
 #: ErrHandlers.pas:118
 msgid "File %s is read-only. Do you want to change it?"
@@ -9518,26 +9199,16 @@ msgid "Result"
 msgstr "結果"
 
 #: ErrHandlers.pas:390
-#, fuzzy
-#| msgid ""
-#| "One or more tracks could not be ripped or verified. Select track(s) you "
-#| "wish to retry:"
 msgid "One or more tracks could not be ripped or verified."
-msgstr ""
-"1つ以上のトラックをリッピングまたは検証できませんでした。再試行するトラックを"
-"選択してください:"
+msgstr "一部のトラックをリッピングまたは検証できませんでした。"
 
 #: ErrHandlers.pas:391
-#, fuzzy
-#| msgid "There was a problem ripping or verifying the following track(s):"
 msgid "There was a problem ripping or verifying the following files:"
-msgstr "次のトラックのリッピングまたは検証中に問題が発生しました:"
+msgstr "次のファイルのリッピングまたは検証中に問題が発生しました:"
 
 #: ErrHandlers.pas:392
-#, fuzzy
-#| msgid "Select the folders you want to scan for media files:"
 msgid "Select the tracks you want to retry:"
-msgstr "メディアファイルをスキャンするフォルダーを選択:"
+msgstr "再試行するトラックを選択:"
 
 #: ErrHandlers.pas:393
 msgid ""
@@ -9675,8 +9346,6 @@ msgid "Sync device"
 msgstr "デバイスを同期"
 
 #: FileAssoc.pas:843
-#, fuzzy
-#| msgid "Play Audio CD"
 msgid "Play audio CD"
 msgstr "オーディオCDを再生"
 
@@ -9685,10 +9354,8 @@ msgid "Burn CD/DVD/BD"
 msgstr "CD/DVD/BDの書き込み"
 
 #: FileAssoc.pas:846
-#, fuzzy
-#| msgid "Rip Audio CD"
 msgid "Rip audio CD"
-msgstr "オーディオCDのリッピング"
+msgstr "オーディオCDをリッピング"
 
 #: FileAssoc.pas:848
 msgid "&Install MediaMonkey package"
@@ -9990,10 +9657,8 @@ msgstr "再生に失敗しました:%sにアクセスできません。"
 
 #. The helper is gone after the failed seek, but the file can still play from the beginning.
 #: FullPlayer.pas:5961
-#, fuzzy
-#| msgid "Seek bar"
 msgid "Seek failed"
-msgstr "シークバー"
+msgstr "シークに失敗しました"
 
 #. and DLL diagnostics in the log while presenting the source's reason.
 #: FullPlayer.pas:5984 FullPlayer.pas:5997
@@ -10045,21 +9710,17 @@ msgstr ""
 "す」で「再生中」リストの変更を取り消してください。"
 
 #: FullPlayer.pas:10140
-#, fuzzy
-#| msgid ""
-#| "File %s is now playing. Deleting it will interrupt playback. Are you sure "
-#| "you want to delete it?"
 msgid ""
 "File %s is now playing. Removing it from the Playing list will interrupt "
 "playback. Are you sure you want to proceed?"
-msgstr "ファイル%sを再生中です。削除すると再生が中断されます。削除しますか？"
+msgstr ""
+"ファイル%sは再生中です。「再生中」リストから取り除くと再生が中断されます。続"
+"行してもよろしいですか？"
 
 #. prepare audio streams menu
 #: FullPlayer.pas:11160
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey is unable to switch audio streams."
-msgstr "MediaMonkeyは字幕を表示できません。"
+msgstr "MediaMonkeyはオーディオストリームを切り替えられません。"
 
 #: FullPlayer.pas:11792
 msgid "Computing waveform for file %s"
@@ -10265,7 +9926,7 @@ msgstr ""
 #. Keep the sequence on this browser window so renderer reloads start fresh.
 #: HTMLWindow.pas:8045 HTMLWindow_OSX.pas:1173
 msgid "Ready to play"
-msgstr ""
+msgstr "再生準備完了"
 
 #. Do not show this message while the application is launching.
 #: HTMLWindow.pas:15986
@@ -10281,14 +9942,10 @@ msgid "Alert"
 msgstr "アラート"
 
 #: HTMLWindow_OSX.pas:845 HTMLWindow_OSX.pas:850
-#, fuzzy
-#| msgid "Player controls"
 msgid "Player options"
-msgstr "プレイヤーコントロール"
+msgstr "プレイヤー設定"
 
 #: HTMLWindow_OSX.pas:853
-#, fuzzy
-#| msgid "Minimize to MiniPlayer"
 msgid "Minimize to miniplayer"
 msgstr "ミニプレイヤーに最小化"
 
@@ -10342,7 +9999,7 @@ msgstr "プレイリストを処理中"
 
 #: MacNetworkSmbDiscovery.pas:355
 msgid "Refresh after connecting to the network source"
-msgstr ""
+msgstr "ネットワークソースに接続したら、表示を更新してください"
 
 #: MaskHelper.pas:3275 ResStrings.pas:545
 msgid "Auto Number"
@@ -10419,7 +10076,7 @@ msgstr "スキップ回数"
 #. This is a special case, the file isn't part of the filesystem, but can be downloaded from device using one of our device plug-ins
 #: MediaManage.pas:3281
 msgid "Some external video metadata files could not be copied with %s."
-msgstr ""
+msgstr "%sと一緒に、一部の外部動画メタデータファイルをコピーできませんでした。"
 
 #: MediaManage.pas:3328
 msgid "An error occured while moving file %s to %s. Do you want to try again?"
@@ -10474,7 +10131,7 @@ msgstr "フォルダー「%s」の作成に失敗しました"
 
 #: MediaMonkeyApp.pas:8040
 msgid "Remove & rewrite tags & artwork"
-msgstr ""
+msgstr "タグとアートワークを削除して再書き込み"
 
 #. suppress calling handleUnusedItems with notifyCommonChange, will be called once at the end
 #: MediaMonkeyApp.pas:8443 MediaMonkeyApp.pas:8447
@@ -10611,21 +10268,17 @@ msgstr "プレイリスト「%s」の更新中に問題が発生しました:%s"
 #. Programmer's name for it: SUnbalancedOperation
 #: MMCollections.pas:32
 msgid "Unbalanced call to BeginUpdate/EndUpdate"
-msgstr ""
+msgstr "BeginUpdate/EndUpdateの呼び出しが対応していません"
 
 #. Programmer's name for it: SGenericItemNotFound
 #: MMCollections.pas:33
-#, fuzzy
-#| msgid "not found!"
 msgid "Item not found"
-msgstr "見つかりません！"
+msgstr "項目が見つかりません"
 
 #. Programmer's name for it: SGenericDuplicateItem
 #: MMCollections.pas:34
-#, fuzzy
-#| msgid "Duplicate Titles"
 msgid "Duplicates not allowed"
-msgstr "重複タイトル"
+msgstr "重複は許可されていません"
 
 #: MP3Manage.pas:449
 msgid "Compatible: CBR   96 kbps - Fair Quality"
@@ -10683,10 +10336,8 @@ msgid "Updating file %d of %d."
 msgstr "ファイル%d/%d を更新中"
 
 #: MP3Utils.pas:1770
-#, fuzzy
-#| msgid "Updating file %d of %d."
 msgid "Updating file creation date"
-msgstr "ファイル%d/%d を更新中"
+msgstr "ファイルの作成日を更新中"
 
 #. fail of this isn't a reason for terminating scanning
 #: MP3Utils.pas:1960 MP3Utils.pas:3948 MP3Utils.pas:3971
@@ -10718,7 +10369,7 @@ msgstr "ファイル情報の読み取りエラー"
 msgid ""
 "Tag update failed: external video metadata for %s could not be safely "
 "updated."
-msgstr ""
+msgstr "タグの更新に失敗しました:%sの外部動画メタデータを安全に更新できませんでした。"
 
 #. wrong file format, no neeed for next attempt
 #: MP3Utils.pas:4945
@@ -10727,22 +10378,16 @@ msgstr "タグの更新に失敗しました:%sの形式が正しくありませ
 
 #. Repeat in case the track is only temporarily locked.
 #: MP3Utils.pas:5053
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Tag removal failed: %s is inaccessible."
-msgstr "タグの更新に失敗しました:%sにアクセスできません。"
+msgstr "タグの削除に失敗しました:%sにアクセスできません。"
 
 #: MP3Utils.pas:5066
-#, fuzzy
-#| msgid "Tag update failed: %s has wrong format."
 msgid "Tag removal failed: %s has an invalid format."
-msgstr "タグの更新に失敗しました:%sの形式が正しくありません。"
+msgstr "タグの削除に失敗しました:%sの形式が無効です。"
 
 #: MP3Utils.pas:5114
-#, fuzzy
-#| msgid "Removing %s tags %d of %d (%s)"
 msgid "Removing tags %d of %d (%s)"
-msgstr "%sタグを削除しています（%d/%d、%s）"
+msgstr "タグを削除しています（%d/%d、%s）"
 
 #. No need to check
 #: MP3Utils.pas:5198
@@ -10769,10 +10414,8 @@ msgid "trial-expired"
 msgstr "試用期限切れ"
 
 #: MusicUtils.pas:541 MusicUtils.pas:588
-#, fuzzy
-#| msgid "Calculating signatures..."
 msgid "Calculating hash/fingerprint..."
-msgstr "署名を計算しています..."
+msgstr "ハッシュ／フィンガープリントを計算中..."
 
 #: MusicUtils.pas:992 Utils.pas:4610
 msgid "Yesterday"
@@ -10987,10 +10630,8 @@ msgid "It does not seem to be an OPML directory."
 msgstr "OPMLディレクトリではないようです。"
 
 #: PodcastManage.pas:2982
-#, fuzzy
-#| msgid "Unsupported by %s."
 msgid "Unsupported file type"
-msgstr "%sはサポートされていません。"
+msgstr "サポートされていないファイルの種類"
 
 #. eliminate the word
 #. Replace OR operator by ; (it has the same meaning)
@@ -11074,11 +10715,11 @@ msgstr "＜（…時間前）"
 #. Regular playlist membership is stored directly in PlaylistSongs.
 #: QueryManage.pas:4779
 msgid "is any static playlist"
-msgstr ""
+msgstr "いずれかの通常プレイリストに含まれる"
 
 #: QueryManage.pas:4790
 msgid "is not any static playlist"
-msgstr ""
+msgstr "どの通常プレイリストにも含まれない"
 
 # #-#-#-#-#  htmladd.po (PACKAGE VERSION)  #-#-#-#-#
 # temporarily added here
@@ -11207,7 +10848,7 @@ msgstr ""
 
 #: RegManage.pas:638
 msgid "Your license is for a different product."
-msgstr ""
+msgstr "このライセンスは別の製品用です。"
 
 #: RegManage.pas:639
 msgid "Activation failed"
@@ -11368,8 +11009,6 @@ msgid "Analyzing volume"
 msgstr "音量解析中"
 
 #: ResStrings.pas:566
-#, fuzzy
-#| msgid "No Audio CD was found. Please insert a CD."
 msgid "No audio CD was found. Please insert a CD."
 msgstr "オーディオCDが見つかりません。CDを挿入してください。"
 
@@ -11525,42 +11164,41 @@ msgstr "MediaMonkeyプレイヤー"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1738
-#, fuzzy
-#| msgid "Reset settings"
 msgid "Cannot reset settings."
-msgstr "設定をリセット"
+msgstr "設定をリセットできません。"
 
 #: Settings.pas:3482
 msgid ""
 "A backup of this installation was found. Do you want to restore the database "
 "and settings from it?"
 msgstr ""
+"このインストールのバックアップが見つかりました。ここからデータベースと設定を"
+"復元しますか？"
 
 #: Settings.pas:3484
-#, fuzzy
-#| msgid ""
-#| "Do you want to use the database and settings from an existing "
-#| "installation of MediaMonkey?"
 msgid "Do you want to restore the database and settings from a backup?"
-msgstr ""
-"既存のMediaMonkeyインストールから、データベースと設定を引き継ぎますか？"
+msgstr "バックアップからデータベースと設定を復元しますか？"
 
 #: Settings.pas:3510
 msgid ""
 "Restore database and settings from %s? This will replace the current "
 "database and settings."
 msgstr ""
+"%sからデータベースと設定を復元しますか？現在のデータベースと設定は置き換えら"
+"れます。"
 
 #. Programming errors must retain their original exception and stack.
 #: Settings.pas:3553
 msgid "Cannot load settings from %s."
-msgstr ""
+msgstr "%sから設定を読み込めません。"
 
 #: Settings.pas:3559
 msgid ""
 "Click Retry to read the file again, or Cancel to restore from a backup or "
 "exit."
 msgstr ""
+"ファイルを再度読み込むには［再試行］を、バックアップから復元するか終了するに"
+"は［キャンセル］をクリックしてください。"
 
 #: Shutdowner.pas:172
 msgid "Your computer is going to shutdown"
@@ -11672,8 +11310,6 @@ msgid "The %s player is turned off or inaccessible."
 msgstr "%sプレイヤーの電源が切れているか、アクセスできません。"
 
 #: UpNp.pas:9703
-#, fuzzy
-#| msgid "Buffering on"
 msgid "Buffering"
 msgstr "バッファリング中"
 
@@ -11707,14 +11343,12 @@ msgid "The link/URL entered does not point to a media server device"
 msgstr "入力されたリンク／URLはメディアサーバー機器を指していません"
 
 #: UpNp.pas:12124
-#, fuzzy
-#| msgid "Play"
 msgid "AirPlay"
-msgstr "再生"
+msgstr "AirPlay"
 
 #: UpNp.pas:12124
 msgid "Select one or more AirPlay speakers."
-msgstr ""
+msgstr "AirPlayスピーカーを1つ以上選択してください。"
 
 #: UpNp.pas:13828
 msgid "Playing to %s has failed"
@@ -11830,10 +11464,8 @@ msgstr ""
 "リ・コンピュータから削除するかを確認します。"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:15
-#, fuzzy
-#| msgid "Confirm desired options on removal of files from the 'Playing' list"
 msgid "Confirm removal of currently playing file from the 'Playing' list"
-msgstr "「再生中」リストからファイルを取り除く際のオプションを確認"
+msgstr "再生中のファイルを「再生中」リストから取り除く際に確認"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:22
 msgid "Applies the changes made to an existing Hotkey entry"
@@ -11856,20 +11488,13 @@ msgstr ""
 "結果になります。"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:2
-#, fuzzy
-#| msgid ""
-#| "If enabled, will prompt for a password when attempting to exit Party Mode."
 msgid ""
 "If enabled, will prompt for a password when attempting to exit Party mode."
-msgstr ""
-"有効にすると、パーティーモードを終了しようとした際にパスワードを求められま"
-"す。"
+msgstr "有効にすると、パーティーモードを終了する際にパスワードを要求します。"
 
 #: dialogs\dlgOptions\pnl_Player.html:50
-#, fuzzy
-#| msgid "Volume"
 msgid "Volume:"
-msgstr "音量"
+msgstr "音量:"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:21
 msgid "ID3v2 text encoding:"
@@ -11880,10 +11505,8 @@ msgid "ID3v2.3 tags"
 msgstr "ID3v2.3タグ"
 
 #: controls\barGraph.html:8
-#, fuzzy
-#| msgid "period"
 msgid "Period"
-msgstr "時代"
+msgstr "期間"
 
 #: controls\devicesView.html:15
 msgid "Add"
@@ -11929,10 +11552,8 @@ msgid "Confirm All"
 msgstr "すべて確認"
 
 #: dialogs\dlgCollectionOptions.html:21
-#, fuzzy
-#| msgid "Content"
 msgid "Content type"
-msgstr "コンテンツ"
+msgstr "コンテンツの種類"
 
 #: dialogs\dlgConvertFormat.html:38
 msgid "Rip type"
@@ -11944,10 +11565,8 @@ msgid ""
 msgstr "新しいエピソード検出時のダウンロード数"
 
 #: dialogs\dlgRemoveDuplicates.html:15
-#, fuzzy
-#| msgid "Small"
 msgid "all"
-msgstr "小"
+msgstr "すべて"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:15
 msgid "Causes the Hotkey to function even when MediaMonkey isn't in focus"
@@ -11972,7 +11591,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:26
 msgid "MediaMonkey will recommend images closest to the chosen size"
-msgstr ""
+msgstr "選択したサイズに最も近い画像をMediaMonkeyが推奨します"
 
 #: dialogs\dlgOptions\pnl_Performance.html:31
 msgid "Lower"
@@ -12005,17 +11624,15 @@ msgstr ""
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:14
 msgid "100px - 1440px"
-msgstr ""
+msgstr "100px - 1440px"
 
 #: controls\windowtitle.html:17
 msgid "Restore window"
 msgstr "ウィンドウを元に戻す"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:15
-#, fuzzy
-#| msgid "Remove artwork from tags if larger than:"
 msgid "Remove artwork from file folders if larger than:"
-msgstr "指定サイズより大きいアートワークをタグから削除:"
+msgstr "指定サイズより大きいアートワークをファイルのフォルダーから削除:"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:29
 msgid "Max. resolution"
@@ -12052,13 +11669,15 @@ msgstr ""
 
 #: dialogs\dlgManageArtwork.html:12
 msgid "Remove external images if a tagged image exists"
-msgstr ""
+msgstr "タグ付き画像がある場合は外部画像を取り除く"
 
 #: dialogs\dlgPadNumbersWithZeros.html:9
 msgid ""
 "Pad number fields (Track #, Disc #) with leading zeros to make all numbers "
 "the same length."
 msgstr ""
+"番号項目（トラック番号、ディスク番号）の先頭をゼロで埋めて、すべての番号の桁"
+"数を揃えます。"
 
 #: dialogs\dlgSleep.html:28
 msgid "Action at end:"
@@ -12085,10 +11704,8 @@ msgid "Only for files with changed timestamp or size"
 msgstr "タイムスタンプまたはサイズが変更されたファイルのみ対象"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:18
-#, fuzzy
-#| msgid "This locks the current configuration of Party Mode."
 msgid "This locks the current configuration of Party mode."
-msgstr "現在のパーティーモードの設定をロックします。"
+msgstr "パーティーモードの現在の構成をロックします。"
 
 #: dialogs\dlgOptions\pnl_Performance.html:18
 msgid "Volume analysis"
@@ -12096,10 +11713,8 @@ msgstr "音量解析"
 
 # string till 5.0.2 version only
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
-#, fuzzy
-#| msgid "Disable crossfading"
 msgid "Smart crossfading"
-msgstr "クロスフェードを無効にする"
+msgstr "スマートクロスフェード"
 
 #: dialogs\dlgOptions\pnl_Search.html:10
 msgid "Show results only after pressing ENTER"
@@ -12138,10 +11753,8 @@ msgid "1 week"
 msgstr "１ 週間"
 
 #: dialogs\dlgRemoveDuplicates.html:43
-#, fuzzy
-#| msgid "Format on the target"
 msgid "Formats, in this order:"
-msgstr "ターゲット側の形式"
+msgstr "形式（次の順序）:"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:9
 msgid "Confirm desired options on removal of files from Playlist"
@@ -12152,12 +11765,6 @@ msgid "Check for updates (when connected)"
 msgstr "更新を確認（接続時）"
 
 #: dialogs\dlgOptions\pnl_Library.html:76
-#, fuzzy
-#| msgid ""
-#| "This creates a digital signature, for the audio content of each track "
-#| "(tags are ignored), so that each track can be uniquely identified. If any "
-#| "two tracks are duplicates (i.e. they have matching signatures) they will "
-#| "appear in the Files to Edit - Duplicate Content view."
 msgid ""
 "This creates a digital signature (hash) of the audio stream of each track "
 "during scanning, and an audio fingerprint as each track is played, to "
@@ -12165,10 +11772,10 @@ msgid ""
 "fingerprints, they'll appear in the Duplicate manager and in the Files to "
 "Edit - Duplicate Content view."
 msgstr ""
-"これは各トラックのオーディオコンテンツに対するデジタル署名を作成し（タグは無"
-"視されます）、各トラックを一意に識別できるようにします。2つのトラックが重複し"
-"ている場合（署名が一致する場合）、それらは「要編集ファイル - 重複コンテンツ」"
-"ビューに表示されます。"
+"スキャン時に各トラックのオーディオストリームのデジタル署名（ハッシュ）を、再"
+"生時にオーディオフィンガープリントを作成し、トラックを一意に識別します。"
+"ハッシュ／フィンガープリントが一致するトラックは、重複マネージャーと「編集が"
+"必要な項目 - 重複コンテンツ」ビューに表示されます。"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:51
 msgid ""
@@ -12183,10 +11790,8 @@ msgid "Enable speed adjustment"
 msgstr "速度調整を有効にする"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15
-#, fuzzy
-#| msgid "Show 'Playing' list"
 msgid "Show lyrics later"
-msgstr "「再生中」リストを表示"
+msgstr "歌詞を遅く表示"
 
 #: dialogs\dlgWizard\pnlRegistration.html:8
 msgid ""
@@ -12200,10 +11805,8 @@ msgid "Customize case for these phrases mid-string"
 msgstr "フレーズの中間文字列の大文字小文字をカスタマイズする"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:13
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Small window resolution"
-msgstr "最大解像度"
+msgstr "小さいウィンドウ時の解像度"
 
 #: controls\windowtitle.html:16
 msgid "Maximize window"
@@ -12243,7 +11846,7 @@ msgstr "並べ替え"
 
 #: dialogs\dlgEditView.html:71
 msgid "Applies to Browser and Grid views throughout the application"
-msgstr ""
+msgstr "アプリケーション全体のブラウザービューとグリッドビューに適用されます"
 
 #: dialogs\dlgMaintainLibrary.html:18
 msgid "Retain backups:"
@@ -12251,7 +11854,7 @@ msgstr "バックアップの保持:"
 
 #: dialogs\dlgManageArtwork.html:10
 msgid "Make album artwork consistent with the first track that has artwork"
-msgstr ""
+msgstr "アルバムのアートワークを、アートワークを持つ最初のトラックに揃える"
 
 #: dialogs\dlgMP3Settings.html:18
 msgid "Use manual settings"
@@ -12315,10 +11918,8 @@ msgid "Level ripped tracks:"
 msgstr "リッピングしたトラックの音量を揃える:"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:247
-#, fuzzy
-#| msgid "Fingerprinting"
 msgid "Fingerprint"
-msgstr "フィンガープリント取得中"
+msgstr "フィンガープリント"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:37
 msgid "Capitalize common abbreviations"
@@ -12356,10 +11957,8 @@ msgid "Trim long paths/filenames"
 msgstr "長いパス／ファイル名を省略"
 
 #: dialogs\dlgMaintainLibrary.html:44
-#, fuzzy
-#| msgid "Manage views"
 msgid "Manage"
-msgstr "ビューを管理"
+msgstr "管理"
 
 #: dialogs\dlgMovedFiles.html:9
 msgid "Update the Library with the new location for the following files:"
@@ -12371,7 +11970,7 @@ msgstr "情報 / 購入"
 
 #: dialogs\dlgRemoveDuplicates.html:49
 msgid "Locations, in this order:"
-msgstr ""
+msgstr "場所（次の順序）:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:11
 msgid ""
@@ -12414,10 +12013,8 @@ msgstr "他のアプリケーションから..."
 
 # f_video plugin
 #: dialogs\dlgOptions\pnl_Player.html:44
-#, fuzzy
-#| msgid "Output audio device"
 msgid "Output device:"
-msgstr "出力オーディオデバイス"
+msgstr "出力デバイス:"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18
 msgid "Notify last.fm about playing tracks"
@@ -12460,8 +12057,6 @@ msgid "Only if rating is less than"
 msgstr "評価が次より低い場合のみ"
 
 #: dialogs\dlgSelectLocations.html:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset to defaults"
 msgstr "既定にリセット"
 
@@ -12471,6 +12066,9 @@ msgid ""
 "Playing, and Search results (though sort order is ignored for Playing and "
 "playlists, and the Playing panel's settings are separate)."
 msgstr ""
+"すべてのコレクションに加え、フォルダー、プレイリスト、「再生中」、検索結果で"
+"これらのビュー設定を共有します（ただし、「再生中」とプレイリストでは並び順は"
+"無視され、「再生中」パネルの設定は別に管理されます）。"
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:12
 msgid ""
@@ -12491,14 +12089,10 @@ msgid "Download podcasts to:"
 msgstr "ポッドキャストの保存先:"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:12
-#, fuzzy
-#| msgid ""
-#| "Drag available elements to a panel to be displayed, or to re-order them."
 msgid ""
 "Drag elements to the area of the UI where they should display, or to re-"
 "order them."
-msgstr ""
-"利用可能な要素をパネルにドラッグして表示したり、並び順を変更したりできます。"
+msgstr "要素を表示したいUI上の領域にドラッグするか、ドラッグして並べ替えてください。"
 
 #: dialogs\dlgOptions\pnl_Performance.html:26
 msgid ""
@@ -12521,19 +12115,14 @@ msgstr ""
 "適）。"
 
 #: dialogs\dlgOptions\pnl_Player.html:32
-#, fuzzy
-#| msgid ""
-#| "This determines what files are played when the 'Play now' command is run "
-#| "for a single file. Party Mode and Playback rule settings can override "
-#| "this default."
 msgid ""
 "This determines what files are played when the 'Play now' command is run for "
 "a single file. Party mode and Playback rule settings can override this "
 "default."
 msgstr ""
-"単一ファイルに対して「今すぐ再生」コマンドを実行した際に、どのファイルを再生"
-"するかを決定します。パーティーモードや再生ルールの設定によって、この既定値は"
-"上書きされる場合があります。"
+"単一ファイルに対して「今すぐ再生」コマンドを実行したときに、どのファイルを再"
+"生するかを決定します。パーティーモードと再生ルールの設定がこの既定より優先さ"
+"れる場合があります。"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:11
 msgid "ID3v1 tags"
@@ -12560,10 +12149,8 @@ msgid "My Library"
 msgstr "マイライブラリ"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:34
-#, fuzzy
-#| msgid "Encoding quality"
 msgid "JPEG quality"
-msgstr "エンコード品質"
+msgstr "JPEG品質"
 
 #: dialogs\dlgAutoorganize.html:27
 msgid "Resulting directories and filenames:"
@@ -12654,10 +12241,8 @@ msgid "(Unknown)"
 msgstr "（不明）"
 
 #: maincontent.html:42
-#, fuzzy
-#| msgid "Top panel"
 msgid "Top bar"
-msgstr "上部パネル"
+msgstr "上部バー"
 
 #: controls\artistAlbums.html:34
 msgid "EPs"
@@ -12703,16 +12288,12 @@ msgid "Verifies ripped tracks against the AccurateRip.com database"
 msgstr "リッピングしたトラックをAccurateRip.comデータベースと照合します"
 
 #: dialogs\dlgMaintainLibrary.html:22
-#, fuzzy
-#| msgid "Include addons"
 msgid "Include"
-msgstr "アドオンを含める"
+msgstr "含める"
 
 #: dialogs\dlgManageArtwork.html:22
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Position 'Cover (front)' first"
-msgstr "カバー （表）"
+msgstr "「カバー （表）」を先頭に配置"
 
 #: dialogs\dlgMP3Settings.html:50
 msgid "Use advanced settings"
@@ -12773,10 +12354,8 @@ msgid "DLNA Settings"
 msgstr "DLNA設定"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:102
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Part of a compilation"
-msgstr "コンピレーションを許可"
+msgstr "コンピレーションの一部"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:32
 msgid "Scrobble content that"
@@ -12811,7 +12390,7 @@ msgstr "メディアをスキャンすべきその他のディレクトリにつ
 
 #: controls\deviceConfig\options\pnl_Tagging.html:33
 msgid "Sets the JPEG quality used when an image must be encoded or resized."
-msgstr ""
+msgstr "画像のエンコードやサイズ変更が必要な場合に使用するJPEG品質を設定します。"
 
 #: dialogs\dlgAutotagFromFilename.html:26
 msgid "Update empty fields only"
@@ -12822,10 +12401,8 @@ msgid "Encode tracks with volume leveled"
 msgstr "音量揃えを適用してトラックをエンコード"
 
 #: dialogs\dlgManageArtwork.html:24
-#, fuzzy
-#| msgid "Destination"
 msgid "Position"
-msgstr "同期先"
+msgstr "画像の並び順"
 
 #: dialogs\dlgPodcastSubscription.html:44
 msgid "Login"
@@ -12845,10 +12422,8 @@ msgid "Update & Previous song (Alt-Left)"
 msgstr "更新＆前の曲 (Alt-←)"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:65
-#, fuzzy
-#| msgid "Each Node in each Collection"
 msgid "each node type in each Collection"
-msgstr "各コレクション内の各ノード"
+msgstr "各コレクションのノードの種類ごと"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:3
 msgid "Confirm desired options on copy of Library folders"
@@ -12880,10 +12455,8 @@ msgid ""
 msgstr "動画をMediaMonkey内ではなくシステムの既定プレイヤーで再生"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:110
-#, fuzzy
-#| msgid "Image search"
 msgid "Image order"
-msgstr "画像検索"
+msgstr "画像の順序"
 
 #: dialogs\dlgWizard\pnlRegistration.html:6
 msgid ""
@@ -12899,6 +12472,8 @@ msgstr "デバイスからPCへプレイリストと新しいファイルを自�
 msgid ""
 "This determines the text encoding used when MediaMonkey saves playlists."
 msgstr ""
+"MediaMonkeyがプレイリストを保存する際に使用するテキストエンコードを指定します"
+"。"
 
 #: dialogs\dlgAddonInstall.html:48
 msgid "I accept the terms in the license agreement"
@@ -12958,7 +12533,7 @@ msgstr "確認せずに変更を保存します。"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefer synced lyrics"
-msgstr ""
+msgstr "同期歌詞を優先する"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:16
 msgid "Fade out"
@@ -12972,7 +12547,7 @@ msgstr "重複ファイル追加時に警告"
 msgid ""
 "Limits the longer edge of converted images. Leave empty to preserve the "
 "original dimensions."
-msgstr ""
+msgstr "変換した画像の長辺のサイズを制限します。空欄にすると元のサイズを維持します。"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:10
 msgid "Logout"
@@ -12983,6 +12558,8 @@ msgid ""
 "Set internal render resolutions. Higher values improve detail, but increase "
 "CPU usage significantly. "
 msgstr ""
+"内部レンダリング解像度を設定します。値を大きくすると精細になりますが、CPU使用"
+"率が大幅に増加します。 "
 
 #: controls\artistAlbums.html:28
 msgid "Albums - soundtrack"
@@ -12994,13 +12571,13 @@ msgstr "シングル"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:34
 msgid "UTF-16"
-msgstr ""
+msgstr "UTF-16"
 
 #: dialogs\dlgAddArtwork.html:54
 msgid ""
 "Limits the longer edge of the saved image. Leave empty to preserve the "
 "original dimensions."
-msgstr ""
+msgstr "保存する画像の長辺のサイズを制限します。空欄にすると元のサイズを維持します。"
 
 #: dialogs\dlgAddonInstall.html:34
 msgid "Product type"
@@ -13016,13 +12593,11 @@ msgstr "リッピングしたトラックを検証"
 
 #: dialogs\dlgConvertFormat.html:50
 msgid "Rip as single file (CUE)"
-msgstr ""
+msgstr "単一ファイルとしてリッピング（CUE）"
 
 #: dialogs\dlgMaintainLibrary.html:63
-#, fuzzy
-#| msgid "Running"
 msgid "Run"
-msgstr "動作中"
+msgstr "実行"
 
 #: dialogs\dlgMovedFiles.html:17
 msgid "Unlocatable files"
@@ -13068,10 +12643,8 @@ msgstr ""
 "変更されたファイルだけを再追加するため、処理が高速化されます。"
 
 #: dialogs\dlgOptions\pnl_Library.html:52
-#, fuzzy
-#| msgid "Ignore files smaller than"
 msgid "Ignore hidden files and folders"
-msgstr "次のサイズ未満のファイルを無視"
+msgstr "隠しファイルと隠しフォルダーを無視"
 
 #: dialogs\dlgOptions\pnl_Library.html:70
 msgid "Update file info from tags when rescanning files"
@@ -13109,7 +12682,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:11
 msgid "Open VST editors in use when playback starts"
-msgstr ""
+msgstr "再生開始時に使用中のVSTエディターを開く"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:153
 msgid "Start time"
@@ -13128,16 +12701,12 @@ msgstr ""
 "す）。"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:27
-#, fuzzy
-#| msgid "Displayed"
 msgid "Display fps"
-msgstr "表示"
+msgstr "FPSを表示"
 
 #: controls\barGraph.html:10
-#, fuzzy
-#| msgid "All files"
 msgid "All time"
-msgstr "すべてのファイル"
+msgstr "全期間"
 
 #: controls\devicesView.html:18
 msgid "No storage configured."
@@ -13176,18 +12745,14 @@ msgid "On the fly audio burning"
 msgstr "オンザフライでのオーディオ書き込み"
 
 #: dialogs\dlgManageArtwork.html:26
-#, fuzzy
-#| msgid "Save image"
 msgid "tagged images"
-msgstr "画像を保存"
+msgstr "タグ内の画像"
 
 #: dialogs\dlgMP3Settings.html:70
 msgid "Bitrate (min)"
 msgstr "ビットレート（最小）"
 
 #: dialogs\dlgRemoveDuplicates.html:14
-#, fuzzy
-#| msgid "Any"
 msgid "any"
 msgstr "いずれか"
 
@@ -13292,20 +12857,16 @@ msgid "Create playlists of tracks newly added to the library"
 msgstr "ライブラリに新しく追加されたトラックでプレイリストを作成"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "course title"
 msgid "Secondary title"
-msgstr "コース名"
+msgstr "副題"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:145
 msgid "Producer(s)"
 msgstr "プロデューサー"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Add new"
 msgid "Add time"
-msgstr "新規追加"
+msgstr "時間を追加"
 
 #: controls\autoConvertConfig.html:9
 msgid "Target volume level"
@@ -13346,10 +12907,8 @@ msgid "Install addon from file"
 msgstr "ファイルからアドオンをインストール"
 
 #: dialogs\dlgManageArtwork.html:27
-#, fuzzy
-#| msgid "Generated image"
 msgid "external images"
-msgstr "自動作成画像"
+msgstr "外部画像"
 
 #: dialogs\dlgMP3Settings.html:95
 msgid "Strict ISO compliance"
@@ -13388,10 +12947,8 @@ msgstr ""
 "ラリに追加される際にトラックへ関連付けるかどうかを決定します。"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:27
-#, fuzzy
-#| msgid "Artwork"
 msgid "Artwork size"
-msgstr "アートワーク"
+msgstr "アートワークのサイズ"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:126
 msgid ""
@@ -13421,10 +12978,8 @@ msgid "Search the following fields via the Search bar:"
 msgstr "検索バーで次の項目を検索:"
 
 #: dialogs\dlgOptions\pnl_Search.html:26
-#, fuzzy
-#| msgid "Always show tray icon"
 msgid "Always show search bar"
-msgstr "常にトレイアイコンを表示"
+msgstr "常に検索バーを表示"
 
 #: dialogs\dlgTrackProperties\tabArtwork.html:8
 msgid "Apply to all selected"
@@ -13458,6 +13013,10 @@ msgid ""
 "Column filter, etc.), along with which columns to display and the associated "
 "sort order."
 msgstr ""
+"ビューでは、さまざまな種類のコンテンツをリスト、アルバムごとのグループ、"
+"グリッドなど、どのように表示するかを選択できます。また、ビューによって、含ま"
+"れる「要素」（例：Wikipediaのメタデータ、関連アーティスト、表示項目フィルター"
+"など）と、表示する表示項目およびその並び順も決まります。"
 
 #: dialogs\dlgMovedFiles.html:24
 msgid "Update selected files in the database"
@@ -13472,10 +13031,8 @@ msgid "This is not a valid RSS link and may not subscribe correctly. "
 msgstr "有効なRSSリンクではないため、正しく購読できない可能性があります。 "
 
 #: dialogs\dlgRemoveDuplicates.html:12
-#, fuzzy
-#| msgid "Find updates"
 msgid "Find duplicates if"
-msgstr "アップデートを検索"
+msgstr "次の条件の"
 
 #: dialogs\dlgSleep.html:17
 msgid "Start fading in"
@@ -13581,18 +13138,16 @@ msgstr ""
 "低下する可能性があるため、無効にすることを推奨します。"
 
 #: dialogs\dlgManageArtwork.html:29
-#, fuzzy
-#| msgid "highest"
 msgid "higher"
-msgstr "最高"
+msgstr "を上位に配置"
 
 #: dialogs\dlgManageArtwork.html:11
 msgid "Remove external images if inaccessible"
-msgstr ""
+msgstr "アクセスできない外部画像を取り除く"
 
 #: dialogs\dlgManageArtwork.html:33
 msgid "Convert images to the preferred format"
-msgstr ""
+msgstr "画像を優先形式に変換"
 
 #: dialogs\dlgSleep.html:24
 msgid "% of current volume"
@@ -13686,10 +13241,8 @@ msgid "Show confirmation dialog"
 msgstr "確認ダイアログの表示"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:29
-#, fuzzy
-#| msgid "No playlist found"
 msgid "M3U playlist encoding"
-msgstr "プレイリストが見つかりません"
+msgstr "M3Uプレイリストのエンコード"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:40
 msgid "Force files to resync whenever the source file has changed (slower)"
@@ -13716,10 +13269,8 @@ msgid "Only if they have been listened to"
 msgstr "再生済みの場合のみ"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:32
-#, fuzzy
-#| msgid "Content to display"
 msgid "Date display"
-msgstr "表示するコンテンツ"
+msgstr "日付の表示"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:18
 msgid "Confirm rename operations that exceed 64 character CD limit"
@@ -13751,7 +13302,7 @@ msgstr "音量揃え調整量が不明なファイルのみ解析する"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
 msgid "Rescan"
-msgstr ""
+msgstr "再スキャン"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:173
 msgid "Play counter"
@@ -13762,10 +13313,8 @@ msgid "Scan the following locations for media: "
 msgstr "以下の場所をメディア用にスキャン: "
 
 #: controls\curveGraph.html:18
-#, fuzzy
-#| msgid "Active layout"
 msgid "active days"
-msgstr "アクティブなレイアウト"
+msgstr "再生した日"
 
 #: controls\deviceConfig.html:8
 msgid "Sync now"
@@ -13773,7 +13322,7 @@ msgstr "今すぐ同期"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:31
 msgid "ASCII"
-msgstr ""
+msgstr "ASCII"
 
 #: controls\serverConfig\content.html:4
 msgid "(global settings)"
@@ -13785,17 +13334,15 @@ msgstr "Scrobbleが有効な場合はlast.fmにScrobbleする"
 
 #: dialogs\dlgAddArtwork.html:59
 msgid "Sets the JPEG quality used when the image must be encoded or resized."
-msgstr ""
+msgstr "画像のエンコードやサイズ変更が必要な場合に使用するJPEG品質を設定します。"
 
 #: dialogs\dlgConvertFormat.html:42
 msgid "Secure read (takes extra time)"
 msgstr "セキュア読み取り（時間がかかります）"
 
 #: dialogs\dlgManageArtistImages.html:22
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save online images to the artist folder"
-msgstr "画像をファイルのフォルダーに保存"
+msgstr "オンライン画像をアーティストフォルダーに保存"
 
 #: dialogs\dlgMovedFiles.html:16
 msgid "Unmoved files"
@@ -13878,10 +13425,8 @@ msgid "Broadcasts"
 msgstr "放送"
 
 #: controls\clockGraph.html:52
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last day"
-msgstr "最終再生"
+msgstr "過去24時間"
 
 #: controls\windowtitle.html:15
 msgid "Minimize window"
@@ -13925,17 +13470,13 @@ msgstr "Gold機能をアンロックにするには、ライセンス登録情�
 
 #: dialogs\dlgRemoveDuplicates.html:20
 msgid "Audio content (identical hash or fingerprint)"
-msgstr ""
+msgstr "オーディオコンテンツ（ハッシュまたはフィンガープリントが同一）"
 
 #: dialogs\dlgRemoveDuplicates.html:33
-#, fuzzy
-#| msgid "is not accessible"
 msgid "Files that are accessible"
-msgstr "アクセスできません"
+msgstr "アクセス可能なファイル"
 
 #: dialogs\dlgSupportedFormat.html:27
-#, fuzzy
-#| msgid "Audio format"
 msgid "Audio formats"
 msgstr "オーディオ形式"
 
@@ -13952,14 +13493,12 @@ msgid "Show scan results dialog"
 msgstr "スキャン結果ダイアログを表示"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:14
-#, fuzzy
-#| msgid "Reading metadata"
 msgid "Save metadata"
-msgstr "メタデータを読み込んでいます"
+msgstr "メタデータを保存"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefers synced (timed) lyrics during lookup."
-msgstr ""
+msgstr "検索時に同期（タイムスタンプ付き）歌詞を優先します。"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:130
 msgid "Replace existing information if confidence > "
@@ -13998,6 +13537,8 @@ msgid ""
 "Set the current line start and shift all following timestamps by the same "
 "amount (Alt+Shift+F8)"
 msgstr ""
+"現在の行の開始位置を設定し、以降のすべてのタイムスタンプを同じだけずらします"
+"（Alt+Shift+F8）"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48
 msgid "subdirectory for each playlist type"
@@ -14017,13 +13558,6 @@ msgstr ""
 "しまいます。"
 
 #: dialogs\dlgAutotag.html:10
-#, fuzzy
-#| msgid ""
-#| "Auto-tag looks up track metadata (e.g. Artist, Genre, Album) based on the "
-#| "Title and track length, and Album metadata (e.g. Album Artist, Date) "
-#| "based on the Album. If the Title is missing it's looked up via an audio "
-#| "fingerprint. Change the recommendations if needed, and select which "
-#| "tracks to tag."
 msgid ""
 "Auto-tag looks up track metadata (e.g. Artist, Genre, Album, Series) based "
 "on the Title and track length, and Album metadata (e.g. Album Artist, Date) "
@@ -14031,17 +13565,15 @@ msgid ""
 "fingerprint. Change the recommendations if needed, and select which tracks "
 "to update."
 msgstr ""
-"自動タグ付けは、タイトルとトラック長に基づいてトラックのメタデータ（アーティ"
-"スト、ジャンル、アルバムなど）を照会し、アルバムに基づいてアルバムのメタデー"
-"タ（アルバムアーティスト、日付など）を照会します。タイトルが欠けている場合"
-"は、オーディオフィンガープリントで照会されます。必要に応じて推奨内容を変更"
-"し、タグ付けするトラックを選択してください。"
+"自動タグ付けでは、タイトルと長さに基づいてトラックのメタデータ（例："
+"アーティスト、ジャンル、アルバム、シリーズ）を、アルバムに基づいてアルバムの"
+"メタデータ（例：アルバムアーティスト、日付）を検索します。タイトルがない場合"
+"は、オーディオのフィンガープリントで検索します。必要に応じて推奨内容を変更し"
+"、更新するトラックを選択してください。"
 
 #: dialogs\dlgErrorLog.html:13
-#, fuzzy
-#| msgid "Skip counter"
 msgid "Stop countdown"
-msgstr "スキップ回数"
+msgstr "カウントダウンを停止"
 
 #: dialogs\dlgMaintainLibrary.html:46
 msgid "Maintenance"
@@ -14072,6 +13604,8 @@ msgid ""
 "Shares these View settings across all Collections. Special nodes such as "
 "Folders and Playing have separate settings."
 msgstr ""
+"すべてのコレクションでこれらのビュー設定を共有します。フォルダーや「再生中」"
+"などの特別なノードは個別に設定されます。"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:2
 msgid ""
@@ -14158,7 +13692,7 @@ msgstr "動画ポッドキャスト"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:32
 msgid "UTF-8 with BOM"
-msgstr ""
+msgstr "UTF-8（BOM付き）"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:21
 msgid "Convert artwork to"
@@ -14190,6 +13724,9 @@ msgid ""
 "nodes per Collection, except that custom view settings apply globally and "
 "special nodes such as Folders and Playing have separate settings."
 msgstr ""
+"コレクションごとに、すべてのノードでビュー設定（表示項目、アートワーク横の項"
+"目、並べ替え）を共有します。ただし、カスタムビューの設定はアプリ全体に適用さ"
+"れ、フォルダーや「再生中」などの特別なノードは個別に設定されます。"
 
 #: dialogs\dlgOptions\pnl_AutoDJ.html:7
 msgid "Automatically maintain at least"
@@ -14224,10 +13761,8 @@ msgid "Idle"
 msgstr "アイドル"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
-#, fuzzy
-#| msgid "Set as sync target"
 msgid "Set line start"
-msgstr "同期対象として設定"
+msgstr "行の開始を設定"
 
 #: dialogs\dlgWizard\pnlRegistration.html:11
 msgid "use custom Collections for sub-libraries"
@@ -14272,26 +13807,20 @@ msgid "View type"
 msgstr "ビューの種類"
 
 #: dialogs\dlgManageArtwork.html:18
-#, fuzzy
-#| msgid "Select image files"
 msgid "Move tagged images to files"
-msgstr "画像ファイルを選択"
+msgstr "タグ内の画像をファイルに移動"
 
 #: dialogs\dlgRemoveDuplicates.html:37
-#, fuzzy
-#| msgid "0 - Highest quality, very slow"
 msgid "Higher quality, in this order:"
-msgstr "0 - 最高品質（非常に低速）"
+msgstr "高品質（優先順）:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:35
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Display format"
-msgstr "プレイリスト形式"
+msgstr "表示形式"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:57
 msgid "Column, field, and sort configuration scope"
-msgstr ""
+msgstr "表示項目・項目・並べ替え設定の適用範囲"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:9
 msgid "Choose the action for which a Hotkey should be created"
@@ -14326,10 +13855,8 @@ msgid "Sets the size of the gap or overlap between tracks"
 msgstr "トラック間のギャップ／オーバーラップの長さ設定"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
-#, fuzzy
-#| msgid "Crossfades during seek operation"
 msgid "Crossfade during manual skips"
-msgstr "シーク操作中にクロスフェードする"
+msgstr "手動スキップ時にクロスフェードする"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:7
 msgid "Level playback / sync volume:"
@@ -14358,20 +13885,16 @@ msgstr ""
 "る各リモートデバイスに対して、アクセス許可の確認が求められます。"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23
-#, fuzzy
-#| msgid "Audio streams"
 msgid "Audio sensitivity"
-msgstr "オーディオストリーム"
+msgstr "オーディオ感度"
 
 #: controls\barGraph.html:12
-#, fuzzy
-#| msgid "1 month"
 msgid "Last month"
-msgstr "1 か月"
+msgstr "過去1か月"
 
 #: controls\curveGraph.html:11
 msgid "Last"
-msgstr ""
+msgstr "直近"
 
 #: controls\deviceConfig\options\pnl_FileLocations.html:80
 msgid ""
@@ -14411,6 +13934,9 @@ msgid ""
 "MM, MMM, or MMMM for month, and yy or yyyy for year. This does not change "
 "the values stored in files."
 msgstr ""
+"「日付」と「オリジナル日付」の表示形式を指定します。日は d または dd、月は M"
+"、MM、MMM、MMMM、年は yy または yyyy を使用します。ファイルに保存されている値"
+"は変更されません。"
 
 #: dialogs\dlgOptions\pnl_InputPlugins.html:10
 msgid "Download more input plug-ins..."
@@ -14457,11 +13983,11 @@ msgstr "ブックマーク"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
 msgid "Set line start and shift the rest"
-msgstr ""
+msgstr "行の開始を設定して以降をずらす"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:24
 msgid "0.5x - 4x"
-msgstr ""
+msgstr "0.5x - 4x"
 
 #: controls\deviceConfig\syncToDevice.html:18
 msgid ""
@@ -14499,6 +14025,8 @@ msgid ""
 "Replaces artwork on the selected tracks in each album using the first track "
 "with artwork, in disc and track order."
 msgstr ""
+"各アルバムの選択したトラックのアートワークを、ディスク順・トラック順で最初に"
+"アートワークを持つトラックのもので置き換えます。"
 
 #: dialogs\videoConvSettings.html:102
 msgid "Preserve aspect ratio"
@@ -14529,10 +14057,8 @@ msgid "Also checks for addon updates."
 msgstr "アドオンの更新も確認します。"
 
 #: dialogs\dlgOptions\pnl_General.html:25
-#, fuzzy
-#| msgid "OS integration"
 msgid "YouTube integration"
-msgstr "OS統合"
+msgstr "YouTube連携"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:83
 msgid "Auto-tagging"
@@ -14562,7 +14088,7 @@ msgstr "指揮者"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:14
 msgid "Show lyrics earlier"
-msgstr ""
+msgstr "歌詞を早く表示"
 
 #: dialogs\dlgWizard\pnlRegistration.html:3
 msgid ""
@@ -14573,10 +14099,8 @@ msgstr ""
 "機能が利用できます:"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:18
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Large window resolution"
-msgstr "最大解像度"
+msgstr "大きいウィンドウ時の解像度"
 
 #: controls\windowtitle.html:18
 msgid "Close window"
@@ -14622,7 +14146,7 @@ msgstr "新バージョン"
 
 #: dialogs\dlgPadNumbersWithZeros.html:17
 msgid "Number of digits"
-msgstr ""
+msgstr "桁数"
 
 #: dialogs\dlgPodcastSubscription.html:66
 msgid "Defines which episodes are to be deleted"
@@ -14646,6 +14170,9 @@ msgid ""
 "similar nodes per Collection. Exception: Each Custom view has separate "
 "settings that apply globally."
 msgstr ""
+"ビュー設定（表示項目、アートワーク横の項目、並べ替え）を、コレクションごとに"
+"同種のノード間でのみ共有します。例外: 各カスタムビューは個別の設定を持ち、全"
+"体に適用されます。"
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:3
 msgid "Organize files according to the following rules"
@@ -14671,7 +14198,7 @@ msgstr "ソース"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:24
 msgid "Preferences"
-msgstr ""
+msgstr "環境設定"
 
 #: dialogs\dlgOptions\pnl_OSIntegration.html:15
 msgid "Determines which actions are presented when a disk is inserted"
@@ -14687,7 +14214,7 @@ msgstr "透明度"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:114
 msgid "When both ordering rules are enabled, 'Cover (front)' takes priority."
-msgstr ""
+msgstr "両方の並び順ルールが有効な場合は、「カバー （表）」が優先されます。"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:65
 msgid ""
@@ -14705,10 +14232,8 @@ msgid "When analyzing Track volume, also analyze Album volume"
 msgstr "トラック音量解析時にアルバム音量も解析"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:258
-#, fuzzy
-#| msgid "Audio channels"
 msgid "Audio hash"
-msgstr "オーディオチャンネル"
+msgstr "オーディオハッシュ"
 
 #: samples\genreTextLayour.html:3
 msgid "Alternative Rock"
@@ -14743,7 +14268,7 @@ msgstr "標準読み取り"
 
 #: dialogs\dlgManageViews.html:11
 msgid "Choose a View to apply to the current node"
-msgstr ""
+msgstr "現在のノードに適用するビューを選択"
 
 #: dialogs\dlgPodcastSubscription.html:96
 msgid ""
@@ -14753,7 +14278,7 @@ msgstr "フィードの情報で、エピソードタグ内の作者埋め込み
 
 #: dialogs\dlgRemoveDuplicates.html:65
 msgid "Copy missing metadata from deleted tracks"
-msgstr ""
+msgstr "削除するトラックから不足しているメタデータをコピー"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:15
 msgid "when sorting by"
@@ -14761,7 +14286,7 @@ msgstr "〜で並べ替える場合"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:59
 msgid "Share column, field, and sort settings for each view across"
-msgstr ""
+msgstr "各ビューの表示項目、項目、並べ替えの設定を共有する範囲"
 
 #: dialogs\dlgOptions\pnl_Download.html:21
 msgid "Every week"
@@ -14786,13 +14311,11 @@ msgstr "ポップアップ表示"
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:51
 msgid ""
 "This determines the text encoding used when MediaMonkey saves .m3u files."
-msgstr ""
+msgstr "MediaMonkeyが.m3uファイルを保存する際のテキストエンコードを指定します。"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Start time"
 msgid "Subtract time"
-msgstr "開始時間"
+msgstr "時間を戻す"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:25
 msgid "Choose which files to update"
@@ -14809,7 +14332,7 @@ msgstr "影響を受けるファイルの一覧を含む確認ダイアログを
 
 #: controls\deviceConfig\options\pnl_Playlists.html:33
 msgid "UTF-8 without BOM"
-msgstr ""
+msgstr "UTF-8（BOMなし）"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:10
 msgid "Remove artwork from tags if larger than:"
@@ -14995,10 +14518,8 @@ msgid "Use presets"
 msgstr "プリセットを使用"
 
 #: dialogs\dlgRemoveDuplicates.html:17
-#, fuzzy
-#| msgid "Use %s for the next match"
 msgid "of these match:"
-msgstr "次に一致した項目に「%s」を使用する"
+msgstr "に一致する場合に重複を検出:"
 
 #: dialogs\videoConvSettings.html:49
 msgid "large"
@@ -15029,24 +14550,20 @@ msgid "Looks up artwork if it's missing"
 msgstr "アートワークがない場合に検索して取得"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Sync artwork to file folders"
 msgid "Save synced lyrics to the file's folder"
-msgstr "アートワークをファイルのフォルダーに同期する"
+msgstr "同期歌詞をファイルのフォルダーに保存"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
 msgid "Applies crossfading rules also when manually skipping tracks"
-msgstr ""
+msgstr "手動でトラックをスキップした場合にもクロスフェードのルールを適用します"
 
 #: dialogs\dlgOptions\pnl_Streaming.html:25
 msgid "Cache remote content when streaming:"
 msgstr "ストリーミング時にリモートコンテンツをキャッシュ:"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
-#, fuzzy
-#| msgid "Image location"
 msgid "Scan locations"
-msgstr "画像の場所"
+msgstr "場所をスキャン"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:182
 msgid "Skip counter"
@@ -15066,11 +14583,11 @@ msgstr "書き込み完了後にメディアを取り出します"
 
 #: dialogs\dlgManageArtwork.html:17
 msgid "Move external images to tags"
-msgstr ""
+msgstr "外部画像をタグに移動"
 
 #: dialogs\dlgRemoveDuplicates.html:30
 msgid "Recommend which copy to keep, preferring (in priority order):"
-msgstr ""
+msgstr "残すコピーを次の優先順で推奨:"
 
 #: dialogs\dlgSupportedFormat.html:67
 msgid "Video format"
@@ -15078,25 +14595,20 @@ msgstr "動画形式"
 
 #: dialogs\dlgUpdateTags.html:11
 msgid "Remove existing tags and embedded artwork before updating"
-msgstr ""
+msgstr "更新前に既存のタグと埋め込みアートワークを削除する"
 
 #: dialogs\videoConvSettings.html:97
 msgid "Fit size exactly"
 msgstr "サイズにぴったり合わせる"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:14
-#, fuzzy
-#| msgid ""
-#| "If enabled, MediaMonkey will prompt you whether to delete the currently "
-#| "playing file from the system, since doing so will cause an interruption "
-#| "of playback."
 msgid ""
 "If enabled, MediaMonkey will prompt you whether to remove the currently "
 "playing file from the 'Playing' list, since doing so will cause an "
 "interruption of playback."
 msgstr ""
-"有効にすると、MediaMonkeyは現在再生中のファイルをシステムから削除するかどうか"
-"を確認します。削除すると再生が中断されます。"
+"有効にすると、再生中のファイルを「再生中」リストから取り除くかどうかを"
+"MediaMonkeyが確認します（取り除くと再生が中断されるため）。"
 
 #: dialogs\dlgOptions\pnl_General.html:50
 msgid "Temporary directory:"
@@ -15107,10 +14619,8 @@ msgid ".nfo files, Path and Filenames"
 msgstr ".nfoファイル、パスおよびファイル名"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Saves synced (timed) lyrics to the file's folder"
-msgstr "画像をファイルのフォルダーに保存"
+msgstr "同期（タイムスタンプ付き）歌詞をファイルのフォルダーに保存します"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:12
 msgid "Remove silence at the beginning / end of track"
@@ -15118,7 +14628,7 @@ msgstr "トラックの冒頭／末尾の無音を除去"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
 msgid "Avoids applying a second fade when the track already fades naturally"
-msgstr ""
+msgstr "トラックがもともとフェードアウトしている場合は、フェードを二重にかけません"
 
 #: dialogs\dlgWizard\pnlRegistration.html:5
 msgid ""
@@ -15155,10 +14665,8 @@ msgid "Selected Artist nodes"
 msgstr "選択したアーティストノード"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save synced lyrics to file folders"
-msgstr "画像をファイルのフォルダーに保存"
+msgstr "同期歌詞をファイルのフォルダーに保存"
 
 #: controls\serverConfig\content.html:9
 msgid "Show index for categories with many items"
@@ -15174,17 +14682,15 @@ msgstr "アンダースコアを削除"
 
 #: dialogs\dlgCollectionOptions.html:24
 msgid "This determines how content in the Collection is presented."
-msgstr ""
+msgstr "コレクション内のコンテンツの表示方法を指定します。"
 
 #: dialogs\dlgConvertFormat.html:46
 msgid "Add converted files to the library"
 msgstr "変換したファイルをライブラリに追加する"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64
-#, fuzzy
-#| msgid "Each Collection"
 msgid "each Collection"
-msgstr "各コレクション"
+msgstr "コレクションごと"
 
 #: dialogs\dlgOptions\pnl_General.html:10
 msgid "Include beta builds"
@@ -15242,7 +14748,7 @@ msgstr "最後に再生した日時"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26
 msgid "Set the current line start to the playback position (Alt+F8)"
-msgstr ""
+msgstr "現在の行の開始位置を再生位置に設定（Alt+F8）"
 
 #: dialogs\dlgWizard\pnlRegistration.html:9
 msgid "organize files automatically"
@@ -15253,16 +14759,12 @@ msgid "Fix quotes and apostrophes"
 msgstr "引用符とアポストロフィを修正"
 
 #: maincontent.html:61
-#, fuzzy
-#| msgid "Bottom panel"
 msgid "Bottom bar"
-msgstr "下部パネル"
+msgstr "下部バー"
 
 #: controls\barGraph.html:13
-#, fuzzy
-#| msgid "Last check:"
 msgid "Last week"
-msgstr "最終確認:"
+msgstr "過去1週間"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:39
 msgid ""
@@ -15286,20 +14788,16 @@ msgid "When the format is"
 msgstr "形式が次の場合:"
 
 #: dialogs\dlgMaintainLibrary.html:13
-#, fuzzy
-#| msgid "Save to tag"
 msgid "Save to"
-msgstr "タグに保存"
+msgstr "保存先"
 
 #: dialogs\dlgManageArtwork.html:15
 msgid "Move images between files and tags:"
-msgstr ""
+msgstr "画像をファイルとタグの間で移動:"
 
 #: dialogs\dlgManageArtwork.html:35
-#, fuzzy
-#| msgid "Configure..."
 msgid "Change..."
-msgstr "設定..."
+msgstr "変更..."
 
 #: dialogs\dlgRegisterGold.html:32
 msgid "If you don't have a license key, you can"
@@ -15360,6 +14858,8 @@ msgid ""
 "When enabled, numeric fields (Track #, Disc #) are displayed with leading "
 "zeros."
 msgstr ""
+"有効にすると、数値項目（トラック番号、ディスク番号）が先頭にゼロを付けて表示"
+"されます。"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:27
 msgid "Target volume for leveling tracks:"
@@ -15390,6 +14890,8 @@ msgid ""
 "Converts this image before saving it. This selection applies only to this "
 "Add cover operation."
 msgstr ""
+"保存する前にこの画像を変換します。この選択は今回の「カバーを追加」操作にのみ"
+"適用されます。"
 
 #: dialogs\dlgBurn.html:26
 msgid "Cache files from network"
@@ -15424,8 +14926,6 @@ msgid "Maximum cache size"
 msgstr "キャッシュの最大サイズ"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:3
-#, fuzzy
-#| msgid "Secure Party Mode with password:"
 msgid "Secure Party mode with password:"
 msgstr "パーティーモードをパスワードで保護:"
 
@@ -15446,6 +14946,8 @@ msgid ""
 "Converts newly added or changed images before saving them to tags or file "
 "folders."
 msgstr ""
+"新しく追加または変更された画像を、タグやファイルのフォルダーに保存する前に変"
+"換します。"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:36
 msgid "Lowercase common short words"
