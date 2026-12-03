@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 09:25\n"
-"PO-Revision-Date: 2026-09-11 03:54+0000\n"
-"Last-Translator: 大眼仔旭 <wcxu21@126.com>\n"
+"PO-Revision-Date: 2026-12-04 17:54+0000\n"
+"Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
+"bot@bots.noreply.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <http://"
 "translations.mediamonkey.com/projects/mediamonkey-5-x/application/zh_Hans/>\n"
 "Language: zh_Hans\n"
@@ -273,10 +274,8 @@ msgid "Close to tray"
 msgstr "关闭到托盘"
 
 #: actions.js:860
-#, fuzzy
-#| msgid "Switch to mini/micro player"
 msgid "Switch to MiniPlayer"
-msgstr "切换至迷你/微型播放器"
+msgstr "切换到迷你播放器"
 
 #: actions.js:900
 msgid "MiniPlayer"
@@ -287,10 +286,8 @@ msgid "Menu bar"
 msgstr "菜单栏"
 
 #: actions.js:931
-#, fuzzy
-#| msgid "Migration Wizard"
 msgid "Navigation bar"
-msgstr "迁移向导"
+msgstr "导航栏"
 
 #: actions.js:949 dialogs/dlgOptions.js:90
 msgid "Toolbar"
@@ -408,36 +405,30 @@ msgstr "组织文件(&Z)"
 
 #. whenLoaded promise is awaited directly in the dialog
 #: actions.js:1315
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Fill missing Album Artist"
-msgstr "专辑艺术家"
+msgstr "填充缺失的专辑艺术家"
 
 #: actions.js:1316
 msgid ""
 "Fills empty Album Artist fields from a unique existing Album Artist or a "
 "common track Artist."
-msgstr ""
+msgstr "根据已有的唯一专辑艺术家或曲目共同的艺术家，填充空白的专辑艺术家字段。"
 
 #: actions.js:1328
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Set compilation flag"
-msgstr "允许合辑"
+msgstr "设置合辑标记"
 
 #: actions.js:1329
 msgid "Sets 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "为所选曲目设置“属于合辑”。"
 
 #: actions.js:1341
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Clear compilation flag"
-msgstr "允许合辑"
+msgstr "清除合辑标记"
 
 #: actions.js:1342
 msgid "Clears 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "为所选曲目清除“属于合辑”。"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Measure the full content at the fixed CSS width, including the hidden warning.
@@ -459,21 +450,17 @@ msgid "&Clean ID3v1 and v2 tags"
 msgstr "清除 ID3v1/v2 标签(&C)"
 
 #: actions.js:1411
-#, fuzzy
-#| msgid "Remove image"
 msgid "&Remove tags"
-msgstr "移除图像"
+msgstr "移除标签(&R)"
 
 #: actions.js:1414
 msgid ""
 "Removes tags and embedded artwork while retaining metadata in the database."
-msgstr ""
+msgstr "移除标签和嵌入的专辑图片，同时保留数据库中的元数据。"
 
 #: actions.js:1428
-#, fuzzy
-#| msgid "Copy to"
 msgid "Copy tags"
-msgstr "复制到"
+msgstr "复制标签"
 
 #: actions.js:1428 actions.js:1472 helpers/autoTagFramework.js:299
 msgid "artwork"
@@ -483,19 +470,17 @@ msgstr "专辑封面"
 msgid ""
 "Copies metadata / artwork of a track so that it can be pasted into other "
 "tracks."
-msgstr ""
+msgstr "复制曲目的元数据/专辑图片，以便粘贴到其他曲目。"
 
 #: actions.js:1472
-#, fuzzy
-#| msgid "Update tags"
 msgid "Paste tags"
-msgstr "更新标签"
+msgstr "粘贴标签"
 
 #: actions.js:1475
 msgid ""
 "Pastes copied metadata / artwork into the selected tracks, exactly as it was "
 "in the source track."
-msgstr ""
+msgstr "将复制的元数据/专辑图片按源曲目中的原样粘贴到所选曲目。"
 
 #. A failed save must leave the controls and edited values available for retry.
 #: actions.js:1492 actions.js:1532 actions.js:3193 actions.js:8408
@@ -508,70 +493,56 @@ msgid "Error"
 msgstr "错误"
 
 #: actions.js:1521 dialogs/dlgManageArtwork.js:8
-#, fuzzy
-#| msgid "artwork"
 msgid "Manage artwork"
-msgstr "专辑封面"
+msgstr "管理专辑图片"
 
 #. Keep the original selection and finish each operation before starting the next.
 #: actions.js:1560
 msgid "Remove missing external artwork"
-msgstr ""
+msgstr "移除缺失的外部专辑图片"
 
 #: actions.js:1574
 msgid "Delete external artwork files if embedded artwork exists"
-msgstr ""
+msgstr "如果存在嵌入的专辑图片，则删除外部专辑图片文件"
 
 #: actions.js:1588
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Move Cover (front) to top"
-msgstr "封面（正面）"
+msgstr "将封面（正面）移到最前"
 
 #: actions.js:1602
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move embedded artwork to top"
-msgstr "转换专辑图片至"
+msgstr "将嵌入的专辑图片移到最前"
 
 #: actions.js:1616
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move external artwork to top"
-msgstr "转换专辑图片至"
+msgstr "将外部专辑图片移到最前"
 
 #: actions.js:1630
 msgid "Embed external artwork"
-msgstr ""
+msgstr "嵌入外部专辑图片"
 
 #: actions.js:1644
 msgid "Extract embedded artwork to file"
-msgstr ""
+msgstr "将嵌入的专辑图片提取到文件"
 
 #: actions.js:1658 dialogs/dlgConvertArtwork.js:8
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Convert artwork"
-msgstr "转换专辑图片至"
+msgstr "转换专辑图片"
 
 #: actions.js:1692
-#, fuzzy
-#| msgid "Rebuild database"
 msgid "Rebuild artwork cache"
-msgstr "重建数据库"
+msgstr "重建专辑图片缓存"
 
 #: actions.js:1706 dialogs/dlgPadNumbersWithZeros.js:8
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:39
 msgid "Pad numbers with leading zeros"
-msgstr ""
+msgstr "用前导零补齐数字"
 
 #: actions.js:1735
 msgid "Con&vert format"
 msgstr "转换格式(&V)"
 
 #: actions.js:1758 actions.js:1765
-#, fuzzy
-#| msgid "&Open URL or File"
 msgid "&Open URL or file"
 msgstr "打开 URL 或文件(&O)"
 
@@ -608,10 +579,8 @@ msgstr "文件添加/重新扫描到库中(&A)"
 
 #. #21447
 #: actions.js:1950
-#, fuzzy
-#| msgid "Open in Explorer"
 msgid "Open in Finder"
-msgstr "在资源管理器中打开"
+msgstr "在 Finder 中打开"
 
 #: actions.js:1950
 msgid "Open in Explorer"
@@ -629,48 +598,42 @@ msgstr "新建文件夹名称"
 #. Native details toggles bypass the layout notifications used by ListView.
 #: actions.js:1991 actions.js:1998 actions.js:2025 actions.js:2030
 #: dialogs/dlgRemoveDuplicates.js:216
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Manage duplicates"
-msgstr "移除重复"
+msgstr "管理重复项"
 
 #: actions.js:2021
 msgid ""
 "Duplicates can be detected based on metadata (Title, Artist, Album, Length), "
 "but more accurately based on audio hashes/fingerprints."
 msgstr ""
+"可以根据元数据（标题、艺术家、专辑、长度）检测重复项，但根据音频哈希/指纹检测"
+"更准确。"
 
 #: actions.js:2022
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "%d of the selected files are missing audio hashes"
-msgstr "更新数据库中的选定文件"
+msgstr "%d 个所选文件缺少音频哈希"
 
 #: actions.js:2023
 msgid "%d of the selected files are missing fingerprints"
-msgstr ""
+msgstr "所选文件中有 %d 个缺少指纹"
 
 #: actions.js:2024
 msgid ""
 "Would you like to manage duplicates even though hashes/fingerprints are "
 "missing?"
-msgstr ""
+msgstr "即使缺少哈希/指纹，您是否仍要管理重复项？"
 
 #: actions.js:2026
-#, fuzzy
-#| msgid "Analyze files for duplicates (takes extra time)"
 msgid "Analyze files (takes time)"
-msgstr "分析曲目是否存在副本 (需要额外时间)"
+msgstr "分析文件（耗时）"
 
 #: actions.js:2029
 msgid "Include fingerprints (slow)"
-msgstr ""
+msgstr "包括指纹（较慢）"
 
 #: actions.js:2030
-#, fuzzy
-#| msgid "Alert"
 msgid "Alert!"
-msgstr "警报"
+msgstr "警告！"
 
 #: actions.js:2072 controls/mediaTree.js:346
 msgid "Collapse the tree"
@@ -923,7 +886,7 @@ msgstr "全部"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Finder"
-msgstr ""
+msgstr "Finder"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Explorer"
@@ -1009,13 +972,13 @@ msgstr "清理 URL 缓存"
 #. default
 #: actions.js:2651 MediaMonkeyApp.pas:15794 dialogs\dlgMaintainLibrary.html:50
 msgid "Convert mapped drives to UNC paths"
-msgstr ""
+msgstr "将映射驱动器转换为 UNC 路径"
 
 #: actions.js:2654
 msgid ""
 "Converts mapped network drives to their UNC (Universal Naming Convention) "
 "equivalents"
-msgstr ""
+msgstr "将映射的网络驱动器转换为对应的 UNC（通用命名约定）路径"
 
 #. default
 #: actions.js:2664 dialogs/dlgMaintainLibrary.js:8
@@ -1023,25 +986,19 @@ msgid "Manage database"
 msgstr "管理数据库"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure you want to rebuild the database?"
-msgstr "您确定要删除"
+msgstr "您确定要重建数据库吗？"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "This will restore the database from a backup."
 msgid "This is only recommended if the database is corrupted."
-msgstr "这将从备份中恢复数据库。"
+msgstr "仅建议在数据库损坏时执行此操作。"
 
 #
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Maintenance can finish after the progress panel owner was cleaned up.
 #: actions.js:2719 dialogs\dlgMaintainLibrary.html:29
-#, fuzzy
-#| msgid "Backup"
 msgid "Back up now"
-msgstr "备份"
+msgstr "立即备份"
 
 #: actions.js:2725
 msgid "This will create a backup of the current database"
@@ -1072,11 +1029,11 @@ msgstr "从备份中恢复"
 msgid ""
 "Restoring a backup will replace your current database. MediaMonkey will "
 "restart when the restore is complete."
-msgstr ""
+msgstr "恢复备份将替换当前数据库。恢复完成后，MediaMonkey 将重新启动。"
 
 #: actions.js:2760
 msgid "Back up the current database before restoring"
-msgstr ""
+msgstr "恢复前备份当前数据库"
 
 #: actions.js:2770 Settings.pas:3525
 msgid "Restore FAILED!"
@@ -1134,10 +1091,8 @@ msgstr "新建播放列表(&Y)"
 
 #. navigationHandlers['playlist'].navigate(newplaylist); // navigation is intentionally disabled, so that user can D&D tracks from the current view to the new playlist (#12355)
 #: actions.js:3003
-#, fuzzy
-#| msgid "playlist"
 msgid "Edit playlist"
-msgstr "播放列表"
+msgstr "编辑播放列表"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. do not show in fullwindow mode
@@ -1300,11 +1255,9 @@ msgstr "帮助(&H)"
 
 #: actions.js:3333
 msgid "Forum"
-msgstr ""
+msgstr "论坛"
 
 #: actions.js:3345
-#, fuzzy
-#| msgid "Technical Support"
 msgid "Technical support"
 msgstr "技术支持"
 
@@ -1322,10 +1275,8 @@ msgid "Debug"
 msgstr "调试"
 
 #: actions.js:3389
-#, fuzzy
-#| msgid "Open file"
 msgid "Open"
-msgstr "打开文件"
+msgstr "打开"
 
 #: actions.js:3395
 msgid "Send logs"
@@ -1371,22 +1322,16 @@ msgstr "调整速度"
 
 #. Saving notifies the speed badge, which reads the live player values.
 #: actions.js:3572
-#, fuzzy
-#| msgid "Speed"
 msgid "Speed up"
-msgstr "速度"
+msgstr "加速"
 
 #: actions.js:3596
-#, fuzzy
-#| msgid "Move down"
 msgid "Slow down"
-msgstr "向下移动"
+msgstr "减速"
 
 #: actions.js:3620
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch up"
-msgstr "音调"
+msgstr "升高音调"
 
 #: actions.js:3632 actions.js:3656 dialogs/dlgSpeedPitch.js:28
 msgid "Adjust pitch"
@@ -1397,18 +1342,14 @@ msgid "semitones"
 msgstr "半音"
 
 #: actions.js:3644
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch down"
-msgstr "音调"
+msgstr "降低音调"
 
 #: actions.js:3668
 msgid "Reset speed/pitch"
-msgstr ""
+msgstr "重置速度/音调"
 
 #: actions.js:3709
-#, fuzzy
-#| msgid "&Rip Audio CD"
 msgid "&Rip audio CD"
 msgstr "翻录音频 CD(&R)"
 
@@ -1423,8 +1364,6 @@ msgid "Burn"
 msgstr "刻录"
 
 #: actions.js:3780 dialogs/dlgCDDBResult.js:8 CDDBUtils.pas:1035
-#, fuzzy
-#| msgid "Lookup Audio CD metadata"
 msgid "Lookup audio CD metadata"
 msgstr "查找音频 CD 元数据"
 
@@ -1676,10 +1615,8 @@ msgid "New tab"
 msgstr "新建选项卡"
 
 #: actions.js:4641
-#, fuzzy
-#| msgid "Close tab"
 msgid "Reopen closed tab"
-msgstr "关闭标签页"
+msgstr "重新打开已关闭的标签页"
 
 #. the initial refresh to hide the 'loading...' in case the players are loaded from the last time
 #. #22348: only new playlists need the editor opened by Send to
@@ -1724,10 +1661,8 @@ msgid "Playlist"
 msgstr "播放列表"
 
 #: actions.js:4825
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Playlist (export)"
-msgstr "播放列表格式"
+msgstr "播放列表（导出）"
 
 #. if not uninstalled
 #: actions.js:4838
@@ -1752,20 +1687,14 @@ msgid "Anal&yze volume"
 msgstr "分析音量(&Y)"
 
 #: actions.js:4919
-#, fuzzy
-#| msgid "&Level Track volume"
 msgid "&Level track volume"
-msgstr "电平音轨音量(&L)"
+msgstr "调平曲目音量(&L)"
 
 #: actions.js:4927
-#, fuzzy
-#| msgid ""
-#| "Leveling Track volume irreversibly modifies the track. Are you sure you "
-#| "want to level the volume of the selected Tracks?"
 msgid ""
 "Leveling track volume irreversibly modifies the track. Are you sure you want "
 "to level the volume of the selected tracks?"
-msgstr "调校轨道音量会不可逆地改变轨道。您确定要调校所选轨道的音量吗？"
+msgstr "调平曲目音量会永久修改曲目。您确定要调平所选曲目的音量吗？"
 
 #. @ts-ignore
 #: actions.js:4951
@@ -1786,10 +1715,8 @@ msgstr "查看筛选器"
 
 #. Include the current filter before switching to another one (#22371).
 #: actions.js:5005
-#, fuzzy
-#| msgid "View filter"
 msgid "New filter"
-msgstr "查看筛选器"
+msgstr "新建筛选器"
 
 #. "Any text"
 #: actions.js:5070 QueryManage.pas:3000 QueryManage.pas:3004 ResStrings.pas:552
@@ -1805,7 +1732,7 @@ msgstr "高级搜索"
 #. so that it is right most to the includeSubfolders action (with iconPriority 10)
 #: actions.js:5154 actions.js:5194 controls\mainTabContent.html:3
 msgid "Left sidebar"
-msgstr ""
+msgstr "左侧边栏"
 
 #: actions.js:5215 layouts/Touch/actions_add.js:7
 #: controls\mainTabContent.html:4
@@ -1814,7 +1741,7 @@ msgstr "媒体树状结构"
 
 #: actions.js:5300 actions.js:5329 maincontent.html:49
 msgid "Right sidebar"
-msgstr ""
+msgstr "右侧边栏"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. standard lyrics
@@ -1883,16 +1810,12 @@ msgstr "刷新"
 
 #. @ts-ignore
 #: actions.js:5576
-#, fuzzy
-#| msgid "New AutoPlay&list"
 msgid "Refresh AutoPlaylist"
-msgstr "新建自动播放列表(&L)"
+msgstr "刷新自动播放列表"
 
 #: actions.js:5599 dialogs/dlgOptions.js:16
-#, fuzzy
-#| msgid "Party Mode"
 msgid "Party mode"
-msgstr "聚会模式"
+msgstr "派对模式"
 
 #. is listened e.g. by Player component to update player controls disabled state
 #: actions.js:5660
@@ -2062,10 +1985,8 @@ msgid "Extra large"
 msgstr "超大"
 
 #: actions.js:6337 viewHandlers.js:4098 controls\playlistHeader.html:8
-#, fuzzy
-#| msgid "Save new order"
 msgid "Play in order"
-msgstr "保存新建顺序"
+msgstr "按顺序播放"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. adds shuffle menu commands to button context menu
@@ -2142,10 +2063,8 @@ msgstr "编辑标签"
 
 #. some items placed by scripts here
 #: actions.js:7420 MediaMonkeyApp.pas:7646
-#, fuzzy
-#| msgid "Album Comment"
 msgid "Album metadata"
-msgstr "专辑备注"
+msgstr "专辑元数据"
 
 #: actions.js:7471
 msgid "&Tools"
@@ -2162,21 +2081,21 @@ msgstr "获得 MediaMonkey Gold"
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:7931
 msgid "Check Local Network access"
-msgstr ""
+msgstr "检查本地网络访问权限"
 
 #. relevant System Settings panel instead.
 #: actions.js:7937
 msgid "The Local Network settings panel could not be opened."
-msgstr ""
+msgstr "无法打开“本地网络”设置面板。"
 
 #: actions.js:7943
 msgid "AirPlay speakers"
-msgstr ""
+msgstr "AirPlay 扬声器"
 
 #. discovery and multi-speaker grouping.
 #: actions.js:7951
 msgid "The AirPlay route picker could not be opened. See the log for details."
-msgstr ""
+msgstr "无法打开 AirPlay 输出选择器。有关详细信息，请查看日志。"
 
 #. assume always called with this = action
 #. In OSX network connections are done using Finder
@@ -2201,28 +2120,22 @@ msgstr "未找到音轨"
 msgid ""
 "%d selected tracks were skipped because Album Artist could not be determined "
 "unambiguously."
-msgstr ""
+msgstr "由于无法明确确定专辑艺术家，已跳过 %d 首所选曲目。"
 
 #: actions.js:8445
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to remove the %s tag(s) from the selected files "
-#| "(file properties will not be removed from the Library)?"
 msgid ""
 "This will remove all tags from the selected files (file properties will not "
 "be removed from the Library)."
-msgstr "您确定要从选定的文件中删除 %s 标签吗（文件属性不会从库中删除）？"
+msgstr "此操作将从所选文件中移除所有标签（文件属性不会从媒体库中移除）。"
 
 #: actions.js:8445 dialogs/dlgWizard/pnlScan.js:160
 msgid "Are you sure you want to proceed?"
 msgstr "您确定要继续吗？"
 
 #: actions.js:8448
-#, fuzzy
-#| msgid "Are you sure you want to remove %d selected items?"
 msgid ""
 "Are you sure you want to run the artwork operation on %d selected files?"
-msgstr "你确定要移除 %d 个所选的项目吗？"
+msgstr "您确定要对 %d 个所选文件执行专辑图片操作吗？"
 
 #: actions.js:8451
 msgid ""
@@ -2243,27 +2156,25 @@ msgstr "请重新启动 MediaMonkey 以完成安装。"
 #. Store the persisted name, including .zip, rather than the addon's ID.
 #: mminit.js:1994
 msgid "The skin could not be loaded. MediaMonkey started in Safe mode."
-msgstr ""
+msgstr "无法加载皮肤。MediaMonkey 已以安全模式启动。"
 
 #: mminit.js:1995
 msgid "The skin could not be loaded. A working skin has been restored."
-msgstr ""
+msgstr "无法加载皮肤。已恢复可用的皮肤。"
 
 #: mminit.js:2003
 msgid "The skin could not be updated. The previous appearance has been kept."
-msgstr ""
+msgstr "无法更新皮肤。已保留之前的外观。"
 
 #. Keep the recovery marker until a successful start; never restart in a loop.
 #: mminit.js:2013
 msgid "The skin could not be loaded even in Safe mode."
-msgstr ""
+msgstr "即使在安全模式下也无法加载皮肤。"
 
 #. CSS is already usable. A disk/cache failure must not change skins.
 #: mminit.js:2303
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The skin was loaded, but its cache could not be saved."
-msgstr "无法设置布局。"
+msgstr "皮肤已加载，但无法保存其缓存。"
 
 #. add remaining disabled stars
 #. LS: previsouly was as 'var utils = app.utils' in templateFormats.js
@@ -2466,10 +2377,8 @@ msgstr "搜索中"
 #: templates.js:752 controls/artWindow.js:1674 controls/artWindow.js:2591
 #: controls/artWindow.js:2859 DBStructure.pas:673
 #: dialogs\dlgTrackProperties\tabLyrics.html:7
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Synced lyrics"
-msgstr "保存歌词"
+msgstr "同步歌词"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Prefer an unsaved synced result to plain lyrics, just as Preview does.
@@ -2482,8 +2391,6 @@ msgid "Lookup"
 msgstr "查找"
 
 #: templates.js:1001 controls/artWindow.js:2606
-#, fuzzy
-#| msgid "sync"
 msgid "synced"
 msgstr "同步"
 
@@ -2534,10 +2441,8 @@ msgstr "长度"
 #. to keep data loaded
 #: templates.js:3494 DatabaseManage.pas:5129 MediaMonkeyApp.pas:5908
 #: MediaMonkeyApp.pas:13674
-#, fuzzy
-#| msgid "Auto-conversion rule"
 msgid "Artwork conversion failed"
-msgstr "自动转换规则"
+msgstr "专辑图片转换失败"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. row node items used e.g. when showing sub-containers + items in "List view" mode (e.g. playlists, folders)
@@ -2556,18 +2461,16 @@ msgid "kbps"
 msgstr "kbps"
 
 #: templates.js:3889 controls/seriesViewHeader.js:70
-#, fuzzy
-#| msgid "Casting"
 msgid "Cast"
-msgstr "投射"
+msgstr "演员表"
 
 #: templates.js:3906 templates.js:3920
 msgid "Less"
-msgstr ""
+msgstr "收起"
 
 #: templates.js:3906 templates.js:3920
 msgid "More"
-msgstr ""
+msgstr "更多"
 
 #. no image
 #: templates.js:3946 templates.js:4766
@@ -2576,22 +2479,16 @@ msgid "Season"
 msgstr "季节"
 
 #: templates.js:3948 dialogs/dlgTrackProperties/tabArtwork.js:36
-#, fuzzy
-#| msgid "Episodes"
 msgid "Episode"
-msgstr "剧集"
+msgstr "单集"
 
 #: templates.js:3971
-#, fuzzy
-#| msgid "Criteria"
 msgid "Writer"
-msgstr "标准"
+msgstr "编剧"
 
 #: templates.js:3973 controls/seriesViewHeader.js:738
-#, fuzzy
-#| msgid "Audio"
 msgid "Studio"
-msgstr "音频"
+msgstr "制片公司"
 
 #: templates.js:3974 viewHandlers.js:7854 controls/publisherViewHeader.js:353
 #: controls/seriesViewHeader.js:741
@@ -2604,8 +2501,6 @@ msgstr "乡村"
 #: controls/trackListView.js:1384 helpers/trackDetails.js:79
 #: helpers/views.js:157 DBStructure.pas:673 MaskHelper.pas:3299
 #: MaskHelper.pas:4091 dialogs\dlgTrackProperties\tabDetails.html:14
-#, fuzzy
-#| msgid "Language(s)"
 msgid "Language"
 msgstr "语言"
 
@@ -2634,10 +2529,8 @@ msgid "fps"
 msgstr "fps"
 
 #: templates.js:4094
-#, fuzzy
-#| msgid "Loading"
 msgid "Loading..."
-msgstr "加载中"
+msgstr "正在加载..."
 
 #: templates.js:4769
 msgid "Disc"
@@ -2663,6 +2556,8 @@ msgid ""
 "Sorting the 'Playing' list or a playlist doesn't modify the play order. Use "
 "'Save new order' to update the play order."
 msgstr ""
+"对“正在播放”列表或播放列表排序不会更改播放顺序。请使用“保存新建顺序”来更新播"
+"放顺序。"
 
 #: uitools.js:1424 viewHandlers.js:431 Devices.pas:12058
 #: dialogs\dlgScanResults.html:10
@@ -2676,15 +2571,11 @@ msgstr "%s 已安装成功。"
 
 #. reload whole skin
 #: uitools.js:1612
-#, fuzzy
-#| msgid "Please restart MediaMonkey to finish the installation."
 msgid "Please restart MediaMonkey to apply the changes."
-msgstr "请重新启动 MediaMonkey 以完成安装。"
+msgstr "请重新启动 MediaMonkey 以应用更改。"
 
 #. we are entering party mode
 #: uitools.js:1941
-#, fuzzy
-#| msgid "Exit Party Mode"
 msgid "Exit Party mode"
 msgstr "退出派对模式"
 
@@ -2738,25 +2629,23 @@ msgstr "网站链接："
 
 #: uitools.js:3403
 msgid "Please enter a valid website URL (http:// or https://)."
-msgstr ""
+msgstr "请输入有效的网站 URL（http:// 或 https://）。"
 
 #: uitools.js:3408
 msgid "The website could not be found. Check the address and try again."
-msgstr ""
+msgstr "找不到该网站。请检查地址后重试。"
 
 #. Leave canceled navigations, subframes, local UI and video players alone.
 #: uitools.js:3409 dialogs/dlgInputText.js:27 HTMLWindow.pas:3411
 #: HTMLWindow.pas:3413
 msgid "Unable to open website"
-msgstr ""
+msgstr "无法打开网站"
 
 #: uitools.js:3411
-#, fuzzy
-#| msgid "There is a problem with your internet connection."
 msgid ""
 "The website could not be reached. Check the address and your internet "
 "connection."
-msgstr "您的互联网连接有问题。"
+msgstr "无法访问该网站。请检查地址和您的互联网连接。"
 
 #. if (app.dialogs.openedWindowsCount() > 1) { // reloading can always terminate some processes (even when all other windows are closed (e.g. media sync and all processes from JS code)
 #: uitools.js:3501
@@ -2852,16 +2741,12 @@ msgstr "列表（按内容）"
 
 #. Use the same collection scope for the count and analysis (#17227).
 #: viewHandlers.js:427
-#, fuzzy
-#| msgid ""
-#| "%d tracks in your library have not been analyzed for redundancy. Would "
-#| "you like to analyze them now (this takes a fair amount of time)?"
 msgid ""
 "%d tracks in this Collection have not been analyzed for redundancy. Would "
 "you like to analyze them now (this takes a fair amount of time)?"
 msgstr ""
-"您的音乐库中有 %d 个曲目尚未进行冗余分析。您是否要立即分析它们（这需要相当长"
-"的时间）？"
+"此收藏中有 %d 首曲目尚未进行冗余分析。您是否要立即分析（这需要相当长的时间）"
+"？"
 
 #: viewHandlers.js:428
 msgid ""
@@ -2947,16 +2832,12 @@ msgid "Genres"
 msgstr "风格"
 
 #: viewHandlers.js:703 viewHandlers.js:705 viewHandlers.js:1359
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Album details"
-msgstr "专辑艺术家"
+msgstr "专辑详细信息"
 
 #: viewHandlers.js:710 viewHandlers.js:712
-#, fuzzy
-#| msgid "Series/Title"
 msgid "Series details"
-msgstr "系列/标题"
+msgstr "系列详细信息"
 
 #: viewHandlers.js:716
 msgid "Media Nodes"
@@ -2979,20 +2860,16 @@ msgid "In progress"
 msgstr "进行中"
 
 #: viewHandlers.js:736 controls\tvCollectionView.html:3
-#, fuzzy
-#| msgid "Continue"
 msgid "Continue watching"
-msgstr "继续"
+msgstr "继续观看"
 
 #: viewHandlers.js:740 controls\videoCollectionView.html:10
 msgid "Recently watched"
 msgstr "最近观看"
 
 #: viewHandlers.js:744 controls\tvCollectionView.html:17
-#, fuzzy
-#| msgid "Recently watched"
 msgid "Recently added (unwatched)"
-msgstr "最近观看"
+msgstr "最近添加（未观看）"
 
 #: viewHandlers.js:748
 msgid "Column filter"
@@ -3041,37 +2918,31 @@ msgstr "选项卡视图"
 
 #: viewHandlers.js:1369
 msgid "Graphs"
-msgstr ""
+msgstr "图表"
 
 #: viewHandlers.js:1376 controls/coolGraphView.js:398
 msgid "Listening clock"
-msgstr ""
+msgstr "收听时钟"
 
 #: viewHandlers.js:1380 controls/coolGraphView.js:231
 msgid "Music played by decade"
-msgstr ""
+msgstr "按年代统计的音乐播放"
 
 #: viewHandlers.js:1384 controls/coolGraphView.js:323
-#, fuzzy
-#| msgid "Weekly"
 msgid "Weekly plays"
-msgstr "每周"
+msgstr "每周播放"
 
 #: viewHandlers.js:1388 controls/coolGraphView.js:162
-#, fuzzy
-#| msgid "Top %d Genres"
 msgid "Top 5 genres"
-msgstr "排名前 %d 的流派"
+msgstr "排名前 5 的流派"
 
 #: viewHandlers.js:1392 controls/coolGraphView.js:521
 msgid "Listening trends"
-msgstr ""
+msgstr "收听趋势"
 
 #: viewHandlers.js:1396 controls/coolGraphView.js:448
-#, fuzzy
-#| msgid "Top %d Artists"
 msgid "Top 5 artists"
-msgstr "排名前 %d 位的艺术家"
+msgstr "排名前 5 位的艺术家"
 
 #. UI.onlineartistlist.controlClass.oneRow = true;
 #. synchro so set as fast as possible
@@ -3122,14 +2993,12 @@ msgstr "移除(&R)"
 
 #. LS: use copy (so that the original array in the handler is preserved)
 #: viewHandlers.js:3724
-#, fuzzy
-#| msgid "Open Link in New Tab"
 msgid "Open in new tab"
-msgstr "在新标签页中打开链接"
+msgstr "在新标签页中打开"
 
 #: viewHandlers.js:3726
 msgid "click"
-msgstr ""
+msgstr "单击"
 
 #. removes the device profile from database
 #. cannot edit/add release of unknown album
@@ -3188,17 +3057,12 @@ msgid "Do you really want to copy '%s'?"
 msgstr "你真的想复制“%s”吗？"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid "Do you really want to copy '%s'?"
 msgid "Do you really want to copy the selected folders?"
-msgstr "你真的想复制“%s”吗？"
+msgstr "您确实要复制所选的文件夹吗？"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to move the selected folders to the recycle bin?"
 msgid "Do you really want to move the selected folders?"
-msgstr "您确定要将所选的文件夹移动到回收站吗？"
+msgstr "您确实要移动所选的文件夹吗？"
 
 #: viewHandlers.js:5035
 msgid "Copy Library content only"
@@ -3275,10 +3139,8 @@ msgid "Are you sure you want to move the folder \"%s\" to the recycle bin?"
 msgstr "你确定要将文件夹“%s”移动到回收站吗？"
 
 #: viewHandlers.js:5804
-#, fuzzy
-#| msgid "Image location"
 msgid "Saved network location"
-msgstr "图像位置"
+msgstr "已保存的网络位置"
 
 #. ignore late results so a retry cannot be overwritten by the old load.
 #. for a detected server. Do not tell the user that the device does not exist.
@@ -3567,19 +3429,17 @@ msgstr "初始键"
 #: MaskHelper.pas:3287 ResStrings.pas:460 ResStrings.pas:532
 #: dialogs\dlgTrackProperties\tabDetails.html:43
 msgid "Energy"
-msgstr ""
+msgstr "能量"
 
 #: viewHandlers.js:8359 dblistutils.pas:2604
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent Albums"
-msgstr "不一致的专辑图像"
+msgstr "不一致的专辑"
 
 #: viewHandlers.js:8362
 msgid ""
 "Albums possibly split across different Album Artists, or albums with "
 "inconsistent compilation flags."
-msgstr ""
+msgstr "可能被拆分到不同专辑艺术家下的专辑，或合辑标记不一致的专辑。"
 
 #. #19480
 #: viewHandlers.js:8447
@@ -3604,10 +3464,12 @@ msgid ""
 "preferred location, image order, format, or maximum resolution in Options > "
 "Tags & Playlists."
 msgstr ""
+"同一专辑中各曲目的专辑图片不一致，或与“选项 > 标签和播放列表”中设置的首选位置"
+"、图像顺序、格式或最大分辨率不符。"
 
 #: viewHandlers.js:8466
 msgid "Synced (timed) lyrics variant is not present."
-msgstr ""
+msgstr "缺少同步（带时间轴）歌词版本。"
 
 #: viewHandlers.js:8469
 msgid "Files have been deleted or moved."
@@ -3686,19 +3548,15 @@ msgstr "收藏"
 msgid ""
 "This addon cannot be disabled or uninstalled because it is currently "
 "providing core functionality."
-msgstr ""
+msgstr "此插件当前提供核心功能，因此无法禁用或卸载。"
 
 #: controls/addonListView.js:112
-#, fuzzy
-#| msgid "Install"
 msgid "Uninstall"
-msgstr "安装"
+msgstr "卸载"
 
 #: controls/addonListView.js:120
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "安装"
+msgstr "安装时间"
 
 #: controls/addonListView.js:132 controls/buttons.js:505
 msgid "Install"
@@ -3715,17 +3573,17 @@ msgstr "正在安装更新"
 
 #: controls/albumIssuesHeader.js:18
 msgid "These settings apply to Inconsistent Albums and its album nodes."
-msgstr ""
+msgstr "这些设置适用于“不一致的专辑”及其专辑节点。"
 
 #: controls/albumIssuesHeader.js:30
 msgid "Match album year"
-msgstr ""
+msgstr "匹配专辑年份"
 
 #: controls/albumIssuesHeader.js:31
 msgid ""
 "Require the same album year when looking for albums split across different "
 "Album Artists."
-msgstr ""
+msgstr "查找拆分到不同专辑艺术家下的专辑时，要求专辑年份相同。"
 
 #. to allow pasting artwork
 #. So that this div can be drawn above a scrollbar
@@ -3904,10 +3762,8 @@ msgstr "下载错误"
 
 #. MusicBrainz data type
 #: controls/artistViewHeader.js:22
-#, fuzzy
-#| msgid "Website link:"
 msgid "Website"
-msgstr "网站链接："
+msgstr "网站"
 
 #. so it always take this control for actions
 #: controls/artistViewHeader.js:387 controls/publisherViewHeader.js:194
@@ -3984,10 +3840,8 @@ msgstr "允许编辑"
 #. to refresh also the layout (for the newly found lyrics)
 #: controls/artWindow.js:1730 controls/artWindow.js:1746
 #: controls/artWindow.js:2601 controls/lyricsWindow.js:97
-#, fuzzy
-#| msgid "Lyrics not found"
 msgid "Synced lyrics not found"
-msgstr "未找到歌词"
+msgstr "未找到同步歌词"
 
 #. search link is present only if searching artwork in album a not on web (when searchMissingArtwork is false)
 #. artwork was not loaded - file was already deleted or artwork removed from tag outside MM5, or file with artwork overwritten
@@ -4015,10 +3869,8 @@ msgstr "已选择"
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. csFile
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:21
-#, fuzzy
-#| msgid "Fade to"
 msgid "Use for"
-msgstr "淡出淡入到"
+msgstr "用于"
 
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:25
 msgid "Image type"
@@ -4027,19 +3879,15 @@ msgstr "图片类型"
 #. #17514
 #: controls/artworkList.js:286
 msgid "Move external image(s) to tag"
-msgstr ""
+msgstr "将外部图像移动到标签"
 
 #: controls/artworkList.js:295
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Move tagged image(s) to file"
-msgstr "将图像保存到文件夹"
+msgstr "将标签中的图像移动到文件"
 
 #: controls/artworkList.js:307
-#, fuzzy
-#| msgid "Con&vert format"
 msgid "Convert to preferred format"
-msgstr "转换格式(&V)"
+msgstr "转换为首选格式"
 
 #. needed, otherwise load event is not called sometimes
 #. source
@@ -4085,10 +3933,8 @@ msgid "Artwork (original)"
 msgstr "艺术（原始）"
 
 #: controls/backgroundImage.js:246 dialogs/dlgManageArtistImages.js:732
-#, fuzzy
-#| msgid "artist image"
 msgid "Manage artist images"
-msgstr "艺术家图像"
+msgstr "管理艺术家图片"
 
 #. #16618
 #: controls/backgroundImage.js:283 controls/buttons.js:429
@@ -4098,10 +3944,8 @@ msgid "Ignore"
 msgstr "忽略"
 
 #: controls/backgroundImage.js:299 dialogs\dlgManageArtistImages.html:24
-#, fuzzy
-#| msgid "Open file"
 msgid "Open folder"
-msgstr "打开文件"
+msgstr "打开文件夹"
 
 #
 #. this.typeActions = [this.showArtistsAction, this.showAlbumAction];
@@ -4112,7 +3956,7 @@ msgstr "背景图像"
 #: controls/barGraph.js:58 controls/clockGraph.js:74
 #: controls/coolGraphView.js:195 controls/coolGraphView.js:483
 msgid "No data"
-msgstr ""
+msgstr "无数据"
 
 #. Tooltip functions
 #: controls/barGraph.js:65 controls/statusbar.js:156 controls/statusbar.js:163
@@ -4122,10 +3966,8 @@ msgid "file"
 msgstr "文件"
 
 #: controls/baseVis.js:296
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Show synced lyrics"
-msgstr "保存歌词"
+msgstr "显示同步歌词"
 
 #. F10 - toggle automatic preset change
 #: controls/baseVis.js:645 controls/baseVis.js:646
@@ -4236,13 +4078,11 @@ msgstr "自动转换"
 
 #: controls/clockGraph.js:78
 msgid "AM"
-msgstr ""
+msgstr "上午"
 
 #: controls/clockGraph.js:78
-#, fuzzy
-#| msgid "BPM"
 msgid "PM"
-msgstr "BPM"
+msgstr "下午"
 
 #: controls/clockGraph.js:89 controls/columnGraph.js:84
 #: controls/coolGraphView.js:182 controls/coolGraphView.js:183
@@ -4253,85 +4093,73 @@ msgstr "BPM"
 #: controls/coolGraphView.js:471 controls/coolGraphView.js:472
 #: controls/coolGraphView.js:473 controls/coolGraphView.js:475
 #: controls/coolGraphView.js:483 controls/coolGraphView.js:484
-#, fuzzy
-#| msgid "playlist"
 msgid "plays"
-msgstr "播放列表"
+msgstr "次播放"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Mono"
 msgid "Mon"
-msgstr "单声道"
+msgstr "周一"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "iTunes"
 msgid "Tue"
-msgstr "iTunes"
+msgstr "周二"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Web"
 msgid "Wed"
-msgstr "因特网"
+msgstr "周三"
 
 #: controls/columnGraph.js:40
 msgid "Thu"
-msgstr ""
+msgstr "周四"
 
 #: controls/columnGraph.js:40
 msgid "Fri"
-msgstr ""
+msgstr "周五"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Status"
 msgid "Sat"
-msgstr "状态"
+msgstr "周六"
 
 #: controls/columnGraph.js:40
 msgid "Sun"
-msgstr ""
+msgstr "周日"
 
 #: controls/columnGraph.js:41
 msgid "Monday"
-msgstr ""
+msgstr "星期一"
 
 #: controls/columnGraph.js:41
 msgid "Tuesday"
-msgstr ""
+msgstr "星期二"
 
 #: controls/columnGraph.js:41
 msgid "Wednesday"
-msgstr ""
+msgstr "星期三"
 
 #: controls/columnGraph.js:41
 msgid "Thursday"
-msgstr ""
+msgstr "星期四"
 
 #: controls/columnGraph.js:41
 msgid "Friday"
-msgstr ""
+msgstr "星期五"
 
 #: controls/columnGraph.js:41
 msgid "Saturday"
-msgstr ""
+msgstr "星期六"
 
 #: controls/columnGraph.js:41
 msgid "Sunday"
-msgstr ""
+msgstr "星期日"
 
 #. Tooltip functions
 #: controls/columnGraph.js:84
 msgid "This year"
-msgstr ""
+msgstr "今年"
 
 #: controls/columnGraph.js:84 controls\barGraph.html:11
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last year"
-msgstr "上一次播放"
+msgstr "去年"
 
 #. get parent listview
 #. Explicit edits also sort protected lists, just like a header click.
@@ -4382,30 +4210,22 @@ msgstr "在 Chrome 中打开开发者工具"
 
 #
 #: controls/coolGraphView.js:180 controls/coolGraphView.js:194
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played genres"
-msgstr "播放最多的 (50)"
+msgstr "播放最多的流派"
 
 #
 #: controls/coolGraphView.js:467 controls/coolGraphView.js:482
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played artists"
-msgstr "播放最多的 (50)"
+msgstr "播放最多的艺术家"
 
 #: controls/coolGraphView.js:534
-#, fuzzy
-#| msgid "Last access"
 msgid "Last active days"
-msgstr "上次访问"
+msgstr "最近的活跃日"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:153
-#, fuzzy
-#| msgid "playlist"
 msgid "play"
-msgstr "播放列表"
+msgstr "次播放"
 
 #. so that is not used for another dataSource meanwhile (or destroyed)
 #: controls/deviceConfig.js:65
@@ -4418,10 +4238,8 @@ msgstr "您想应用这些更改吗？"
 
 #. this.loadTab(key, true /*reload*/ );
 #: controls/deviceConfig.js:246
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not save the sync profile."
-msgstr "无法设置所需的速度"
+msgstr "无法保存同步配置文件。"
 
 #: controls/deviceConfig.js:301 controls/deviceConfig.js:306
 #: dialogs/dlgMigrateWizard.js:80 helpers/mediaSync.js:3432 ResStrings.pas:564
@@ -4581,11 +4399,11 @@ msgstr "空的"
 #. this happened in crash log A14AD65E, why?
 #: controls/editors.js:662
 msgid "Read-only"
-msgstr ""
+msgstr "只读"
 
 #: controls/editors.js:663
 msgid "Ctrl+Enter to apply, Esc to cancel"
-msgstr ""
+msgstr "按 Ctrl+Enter 应用，按 Esc 取消"
 
 #: controls/equalizer.js:111 MediaMonkeyApp.pas:13131 MediaMonkeyApp.pas:13133
 #: MusicUtils.pas:963 controls\autoConvertConfig.html:11
@@ -4622,16 +4440,12 @@ msgid "Balance:"
 msgstr "余额："
 
 #: controls/feedlistview.js:22
-#, fuzzy
-#| msgid "Unsubscribe"
 msgid "Subscribe"
-msgstr "取消订阅"
+msgstr "订阅"
 
 #: controls/feedlistview.js:33
-#, fuzzy
-#| msgid "Are you sure you want to unsubscribe"
 msgid "Are you sure you want to subscribe to %d podcast feeds?"
-msgstr "您是否确定要取消订阅"
+msgstr "您确定要订阅 %d 个播客订阅源吗？"
 
 #: controls/feedlistview.js:83
 msgid "feed"
@@ -4709,11 +4523,11 @@ msgstr "关闭右侧的标签页"
 
 #: controls/maintabs.js:78 controls/maintabs.js:274
 msgid "Tabs"
-msgstr ""
+msgstr "标签页"
 
 #: controls/maintabs.js:324
 msgid "Tab"
-msgstr ""
+msgstr "标签页"
 
 #: controls/maskEditWizard.js:70
 msgid "Main directory:"
@@ -4760,10 +4574,8 @@ msgstr "浏览内容时聚焦树节点"
 
 #. do not notify about focus of this LV
 #: controls/menuToggleButton.js:26 controls/menuToggleButton.js:27
-#, fuzzy
-#| msgid "Choose fields"
 msgid "Choose view"
-msgstr "选择字段"
+msgstr "选择视图"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. data.subViews = oldPreset.subViews;
@@ -4833,10 +4645,8 @@ msgstr "可视"
 
 #. to hide mutual exclusive sub-view before showing our sub-view
 #: controls/multiview.js:350
-#, fuzzy
-#| msgid "Elements"
 msgid "Sub-elements"
-msgstr "元素"
+msgstr "子元素"
 
 #: controls/multiview.js:363 helpers/views.js:573
 #: dialogs\dlgAutoConvertRule.html:39
@@ -4910,22 +4720,16 @@ msgid "Choose layout"
 msgstr "选择布局"
 
 #: controls/partialDateEdit.js:80 QueryManage.pas:4446 QueryManage.pas:4455
-#, fuzzy
-#| msgid "Monthly"
 msgid "Month"
-msgstr "每月"
+msgstr "月"
 
 #: controls/partialDateEdit.js:81 QueryManage.pas:4464 QueryManage.pas:4473
-#, fuzzy
-#| msgid "Daily"
 msgid "Day"
-msgstr "每天"
+msgstr "日"
 
 #: controls/partialDateEdit.js:120 dialogs/dlgManageArtistImages.js:293
-#, fuzzy
-#| msgid "&Clear"
 msgid "Clear"
-msgstr "清除(&C)"
+msgstr "清除"
 
 #. 401769 = 31.12.2999 23:59:59
 #. 401769 = 31.12.2999 23:59:59
@@ -4941,14 +4745,10 @@ msgstr "当前"
 
 #: controls/partialDateEdit.js:548 controls/partialDateEdit.js:554
 #: dialogs/dlgTrackProperties.js:1743 dialogs/dlgOptions/pnl_Appearance.js:25
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Invalid date"
-msgstr "无效插件！"
+msgstr "无效日期"
 
 #: controls/pieGraph.js:163 Scripts/vis_artwork/vis_artwork.js:105
-#, fuzzy
-#| msgid "Totals"
 msgid "Total"
 msgstr "总计"
 
@@ -5092,16 +4892,12 @@ msgid "Type"
 msgstr "类型"
 
 #: controls/publisherViewHeader.js:355
-#, fuzzy
-#| msgid "Label"
 msgid "Label code"
-msgstr "标签"
+msgstr "厂牌代码"
 
 #: controls/publisherViewHeader.js:358
-#, fuzzy
-#| msgid "Activate"
 msgid "Active"
-msgstr "激活"
+msgstr "活跃时期"
 
 #: controls/publisherViewHeader.js:516 dialogs/dlgSearchImage.js:201
 msgid "image"
@@ -5244,10 +5040,8 @@ msgid "Random album"
 msgstr "随机专辑"
 
 #: controls/searchEditor.js:936
-#, fuzzy
-#| msgid "Refresh"
 msgid "%s to refresh"
-msgstr "刷新"
+msgstr "按 %s 刷新"
 
 #: controls/searchEditor.js:942 dialogs/dlgEditView.js:492
 msgid "A..Z"
@@ -5258,10 +5052,8 @@ msgid "Z..A"
 msgstr "Z..A"
 
 #: controls/searchEditor.js:959 controls/searchEditor.js:988
-#, fuzzy
-#| msgid "Random album (auto-refresh)"
 msgid "Random (auto-refresh)"
-msgstr "随机专辑（自动刷新）"
+msgstr "随机（自动刷新）"
 
 #. set loaded flag
 #. show results immediatelly
@@ -5297,26 +5089,20 @@ msgid "episode"
 msgstr "集"
 
 #: controls/seriesViewHeader.js:646
-#, fuzzy
-#| msgid "Library"
 msgid "in Library"
-msgstr "媒体库"
+msgstr "在媒体库中"
 
 #: controls/seriesViewHeader.js:744
-#, fuzzy
-#| msgid "File length"
 msgid "Episode length"
-msgstr "文件长度"
+msgstr "单集时长"
 
 #: controls/seriesViewHeader.js:795
-#, fuzzy
-#| msgid "Edit series in TVDB"
 msgid "Open series on TVDB"
-msgstr "在 TVDB 中编辑系列"
+msgstr "在 TVDB 上打开系列"
 
 #: controls/seriesViewHeader.js:798
 msgid "Open series on IMDb"
-msgstr ""
+msgstr "在 IMDb 上打开系列"
 
 #. load values:
 #: controls/serverConfig.js:80
@@ -5353,13 +5139,11 @@ msgstr "已选择 %d 个，共 %d 个"
 #. The toast animation changes bottom; position it inside a fixed host.
 #: controls/toastMessage.js:346
 msgid "MediaMonkey is not your default media player"
-msgstr ""
+msgstr "MediaMonkey 不是您的默认媒体播放器"
 
 #: controls/toastMessage.js:349
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Set as default"
-msgstr "重置为默认值"
+msgstr "设为默认"
 
 #. save as recently used
 #: controls/tracklistFilter.js:381
@@ -5434,10 +5218,8 @@ msgstr "组群"
 #: controls/trackListView.js:162 MaskHelper.pas:3300 MaskHelper.pas:3932
 #: MaskHelper.pas:4092 QueryManage.pas:5229
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "Subtitles"
 msgid "Subtitle"
-msgstr "字幕"
+msgstr "副标题"
 
 #: controls/trackListView.js:229 MaskHelper.pas:3272 ResStrings.pas:471
 #: ResStrings.pas:529
@@ -5550,10 +5332,8 @@ msgstr "扩展"
 
 #. this field should not be used for whole album, specific for each track
 #: controls/trackListView.js:1022 MaskHelper.pas:4090 ResStrings.pas:466
-#, fuzzy
-#| msgid "File Format"
 msgid "File created"
-msgstr "文件格式"
+msgstr "文件创建时间"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. this field should not be used for whole album, specific for each track
@@ -5622,10 +5402,8 @@ msgstr "原始歌词"
 #: controls/trackListView.js:1405 dialogs/dlgAutotag.js:2414
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:215 DBStructure.pas:673
 #: MaskHelper.pas:3301 QueryManage.pas:5209
-#, fuzzy
-#| msgid "Confirmation"
 msgid "Compilation"
-msgstr "确认"
+msgstr "合辑"
 
 #: controls/trackListView.js:1429 MaskHelper.pas:3302 MaskHelper.pas:3720
 #: MaskHelper.pas:4039 QueryManage.pas:5228 ResStrings.pas:499
@@ -5974,16 +5752,12 @@ msgid "Image download failed"
 msgstr "图像下载失败"
 
 #: dialogs/dlgArtworkDetail.js:190
-#, fuzzy
-#| msgid "Previous file"
 msgid "Previous page"
-msgstr "上一个文件"
+msgstr "上一页"
 
 #: dialogs/dlgArtworkDetail.js:192
-#, fuzzy
-#| msgid "Next file"
 msgid "Next page"
-msgstr "下一个文件"
+msgstr "下一页"
 
 #: dialogs/dlgAutoConvertRule.js:89 FormatsManage.pas:4789
 #: FormatsManage.pas:4823 FormatsManage.pas:4879 controls\searchEditor.html:12
@@ -6068,7 +5842,7 @@ msgstr "自动标记"
 msgid ""
 "No metadata source is enabled. Please enable a suitable metadata source for "
 "%s."
-msgstr ""
+msgstr "未启用任何元数据来源。请为 %s 启用合适的元数据来源。"
 
 #: dialogs/dlgAutotag.js:205 dialogs/dlgAutotag.js:225 DBStructure.pas:883
 #: DBStructure.pas:1747
@@ -6089,10 +5863,8 @@ msgid "Save"
 msgstr "保存"
 
 #: dialogs/dlgAutotag.js:504 dialogs\dlgAutotag.html:20
-#, fuzzy
-#| msgid "Tag & Continue"
 msgid "Save & Continue"
-msgstr "标记并继续"
+msgstr "保存并继续"
 
 #: dialogs/dlgAutotag.js:520
 msgid "Tracks %d to %d of %d"
@@ -6196,10 +5968,8 @@ msgid "Visible if content exists"
 msgstr "内容存在时可见"
 
 #: dialogs/dlgCollectionOptions.js:94
-#, fuzzy
-#| msgid "Fixed"
 msgid "Mixed"
-msgstr "固定"
+msgstr "混合"
 
 #: dialogs/dlgCollectionOptions.js:94 GlobVars.pas:2131
 msgid "Classical Music"
@@ -6342,10 +6112,8 @@ msgstr "同步设置"
 
 #. grouped summary column rendered by templates.groupTotalTimeFunc.
 #: dialogs/dlgEditView.js:424
-#, fuzzy
-#| msgid "Total Files"
 msgid "Total time"
-msgstr "文件总数"
+msgstr "总时长"
 
 #: dialogs/dlgEditView.js:747 dialogs/dlgOptions/pnl_VSTEffects.js:345
 #: dialogs\dlgOptions\pnl_LayoutToolbar.html:8
@@ -6358,22 +6126,18 @@ msgstr "已显示"
 
 #. Translate scope and View names as separate labels, with the scope first.
 #: dialogs/dlgEditView.js:799
-#, fuzzy
-#| msgid "Save to: %s"
 msgid "Applies to: %s"
-msgstr "保存到：%s"
+msgstr "适用于：%s"
 
 #: dialogs/dlgEditView.js:800
-#, fuzzy
-#| msgid "Views"
 msgid "Views: %s"
-msgstr "视图"
+msgstr "视图：%s"
 
 #: dialogs/dlgEditView.js:806
 msgid ""
 "Sorting is applied temporarily, and only affects display order (not play "
 "order) for this view."
-msgstr ""
+msgstr "排序仅临时应用，且只影响此视图的显示顺序（不影响播放顺序）。"
 
 #: dialogs/dlgEditView.js:1277
 msgid "Everywhere"
@@ -6397,10 +6161,8 @@ msgid "Get more addons"
 msgstr "获取更多插件"
 
 #: dialogs/dlgExtensions.js:14
-#, fuzzy
-#| msgid "Web"
 msgid "web"
-msgstr "因特网"
+msgstr "网页"
 
 #: dialogs/dlgExtensions.js:29
 msgid "Find more addons"
@@ -6464,10 +6226,8 @@ msgid "Monthly"
 msgstr "每月"
 
 #: dialogs/dlgManageArtistImages.js:483 dialogs/dlgManageArtistImages.js:734
-#, fuzzy
-#| msgid "Ignore"
 msgid "Ignored"
-msgstr "忽略"
+msgstr "已忽略"
 
 #: dialogs/dlgManageArtistImages.js:491 dialogs/dlgManageArtistImages.js:596
 #: QueryManage.pas:4830
@@ -6476,10 +6236,8 @@ msgstr "本地"
 
 #: dialogs/dlgManageArtistImages.js:691 dialogs/dlgManageArtistImages.js:793
 #: dialogs/dlgTrackProperties/tabArtwork.js:76
-#, fuzzy
-#| msgid "Registration failed"
 msgid "The operation failed."
-msgstr "注册失败"
+msgstr "操作失败。"
 
 #: dialogs/dlgManageViews.js:17 helpers/views.js:574
 msgid "Manage views"
@@ -6753,10 +6511,8 @@ msgid "Install Now"
 msgstr "现在安装"
 
 #: dialogs/dlgNewVersion.js:58
-#, fuzzy
-#| msgid "GPU Info"
 msgid "Info"
-msgstr "GPU 信息"
+msgstr "信息"
 
 #: dialogs/dlgOptions.js:8
 msgid "Hotkeys"
@@ -6826,7 +6582,7 @@ msgstr "操作系统集成"
 
 #: dialogs/dlgOptions.js:151
 msgid "VST3 Effects"
-msgstr ""
+msgstr "VST3 效果"
 
 #: dialogs/dlgPodcastSubscription.js:55
 msgid "Please enter the Podcast's title and URL to subscribe."
@@ -6851,16 +6607,16 @@ msgstr "注册 MediaMonkey Gold"
 
 #: dialogs/dlgRemoveDuplicates.js:232
 msgid "Duplicates: %d group found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "重复项：找到 %d 组，已选择 %d/%d 个重复项进行删除"
 
 #: dialogs/dlgRemoveDuplicates.js:233
 msgid "Duplicates: %d groups found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "重复项：找到 %d 组，已选择 %d/%d 个重复项进行删除"
 
 #. any (OR)
 #: dialogs/dlgRemoveDuplicates.js:266
 msgid "Metadata similarity"
-msgstr ""
+msgstr "元数据相似度"
 
 #: dialogs/dlgRemoveDuplicates.js:328 dialogs/dlgRemoveDuplicates.js:617
 #: dialogs/dlgSupportedFormat.js:9 controls\autoConvertConfig.html:20
@@ -6868,21 +6624,17 @@ msgid "Set formats"
 msgstr "设置格式"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs\dlgRemoveDuplicates.html:51
-#, fuzzy
-#| msgid "Image location"
 msgid "Set locations"
-msgstr "图像位置"
+msgstr "设置位置"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs/dlgRemoveDuplicates.js:428
 #: dialogs/dlgRemoveDuplicates.js:617
 msgid "Order"
-msgstr ""
+msgstr "顺序"
 
 #: dialogs/dlgRemoveDuplicates.js:428 dialogs\dlgRemoveDuplicates.html:39
-#, fuzzy
-#| msgid "Output quality"
 msgid "Set quality"
-msgstr "输出质量"
+msgstr "设置品质"
 
 #: dialogs/dlgScanResults.js:8
 msgid "Scan results"
@@ -6954,14 +6706,12 @@ msgid "File types"
 msgstr "文件类型"
 
 #: dialogs/dlgSelectLocations.js:162
-#, fuzzy
-#| msgid "Select an Action"
 msgid "Select locations"
-msgstr "选择一个动作"
+msgstr "选择位置"
 
 #: dialogs/dlgSelectLocations.js:170 dialogs\dlgSelectLocations.html:14
 msgid "Add..."
-msgstr ""
+msgstr "添加..."
 
 #: dialogs/dlgSelectPlaylist.js:4 dialogs\dlgSelectPlaylist.html:10
 msgid "Select playlist"
@@ -7004,10 +6754,8 @@ msgid "Sleep timer can be used only with Gold!"
 msgstr "睡眠定时器只能与 Gold 一起使用！"
 
 #: dialogs/dlgSupportedFormat.js:15 dialogs/dlgSupportedFormat.js:20
-#, fuzzy
-#| msgid "Incompatible"
 msgid "Compatible"
-msgstr "不兼容"
+msgstr "兼容"
 
 #: dialogs/dlgSupportedFormats.js:9
 msgid "Compatible media formats"
@@ -7055,13 +6803,11 @@ msgstr "详细信息"
 msgid ""
 "Selected files contain multiple different values. Edits will replace the "
 "value for all files."
-msgstr ""
+msgstr "所选文件包含多个不同的值。编辑后将替换所有文件的该值。"
 
 #: dialogs/dlgTrackProperties.js:548
-#, fuzzy
-#| msgid "Multiple Artist Albums"
 msgid "Multiple values"
-msgstr "群星合辑"
+msgstr "多个值"
 
 #. track needs conversion
 #. e.g. online/cloud tracks that failed to download
@@ -7082,27 +6828,23 @@ msgid "File Properties"
 msgstr "文件属性"
 
 #: dialogs/dlgUpdateTags.js:12
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "Update tags in %d selected files to match the Library."
-msgstr "更新数据库中的选定文件"
+msgstr "更新 %d 个所选文件中的标签，使其与媒体库一致。"
 
 #: dialogs/dlgUpdateTags.js:13
 msgid ""
 "This will remove existing tags from the selected files, then rewrite "
 "metadata and artwork using current settings."
-msgstr ""
+msgstr "此操作将移除所选文件中的现有标签，然后使用当前设置重新写入元数据和专辑图片。"
 
 #: dialogs/dlgUpdateTags.js:13
 msgid "Information not stored in the Library may be lost."
-msgstr ""
+msgstr "未存储在媒体库中的信息可能会丢失。"
 
 #. Keep the warning's space reserved so toggling does not resize the dialog.
 #: dialogs/dlgUpdateTags.js:21
-#, fuzzy
-#| msgid "Remove &duplicates"
 msgid "Remove & rewrite"
-msgstr "移除重复项(&D)"
+msgstr "移除并重写"
 
 #: dialogs/dlgUpdateTags.js:21 dialogs\dlgMovedFiles.html:38
 msgid "Update"
@@ -7139,16 +6881,14 @@ msgstr "正在打开数据库"
 
 #. Menu callbacks can run in the popup window's native context.
 #: dialogs/miniPlayer.js:26
-#, fuzzy
-#| msgid "Always retain the"
 msgid "Always on top"
-msgstr "始终保留"
+msgstr "总在最前"
 
 #: dialogs/dlgOptions/pnl_Appearance.js:7
 #: dialogs/dlgOptions/pnl_Appearance.js:34
 #: dialogs\dlgOptions\pnl_Appearance.html:37
 msgid "System"
-msgstr ""
+msgstr "系统"
 
 #: dialogs/dlgOptions/pnl_AutoOrganize.js:12
 msgid "Automatically organize files (during scans or edits)"
@@ -7386,10 +7126,8 @@ msgstr "删除收藏"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:64
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:65
-#, fuzzy
-#| msgid "To automatically update tags, please upgrade to MediaMonkey Gold!"
 msgid "To automatically save metadata, please upgrade to MediaMonkey Gold!"
-msgstr "要自动更新标签，请升级到 MediaMonkey Gold！"
+msgstr "要自动保存元数据，请升级到 MediaMonkey Gold！"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:129
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:39
@@ -7398,10 +7136,8 @@ msgstr "歌词来源"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:144
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:44
-#, fuzzy
-#| msgid "Lyrics sources"
 msgid "Synced lyrics sources"
-msgstr "歌词来源"
+msgstr "同步歌词来源"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:158
 msgid "Auto-tag metadata sources"
@@ -7412,10 +7148,8 @@ msgid "Album Summary"
 msgstr "专辑摘要"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:301
-#, fuzzy
-#| msgid "Tags to look up"
 msgid "Fields to look up"
-msgstr "要查找的标签"
+msgstr "要查找的字段"
 
 #. #20905
 #: dialogs/dlgOptions/pnl_OSIntegration.js:15 FileAssoc.pas:839
@@ -7469,16 +7203,12 @@ msgid "Unsupported by %s."
 msgstr "不受 %s 支持。"
 
 #: dialogs/dlgOptions/pnl_Player.js:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "System default"
-msgstr "重置为默认值"
+msgstr "系统默认"
 
 #: dialogs/dlgOptions/pnl_Player.js:16
-#, fuzzy
-#| msgid "Available"
 msgid "Unavailable"
-msgstr "可用"
+msgstr "不可用"
 
 #: dialogs/dlgOptions/pnl_Search.js:9
 msgid "When typing in a view:"
@@ -7538,56 +7268,50 @@ msgstr "自动在后台进程中分析曲目音量"
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:8
 msgid "32-bit"
-msgstr ""
+msgstr "32 位"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:7
 msgid "64-bit"
-msgstr ""
+msgstr "64 位"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Included in playback chain"
-msgstr ""
+msgstr "已加入播放效果链"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Excluded from playback chain"
-msgstr ""
+msgstr "已从播放效果链中排除"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:349
-#, fuzzy
-#| msgid "Check"
 msgid "Checking"
-msgstr "检查"
+msgstr "正在检查"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:351
 msgid "Missing"
-msgstr ""
+msgstr "缺失"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:355
-#, fuzzy
-#| msgid "Metadata"
 msgid "Metadata only"
-msgstr "元数据"
+msgstr "仅元数据"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:358
 msgid ""
 "This plug-in is no longer available. Use Rescan to remove it from the "
 "catalog."
-msgstr ""
+msgstr "此插件已不可用。请使用“重新扫描”将其从目录中移除。"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:360
 msgid "Checking plug-in availability"
-msgstr ""
+msgstr "正在检查插件是否可用"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:362
-#, fuzzy
-#| msgid "Plug-in %s could not be opened."
 msgid "Plug-in availability could not be determined"
-msgstr "插件 %s 无法被打开."
+msgstr "无法确定插件是否可用"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:364
 msgid "This entry has metadata only and cannot participate in playback."
-msgstr ""
+msgstr "此条目仅含元数据，无法用于播放。"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:574 helpers/mediaSync.js:826
 #: helpers/mediaSync.js:3357
@@ -7595,112 +7319,90 @@ msgid "Scanning"
 msgstr "扫描中"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:617
-#, fuzzy
-#| msgid "Image location"
 msgid "VST3 scan locations"
-msgstr "图像位置"
+msgstr "VST3 扫描位置"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:618
-#, fuzzy
-#| msgid "Scan the following locations for media: "
 msgid "Scan these locations for VST3 effects:"
-msgstr "扫描以下位置以获取媒体： "
+msgstr "在以下位置扫描 VST3 效果："
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:718
 msgid "Vendor"
-msgstr ""
+msgstr "厂商"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "faster"
 msgid "Poster"
-msgstr "更快"
+msgstr "海报"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Backup"
 msgid "Backdrop"
-msgstr "备份"
+msgstr "背景图"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Dinner"
 msgid "Banner"
-msgstr "晚餐"
+msgstr "横幅"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Logout"
 msgid "Logo"
-msgstr "注销"
+msgstr "徽标"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Save thumbnail"
 msgid "Thumbnail"
-msgstr "保存缩略图"
+msgstr "缩略图"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "&Clear"
 msgid "ClearArt"
-msgstr "清除(&C)"
+msgstr "ClearArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
 msgid "KeyArt"
-msgstr ""
+msgstr "KeyArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
-#, fuzzy
-#| msgid "Disc"
 msgid "DiscArt"
-msgstr "唱片"
+msgstr "DiscArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:36
 msgid "Movie"
-msgstr ""
+msgstr "电影"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:50
 msgid "Landscape"
-msgstr ""
+msgstr "横版图"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:96
-#, fuzzy
-#| msgid "Standard read"
 msgid "Standard artwork"
-msgstr "标准读取"
+msgstr "标准封面"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:110
 msgid ""
 "This image format is not supported for external video artwork. Convert it to "
 "JPG or PNG."
-msgstr ""
+msgstr "此图像格式不支持用作外部视频封面。请将其转换为 JPG 或 PNG。"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:124
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The converted artwork could not be saved."
-msgstr "无法设置布局。"
+msgstr "无法保存转换后的封面。"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:139
 msgid "This artwork can be used by other videos in the same series or season."
-msgstr ""
+msgstr "同一系列或同一季中的其他视频可能也在使用此封面。"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:166
 msgid ""
 "This artwork file will be deleted when the changes are saved. Do you want to "
 "proceed?"
-msgstr ""
+msgstr "保存更改时将删除此封面文件。您要继续吗？"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:193
 msgid "Change the role and standard filename of this artwork?"
-msgstr ""
+msgstr "是否更改此封面的用途和标准文件名？"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:215
 msgid "This artwork file is already listed."
-msgstr ""
+msgstr "此封面文件已在列表中。"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:631
 msgid ""
@@ -7786,14 +7488,12 @@ msgid "period"
 msgstr "时期"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:383
-#, fuzzy
-#| msgid "Playlist name"
 msgid "Invalid tag name."
-msgstr "播放列表名称"
+msgstr "无效的标签名称。"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:388
 msgid "Invalid CUESHEET."
-msgstr ""
+msgstr "无效的 CUESHEET。"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:716
 msgid "Tag name"
@@ -7806,7 +7506,7 @@ msgstr "标签名称"
 #: dialogs/dlgTrackProperties/tabCustom.js:810
 #: dialogs/dlgTrackProperties/tabCustom.js:1074
 msgid "CUESHEET cannot be edited for more than one physical file at a time."
-msgstr ""
+msgstr "无法同时为多个物理文件编辑 CUESHEET。"
 
 #. do not save
 #: dialogs/dlgTrackProperties/tabCustom.js:782
@@ -7816,19 +7516,17 @@ msgstr "标签值"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:787
 msgid "The native FLAC CUESHEET is read-only."
-msgstr ""
+msgstr "FLAC 原生 CUESHEET 为只读。"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:866
-#, fuzzy
-#| msgid "Tag name"
 msgid "Raw name"
-msgstr "标签名称"
+msgstr "原始名称"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:969
 msgid ""
 "Removing CUESHEET will remove the track segmentation after the source is "
 "reloaded."
-msgstr ""
+msgstr "移除 CUESHEET 后，重新加载源文件时将移除曲目分段。"
 
 #: dialogs/dlgTrackProperties/tabDetails.js:116
 #: dialogs/dlgTrackProperties/tabDetails.js:118 helpers/mediaSync.js:2894
@@ -7841,10 +7539,8 @@ msgid "Not calculated"
 msgstr "未计算"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:277
-#, fuzzy
-#| msgid "Search results"
 msgid "Search canceled"
-msgstr "搜索结果"
+msgstr "已取消搜索"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:296
 #: dialogs/dlgTrackProperties/tabLyrics.js:302
@@ -7885,80 +7581,70 @@ msgstr "不显示信息"
 
 #. Settle every path, but only the current request may publish or clear the cache.
 #: helpers/albumIssues.js:2
-#, fuzzy
-#| msgid "Albums - compilation"
 msgid "Album Artist / compilation inconsistencies"
-msgstr "专辑 - 合辑"
+msgstr "专辑艺术家/合辑不一致"
 
 #: helpers/albumIssues.js:2
 msgid ""
 "Albums possibly split across different Album Artists, or with compilation "
 "flag set on only some tracks."
-msgstr ""
+msgstr "可能分散在不同专辑艺术家下的专辑，或仅部分曲目设置了合辑标记的专辑。"
 
 #: helpers/albumIssues.js:3
-#, fuzzy
-#| msgid "Collapse albums"
 msgid "Ungrouped albums"
-msgstr "折叠专辑"
+msgstr "未分组的专辑"
 
 #: helpers/albumIssues.js:3
 msgid "One album name split across different Album Artists."
-msgstr ""
+msgstr "同一专辑名称分散在不同的专辑艺术家下。"
 
 #: helpers/albumIssues.js:4
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent compilation flags"
-msgstr "不一致的专辑图像"
+msgstr "合辑标记不一致"
 
 #: helpers/albumIssues.js:4
 msgid "Albums with compilation flag set on some tracks but not others."
-msgstr ""
+msgstr "仅部分曲目设置了合辑标记的专辑。"
 
 #: helpers/albumIssues.js:5
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Missing Album Artist"
-msgstr "专辑艺术家"
+msgstr "缺少专辑艺术家"
 
 #: helpers/albumIssues.js:5
 msgid "Tracks with an album name and no Album Artist."
-msgstr ""
+msgstr "有专辑名称但没有专辑艺术家的曲目。"
 
 #: helpers/albumIssues.js:6
 msgid "Various Artists without compilation flag"
-msgstr ""
+msgstr "群星但未设置合辑标记"
 
 #: helpers/albumIssues.js:6 helpers/albumIssues.js:318
 msgid ""
 "Tracks with Album Artist set to Various Artists and compilation flag not set."
-msgstr ""
+msgstr "专辑艺术家为“群星”但未设置合辑标记的曲目。"
 
 #. The last consumer releases listeners, pending work and the cached native list.
 #. Observe once per generation, including when only the track view uses it.
 #: helpers/albumIssues.js:101 helpers/albumIssues.js:120 dblistutils.pas:2471
 msgid "Album detection did not complete."
-msgstr ""
+msgstr "专辑检测未完成。"
 
 #. also reloads the focused tree node and can overlap these two loads.
 #: helpers/albumIssues.js:314
 msgid "Possible album split across different Album Artists."
-msgstr ""
+msgstr "专辑可能分散在不同的专辑艺术家下。"
 
 #: helpers/albumIssues.js:316
 msgid "Compilation flag is set on %d of %d tracks."
-msgstr ""
+msgstr "%d 首曲目（共 %d 首）已设置合辑标记。"
 
 #: helpers/albumIssues.js:320
 msgid "Album Artist is missing on %d of %d tracks."
-msgstr ""
+msgstr "%d 首曲目（共 %d 首）缺少专辑艺术家。"
 
 #: helpers/albumIssues.js:324
-#, fuzzy
-#| msgid "Album Artists"
 msgid "Album Artist \"%s\": %d tracks."
-msgstr "专辑艺术家"
+msgstr "专辑艺术家“%s”：%d 首曲目。"
 
 #: helpers/artistDataSource.js:18
 msgid "artist info"
@@ -8269,40 +7955,38 @@ msgid ""
 "will be added separately from the original library entries. To preserve "
 "those entries, use Media Properties or Locate moved/missing files instead."
 msgstr ""
+"是否将当前连接在 %s 的驱动器作为新位置进行监视？其文件将与原有媒体库条目分开"
+"添加。若要保留这些条目，请改用“媒体属性”或“定位已移动/丢失的文件”。"
 
 #: helpers/monitoringMedia.js:40
 msgid "The drive changed or is unavailable. Monitoring remains paused."
-msgstr ""
+msgstr "驱动器已更改或不可用。监视仍处于暂停状态。"
 
 #: helpers/monitoringMedia.js:47
 msgid "Monitored media at %s is missing. Monitoring is paused."
-msgstr ""
+msgstr "%s 处受监视的媒体丢失。监视已暂停。"
 
 #: helpers/monitoringMedia.js:49
 msgid ""
 "A different drive is connected at %s. Monitoring is paused to protect your "
 "existing library."
-msgstr ""
+msgstr "%s 处连接了另一个驱动器。为保护您现有的媒体库，监视已暂停。"
 
 #: helpers/monitoringMedia.js:51
 msgid "The library media for %s could not be identified. Monitoring is paused."
-msgstr ""
+msgstr "无法识别 %s 的媒体库介质。监视已暂停。"
 
 #: helpers/monitoringMedia.js:54
 msgid "Monitor this drive as a new location"
-msgstr ""
+msgstr "将此驱动器作为新位置进行监视"
 
 #: helpers/monitoringMedia.js:59
-#, fuzzy
-#| msgid "Image location"
 msgid "Check locations"
-msgstr "图像位置"
+msgstr "检查位置"
 
 #: helpers/publisherDataSource.js:97
-#, fuzzy
-#| msgid "publisher"
 msgid "publisher info"
-msgstr "发行者"
+msgstr "发行者信息"
 
 #: helpers/searchCommon.js:380
 msgid "Pairing"
@@ -8325,58 +8009,44 @@ msgid ""
 msgstr "您选择的颜色组合会导致文本无法阅读。请选择其他颜色组合。"
 
 #: helpers/views.js:145
-#, fuzzy
-#| msgid "Lyricist"
 msgid "Lyricists"
-msgstr "歌词"
+msgstr "作词者"
 
 #: helpers/views.js:146
-#, fuzzy
-#| msgid "Screenwriter"
 msgid "Screenwriters"
 msgstr "编剧"
 
 #: helpers/views.js:154
 msgid "Decades"
-msgstr ""
+msgstr "年代"
 
 #: helpers/views.js:162 dialogs\dlgChooseFields.html:10
 msgid "File type"
 msgstr "文件类型"
 
 #: helpers/views.js:166
-#, fuzzy
-#| msgid "all episodes"
 msgid "all nodes"
-msgstr "所有单曲"
+msgstr "所有节点"
 
 #: helpers/views.js:167 helpers/views.js:168
-#, fuzzy
-#| msgid "File list"
 msgid "This list"
-msgstr "文件列表"
+msgstr "此列表"
 
 #: helpers/views.js:170
 msgid "Wherever this custom view is used"
-msgstr ""
+msgstr "使用此自定义视图的所有位置"
 
 #: helpers/views.js:172 dialogs\dlgOptions\pnl_Appearance.html:62
-#, fuzzy
-#| msgid "From other applications..."
 msgid "the entire application"
-msgstr "来自其他应用程序..."
+msgstr "整个应用程序"
 
 #: helpers/views.js:174 dialogs\dlgOptions\pnl_Appearance.html:63
-#, fuzzy
-#| msgid "All Collections"
 msgid "all Collections"
-msgstr "所有系列"
+msgstr "所有收藏"
 
 #: helpers/views.js:176
-#, fuzzy
-#| msgid "Configure Collections and nodes"
 msgid "the Collection: %s > all nodes"
-msgstr "配置收藏和节点"
+msgstr "收藏：%s > 所有节点"
 
 #. prepare innerplayer object
 #: helpers/views.js:182 Scripts/youtube/controls/youtubeWindow.js:463
@@ -8385,13 +8055,11 @@ msgstr "搜索结果"
 
 #: helpers/waveformData.js:669
 msgid "Preview: The audio device is unavailable. It may be in exclusive use."
-msgstr ""
+msgstr "预览：音频设备不可用，可能正被独占使用。"
 
 #: helpers/waveformData.js:670
-#, fuzzy
-#| msgid "Level playback volume"
 msgid "Preview playback failed."
-msgstr "调整播放音量"
+msgstr "预览播放失败。"
 
 #: Scripts/artAndDetailsLayout/controls/artWindow_add.js:6
 msgid "Side by side"
@@ -8422,22 +8090,16 @@ msgid "Select tracks to be updated"
 msgstr "选择要更新的曲目"
 
 #: Scripts/export/actions_add.js:9
-#, fuzzy
-#| msgid "Country"
 msgid "Count"
-msgstr "乡村"
+msgstr "数量"
 
 #: Scripts/export/actions_add.js:75
-#, fuzzy
-#| msgid "is not accessible"
 msgid "File is not accessible for writing"
-msgstr "不可存取的"
+msgstr "文件无法写入"
 
 #: Scripts/export/actions_add.js:76
-#, fuzzy
-#| msgid "portable"
 msgid "Export failed"
-msgstr "便携式"
+msgstr "导出失败"
 
 #: Scripts/export/actions_add.js:151 Scripts/export/actions_add.js:171
 #: Scripts/export/actions_add.js:183
@@ -8484,14 +8146,12 @@ msgid "Select where to export all M3U files"
 msgstr "选择导出所有 M3U 文件的位置"
 
 #: Scripts/exportPlaylists/actions_add.js:60
-#, fuzzy
-#| msgid "Image search"
 msgid "Save hierarchy"
-msgstr "图像搜索"
+msgstr "保存层级结构"
 
 #: Scripts/exportPlaylists/actions_add.js:61
 msgid "Saves child playlists in subfolders"
-msgstr ""
+msgstr "将子播放列表保存在子文件夹中"
 
 #: Scripts/exportPodcasts/actions_add.js:2
 msgid "Export subscribed podcasts"
@@ -8662,10 +8322,8 @@ msgstr "同步根目录"
 #: Scripts/undockControls/actions_add.js:105
 #: Scripts/undockControls/actions_add.js:145
 #: Scripts/undockControls/controls/nowPlayingView_add.js:29
-#, fuzzy
-#| msgid "&Undo"
 msgid "Undock"
-msgstr "撤销(&U)"
+msgstr "取消停靠"
 
 #: Scripts/vis_artwork/vis_artwork.js:32 MediaMonkeyApp.pas:15233
 #: dialogs\dlgConvertFormat.html:31
@@ -8679,56 +8337,44 @@ msgid "Background"
 msgstr "背景"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "artwork"
 msgid "Blurred artwork"
-msgstr "专辑封面"
+msgstr "模糊专辑图片"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Artwork only"
 msgid "Artwork colors"
-msgstr "仅艺术作品"
+msgstr "专辑图片颜色"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
 msgid "Solid color"
-msgstr ""
+msgstr "纯色"
 
 #: Scripts/vis_artwork/vis_artwork.js:93
 msgid "Fill area (crop artwork)"
-msgstr ""
+msgstr "填充区域（裁剪专辑图片）"
 
 #: Scripts/vis_artwork/vis_artwork.js:95
-#, fuzzy
-#| msgid "In progress"
 msgid "Show progress"
-msgstr "进行中"
+msgstr "显示播放进度"
 
 #: Scripts/vis_artwork/vis_artwork.js:103
-#, fuzzy
-#| msgid "Collapse"
 msgid "Elapsed"
-msgstr "折叠"
+msgstr "已播放时间"
 
 #: Scripts/vis_artwork/vis_artwork.js:104
-#, fuzzy
-#| msgid "Remaining time"
 msgid "Remaining"
 msgstr "剩余时间"
 
 #: Scripts/vis_goom/vis_goom.js:158
 msgid "Goom engine render failed"
-msgstr ""
+msgstr "Goom 引擎渲染失败"
 
 #: Scripts/vis_goom/vis_goom.js:381
 msgid "Goom engine failed to initialize"
-msgstr ""
+msgstr "Goom 引擎初始化失败"
 
 #: Scripts/vis_goom/dialogs/dlgGoomConfig.js:15
-#, fuzzy
-#| msgid "&Visualization"
 msgid "Goom visualization"
-msgstr "可视化(&V)"
+msgstr "Goom 可视化"
 
 #: Scripts/vis_milkshake/vis_milkshake.js:142
 msgid "Milkshake requires Hardware Acceleration to be enabled"
@@ -8773,7 +8419,7 @@ msgstr "所有流派"
 #. This is a special case, the file isn't part of the filesystem, but can be downloaded from device using one of our device plug-ins
 #: AutoOrganize.pas:1455 MediaManage.pas:3250
 msgid "Some external video metadata files could not be moved along with %s."
-msgstr ""
+msgstr "部分外部视频元数据文件未能随 %s 一起移动。"
 
 #: AutoOrganize.pas:1590
 msgid "All Collections"
@@ -8785,15 +8431,13 @@ msgstr "所有播放列表"
 
 #. No queue, file or metadata lock is held while building/showing the log.
 #: BackgroundStuff.pas:230
-#, fuzzy
-#| msgid "There was a problem downloading the following file(s):"
 msgid "There was a problem updating tags for the following files:"
-msgstr "下载以下文件时出现问题："
+msgstr "更新以下文件的标签时出现问题："
 
 #. Translation and exception handling must run outside the admission lock.
 #: BackgroundStuff.pas:345
 msgid "The application is closing. Changes were not saved."
-msgstr ""
+msgstr "应用程序正在关闭。更改未保存。"
 
 #: BackgroundStuff.pas:1424
 msgid "%d files to be tagged"
@@ -8805,7 +8449,7 @@ msgstr "待标记的 %d 个文件"
 msgid ""
 "Metadata changes were requested while closing. Closing was canceled; please "
 "save your changes again."
-msgstr ""
+msgstr "关闭期间请求了元数据更改。已取消关闭，请重新保存您的更改。"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. The transaction is still owned by another task.
@@ -8817,19 +8461,19 @@ msgstr "丢弃更改"
 msgid ""
 "The library database could not be saved. Closing was canceled; changes "
 "remain queued."
-msgstr ""
+msgstr "无法保存媒体库数据库。已取消关闭，更改仍在队列中等待。"
 
 #. Missing consent must preserve the queued changes.
 #: BaseApp.pas:9161
 msgid ""
 "Some tag changes could not be saved to the files. Retry, or ignore them and "
 "close?"
-msgstr ""
+msgstr "部分标签更改无法保存到文件。要重试，还是忽略这些更改并关闭？"
 
 #. Discard is reachable only through the explicit Ignore choice.
 #: BaseApp.pas:9179
 msgid "Closing canceled."
-msgstr ""
+msgstr "已取消关闭。"
 
 #. also releases this wait as soon as the background work settles.
 #: BaseApp.pas:9380
@@ -8840,7 +8484,7 @@ msgstr "有后台进程正在运行。是否终止它们？"
 msgid ""
 "Saving tags to files is disabled. Click Enable to write these changes to the "
 "affected files."
-msgstr ""
+msgstr "已禁用将标签保存到文件。单击“启用”可将这些更改写入相关文件。"
 
 #. we don't know parent playlist id yet
 #: BaseMedia.pas:4904 Importers.pas:152 M3Umanage.pas:627 MP3Utils.pas:1856
@@ -8878,39 +8522,33 @@ msgid "Please try again later."
 msgstr "请稍后重试。"
 
 #: CDDBUtils.pas:448
-#, fuzzy
-#| msgid "The feed is no longer available"
 msgid "The service is temporarily unavailable."
-msgstr "此订阅源不再可用"
+msgstr "该服务暂时不可用。"
 
 #: CDDBUtils.pas:450
 msgid "The service is receiving too many requests."
-msgstr ""
+msgstr "该服务收到的请求过多。"
 
 #: CDDBUtils.pas:453
-#, fuzzy
-#| msgid "The server is not running"
 msgid "The server did not respond in time."
-msgstr "服务器未运行"
+msgstr "服务器未及时响应。"
 
 #: CDDBUtils.pas:457
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not connect to the server."
-msgstr "无法设置所需的速度"
+msgstr "无法连接到服务器。"
 
 #: CDDBUtils.pas:458
 msgid "Check your internet connection and try again."
-msgstr ""
+msgstr "请检查您的互联网连接，然后重试。"
 
 #: CDDBUtils.pas:461
 msgid "The server returned incomplete or invalid information."
-msgstr ""
+msgstr "服务器返回的信息不完整或无效。"
 
 #. Toasts render HTML. Escape translated text and server names before adding markup.
 #: CDDBUtils.pas:468
 msgid "Could not retrieve CD information from %s."
-msgstr ""
+msgstr "无法从 %s 获取 CD 信息。"
 
 #: CDDBUtils.pas:893 CDDBUtils.pas:1375
 msgid "Retrieving result %d of %d"
@@ -8929,18 +8567,14 @@ msgid "The media for the Freedb query is unavailable."
 msgstr "用于 Freedb 查询的介质不可用。"
 
 #: CDDBUtils.pas:2384
-#, fuzzy
-#| msgid "Please select an Audio CD before requesting information from Freedb."
 msgid "Please select an audio CD before requesting information from Freedb."
-msgstr "在向 Freedb 请求信息之前，请选择一张音频 CD。"
+msgstr "请先选择音频 CD，再从 Freedb 请求信息。"
 
 #: CDDBUtils.pas:2401
 msgid "Requesting information for %s (%d of %d)"
 msgstr "正在请求 %s 的信息（第 %d / %d 项）"
 
 #: CDDBUtils.pas:2449 CDDBUtils.pas:2474
-#, fuzzy
-#| msgid "This Audio CD was not found in Freedb."
 msgid "This audio CD was not found in Freedb."
 msgstr "在 Freedb 中未找到此音频 CD。"
 
@@ -9158,10 +8792,8 @@ msgid "Inconsistent Artwork"
 msgstr "不一致的专辑图像"
 
 #: dblistutils.pas:2599
-#, fuzzy
-#| msgid "Unknown Series"
 msgid "Unknown Synced Lyrics"
-msgstr "未知系列"
+msgstr "未知同步歌词"
 
 #: dblistutils.pas:2600
 msgid "Multiple Artist Albums"
@@ -9217,16 +8849,12 @@ msgstr "未知品质"
 
 #. BPS was added in the past, check a offer rescan
 #: DBStructure.pas:672 DBStructure.pas:1716
-#, fuzzy
-#| msgid ""
-#| "This version of MediaMonkey supports new tag(s) (%s). Would you like to "
-#| "rescan files now in order to read these tags?"
 msgid ""
 "This version of MediaMonkey supports the following new tags: %s. Would you "
 "like to rescan files now to read these tags?"
 msgstr ""
-"此版本的 MediaMonkey 支持新的标签 (%s)。您是否希望立即重新扫描文件以读取这些"
-"标签？"
+"此版本的 MediaMonkey 支持以下新标签：%s。您是否要立即重新扫描文件以读取这些标"
+"签？"
 
 #. in order to skip all -- when user canceled DB upgrade
 #: DBStructure.pas:1163
@@ -9275,17 +8903,13 @@ msgid "Are you sure you want to reset this profile to its default settings?"
 msgstr "确定要将此配置文件恢复到默认设置吗？"
 
 #: Devices.pas:7916
-#, fuzzy
-#| msgid "downloading"
 msgid "Downloading"
 msgstr "正在下载"
 
 #. delete the old one
 #: Devices.pas:7930 Devices.pas:7952
-#, fuzzy
-#| msgid "Exporting"
 msgid "Extracting"
-msgstr "导出中"
+msgstr "正在解压"
 
 #: Devices.pas:9192
 msgid "The device '%s' cannot be stopped now as it appears to be in use."
@@ -9359,10 +8983,8 @@ msgid "File %s is not supported by the device"
 msgstr "设备不支持文件 %s"
 
 #: Devices.pas:16115
-#, fuzzy
-#| msgid "Select image files"
 msgid "Deleting files on \"%s\""
-msgstr "选择图像文件"
+msgstr "正在删除“%s”上的文件"
 
 #. no track being converted, see the tracks being downloaded from cloud
 #: Devices.pas:16167
@@ -9375,10 +8997,8 @@ msgid "Conversion of file %s failed"
 msgstr "文件 %s 转换失败"
 
 #: ebur128.pas:165
-#, fuzzy
-#| msgid "%s cannot be reached"
 msgid "%s cannot be loaded"
-msgstr "%s 无法访问"
+msgstr "无法加载 %s"
 
 #: ErrHandlers.pas:118
 msgid "File %s is read-only. Do you want to change it?"
@@ -9428,24 +9048,16 @@ msgid "Result"
 msgstr "结果"
 
 #: ErrHandlers.pas:390
-#, fuzzy
-#| msgid ""
-#| "One or more tracks could not be ripped or verified. Select track(s) you "
-#| "wish to retry:"
 msgid "One or more tracks could not be ripped or verified."
-msgstr "无法翻录或验证一个或多个音轨。请选择您希望重试的音轨："
+msgstr "一首或多首曲目无法翻录或验证。"
 
 #: ErrHandlers.pas:391
-#, fuzzy
-#| msgid "There was a problem ripping or verifying the following track(s):"
 msgid "There was a problem ripping or verifying the following files:"
-msgstr "翻录或验证以下曲目时出现问题："
+msgstr "翻录或验证以下文件时出现问题："
 
 #: ErrHandlers.pas:392
-#, fuzzy
-#| msgid "Select the folders you want to scan for media files:"
 msgid "Select the tracks you want to retry:"
-msgstr "选择要扫描媒体文件的文件夹："
+msgstr "选择要重试的曲目："
 
 #: ErrHandlers.pas:393
 msgid ""
@@ -9583,8 +9195,6 @@ msgid "Sync device"
 msgstr "同步设备"
 
 #: FileAssoc.pas:843
-#, fuzzy
-#| msgid "Play Audio CD"
 msgid "Play audio CD"
 msgstr "播放音频 CD"
 
@@ -9593,8 +9203,6 @@ msgid "Burn CD/DVD/BD"
 msgstr "刻录 CD/DVD/BD"
 
 #: FileAssoc.pas:846
-#, fuzzy
-#| msgid "Rip Audio CD"
 msgid "Rip audio CD"
 msgstr "翻录音频 CD"
 
@@ -9893,10 +9501,8 @@ msgstr "播放失败：%s 不可访问。"
 
 #. The helper is gone after the failed seek, but the file can still play from the beginning.
 #: FullPlayer.pas:5961
-#, fuzzy
-#| msgid "Seek bar"
 msgid "Seek failed"
-msgstr "搜索栏"
+msgstr "定位失败"
 
 #. and DLL diagnostics in the log while presenting the source's reason.
 #: FullPlayer.pas:5984 FullPlayer.pas:5997
@@ -9948,21 +9554,15 @@ msgstr ""
 "“正在播放”列表。"
 
 #: FullPlayer.pas:10140
-#, fuzzy
-#| msgid ""
-#| "File %s is now playing. Deleting it will interrupt playback. Are you sure "
-#| "you want to delete it?"
 msgid ""
 "File %s is now playing. Removing it from the Playing list will interrupt "
 "playback. Are you sure you want to proceed?"
-msgstr "文件 %s 正在播放。删除它将中断播放。确定要删除吗？"
+msgstr "文件 %s 正在播放。将其从“正在播放”列表中移除会中断播放。您确定要继续吗？"
 
 #. prepare audio streams menu
 #: FullPlayer.pas:11160
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey is unable to switch audio streams."
-msgstr "MediaMonkey 无法显示字幕。"
+msgstr "MediaMonkey 无法切换音频流。"
 
 #: FullPlayer.pas:11792
 msgid "Computing waveform for file %s"
@@ -10163,7 +9763,7 @@ msgstr "刻录操作失败！某些曲目受数字版权管理保护，导致无
 #. Keep the sequence on this browser window so renderer reloads start fresh.
 #: HTMLWindow.pas:8045 HTMLWindow_OSX.pas:1173
 msgid "Ready to play"
-msgstr ""
+msgstr "可以播放"
 
 #. Do not show this message while the application is launching.
 #: HTMLWindow.pas:15986
@@ -10179,16 +9779,12 @@ msgid "Alert"
 msgstr "警报"
 
 #: HTMLWindow_OSX.pas:845 HTMLWindow_OSX.pas:850
-#, fuzzy
-#| msgid "Player controls"
 msgid "Player options"
-msgstr "播放器控件"
+msgstr "播放器选项"
 
 #: HTMLWindow_OSX.pas:853
-#, fuzzy
-#| msgid "Minimize to MiniPlayer"
 msgid "Minimize to miniplayer"
-msgstr "缩小至迷你播放器"
+msgstr "最小化到迷你播放器"
 
 #: Importers.pas:234
 msgid ""
@@ -10239,7 +9835,7 @@ msgstr "处理播放列表"
 
 #: MacNetworkSmbDiscovery.pas:355
 msgid "Refresh after connecting to the network source"
-msgstr ""
+msgstr "连接到网络源后请刷新"
 
 #: MaskHelper.pas:3275 ResStrings.pas:545
 msgid "Auto Number"
@@ -10316,7 +9912,7 @@ msgstr "跳过#"
 #. This is a special case, the file isn't part of the filesystem, but can be downloaded from device using one of our device plug-ins
 #: MediaManage.pas:3281
 msgid "Some external video metadata files could not be copied with %s."
-msgstr ""
+msgstr "部分外部视频元数据文件未能随 %s 一起复制。"
 
 #: MediaManage.pas:3328
 msgid "An error occured while moving file %s to %s. Do you want to try again?"
@@ -10371,7 +9967,7 @@ msgstr "创建文件夹“%s”失败"
 
 #: MediaMonkeyApp.pas:8040
 msgid "Remove & rewrite tags & artwork"
-msgstr ""
+msgstr "移除并重写标签和专辑图片"
 
 #. suppress calling handleUnusedItems with notifyCommonChange, will be called once at the end
 #: MediaMonkeyApp.pas:8443 MediaMonkeyApp.pas:8447
@@ -10508,21 +10104,17 @@ msgstr "更新播放列表 %s 时出现问题: %s"
 #. Programmer's name for it: SUnbalancedOperation
 #: MMCollections.pas:32
 msgid "Unbalanced call to BeginUpdate/EndUpdate"
-msgstr ""
+msgstr "BeginUpdate/EndUpdate 调用不匹配"
 
 #. Programmer's name for it: SGenericItemNotFound
 #: MMCollections.pas:33
-#, fuzzy
-#| msgid "not found!"
 msgid "Item not found"
-msgstr "未找到！"
+msgstr "未找到项目"
 
 #. Programmer's name for it: SGenericDuplicateItem
 #: MMCollections.pas:34
-#, fuzzy
-#| msgid "Duplicate Titles"
 msgid "Duplicates not allowed"
-msgstr "重复标题"
+msgstr "不允许重复项"
 
 #: MP3Manage.pas:449
 msgid "Compatible: CBR   96 kbps - Fair Quality"
@@ -10575,10 +10167,8 @@ msgid "Updating file %d of %d."
 msgstr "更新文件 %d of %d."
 
 #: MP3Utils.pas:1770
-#, fuzzy
-#| msgid "Updating file %d of %d."
 msgid "Updating file creation date"
-msgstr "更新文件 %d of %d."
+msgstr "正在更新文件创建日期"
 
 #. fail of this isn't a reason for terminating scanning
 #: MP3Utils.pas:1960 MP3Utils.pas:3948 MP3Utils.pas:3971
@@ -10610,7 +10200,7 @@ msgstr "当读取文件信息时发生错误"
 msgid ""
 "Tag update failed: external video metadata for %s could not be safely "
 "updated."
-msgstr ""
+msgstr "标签更新失败：无法安全更新 %s 的外部视频元数据。"
 
 #. wrong file format, no neeed for next attempt
 #: MP3Utils.pas:4945
@@ -10619,22 +10209,16 @@ msgstr "标签更新失败: %s 格式错误。"
 
 #. Repeat in case the track is only temporarily locked.
 #: MP3Utils.pas:5053
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Tag removal failed: %s is inaccessible."
-msgstr "标签更新失败：%s 不可访问。"
+msgstr "标签移除失败：%s 不可访问。"
 
 #: MP3Utils.pas:5066
-#, fuzzy
-#| msgid "Tag update failed: %s has wrong format."
 msgid "Tag removal failed: %s has an invalid format."
-msgstr "标签更新失败: %s 格式错误。"
+msgstr "标签移除失败：%s 格式无效。"
 
 #: MP3Utils.pas:5114
-#, fuzzy
-#| msgid "Removing %s tags %d of %d (%s)"
 msgid "Removing tags %d of %d (%s)"
-msgstr "移除 %s 标签 %d of %d (%s)"
+msgstr "正在移除第 %d 个文件的标签（共 %d 个）（%s）"
 
 #. No need to check
 #: MP3Utils.pas:5198
@@ -10659,10 +10243,8 @@ msgid "trial-expired"
 msgstr "试用期已过"
 
 #: MusicUtils.pas:541 MusicUtils.pas:588
-#, fuzzy
-#| msgid "Calculating signatures..."
 msgid "Calculating hash/fingerprint..."
-msgstr "计算签名..."
+msgstr "正在计算哈希/指纹..."
 
 #: MusicUtils.pas:992 Utils.pas:4610
 msgid "Yesterday"
@@ -10877,10 +10459,8 @@ msgid "It does not seem to be an OPML directory."
 msgstr "它似乎不是OPML目录."
 
 #: PodcastManage.pas:2982
-#, fuzzy
-#| msgid "Unsupported by %s."
 msgid "Unsupported file type"
-msgstr "不受 %s 支持。"
+msgstr "不支持的文件类型"
 
 #. eliminate the word
 #. Replace OR operator by ; (it has the same meaning)
@@ -10964,11 +10544,11 @@ msgstr "< (小时前)"
 #. Regular playlist membership is stored directly in PlaylistSongs.
 #: QueryManage.pas:4779
 msgid "is any static playlist"
-msgstr ""
+msgstr "属于任意静态播放列表"
 
 #: QueryManage.pas:4790
 msgid "is not any static playlist"
-msgstr ""
+msgstr "不属于任何静态播放列表"
 
 # #-#-#-#-#  htmladd.po (PACKAGE VERSION)  #-#-#-#-#
 # temporarily added here
@@ -11095,7 +10675,7 @@ msgstr "您的许可证信息不正确。请剪切并粘贴注册信息以避免
 
 #: RegManage.pas:638
 msgid "Your license is for a different product."
-msgstr ""
+msgstr "您的许可证适用于其他产品。"
 
 #: RegManage.pas:639
 msgid "Activation failed"
@@ -11253,10 +10833,8 @@ msgid "Analyzing volume"
 msgstr "分析音量"
 
 #: ResStrings.pas:566
-#, fuzzy
-#| msgid "No Audio CD was found. Please insert a CD."
 msgid "No audio CD was found. Please insert a CD."
-msgstr "没有发现任何音乐CD. 请插入一张CD."
+msgstr "未找到音频 CD。请插入 CD。"
 
 #: ResStrings.pas:568
 msgid "Table of Contents of CD-ROM %s: was not read successfully."
@@ -11407,41 +10985,35 @@ msgstr "MediaMonkey 播放器"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1738
-#, fuzzy
-#| msgid "Reset settings"
 msgid "Cannot reset settings."
-msgstr "重置设置"
+msgstr "无法重置设置。"
 
 #: Settings.pas:3482
 msgid ""
 "A backup of this installation was found. Do you want to restore the database "
 "and settings from it?"
-msgstr ""
+msgstr "已找到此安装的备份。您要从中恢复数据库和设置吗？"
 
 #: Settings.pas:3484
-#, fuzzy
-#| msgid ""
-#| "Do you want to use the database and settings from an existing "
-#| "installation of MediaMonkey?"
 msgid "Do you want to restore the database and settings from a backup?"
-msgstr "您是否希望使用现有 MediaMonkey 安装中的数据库和设置？"
+msgstr "您要从备份中恢复数据库和设置吗？"
 
 #: Settings.pas:3510
 msgid ""
 "Restore database and settings from %s? This will replace the current "
 "database and settings."
-msgstr ""
+msgstr "是否从 %s 恢复数据库和设置？此操作将替换当前的数据库和设置。"
 
 #. Programming errors must retain their original exception and stack.
 #: Settings.pas:3553
 msgid "Cannot load settings from %s."
-msgstr ""
+msgstr "无法从 %s 加载设置。"
 
 #: Settings.pas:3559
 msgid ""
 "Click Retry to read the file again, or Cancel to restore from a backup or "
 "exit."
-msgstr ""
+msgstr "单击“重试”重新读取文件，或单击“取消”从备份恢复或退出。"
 
 #: Shutdowner.pas:172
 msgid "Your computer is going to shutdown"
@@ -11550,10 +11122,8 @@ msgid "The %s player is turned off or inaccessible."
 msgstr "%s 播放器已关闭或不可达。"
 
 #: UpNp.pas:9703
-#, fuzzy
-#| msgid "Buffering on"
 msgid "Buffering"
-msgstr "缓冲已开启"
+msgstr "正在缓冲"
 
 #: UpNp.pas:9901
 msgid "Multi-zone"
@@ -11585,14 +11155,12 @@ msgid "The link/URL entered does not point to a media server device"
 msgstr "输入的链接/URL 不指向媒体服务器设备"
 
 #: UpNp.pas:12124
-#, fuzzy
-#| msgid "Play"
 msgid "AirPlay"
-msgstr "播放"
+msgstr "AirPlay"
 
 #: UpNp.pas:12124
 msgid "Select one or more AirPlay speakers."
-msgstr ""
+msgstr "请选择一个或多个 AirPlay 扬声器。"
 
 #: UpNp.pas:13828
 msgid "Playing to %s has failed"
@@ -11706,10 +11274,8 @@ msgstr ""
 "放”列表和库中删除，或从“正在播放”列表、库 和计算机系统中删除。"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:15
-#, fuzzy
-#| msgid "Confirm desired options on removal of files from the 'Playing' list"
 msgid "Confirm removal of currently playing file from the 'Playing' list"
-msgstr "确认从“正在播放列表”中删除文件时所需的选项"
+msgstr "确认从“正在播放”列表中移除当前正在播放的文件"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:22
 msgid "Applies the changes made to an existing Hotkey entry"
@@ -11731,18 +11297,13 @@ msgstr ""
 "结果。"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:2
-#, fuzzy
-#| msgid ""
-#| "If enabled, will prompt for a password when attempting to exit Party Mode."
 msgid ""
 "If enabled, will prompt for a password when attempting to exit Party mode."
-msgstr "如果启用，将在尝试退出派对模式时提示输入密码。"
+msgstr "如果启用，退出派对模式时将提示输入密码。"
 
 #: dialogs\dlgOptions\pnl_Player.html:50
-#, fuzzy
-#| msgid "Volume"
 msgid "Volume:"
-msgstr "音量"
+msgstr "音量："
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:21
 msgid "ID3v2 text encoding:"
@@ -11753,10 +11314,8 @@ msgid "ID3v2.3 tags"
 msgstr "ID3v2.3 标签"
 
 #: controls\barGraph.html:8
-#, fuzzy
-#| msgid "period"
 msgid "Period"
-msgstr "时期"
+msgstr "时间段"
 
 #: controls\devicesView.html:15
 msgid "Add"
@@ -11799,10 +11358,8 @@ msgid "Confirm All"
 msgstr "确认所有"
 
 #: dialogs\dlgCollectionOptions.html:21
-#, fuzzy
-#| msgid "Content"
 msgid "Content type"
-msgstr "内容"
+msgstr "内容类型"
 
 #: dialogs\dlgConvertFormat.html:38
 msgid "Rip type"
@@ -11814,10 +11371,8 @@ msgid ""
 msgstr "如果发现有新的单曲, 定义多少新单曲要下载"
 
 #: dialogs\dlgRemoveDuplicates.html:15
-#, fuzzy
-#| msgid "Small"
 msgid "all"
-msgstr "小"
+msgstr "全部"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:15
 msgid "Causes the Hotkey to function even when MediaMonkey isn't in focus"
@@ -11839,7 +11394,7 @@ msgstr "自动转换内容保存到临时缓存中，以便在需要时重新使
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:26
 msgid "MediaMonkey will recommend images closest to the chosen size"
-msgstr ""
+msgstr "MediaMonkey 将推荐最接近所选尺寸的图像"
 
 #: dialogs\dlgOptions\pnl_Performance.html:31
 msgid "Lower"
@@ -11872,17 +11427,15 @@ msgstr ""
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:14
 msgid "100px - 1440px"
-msgstr ""
+msgstr "100px - 1440px"
 
 #: controls\windowtitle.html:17
 msgid "Restore window"
 msgstr "还原窗口"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:15
-#, fuzzy
-#| msgid "Remove artwork from tags if larger than:"
 msgid "Remove artwork from file folders if larger than:"
-msgstr "从大于以下的标签中删除专辑图片："
+msgstr "从文件夹中移除大于以下大小的专辑图片："
 
 #: controls\deviceConfig\options\pnl_Tagging.html:29
 msgid "Max. resolution"
@@ -11914,13 +11467,13 @@ msgstr "通过将曲目实时转换为音频 CD 格式来提高性能。如果�
 
 #: dialogs\dlgManageArtwork.html:12
 msgid "Remove external images if a tagged image exists"
-msgstr ""
+msgstr "如果标签中已有图像，则移除外部图像"
 
 #: dialogs\dlgPadNumbersWithZeros.html:9
 msgid ""
 "Pad number fields (Track #, Disc #) with leading zeros to make all numbers "
 "the same length."
-msgstr ""
+msgstr "用前导零填充数字字段（曲目 #、光盘 #），使所有数字的长度相同。"
 
 #: dialogs\dlgSleep.html:28
 msgid "Action at end:"
@@ -11947,10 +11500,8 @@ msgid "Only for files with changed timestamp or size"
 msgstr "仅适用于有改变时间戳或大小的文件"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:18
-#, fuzzy
-#| msgid "This locks the current configuration of Party Mode."
 msgid "This locks the current configuration of Party mode."
-msgstr "锁定目前聚会模式的设定."
+msgstr "此项将锁定派对模式的当前配置。"
 
 #: dialogs\dlgOptions\pnl_Performance.html:18
 msgid "Volume analysis"
@@ -11958,10 +11509,8 @@ msgstr "音量分析"
 
 # string till 5.0.2 version only
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
-#, fuzzy
-#| msgid "Disable crossfading"
 msgid "Smart crossfading"
-msgstr "禁用跨淡化"
+msgstr "智能交叉淡入淡出"
 
 #: dialogs\dlgOptions\pnl_Search.html:10
 msgid "Show results only after pressing ENTER"
@@ -12000,10 +11549,8 @@ msgid "1 week"
 msgstr "一周"
 
 #: dialogs\dlgRemoveDuplicates.html:43
-#, fuzzy
-#| msgid "Format on the target"
 msgid "Formats, in this order:"
-msgstr "目标上的格式"
+msgstr "格式，按以下顺序："
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:9
 msgid "Confirm desired options on removal of files from Playlist"
@@ -12014,12 +11561,6 @@ msgid "Check for updates (when connected)"
 msgstr "检查是否有更新 (当连接时)"
 
 #: dialogs\dlgOptions\pnl_Library.html:76
-#, fuzzy
-#| msgid ""
-#| "This creates a digital signature, for the audio content of each track "
-#| "(tags are ignored), so that each track can be uniquely identified. If any "
-#| "two tracks are duplicates (i.e. they have matching signatures) they will "
-#| "appear in the Files to Edit - Duplicate Content view."
 msgid ""
 "This creates a digital signature (hash) of the audio stream of each track "
 "during scanning, and an audio fingerprint as each track is played, to "
@@ -12027,9 +11568,9 @@ msgid ""
 "fingerprints, they'll appear in the Duplicate manager and in the Files to "
 "Edit - Duplicate Content view."
 msgstr ""
-"这将创建音频内容的数字签名（忽略标签），从而可以唯一识别每个曲目。如果任何两"
-"个曲目是重复的（即它们具有匹配的签名），它们将在“编辑文件 - 重复内容”视图中显"
-"示。"
+"扫描时为每首曲目的音频流创建数字签名（哈希），并在播放每首曲目时创建音频指纹"
+"，以唯一识别曲目。如果任意两首曲目的哈希/指纹匹配，它们将显示在重复项管理器和"
+"“编辑文件 - 重复内容”视图中。"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:51
 msgid ""
@@ -12044,10 +11585,8 @@ msgid "Enable speed adjustment"
 msgstr "启用速度调整"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15
-#, fuzzy
-#| msgid "Show 'Playing' list"
 msgid "Show lyrics later"
-msgstr "显示“正在播放列表”"
+msgstr "延后显示歌词"
 
 #: dialogs\dlgWizard\pnlRegistration.html:8
 msgid ""
@@ -12060,10 +11599,8 @@ msgid "Customize case for these phrases mid-string"
 msgstr "自定义字符串中段的大小写"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:13
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Small window resolution"
-msgstr "最大分辨率"
+msgstr "小窗口分辨率"
 
 #: controls\windowtitle.html:16
 msgid "Maximize window"
@@ -12101,7 +11638,7 @@ msgstr "排序"
 
 #: dialogs\dlgEditView.html:71
 msgid "Applies to Browser and Grid views throughout the application"
-msgstr ""
+msgstr "适用于整个应用程序中的浏览视图和网格视图"
 
 #: dialogs\dlgMaintainLibrary.html:18
 msgid "Retain backups:"
@@ -12109,7 +11646,7 @@ msgstr "保留备份:"
 
 #: dialogs\dlgManageArtwork.html:10
 msgid "Make album artwork consistent with the first track that has artwork"
-msgstr ""
+msgstr "使专辑图片与第一首带有专辑图片的曲目保持一致"
 
 #: dialogs\dlgMP3Settings.html:18
 msgid "Use manual settings"
@@ -12171,10 +11708,8 @@ msgid "Level ripped tracks:"
 msgstr "均衡化提取曲目:"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:247
-#, fuzzy
-#| msgid "Fingerprinting"
 msgid "Fingerprint"
-msgstr "指纹识别中"
+msgstr "指纹"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:37
 msgid "Capitalize common abbreviations"
@@ -12211,10 +11746,8 @@ msgid "Trim long paths/filenames"
 msgstr "修剪长路径/文件名"
 
 #: dialogs\dlgMaintainLibrary.html:44
-#, fuzzy
-#| msgid "Manage views"
 msgid "Manage"
-msgstr "管理视图"
+msgstr "管理"
 
 #: dialogs\dlgMovedFiles.html:9
 msgid "Update the Library with the new location for the following files:"
@@ -12226,7 +11759,7 @@ msgstr "信息/购买"
 
 #: dialogs\dlgRemoveDuplicates.html:49
 msgid "Locations, in this order:"
-msgstr ""
+msgstr "位置，按以下顺序："
 
 #: dialogs\dlgOptions\pnl_Appearance.html:11
 msgid ""
@@ -12268,10 +11801,8 @@ msgstr "来自其他应用程序..."
 
 # f_video plugin
 #: dialogs\dlgOptions\pnl_Player.html:44
-#, fuzzy
-#| msgid "Output audio device"
 msgid "Output device:"
-msgstr "输出音频设备"
+msgstr "输出设备："
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18
 msgid "Notify last.fm about playing tracks"
@@ -12314,8 +11845,6 @@ msgid "Only if rating is less than"
 msgstr "只有星级低于"
 
 #: dialogs\dlgSelectLocations.html:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset to defaults"
 msgstr "重置为默认值"
 
@@ -12325,6 +11854,8 @@ msgid ""
 "Playing, and Search results (though sort order is ignored for Playing and "
 "playlists, and the Playing panel's settings are separate)."
 msgstr ""
+"在所有收藏以及“文件夹”、“播放列表”、“正在播放”和搜索结果中共享这些视图设置（"
+"但“正在播放”和播放列表会忽略排序顺序，且“正在播放”面板有单独的设置）。"
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:12
 msgid ""
@@ -12344,13 +11875,10 @@ msgid "Download podcasts to:"
 msgstr "下载播客到:"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:12
-#, fuzzy
-#| msgid ""
-#| "Drag available elements to a panel to be displayed, or to re-order them."
 msgid ""
 "Drag elements to the area of the UI where they should display, or to re-"
 "order them."
-msgstr "拖动可用元素到面板以显示或重新排序它们。"
+msgstr "将元素拖到界面中要显示的区域，或拖动以调整其顺序。"
 
 #: dialogs\dlgOptions\pnl_Performance.html:26
 msgid ""
@@ -12369,18 +11897,13 @@ msgid ""
 msgstr "保存所选类型文件的播放位置（非常适合有声读物）。"
 
 #: dialogs\dlgOptions\pnl_Player.html:32
-#, fuzzy
-#| msgid ""
-#| "This determines what files are played when the 'Play now' command is run "
-#| "for a single file. Party Mode and Playback rule settings can override "
-#| "this default."
 msgid ""
 "This determines what files are played when the 'Play now' command is run for "
 "a single file. Party mode and Playback rule settings can override this "
 "default."
 msgstr ""
-"这决定了当“立即播放”命令对单个文件运行时播放哪些文件。 派对模式 和播放规则设"
-"置可以覆盖此默认设置。"
+"此项决定对单个文件运行“立即播放”命令时播放哪些文件。派对模式和播放规则设置可"
+"覆盖此默认值。"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:11
 msgid "ID3v1 tags"
@@ -12405,10 +11928,8 @@ msgid "My Library"
 msgstr "我的库"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:34
-#, fuzzy
-#| msgid "Encoding quality"
 msgid "JPEG quality"
-msgstr "编码质量"
+msgstr "JPEG 质量"
 
 #: dialogs\dlgAutoorganize.html:27
 msgid "Resulting directories and filenames:"
@@ -12497,10 +12018,8 @@ msgid "(Unknown)"
 msgstr "（未知）"
 
 #: maincontent.html:42
-#, fuzzy
-#| msgid "Top panel"
 msgid "Top bar"
-msgstr "顶部面板"
+msgstr "顶部栏"
 
 #: controls\artistAlbums.html:34
 msgid "EPs"
@@ -12546,16 +12065,12 @@ msgid "Verifies ripped tracks against the AccurateRip.com database"
 msgstr "通过AccurateRip.com数据库验证提取完的曲目"
 
 #: dialogs\dlgMaintainLibrary.html:22
-#, fuzzy
-#| msgid "Include addons"
 msgid "Include"
-msgstr "包括插件"
+msgstr "包括"
 
 #: dialogs\dlgManageArtwork.html:22
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Position 'Cover (front)' first"
-msgstr "封面（正面）"
+msgstr "将“封面（正面）”排在首位"
 
 #: dialogs\dlgMP3Settings.html:50
 msgid "Use advanced settings"
@@ -12615,10 +12130,8 @@ msgid "DLNA Settings"
 msgstr "DLNA 设置"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:102
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Part of a compilation"
-msgstr "允许合辑"
+msgstr "属于合辑"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:32
 msgid "Scrobble content that"
@@ -12651,7 +12164,7 @@ msgstr "描述其他应该扫描媒体的目录。"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:33
 msgid "Sets the JPEG quality used when an image must be encoded or resized."
-msgstr ""
+msgstr "设置需要编码或调整图像大小时使用的 JPEG 质量。"
 
 #: dialogs\dlgAutotagFromFilename.html:26
 msgid "Update empty fields only"
@@ -12662,10 +12175,8 @@ msgid "Encode tracks with volume leveled"
 msgstr "以均衡化音量来进行曲目编码"
 
 #: dialogs\dlgManageArtwork.html:24
-#, fuzzy
-#| msgid "Destination"
 msgid "Position"
-msgstr "目标位置"
+msgstr "将"
 
 #: dialogs\dlgPodcastSubscription.html:44
 msgid "Login"
@@ -12684,10 +12195,8 @@ msgid "Update & Previous song (Alt-Left)"
 msgstr "更新及上一首歌 (Alt-Left)"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:65
-#, fuzzy
-#| msgid "Each Node in each Collection"
 msgid "each node type in each Collection"
-msgstr "集合内的节点共享"
+msgstr "每个收藏中的每种节点类型"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:3
 msgid "Confirm desired options on copy of Library folders"
@@ -12719,10 +12228,8 @@ msgid ""
 msgstr "通过系统默认的视频播放器播放视频，而不是通过 MediaMonkey"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:110
-#, fuzzy
-#| msgid "Image search"
 msgid "Image order"
-msgstr "图像搜索"
+msgstr "图像顺序"
 
 #: dialogs\dlgWizard\pnlRegistration.html:6
 msgid ""
@@ -12737,7 +12244,7 @@ msgstr "自动同步播放列表和新文件从设备到 PC"
 #: controls\deviceConfig\options\pnl_Playlists.html:28
 msgid ""
 "This determines the text encoding used when MediaMonkey saves playlists."
-msgstr ""
+msgstr "此项决定 MediaMonkey 保存播放列表时使用的文本编码。"
 
 #: dialogs\dlgAddonInstall.html:48
 msgid "I accept the terms in the license agreement"
@@ -12794,7 +12301,7 @@ msgstr "保存更改不确认。"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefer synced lyrics"
-msgstr ""
+msgstr "优先使用同步歌词"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:16
 msgid "Fade out"
@@ -12808,7 +12315,7 @@ msgstr "当重制文件被新增时发出提示"
 msgid ""
 "Limits the longer edge of converted images. Leave empty to preserve the "
 "original dimensions."
-msgstr ""
+msgstr "限制转换后图像的长边尺寸。留空则保留原始尺寸。"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:10
 msgid "Logout"
@@ -12818,7 +12325,7 @@ msgstr "注销"
 msgid ""
 "Set internal render resolutions. Higher values improve detail, but increase "
 "CPU usage significantly. "
-msgstr ""
+msgstr "设置内部渲染分辨率。数值越高细节越丰富，但会显著增加 CPU 占用。 "
 
 #: controls\artistAlbums.html:28
 msgid "Albums - soundtrack"
@@ -12830,13 +12337,13 @@ msgstr "单曲"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:34
 msgid "UTF-16"
-msgstr ""
+msgstr "UTF-16"
 
 #: dialogs\dlgAddArtwork.html:54
 msgid ""
 "Limits the longer edge of the saved image. Leave empty to preserve the "
 "original dimensions."
-msgstr ""
+msgstr "限制所保存图像的长边尺寸。留空则保留原始尺寸。"
 
 #: dialogs\dlgAddonInstall.html:34
 msgid "Product type"
@@ -12852,13 +12359,11 @@ msgstr "验证提取后曲目"
 
 #: dialogs\dlgConvertFormat.html:50
 msgid "Rip as single file (CUE)"
-msgstr ""
+msgstr "翻录为单个文件（CUE）"
 
 #: dialogs\dlgMaintainLibrary.html:63
-#, fuzzy
-#| msgid "Running"
 msgid "Run"
-msgstr "正在运行"
+msgstr "运行"
 
 #: dialogs\dlgMovedFiles.html:17
 msgid "Unlocatable files"
@@ -12903,10 +12408,8 @@ msgstr ""
 "件，从而加快速度。"
 
 #: dialogs\dlgOptions\pnl_Library.html:52
-#, fuzzy
-#| msgid "Ignore files smaller than"
 msgid "Ignore hidden files and folders"
-msgstr "忽略小于的文件"
+msgstr "忽略隐藏的文件和文件夹"
 
 #: dialogs\dlgOptions\pnl_Library.html:70
 msgid "Update file info from tags when rescanning files"
@@ -12943,7 +12446,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:11
 msgid "Open VST editors in use when playback starts"
-msgstr ""
+msgstr "播放开始时打开正在使用的 VST 编辑器"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:153
 msgid "Start time"
@@ -12960,16 +12463,12 @@ msgid ""
 msgstr "无限制流媒体和投射（免费版限制为每次30分钟）。"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:27
-#, fuzzy
-#| msgid "Displayed"
 msgid "Display fps"
-msgstr "已显示"
+msgstr "显示 fps"
 
 #: controls\barGraph.html:10
-#, fuzzy
-#| msgid "All files"
 msgid "All time"
-msgstr "所有文件"
+msgstr "全部时间"
 
 #: controls\devicesView.html:18
 msgid "No storage configured."
@@ -13008,20 +12507,16 @@ msgid "On the fly audio burning"
 msgstr "即时音频刻录"
 
 #: dialogs\dlgManageArtwork.html:26
-#, fuzzy
-#| msgid "Save image"
 msgid "tagged images"
-msgstr "保存图像"
+msgstr "标签中的图像"
 
 #: dialogs\dlgMP3Settings.html:70
 msgid "Bitrate (min)"
 msgstr "比特率（最小）"
 
 #: dialogs\dlgRemoveDuplicates.html:14
-#, fuzzy
-#| msgid "Any"
 msgid "any"
-msgstr "任意"
+msgstr "任一"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:12
 msgid "Ignore prefixes:"
@@ -13112,20 +12607,16 @@ msgid "Create playlists of tracks newly added to the library"
 msgstr "为新添加到库中的曲目创建播放列表"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "course title"
 msgid "Secondary title"
-msgstr "课程标题"
+msgstr "副标题"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:145
 msgid "Producer(s)"
 msgstr "制片"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Add new"
 msgid "Add time"
-msgstr "添加新项"
+msgstr "增加时间"
 
 #: controls\autoConvertConfig.html:9
 msgid "Target volume level"
@@ -13165,10 +12656,8 @@ msgid "Install addon from file"
 msgstr "从文件安装插件"
 
 #: dialogs\dlgManageArtwork.html:27
-#, fuzzy
-#| msgid "Generated image"
 msgid "external images"
-msgstr "生成的图像"
+msgstr "外部图像"
 
 #: dialogs\dlgMP3Settings.html:95
 msgid "Strict ISO compliance"
@@ -13207,10 +12696,8 @@ msgstr ""
 "到曲目。"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:27
-#, fuzzy
-#| msgid "Artwork"
 msgid "Artwork size"
-msgstr "艺术品"
+msgstr "专辑图片大小"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:126
 msgid ""
@@ -13238,10 +12725,8 @@ msgid "Search the following fields via the Search bar:"
 msgstr "经由搜索列来寻找以下的字段:"
 
 #: dialogs\dlgOptions\pnl_Search.html:26
-#, fuzzy
-#| msgid "Always show tray icon"
 msgid "Always show search bar"
-msgstr "永远显示在任务栏图标"
+msgstr "始终显示搜索栏"
 
 #: dialogs\dlgTrackProperties\tabArtwork.html:8
 msgid "Apply to all selected"
@@ -13275,6 +12760,9 @@ msgid ""
 "Column filter, etc.), along with which columns to display and the associated "
 "sort order."
 msgstr ""
+"视图用于选择不同类型内容的显示方式：列表、按专辑分组、网格等。视图还决定包含"
+"哪些“元素”（例如来自 Wikipedia 的元数据、相关艺术家、列筛选器等），以及显示哪"
+"些列和相应的排序顺序。"
 
 #: dialogs\dlgMovedFiles.html:24
 msgid "Update selected files in the database"
@@ -13289,10 +12777,8 @@ msgid "This is not a valid RSS link and may not subscribe correctly. "
 msgstr "这不是一个有效的RSS链接，可能无法正确订阅。 "
 
 #: dialogs\dlgRemoveDuplicates.html:12
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Find duplicates if"
-msgstr "移除重复"
+msgstr "查找重复项，如果满足以下"
 
 #: dialogs\dlgSleep.html:17
 msgid "Start fading in"
@@ -13392,18 +12878,16 @@ msgstr ""
 "些较旧的驱动器，应禁用此功能，因为它可能会降低编码文件的质量。"
 
 #: dialogs\dlgManageArtwork.html:29
-#, fuzzy
-#| msgid "highest"
 msgid "higher"
-msgstr "最高"
+msgstr "排在前面"
 
 #: dialogs\dlgManageArtwork.html:11
 msgid "Remove external images if inaccessible"
-msgstr ""
+msgstr "移除无法访问的外部图像"
 
 #: dialogs\dlgManageArtwork.html:33
 msgid "Convert images to the preferred format"
-msgstr ""
+msgstr "将图像转换为首选格式"
 
 #: dialogs\dlgSleep.html:24
 msgid "% of current volume"
@@ -13495,10 +12979,8 @@ msgid "Show confirmation dialog"
 msgstr "显示确认对话框"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:29
-#, fuzzy
-#| msgid "No playlist found"
 msgid "M3U playlist encoding"
-msgstr "未找到播放列表"
+msgstr "M3U 播放列表编码"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:40
 msgid "Force files to resync whenever the source file has changed (slower)"
@@ -13525,10 +13007,8 @@ msgid "Only if they have been listened to"
 msgstr "仅有在它们曾经被听过"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:32
-#, fuzzy
-#| msgid "Content to display"
 msgid "Date display"
-msgstr "要显示的内容"
+msgstr "日期显示"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:18
 msgid "Confirm rename operations that exceed 64 character CD limit"
@@ -13560,7 +13040,7 @@ msgstr "仅分析未知调平调整的文件"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
 msgid "Rescan"
-msgstr ""
+msgstr "重新扫描"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:173
 msgid "Play counter"
@@ -13571,10 +13051,8 @@ msgid "Scan the following locations for media: "
 msgstr "扫描以下位置以获取媒体： "
 
 #: controls\curveGraph.html:18
-#, fuzzy
-#| msgid "Active layout"
 msgid "active days"
-msgstr "活动布局"
+msgstr "个活跃日"
 
 #: controls\deviceConfig.html:8
 msgid "Sync now"
@@ -13582,7 +13060,7 @@ msgstr "立即同步"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:31
 msgid "ASCII"
-msgstr ""
+msgstr "ASCII"
 
 #: controls\serverConfig\content.html:4
 msgid "(global settings)"
@@ -13594,17 +13072,15 @@ msgstr "如果启用了Scrobbling，Scrobble 到 last.fm"
 
 #: dialogs\dlgAddArtwork.html:59
 msgid "Sets the JPEG quality used when the image must be encoded or resized."
-msgstr ""
+msgstr "设置需要编码或调整图像大小时使用的 JPEG 质量。"
 
 #: dialogs\dlgConvertFormat.html:42
 msgid "Secure read (takes extra time)"
 msgstr "安全读取 (需要额外时间)"
 
 #: dialogs\dlgManageArtistImages.html:22
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save online images to the artist folder"
-msgstr "将图像保存到文件夹"
+msgstr "将在线图像保存到艺术家文件夹"
 
 #: dialogs\dlgMovedFiles.html:16
 msgid "Unmoved files"
@@ -13684,10 +13160,8 @@ msgid "Broadcasts"
 msgstr "广播"
 
 #: controls\clockGraph.html:52
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last day"
-msgstr "上一次播放"
+msgstr "最近一天"
 
 #: controls\windowtitle.html:15
 msgid "Minimize window"
@@ -13731,17 +13205,13 @@ msgstr "要解锁金牌功能，请输入注册信息："
 
 #: dialogs\dlgRemoveDuplicates.html:20
 msgid "Audio content (identical hash or fingerprint)"
-msgstr ""
+msgstr "音频内容（相同的哈希或指纹）"
 
 #: dialogs\dlgRemoveDuplicates.html:33
-#, fuzzy
-#| msgid "is not accessible"
 msgid "Files that are accessible"
-msgstr "不可存取的"
+msgstr "可访问的文件"
 
 #: dialogs\dlgSupportedFormat.html:27
-#, fuzzy
-#| msgid "Audio format"
 msgid "Audio formats"
 msgstr "音频格式"
 
@@ -13758,14 +13228,12 @@ msgid "Show scan results dialog"
 msgstr "显示扫描结果对话框"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:14
-#, fuzzy
-#| msgid "Reading metadata"
 msgid "Save metadata"
-msgstr "读取元数据"
+msgstr "保存元数据"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefers synced (timed) lyrics during lookup."
-msgstr ""
+msgstr "查找时优先使用同步（带时间戳）歌词。"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:130
 msgid "Replace existing information if confidence > "
@@ -13803,7 +13271,7 @@ msgstr "导演"
 msgid ""
 "Set the current line start and shift all following timestamps by the same "
 "amount (Alt+Shift+F8)"
-msgstr ""
+msgstr "设置当前行的开始时间，并将后续所有时间戳平移相同的量（Alt+Shift+F8）"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48
 msgid "subdirectory for each playlist type"
@@ -13822,13 +13290,6 @@ msgstr ""
 "'Rock;Pop;Accoustic')"
 
 #: dialogs\dlgAutotag.html:10
-#, fuzzy
-#| msgid ""
-#| "Auto-tag looks up track metadata (e.g. Artist, Genre, Album) based on the "
-#| "Title and track length, and Album metadata (e.g. Album Artist, Date) "
-#| "based on the Album. If the Title is missing it's looked up via an audio "
-#| "fingerprint. Change the recommendations if needed, and select which "
-#| "tracks to tag."
 msgid ""
 "Auto-tag looks up track metadata (e.g. Artist, Genre, Album, Series) based "
 "on the Title and track length, and Album metadata (e.g. Album Artist, Date) "
@@ -13836,15 +13297,13 @@ msgid ""
 "fingerprint. Change the recommendations if needed, and select which tracks "
 "to update."
 msgstr ""
-"自动标签根据标题和曲目长度查找曲目元数据（例如艺术家、类型、专辑）以及根据专"
-"辑查找专辑元数据（例如专辑艺术家、日期）。如果缺少标题，将通过音频指纹识别其"
-"查找。如果需要，请更改建议，并选择要标记的曲目。"
+"自动标记会根据标题和曲目长度查找曲目元数据（例如艺术家、流派、专辑、系列），"
+"并根据专辑查找专辑元数据（例如专辑艺术家、日期）。如果缺少标题，则通过音频指"
+"纹查找。请根据需要修改推荐内容，并选择要更新的曲目。"
 
 #: dialogs\dlgErrorLog.html:13
-#, fuzzy
-#| msgid "Skip counter"
 msgid "Stop countdown"
-msgstr "跳过计数器"
+msgstr "停止倒计时"
 
 #: dialogs\dlgMaintainLibrary.html:46
 msgid "Maintenance"
@@ -13874,7 +13333,7 @@ msgstr "分割多重值的字段为:"
 msgid ""
 "Shares these View settings across all Collections. Special nodes such as "
 "Folders and Playing have separate settings."
-msgstr ""
+msgstr "在所有收藏中共享这些视图设置。“文件夹”和“正在播放”等特殊节点有单独的设置。"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:2
 msgid ""
@@ -13958,7 +13417,7 @@ msgstr "视频播客"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:32
 msgid "UTF-8 with BOM"
-msgstr ""
+msgstr "UTF-8（带 BOM）"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:21
 msgid "Convert artwork to"
@@ -13990,6 +13449,8 @@ msgid ""
 "nodes per Collection, except that custom view settings apply globally and "
 "special nodes such as Folders and Playing have separate settings."
 msgstr ""
+"在每个收藏内的所有节点之间共享视图设置（列、专辑图片旁的字段、排序），但自定"
+"义视图设置全局适用，“文件夹”和“正在播放”等特殊节点有单独的设置。"
 
 #: dialogs\dlgOptions\pnl_AutoDJ.html:7
 msgid "Automatically maintain at least"
@@ -14024,10 +13485,8 @@ msgid "Idle"
 msgstr "闲置"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
-#, fuzzy
-#| msgid "Set as sync target"
 msgid "Set line start"
-msgstr "设为同步目标"
+msgstr "设置行开始时间"
 
 #: dialogs\dlgWizard\pnlRegistration.html:11
 msgid "use custom Collections for sub-libraries"
@@ -14072,26 +13531,20 @@ msgid "View type"
 msgstr "查看类型"
 
 #: dialogs\dlgManageArtwork.html:18
-#, fuzzy
-#| msgid "Select image files"
 msgid "Move tagged images to files"
-msgstr "选择图像文件"
+msgstr "将标签中的图像移动到文件"
 
 #: dialogs\dlgRemoveDuplicates.html:37
-#, fuzzy
-#| msgid "0 - Highest quality, very slow"
 msgid "Higher quality, in this order:"
-msgstr "0 - 最高品质，非常慢"
+msgstr "质量更高，按以下顺序："
 
 #: dialogs\dlgOptions\pnl_Appearance.html:35
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Display format"
-msgstr "播放列表格式"
+msgstr "显示格式"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:57
 msgid "Column, field, and sort configuration scope"
-msgstr ""
+msgstr "列、字段和排序配置范围"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:9
 msgid "Choose the action for which a Hotkey should be created"
@@ -14126,10 +13579,8 @@ msgid "Sets the size of the gap or overlap between tracks"
 msgstr "设置曲目之间的间隙或重叠大小"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
-#, fuzzy
-#| msgid "Crossfades during seek operation"
 msgid "Crossfade during manual skips"
-msgstr "寻道操作期间的交叉淡入淡出"
+msgstr "手动跳过时交叉淡入淡出"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:7
 msgid "Level playback / sync volume:"
@@ -14157,20 +13608,16 @@ msgstr ""
 "步。每当远程设备尝试连接时，系统会提示您授权访问。"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23
-#, fuzzy
-#| msgid "Audio streams"
 msgid "Audio sensitivity"
-msgstr "音频流"
+msgstr "音频灵敏度"
 
 #: controls\barGraph.html:12
-#, fuzzy
-#| msgid "1 month"
 msgid "Last month"
-msgstr "1 月"
+msgstr "最近一个月"
 
 #: controls\curveGraph.html:11
 msgid "Last"
-msgstr ""
+msgstr "最近"
 
 #: controls\deviceConfig\options\pnl_FileLocations.html:80
 msgid ""
@@ -14209,6 +13656,8 @@ msgid ""
 "MM, MMM, or MMMM for month, and yy or yyyy for year. This does not change "
 "the values stored in files."
 msgstr ""
+"控制“日期”和“原始日期”的显示方式。日用 d 或 dd，月用 M、MM、MMM 或 MMMM，年"
+"用 yy 或 yyyy。这不会更改文件中存储的值。"
 
 #: dialogs\dlgOptions\pnl_InputPlugins.html:10
 msgid "Download more input plug-ins..."
@@ -14254,11 +13703,11 @@ msgstr "书签"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
 msgid "Set line start and shift the rest"
-msgstr ""
+msgstr "设置行开始时间并平移其余行"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:24
 msgid "0.5x - 4x"
-msgstr ""
+msgstr "0.5x - 4x"
 
 #: controls\deviceConfig\syncToDevice.html:18
 msgid ""
@@ -14291,7 +13740,7 @@ msgstr "提取之后退出CD片"
 msgid ""
 "Replaces artwork on the selected tracks in each album using the first track "
 "with artwork, in disc and track order."
-msgstr ""
+msgstr "按光盘和曲目顺序，用每张专辑中第一首带专辑图片的曲目替换所选曲目的专辑图片。"
 
 #: dialogs\videoConvSettings.html:102
 msgid "Preserve aspect ratio"
@@ -14318,10 +13767,8 @@ msgid "Also checks for addon updates."
 msgstr "同时检查插件更新。"
 
 #: dialogs\dlgOptions\pnl_General.html:25
-#, fuzzy
-#| msgid "OS integration"
 msgid "YouTube integration"
-msgstr "操作系统集成"
+msgstr "YouTube 集成"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:83
 msgid "Auto-tagging"
@@ -14350,7 +13797,7 @@ msgstr "指挥"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:14
 msgid "Show lyrics earlier"
-msgstr ""
+msgstr "提前显示歌词"
 
 #: dialogs\dlgWizard\pnlRegistration.html:3
 msgid ""
@@ -14360,10 +13807,8 @@ msgstr ""
 "MediaMonkey 是免费的，但是您可以升级到 MediaMonkey Gold 以获得更多功能："
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:18
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Large window resolution"
-msgstr "最大分辨率"
+msgstr "大窗口分辨率"
 
 #: controls\windowtitle.html:18
 msgid "Close window"
@@ -14407,7 +13852,7 @@ msgstr "新版本"
 
 #: dialogs\dlgPadNumbersWithZeros.html:17
 msgid "Number of digits"
-msgstr ""
+msgstr "位数"
 
 #: dialogs\dlgPodcastSubscription.html:66
 msgid "Defines which episodes are to be deleted"
@@ -14431,6 +13876,8 @@ msgid ""
 "similar nodes per Collection. Exception: Each Custom view has separate "
 "settings that apply globally."
 msgstr ""
+"仅在每个收藏内的同类节点之间共享视图设置（列、专辑图片旁的字段、排序）。例外"
+"：每个自定义视图都有单独的设置，并全局适用。"
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:3
 msgid "Organize files according to the following rules"
@@ -14455,7 +13902,7 @@ msgstr "来源"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:24
 msgid "Preferences"
-msgstr ""
+msgstr "首选项"
 
 #: dialogs\dlgOptions\pnl_OSIntegration.html:15
 msgid "Determines which actions are presented when a disk is inserted"
@@ -14471,7 +13918,7 @@ msgstr "透明度"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:114
 msgid "When both ordering rules are enabled, 'Cover (front)' takes priority."
-msgstr ""
+msgstr "两种排序规则都启用时，“封面（正面）”优先。"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:65
 msgid ""
@@ -14488,10 +13935,8 @@ msgid "When analyzing Track volume, also analyze Album volume"
 msgstr "分析曲目音量的同时, 也一并分析专辑音量"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:258
-#, fuzzy
-#| msgid "Audio channels"
 msgid "Audio hash"
-msgstr "音频声道"
+msgstr "音频哈希"
 
 #: samples\genreTextLayour.html:3
 msgid "Alternative Rock"
@@ -14524,7 +13969,7 @@ msgstr "标准读取"
 
 #: dialogs\dlgManageViews.html:11
 msgid "Choose a View to apply to the current node"
-msgstr ""
+msgstr "选择要应用于当前节点的视图"
 
 #: dialogs\dlgPodcastSubscription.html:96
 msgid ""
@@ -14534,7 +13979,7 @@ msgstr "用聚合的数据覆盖掉插曲标签中作者定义的数据"
 
 #: dialogs\dlgRemoveDuplicates.html:65
 msgid "Copy missing metadata from deleted tracks"
-msgstr ""
+msgstr "从已删除的曲目复制缺失的元数据"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:15
 msgid "when sorting by"
@@ -14542,7 +13987,7 @@ msgstr "当按以下方式排序时"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:59
 msgid "Share column, field, and sort settings for each view across"
-msgstr ""
+msgstr "在以下范围内共享每个视图的列、字段和排序设置"
 
 #: dialogs\dlgOptions\pnl_Download.html:21
 msgid "Every week"
@@ -14567,13 +14012,11 @@ msgstr "弹出显示"
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:51
 msgid ""
 "This determines the text encoding used when MediaMonkey saves .m3u files."
-msgstr ""
+msgstr "此项决定 MediaMonkey 保存 .m3u 文件时使用的文本编码。"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Start time"
 msgid "Subtract time"
-msgstr "开始时间"
+msgstr "减少时间"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:25
 msgid "Choose which files to update"
@@ -14590,7 +14033,7 @@ msgstr "显示一个确认对话框，列出将受影响的文件列表"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:33
 msgid "UTF-8 without BOM"
-msgstr ""
+msgstr "UTF-8（不带 BOM）"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:10
 msgid "Remove artwork from tags if larger than:"
@@ -14763,10 +14206,8 @@ msgid "Use presets"
 msgstr "使用预置"
 
 #: dialogs\dlgRemoveDuplicates.html:17
-#, fuzzy
-#| msgid "Use %s for the next match"
 msgid "of these match:"
-msgstr "使用 %s 进行下一个匹配"
+msgstr "条件："
 
 #: dialogs\videoConvSettings.html:49
 msgid "large"
@@ -14797,24 +14238,20 @@ msgid "Looks up artwork if it's missing"
 msgstr "如果缺失，查找专辑图片"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Sync artwork to file folders"
 msgid "Save synced lyrics to the file's folder"
-msgstr "同步专辑图片到文件夹"
+msgstr "将同步歌词保存到文件所在文件夹"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
 msgid "Applies crossfading rules also when manually skipping tracks"
-msgstr ""
+msgstr "手动跳过曲目时也应用交叉淡入淡出规则"
 
 #: dialogs\dlgOptions\pnl_Streaming.html:25
 msgid "Cache remote content when streaming:"
 msgstr "流式传输时缓存远程内容："
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
-#, fuzzy
-#| msgid "Image location"
 msgid "Scan locations"
-msgstr "图像位置"
+msgstr "扫描位置"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:182
 msgid "Skip counter"
@@ -14834,11 +14271,11 @@ msgstr "刻录过程后退出媒体"
 
 #: dialogs\dlgManageArtwork.html:17
 msgid "Move external images to tags"
-msgstr ""
+msgstr "将外部图像移动到标签"
 
 #: dialogs\dlgRemoveDuplicates.html:30
 msgid "Recommend which copy to keep, preferring (in priority order):"
-msgstr ""
+msgstr "推荐保留哪个副本，优先考虑（按优先级顺序）："
 
 #: dialogs\dlgSupportedFormat.html:67
 msgid "Video format"
@@ -14846,25 +14283,20 @@ msgstr "视频格式"
 
 #: dialogs\dlgUpdateTags.html:11
 msgid "Remove existing tags and embedded artwork before updating"
-msgstr ""
+msgstr "更新前移除现有标签和嵌入的专辑图片"
 
 #: dialogs\videoConvSettings.html:97
 msgid "Fit size exactly"
 msgstr "精确地符合大小"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:14
-#, fuzzy
-#| msgid ""
-#| "If enabled, MediaMonkey will prompt you whether to delete the currently "
-#| "playing file from the system, since doing so will cause an interruption "
-#| "of playback."
 msgid ""
 "If enabled, MediaMonkey will prompt you whether to remove the currently "
 "playing file from the 'Playing' list, since doing so will cause an "
 "interruption of playback."
 msgstr ""
-"假如开启的话, MediaMonkey将会提示您是否要从系统中删除现有播放的文件, 这样做会"
-"造成播放中断."
+"如果启用，MediaMonkey 会询问您是否从“正在播放”列表中移除当前正在播放的文件，"
+"因为这样会中断播放。"
 
 #: dialogs\dlgOptions\pnl_General.html:50
 msgid "Temporary directory:"
@@ -14875,10 +14307,8 @@ msgid ".nfo files, Path and Filenames"
 msgstr ".nfo 文件，路径和文件名"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Saves synced (timed) lyrics to the file's folder"
-msgstr "将图像保存到文件夹"
+msgstr "将同步（带时间戳）歌词保存到文件所在文件夹"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:12
 msgid "Remove silence at the beginning / end of track"
@@ -14886,7 +14316,7 @@ msgstr "移除曲目开头/结尾的静音"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
 msgid "Avoids applying a second fade when the track already fades naturally"
-msgstr ""
+msgstr "如果曲目本身已自然淡出，则不再额外应用淡出"
 
 #: dialogs\dlgWizard\pnlRegistration.html:5
 msgid ""
@@ -14919,10 +14349,8 @@ msgid "Selected Artist nodes"
 msgstr "选定的艺术家节点"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save synced lyrics to file folders"
-msgstr "将图像保存到文件夹"
+msgstr "将同步歌词保存到文件所在文件夹"
 
 #: controls\serverConfig\content.html:9
 msgid "Show index for categories with many items"
@@ -14938,17 +14366,15 @@ msgstr "移除底线"
 
 #: dialogs\dlgCollectionOptions.html:24
 msgid "This determines how content in the Collection is presented."
-msgstr ""
+msgstr "此项决定收藏中内容的呈现方式。"
 
 #: dialogs\dlgConvertFormat.html:46
 msgid "Add converted files to the library"
 msgstr "将转换后的文件添加到库"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64
-#, fuzzy
-#| msgid "Each Collection"
 msgid "each Collection"
-msgstr "每个合集"
+msgstr "每个收藏"
 
 #: dialogs\dlgOptions\pnl_General.html:10
 msgid "Include beta builds"
@@ -15004,7 +14430,7 @@ msgstr "上次播放"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26
 msgid "Set the current line start to the playback position (Alt+F8)"
-msgstr ""
+msgstr "将当前行的开始时间设为播放位置 (Alt+F8)"
 
 #: dialogs\dlgWizard\pnlRegistration.html:9
 msgid "organize files automatically"
@@ -15015,16 +14441,12 @@ msgid "Fix quotes and apostrophes"
 msgstr "修复引号和撇号"
 
 #: maincontent.html:61
-#, fuzzy
-#| msgid "Bottom panel"
 msgid "Bottom bar"
-msgstr "底部面板"
+msgstr "底部栏"
 
 #: controls\barGraph.html:13
-#, fuzzy
-#| msgid "Last check:"
 msgid "Last week"
-msgstr "最后检查："
+msgstr "最近一周"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:39
 msgid ""
@@ -15047,20 +14469,16 @@ msgid "When the format is"
 msgstr "当格式为"
 
 #: dialogs\dlgMaintainLibrary.html:13
-#, fuzzy
-#| msgid "Save to tag"
 msgid "Save to"
-msgstr "保存到标签"
+msgstr "保存到"
 
 #: dialogs\dlgManageArtwork.html:15
 msgid "Move images between files and tags:"
-msgstr ""
+msgstr "在文件和标签之间移动图像："
 
 #: dialogs\dlgManageArtwork.html:35
-#, fuzzy
-#| msgid "Configure..."
 msgid "Change..."
-msgstr "配置..."
+msgstr "更改..."
 
 #: dialogs\dlgRegisterGold.html:32
 msgid "If you don't have a license key, you can"
@@ -15117,7 +14535,7 @@ msgstr "慢渐弱："
 msgid ""
 "When enabled, numeric fields (Track #, Disc #) are displayed with leading "
 "zeros."
-msgstr ""
+msgstr "如果启用，数字字段（曲目 #、光盘 #）将显示前导零。"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:27
 msgid "Target volume for leveling tracks:"
@@ -15147,7 +14565,7 @@ msgstr "自动同步播放列表"
 msgid ""
 "Converts this image before saving it. This selection applies only to this "
 "Add cover operation."
-msgstr ""
+msgstr "保存前转换此图像。此选项仅适用于本次“添加封面”操作。"
 
 #: dialogs\dlgBurn.html:26
 msgid "Cache files from network"
@@ -15180,10 +14598,8 @@ msgid "Maximum cache size"
 msgstr "最大缓存大小"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:3
-#, fuzzy
-#| msgid "Secure Party Mode with password:"
 msgid "Secure Party mode with password:"
-msgstr "受密码保护的安全派对模式："
+msgstr "使用密码保护派对模式："
 
 #: dialogs\dlgOptions\pnl_Player.html:125
 msgid "Use default external videoplayer"
@@ -15201,7 +14617,7 @@ msgstr "ID3v2.4 标签"
 msgid ""
 "Converts newly added or changed images before saving them to tags or file "
 "folders."
-msgstr ""
+msgstr "将新添加或更改的图像保存到标签或文件所在文件夹之前先进行转换。"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:36
 msgid "Lowercase common short words"
