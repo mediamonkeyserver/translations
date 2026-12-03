@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 09:25\n"
-"PO-Revision-Date: 2026-02-04 01:53+0000\n"
-"Last-Translator: Igor Chomko <igorchomko@gmail.com>\n"
+"PO-Revision-Date: 2026-12-04 17:55+0000\n"
+"Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
+"bot@bots.noreply.weblate.org>\n"
 "Language-Team: Ukrainian <http://translations.mediamonkey.com/projects/"
 "mediamonkey-5-x/application/uk/>\n"
 "Language: uk\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Note: Added in 5.0.2
@@ -274,10 +275,8 @@ msgid "Close to tray"
 msgstr "Закрити в панель"
 
 #: actions.js:860
-#, fuzzy
-#| msgid "Switch to mini/micro player"
 msgid "Switch to MiniPlayer"
-msgstr "Перемкнути на міні/мікропрогравач"
+msgstr "Перейти до Мініпрогравача"
 
 #: actions.js:900
 msgid "MiniPlayer"
@@ -288,10 +287,8 @@ msgid "Menu bar"
 msgstr "Рядок меню"
 
 #: actions.js:931
-#, fuzzy
-#| msgid "Migration Wizard"
 msgid "Navigation bar"
-msgstr "Майстер перенесення"
+msgstr "Панель навігації"
 
 #: actions.js:949 dialogs/dlgOptions.js:90
 msgid "Toolbar"
@@ -409,36 +406,32 @@ msgstr "Впорядку&вати файли"
 
 #. whenLoaded promise is awaited directly in the dialog
 #: actions.js:1315
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Fill missing Album Artist"
-msgstr "Виконавець Альбому"
+msgstr "Заповнити відсутнього виконавця альбому"
 
 #: actions.js:1316
 msgid ""
 "Fills empty Album Artist fields from a unique existing Album Artist or a "
 "common track Artist."
 msgstr ""
+"Заповнює порожні поля \"Виконавець альбому\" єдиним наявним виконавцем "
+"альбому або спільним виконавцем доріжок."
 
 #: actions.js:1328
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Set compilation flag"
-msgstr "Дозволити компіляції"
+msgstr "Позначити як компіляцію"
 
 #: actions.js:1329
 msgid "Sets 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Встановлює \"Частина компіляції\" для вибраних доріжок."
 
 #: actions.js:1341
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Clear compilation flag"
-msgstr "Дозволити компіляції"
+msgstr "Зняти позначку компіляції"
 
 #: actions.js:1342
 msgid "Clears 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Знімає \"Частина компіляції\" для вибраних доріжок."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Measure the full content at the fixed CSS width, including the hidden warning.
@@ -460,21 +453,19 @@ msgid "&Clean ID3v1 and v2 tags"
 msgstr "&Очистити Теґи ID3v1 та v2"
 
 #: actions.js:1411
-#, fuzzy
-#| msgid "Remove image"
 msgid "&Remove tags"
-msgstr "Вилучити зображення"
+msgstr "&Вилучити теґи"
 
 #: actions.js:1414
 msgid ""
 "Removes tags and embedded artwork while retaining metadata in the database."
 msgstr ""
+"Вилучає теґи та вбудовані ілюстрації з файлів, зберігаючи метадані в базі "
+"даних."
 
 #: actions.js:1428
-#, fuzzy
-#| msgid "Copy to"
 msgid "Copy tags"
-msgstr "Копіювати до"
+msgstr "Копіювати теґи"
 
 #: actions.js:1428 actions.js:1472 helpers/autoTagFramework.js:299
 msgid "artwork"
@@ -485,18 +476,20 @@ msgid ""
 "Copies metadata / artwork of a track so that it can be pasted into other "
 "tracks."
 msgstr ""
+"Копіює метадані / ілюстрації доріжки, щоб їх можна було вставити в інші "
+"доріжки."
 
 #: actions.js:1472
-#, fuzzy
-#| msgid "Update tags"
 msgid "Paste tags"
-msgstr "Оновити теґи"
+msgstr "Вставити теґи"
 
 #: actions.js:1475
 msgid ""
 "Pastes copied metadata / artwork into the selected tracks, exactly as it was "
 "in the source track."
 msgstr ""
+"Вставляє скопійовані метадані / ілюстрації у вибрані доріжки точно так, як "
+"вони були у вихідній доріжці."
 
 #. A failed save must leave the controls and edited values available for retry.
 #: actions.js:1492 actions.js:1532 actions.js:3193 actions.js:8408
@@ -509,72 +502,58 @@ msgid "Error"
 msgstr "Помилка"
 
 #: actions.js:1521 dialogs/dlgManageArtwork.js:8
-#, fuzzy
-#| msgid "artwork"
 msgid "Manage artwork"
-msgstr "оформлення"
+msgstr "Керувати ілюстраціями"
 
 #. Keep the original selection and finish each operation before starting the next.
 #: actions.js:1560
 msgid "Remove missing external artwork"
-msgstr ""
+msgstr "Вилучити відсутні зовнішні ілюстрації"
 
 #: actions.js:1574
 msgid "Delete external artwork files if embedded artwork exists"
-msgstr ""
+msgstr "Видалити файли зовнішніх ілюстрацій, якщо є вбудовані"
 
 #: actions.js:1588
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Move Cover (front) to top"
-msgstr "Обкладинка (передня)"
+msgstr "Перемістити \"Обкладинка (передня)\" на початок"
 
 #: actions.js:1602
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move embedded artwork to top"
-msgstr "Конвертувати обкладинку у"
+msgstr "Перемістити вбудовані ілюстрації на початок"
 
 #: actions.js:1616
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move external artwork to top"
-msgstr "Конвертувати обкладинку у"
+msgstr "Перемістити зовнішні ілюстрації на початок"
 
 #: actions.js:1630
 msgid "Embed external artwork"
-msgstr ""
+msgstr "Вбудувати зовнішні ілюстрації"
 
 #: actions.js:1644
 msgid "Extract embedded artwork to file"
-msgstr ""
+msgstr "Видобути вбудовані ілюстрації у файл"
 
 #: actions.js:1658 dialogs/dlgConvertArtwork.js:8
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Convert artwork"
-msgstr "Конвертувати обкладинку у"
+msgstr "Перетворити ілюстрації"
 
 #: actions.js:1692
-#, fuzzy
-#| msgid "Rebuild database"
 msgid "Rebuild artwork cache"
-msgstr "Відновити базу даних"
+msgstr "Перебудувати кеш ілюстрацій"
 
 #: actions.js:1706 dialogs/dlgPadNumbersWithZeros.js:8
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:39
 msgid "Pad numbers with leading zeros"
-msgstr ""
+msgstr "Доповнювати числа початковими нулями"
 
 #: actions.js:1735
 msgid "Con&vert format"
 msgstr "Пере&творити формат"
 
 #: actions.js:1758 actions.js:1765
-#, fuzzy
-#| msgid "&Open URL or File"
 msgid "&Open URL or file"
-msgstr "&Відкрити адресу URL або Файл"
+msgstr "&Відкрити URL-адресу або файл"
 
 #: actions.js:1766
 msgid ""
@@ -611,10 +590,8 @@ msgstr "&Додати/Пересканувати файли у Бібліоте�
 
 #. #21447
 #: actions.js:1950
-#, fuzzy
-#| msgid "Open in Explorer"
 msgid "Open in Finder"
-msgstr "Відкрити у Провіднику"
+msgstr "Відкрити у Finder"
 
 #: actions.js:1950
 msgid "Open in Explorer"
@@ -632,48 +609,42 @@ msgstr "Ім'я нової теки"
 #. Native details toggles bypass the layout notifications used by ListView.
 #: actions.js:1991 actions.js:1998 actions.js:2025 actions.js:2030
 #: dialogs/dlgRemoveDuplicates.js:216
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Manage duplicates"
-msgstr "Видалити дублікати"
+msgstr "Керувати дублікатами"
 
 #: actions.js:2021
 msgid ""
 "Duplicates can be detected based on metadata (Title, Artist, Album, Length), "
 "but more accurately based on audio hashes/fingerprints."
 msgstr ""
+"Дублікати можна виявляти за метаданими (назва, виконавець, альбом, "
+"тривалість), але точніше - за звуковими хешами/акустичними відбитками."
 
 #: actions.js:2022
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "%d of the selected files are missing audio hashes"
-msgstr "Оновити вибрані файли в базі даних"
+msgstr "%d вибраних файлів не мають звукових хешів"
 
 #: actions.js:2023
 msgid "%d of the selected files are missing fingerprints"
-msgstr ""
+msgstr "%d вибраних файлів не мають акустичних відбитків"
 
 #: actions.js:2024
 msgid ""
 "Would you like to manage duplicates even though hashes/fingerprints are "
 "missing?"
-msgstr ""
+msgstr "Бажаєте керувати дублікатами, попри відсутність хешів/відбитків?"
 
 #: actions.js:2026
-#, fuzzy
-#| msgid "Analyze files for duplicates (takes extra time)"
 msgid "Analyze files (takes time)"
-msgstr "Аналізувати файли на наявність дублікатів (йде більше часу)"
+msgstr "Аналізувати файли (займає час)"
 
 #: actions.js:2029
 msgid "Include fingerprints (slow)"
-msgstr ""
+msgstr "Включити відбитки (повільно)"
 
 #: actions.js:2030
-#, fuzzy
-#| msgid "Alert"
 msgid "Alert!"
-msgstr "Увага"
+msgstr "Увага!"
 
 #: actions.js:2072 controls/mediaTree.js:346
 msgid "Collapse the tree"
@@ -926,7 +897,7 @@ msgstr "Усі"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Finder"
-msgstr ""
+msgstr "Finder"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Explorer"
@@ -1015,13 +986,15 @@ msgstr "Очистити кеш адреси URL"
 #. default
 #: actions.js:2651 MediaMonkeyApp.pas:15794 dialogs\dlgMaintainLibrary.html:50
 msgid "Convert mapped drives to UNC paths"
-msgstr ""
+msgstr "Перетворити підключені диски на шляхи UNC"
 
 #: actions.js:2654
 msgid ""
 "Converts mapped network drives to their UNC (Universal Naming Convention) "
 "equivalents"
 msgstr ""
+"Перетворює підключені мережеві диски на відповідні шляхи UNC (Universal "
+"Naming Convention)"
 
 #. default
 #: actions.js:2664 dialogs/dlgMaintainLibrary.js:8
@@ -1029,25 +1002,19 @@ msgid "Manage database"
 msgstr "Керувати базою даних"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure you want to rebuild the database?"
-msgstr "Ви впевнені, що хочете видалити"
+msgstr "Ви впевнені, що хочете перебудувати базу даних?"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "This will restore the database from a backup."
 msgid "This is only recommended if the database is corrupted."
-msgstr "Це відновить базу даних із резервної копії."
+msgstr "Це рекомендовано лише тоді, коли база даних пошкоджена."
 
 #
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Maintenance can finish after the progress panel owner was cleaned up.
 #: actions.js:2719 dialogs\dlgMaintainLibrary.html:29
-#, fuzzy
-#| msgid "Backup"
 msgid "Back up now"
-msgstr "Резервне копіювання"
+msgstr "Створити резервну копію зараз"
 
 #: actions.js:2725
 msgid "This will create a backup of the current database"
@@ -1079,10 +1046,12 @@ msgid ""
 "Restoring a backup will replace your current database. MediaMonkey will "
 "restart when the restore is complete."
 msgstr ""
+"Відновлення з резервної копії замінить поточну базу даних. Після завершення "
+"відновлення MediaMonkey перезапуститься."
 
 #: actions.js:2760
 msgid "Back up the current database before restoring"
-msgstr ""
+msgstr "Створити резервну копію поточної бази даних перед відновленням"
 
 #: actions.js:2770 Settings.pas:3525
 msgid "Restore FAILED!"
@@ -1142,10 +1111,8 @@ msgstr "Новий список відтворе&ння"
 
 #. navigationHandlers['playlist'].navigate(newplaylist); // navigation is intentionally disabled, so that user can D&D tracks from the current view to the new playlist (#12355)
 #: actions.js:3003
-#, fuzzy
-#| msgid "playlist"
 msgid "Edit playlist"
-msgstr "список відтворення"
+msgstr "Редагувати список відтворення"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. do not show in fullwindow mode
@@ -1316,13 +1283,11 @@ msgstr "&Допомога"
 
 #: actions.js:3333
 msgid "Forum"
-msgstr ""
+msgstr "Форум"
 
 #: actions.js:3345
-#, fuzzy
-#| msgid "Technical Support"
 msgid "Technical support"
-msgstr "Технічна Підтримка"
+msgstr "Технічна підтримка"
 
 #: actions.js:3357 dialogs\dlgExtensions.html:22
 msgid "Check for updates"
@@ -1338,10 +1303,8 @@ msgid "Debug"
 msgstr "Зневадити"
 
 #: actions.js:3389
-#, fuzzy
-#| msgid "Open file"
 msgid "Open"
-msgstr "Відкрити файл"
+msgstr "Відкрити"
 
 #: actions.js:3395
 msgid "Send logs"
@@ -1387,22 +1350,16 @@ msgstr "Відрегулювати швидкість"
 
 #. Saving notifies the speed badge, which reads the live player values.
 #: actions.js:3572
-#, fuzzy
-#| msgid "Speed"
 msgid "Speed up"
-msgstr "Швидкість"
+msgstr "Прискорити"
 
 #: actions.js:3596
-#, fuzzy
-#| msgid "Move down"
 msgid "Slow down"
-msgstr "Перемістити вниз"
+msgstr "Сповільнити"
 
 #: actions.js:3620
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch up"
-msgstr "Висота тону"
+msgstr "Підвищити тон"
 
 #: actions.js:3632 actions.js:3656 dialogs/dlgSpeedPitch.js:28
 msgid "Adjust pitch"
@@ -1413,20 +1370,16 @@ msgid "semitones"
 msgstr "півтони"
 
 #: actions.js:3644
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch down"
-msgstr "Висота тону"
+msgstr "Знизити тон"
 
 #: actions.js:3668
 msgid "Reset speed/pitch"
-msgstr ""
+msgstr "Скинути швидкість/висоту тону"
 
 #: actions.js:3709
-#, fuzzy
-#| msgid "&Rip Audio CD"
 msgid "&Rip audio CD"
-msgstr "&Видобути з аудіо компакт-диску"
+msgstr "&Копіювати аудіо-CD"
 
 #. to break the loop (#19401)
 #: actions.js:3757 viewHandlers.js:5600 helpers/views.js:184 CDUtils.pas:829
@@ -1439,10 +1392,8 @@ msgid "Burn"
 msgstr "Записати"
 
 #: actions.js:3780 dialogs/dlgCDDBResult.js:8 CDDBUtils.pas:1035
-#, fuzzy
-#| msgid "Lookup Audio CD metadata"
 msgid "Lookup audio CD metadata"
-msgstr "Пошук метаданих аудіо компакт-дисків"
+msgstr "Знайти метадані аудіо-CD"
 
 #. = check all drives
 #: actions.js:3797
@@ -1692,10 +1643,8 @@ msgid "New tab"
 msgstr "Нова вкладка"
 
 #: actions.js:4641
-#, fuzzy
-#| msgid "Close tab"
 msgid "Reopen closed tab"
-msgstr "Закрити вкладку"
+msgstr "Знову відкрити закриту вкладку"
 
 #. the initial refresh to hide the 'loading...' in case the players are loaded from the last time
 #. #22348: only new playlists need the editor opened by Send to
@@ -1740,10 +1689,8 @@ msgid "Playlist"
 msgstr "Список відтворення"
 
 #: actions.js:4825
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Playlist (export)"
-msgstr "Формат Списку відтворення"
+msgstr "Список відтворення (експорт)"
 
 #. if not uninstalled
 #: actions.js:4838
@@ -1768,22 +1715,16 @@ msgid "Anal&yze volume"
 msgstr "Анал&ізувати гучність"
 
 #: actions.js:4919
-#, fuzzy
-#| msgid "&Level Track volume"
 msgid "&Level track volume"
-msgstr "&Вирівняти гучність Доріжки"
+msgstr "&Вирівняти гучність доріжки"
 
 #: actions.js:4927
-#, fuzzy
-#| msgid ""
-#| "Leveling Track volume irreversibly modifies the track. Are you sure you "
-#| "want to level the volume of the selected Tracks?"
 msgid ""
 "Leveling track volume irreversibly modifies the track. Are you sure you want "
 "to level the volume of the selected tracks?"
 msgstr ""
-"Вирівнювання гучності Доріжки незворотно змінює саму доріжку. Ви дійсно "
-"бажаєте вирівняти гучність обраних Доріжок?"
+"Вирівнювання гучності доріжки незворотно змінює доріжку. Ви впевнені, що "
+"хочете вирівняти гучність вибраних доріжок?"
 
 #. @ts-ignore
 #: actions.js:4951
@@ -1804,10 +1745,8 @@ msgstr "Показати фільтр"
 
 #. Include the current filter before switching to another one (#22371).
 #: actions.js:5005
-#, fuzzy
-#| msgid "View filter"
 msgid "New filter"
-msgstr "Показати фільтр"
+msgstr "Новий фільтр"
 
 #. "Any text"
 #: actions.js:5070 QueryManage.pas:3000 QueryManage.pas:3004 ResStrings.pas:552
@@ -1823,7 +1762,7 @@ msgstr "Розширений пошук"
 #. so that it is right most to the includeSubfolders action (with iconPriority 10)
 #: actions.js:5154 actions.js:5194 controls\mainTabContent.html:3
 msgid "Left sidebar"
-msgstr ""
+msgstr "Ліва бічна панель"
 
 #: actions.js:5215 layouts/Touch/actions_add.js:7
 #: controls\mainTabContent.html:4
@@ -1832,7 +1771,7 @@ msgstr "Медіа Дерево"
 
 #: actions.js:5300 actions.js:5329 maincontent.html:49
 msgid "Right sidebar"
-msgstr ""
+msgstr "Права бічна панель"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. standard lyrics
@@ -1901,16 +1840,12 @@ msgstr "Оновити"
 
 #. @ts-ignore
 #: actions.js:5576
-#, fuzzy
-#| msgid "New AutoPlay&list"
 msgid "Refresh AutoPlaylist"
-msgstr "Новий Автоматичний &Список відтворення"
+msgstr "Оновити Список автовідтворення"
 
 #: actions.js:5599 dialogs/dlgOptions.js:16
-#, fuzzy
-#| msgid "Party Mode"
 msgid "Party mode"
-msgstr "Режим Вечірки"
+msgstr "Режим вечірки"
 
 #. is listened e.g. by Player component to update player controls disabled state
 #: actions.js:5660
@@ -2080,10 +2015,8 @@ msgid "Extra large"
 msgstr "Дуже великий"
 
 #: actions.js:6337 viewHandlers.js:4098 controls\playlistHeader.html:8
-#, fuzzy
-#| msgid "Save new order"
 msgid "Play in order"
-msgstr "Зберегти нову послідовність"
+msgstr "Відтворити по порядку"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. adds shuffle menu commands to button context menu
@@ -2160,10 +2093,8 @@ msgstr "Редагувати теґи"
 
 #. some items placed by scripts here
 #: actions.js:7420 MediaMonkeyApp.pas:7646
-#, fuzzy
-#| msgid "Album Comment"
 msgid "Album metadata"
-msgstr "Коментар до Альбому"
+msgstr "Метадані альбому"
 
 #: actions.js:7471
 msgid "&Tools"
@@ -2180,21 +2111,21 @@ msgstr "Отримати MediaMonkey Gold"
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:7931
 msgid "Check Local Network access"
-msgstr ""
+msgstr "Перевірити доступ до локальної мережі"
 
 #. relevant System Settings panel instead.
 #: actions.js:7937
 msgid "The Local Network settings panel could not be opened."
-msgstr ""
+msgstr "Не вдалося відкрити панель налаштувань \"Локальна мережа\"."
 
 #: actions.js:7943
 msgid "AirPlay speakers"
-msgstr ""
+msgstr "Динаміки AirPlay"
 
 #. discovery and multi-speaker grouping.
 #: actions.js:7951
 msgid "The AirPlay route picker could not be opened. See the log for details."
-msgstr ""
+msgstr "Не вдалося відкрити вибір виходу AirPlay. Подробиці див. у журналі."
 
 #. assume always called with this = action
 #. In OSX network connections are done using Finder
@@ -2220,29 +2151,27 @@ msgid ""
 "%d selected tracks were skipped because Album Artist could not be determined "
 "unambiguously."
 msgstr ""
+"Пропущено %d вибраних доріжок, оскільки не вдалося однозначно визначити "
+"виконавця альбому."
 
 #: actions.js:8445
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to remove the %s tag(s) from the selected files "
-#| "(file properties will not be removed from the Library)?"
 msgid ""
 "This will remove all tags from the selected files (file properties will not "
 "be removed from the Library)."
 msgstr ""
-"Ви дійсно бажаєте вилучити %s теґи з вибраних файлів (властивості файлів не "
-"будуть вилучені з Бібліотеки)?"
+"Усі теґи буде вилучено з вибраних файлів (властивості файлів не буде "
+"вилучено з Бібліотеки)."
 
 #: actions.js:8445 dialogs/dlgWizard/pnlScan.js:160
 msgid "Are you sure you want to proceed?"
 msgstr "Ви дійсно бажаєте продовжити?"
 
 #: actions.js:8448
-#, fuzzy
-#| msgid "Are you sure you want to remove %d selected items?"
 msgid ""
 "Are you sure you want to run the artwork operation on %d selected files?"
-msgstr "Ви впевнені, що хочете вилучити %d вибраних елементів?"
+msgstr ""
+"Ви впевнені, що хочете виконати операцію з ілюстраціями для %d вибраних "
+"файлів?"
 
 #: actions.js:8451
 msgid ""
@@ -2266,26 +2195,25 @@ msgstr "Перезапустіть MediaMonkey, щоб завершити вст
 #: mminit.js:1994
 msgid "The skin could not be loaded. MediaMonkey started in Safe mode."
 msgstr ""
+"Не вдалося завантажити оболонку. MediaMonkey запущено в безпечному режимі."
 
 #: mminit.js:1995
 msgid "The skin could not be loaded. A working skin has been restored."
-msgstr ""
+msgstr "Не вдалося завантажити оболонку. Відновлено робочу оболонку."
 
 #: mminit.js:2003
 msgid "The skin could not be updated. The previous appearance has been kept."
-msgstr ""
+msgstr "Не вдалося оновити оболонку. Збережено попередній вигляд."
 
 #. Keep the recovery marker until a successful start; never restart in a loop.
 #: mminit.js:2013
 msgid "The skin could not be loaded even in Safe mode."
-msgstr ""
+msgstr "Не вдалося завантажити оболонку навіть у безпечному режимі."
 
 #. CSS is already usable. A disk/cache failure must not change skins.
 #: mminit.js:2303
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The skin was loaded, but its cache could not be saved."
-msgstr "Не вдалося встановити макет."
+msgstr "Оболонку завантажено, але не вдалося зберегти її кеш."
 
 #. add remaining disabled stars
 #. LS: previsouly was as 'var utils = app.utils' in templateFormats.js
@@ -2491,10 +2419,8 @@ msgstr "Триває пошук"
 #: templates.js:752 controls/artWindow.js:1674 controls/artWindow.js:2591
 #: controls/artWindow.js:2859 DBStructure.pas:673
 #: dialogs\dlgTrackProperties\tabLyrics.html:7
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Synced lyrics"
-msgstr "Зберегти текст"
+msgstr "Синхронізований текст"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Prefer an unsaved synced result to plain lyrics, just as Preview does.
@@ -2507,10 +2433,8 @@ msgid "Lookup"
 msgstr "Пошук"
 
 #: templates.js:1001 controls/artWindow.js:2606
-#, fuzzy
-#| msgid "sync"
 msgid "synced"
-msgstr "синхронізація"
+msgstr "синхронізований"
 
 #. online track not present in the library - toast message and add to the library
 #. online track not present in the library - toast message and add to the library
@@ -2559,10 +2483,8 @@ msgstr "Тривалість"
 #. to keep data loaded
 #: templates.js:3494 DatabaseManage.pas:5129 MediaMonkeyApp.pas:5908
 #: MediaMonkeyApp.pas:13674
-#, fuzzy
-#| msgid "Auto-conversion rule"
 msgid "Artwork conversion failed"
-msgstr "Правило автоконверсії"
+msgstr "Не вдалося перетворити ілюстрацію"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. row node items used e.g. when showing sub-containers + items in "List view" mode (e.g. playlists, folders)
@@ -2581,18 +2503,16 @@ msgid "kbps"
 msgstr "kbps"
 
 #: templates.js:3889 controls/seriesViewHeader.js:70
-#, fuzzy
-#| msgid "Casting"
 msgid "Cast"
-msgstr "Транслювання на пристрій"
+msgstr "У ролях"
 
 #: templates.js:3906 templates.js:3920
 msgid "Less"
-msgstr ""
+msgstr "Менше"
 
 #: templates.js:3906 templates.js:3920
 msgid "More"
-msgstr ""
+msgstr "Більше"
 
 #. no image
 #: templates.js:3946 templates.js:4766
@@ -2601,22 +2521,16 @@ msgid "Season"
 msgstr "Сезон"
 
 #: templates.js:3948 dialogs/dlgTrackProperties/tabArtwork.js:36
-#, fuzzy
-#| msgid "Episodes"
 msgid "Episode"
-msgstr "Епізоди"
+msgstr "Епізод"
 
 #: templates.js:3971
-#, fuzzy
-#| msgid "Criteria"
 msgid "Writer"
-msgstr "Критерії"
+msgstr "Сценарист"
 
 #: templates.js:3973 controls/seriesViewHeader.js:738
-#, fuzzy
-#| msgid "Audio"
 msgid "Studio"
-msgstr "Аудіо"
+msgstr "Студія"
 
 #: templates.js:3974 viewHandlers.js:7854 controls/publisherViewHeader.js:353
 #: controls/seriesViewHeader.js:741
@@ -2629,10 +2543,8 @@ msgstr "Кантрі"
 #: controls/trackListView.js:1384 helpers/trackDetails.js:79
 #: helpers/views.js:157 DBStructure.pas:673 MaskHelper.pas:3299
 #: MaskHelper.pas:4091 dialogs\dlgTrackProperties\tabDetails.html:14
-#, fuzzy
-#| msgid "Language(s)"
 msgid "Language"
-msgstr "Мова(и)"
+msgstr "Мова"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. don't save
@@ -2659,10 +2571,8 @@ msgid "fps"
 msgstr "fps"
 
 #: templates.js:4094
-#, fuzzy
-#| msgid "Loading"
 msgid "Loading..."
-msgstr "Завантаження"
+msgstr "Завантаження..."
 
 #: templates.js:4769
 msgid "Disc"
@@ -2688,6 +2598,9 @@ msgid ""
 "Sorting the 'Playing' list or a playlist doesn't modify the play order. Use "
 "'Save new order' to update the play order."
 msgstr ""
+"Сортування списку \"Відтворення\" або списку відтворення не змінює порядок "
+"відтворення. Щоб оновити порядок відтворення, натисніть \"Зберегти нову "
+"послідовність\"."
 
 #: uitools.js:1424 viewHandlers.js:431 Devices.pas:12058
 #: dialogs\dlgScanResults.html:10
@@ -2701,17 +2614,13 @@ msgstr "%s успішно встановлено."
 
 #. reload whole skin
 #: uitools.js:1612
-#, fuzzy
-#| msgid "Please restart MediaMonkey to finish the installation."
 msgid "Please restart MediaMonkey to apply the changes."
-msgstr "Перезапустіть MediaMonkey, щоб завершити встановлення."
+msgstr "Перезапустіть MediaMonkey, щоб застосувати зміни."
 
 #. we are entering party mode
 #: uitools.js:1941
-#, fuzzy
-#| msgid "Exit Party Mode"
 msgid "Exit Party mode"
-msgstr "Вийти із режиму вечірки"
+msgstr "Вийти з режиму вечірки"
 
 #: uitools.js:1948 uitools.js:1949
 msgid "Enter password"
@@ -2763,25 +2672,25 @@ msgstr "Посилання на вебсайт:"
 
 #: uitools.js:3403
 msgid "Please enter a valid website URL (http:// or https://)."
-msgstr ""
+msgstr "Введіть дійсну URL-адресу вебсайту (http:// або https://)."
 
 #: uitools.js:3408
 msgid "The website could not be found. Check the address and try again."
-msgstr ""
+msgstr "Вебсайт не знайдено. Перевірте адресу та спробуйте ще раз."
 
 #. Leave canceled navigations, subframes, local UI and video players alone.
 #: uitools.js:3409 dialogs/dlgInputText.js:27 HTMLWindow.pas:3411
 #: HTMLWindow.pas:3413
 msgid "Unable to open website"
-msgstr ""
+msgstr "Не вдалося відкрити вебсайт"
 
 #: uitools.js:3411
-#, fuzzy
-#| msgid "There is a problem with your internet connection."
 msgid ""
 "The website could not be reached. Check the address and your internet "
 "connection."
-msgstr "Виникла проблема з вашим з'єднанням з Інтернетом."
+msgstr ""
+"Не вдалося з'єднатися з вебсайтом. Перевірте адресу та підключення до "
+"Інтернету."
 
 #. if (app.dialogs.openedWindowsCount() > 1) { // reloading can always terminate some processes (even when all other windows are closed (e.g. media sync and all processes from JS code)
 #: uitools.js:3501
@@ -2877,16 +2786,12 @@ msgstr "Список (за Вмістом)"
 
 #. Use the same collection scope for the count and analysis (#17227).
 #: viewHandlers.js:427
-#, fuzzy
-#| msgid ""
-#| "%d tracks in your library have not been analyzed for redundancy. Would "
-#| "you like to analyze them now (this takes a fair amount of time)?"
 msgid ""
 "%d tracks in this Collection have not been analyzed for redundancy. Would "
 "you like to analyze them now (this takes a fair amount of time)?"
 msgstr ""
-"%d доріжки у вашій бібліотеці не проаналізовано на предмет надлишку. Не "
-"бажаєте проаналізувати їх зараз (це забере багато часу)?"
+"%d доріжок у цій Колекції не проаналізовано на наявність дублікатів. Бажаєте "
+"проаналізувати їх зараз (це займе чимало часу)?"
 
 #: viewHandlers.js:428
 msgid ""
@@ -2972,16 +2877,12 @@ msgid "Genres"
 msgstr "Жанри"
 
 #: viewHandlers.js:703 viewHandlers.js:705 viewHandlers.js:1359
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Album details"
-msgstr "Виконавець Альбому"
+msgstr "Відомості про альбом"
 
 #: viewHandlers.js:710 viewHandlers.js:712
-#, fuzzy
-#| msgid "Series/Title"
 msgid "Series details"
-msgstr "Серія/Назва"
+msgstr "Відомості про серіал"
 
 #: viewHandlers.js:716
 msgid "Media Nodes"
@@ -3004,20 +2905,16 @@ msgid "In progress"
 msgstr "В процесі"
 
 #: viewHandlers.js:736 controls\tvCollectionView.html:3
-#, fuzzy
-#| msgid "Continue"
 msgid "Continue watching"
-msgstr "Продовжити"
+msgstr "Продовжити перегляд"
 
 #: viewHandlers.js:740 controls\videoCollectionView.html:10
 msgid "Recently watched"
 msgstr "Нещодавно переглянуті"
 
 #: viewHandlers.js:744 controls\tvCollectionView.html:17
-#, fuzzy
-#| msgid "Recently watched"
 msgid "Recently added (unwatched)"
-msgstr "Нещодавно переглянуті"
+msgstr "Нещодавно додані (непереглянуті)"
 
 #: viewHandlers.js:748
 msgid "Column filter"
@@ -3066,37 +2963,31 @@ msgstr "Вигляд з вкладками"
 
 #: viewHandlers.js:1369
 msgid "Graphs"
-msgstr ""
+msgstr "Графіки"
 
 #: viewHandlers.js:1376 controls/coolGraphView.js:398
 msgid "Listening clock"
-msgstr ""
+msgstr "Годинник прослуховування"
 
 #: viewHandlers.js:1380 controls/coolGraphView.js:231
 msgid "Music played by decade"
-msgstr ""
+msgstr "Відтворена музика за десятиліттями"
 
 #: viewHandlers.js:1384 controls/coolGraphView.js:323
-#, fuzzy
-#| msgid "Weekly"
 msgid "Weekly plays"
-msgstr "Щотижня"
+msgstr "Відтворення за тижнями"
 
 #: viewHandlers.js:1388 controls/coolGraphView.js:162
-#, fuzzy
-#| msgid "Top %d Genres"
 msgid "Top 5 genres"
-msgstr "Топ %d Жанрів"
+msgstr "Топ-5 жанрів"
 
 #: viewHandlers.js:1392 controls/coolGraphView.js:521
 msgid "Listening trends"
-msgstr ""
+msgstr "Тенденції прослуховування"
 
 #: viewHandlers.js:1396 controls/coolGraphView.js:448
-#, fuzzy
-#| msgid "Top %d Artists"
 msgid "Top 5 artists"
-msgstr "Топ %d Виконавців"
+msgstr "Топ-5 виконавців"
 
 #. UI.onlineartistlist.controlClass.oneRow = true;
 #. synchro so set as fast as possible
@@ -3147,14 +3038,12 @@ msgstr "&Вилучити"
 
 #. LS: use copy (so that the original array in the handler is preserved)
 #: viewHandlers.js:3724
-#, fuzzy
-#| msgid "Open Link in New Tab"
 msgid "Open in new tab"
-msgstr "Відкрити посилання на новій вкладці"
+msgstr "Відкрити на новій вкладці"
 
 #: viewHandlers.js:3726
 msgid "click"
-msgstr ""
+msgstr "клацання"
 
 #. removes the device profile from database
 #. cannot edit/add release of unknown album
@@ -3215,17 +3104,12 @@ msgid "Do you really want to copy '%s'?"
 msgstr "Ви дійсно хочете скопіювати \"%s\"?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid "Do you really want to copy '%s'?"
 msgid "Do you really want to copy the selected folders?"
-msgstr "Ви дійсно хочете скопіювати \"%s\"?"
+msgstr "Ви дійсно хочете скопіювати вибрані теки?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to move the selected folders to the recycle bin?"
 msgid "Do you really want to move the selected folders?"
-msgstr "Ви дійсно бажаєте перемістити вибрані теки до смітника?"
+msgstr "Ви дійсно хочете перемістити вибрані теки?"
 
 #: viewHandlers.js:5035
 msgid "Copy Library content only"
@@ -3302,10 +3186,8 @@ msgid "Are you sure you want to move the folder \"%s\" to the recycle bin?"
 msgstr "Ви впевнені, що хочете перемістити теку \"%s\" до смітника?"
 
 #: viewHandlers.js:5804
-#, fuzzy
-#| msgid "Image location"
 msgid "Saved network location"
-msgstr "Розташування зображення"
+msgstr "Збережене мережеве розташування"
 
 #. ignore late results so a retry cannot be overwritten by the old load.
 #. for a detected server. Do not tell the user that the device does not exist.
@@ -3594,19 +3476,19 @@ msgstr "Початковий ключ"
 #: MaskHelper.pas:3287 ResStrings.pas:460 ResStrings.pas:532
 #: dialogs\dlgTrackProperties\tabDetails.html:43
 msgid "Energy"
-msgstr ""
+msgstr "Енергія"
 
 #: viewHandlers.js:8359 dblistutils.pas:2604
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent Albums"
-msgstr "Несумісна Обкладинка"
+msgstr "Неузгоджені альбоми"
 
 #: viewHandlers.js:8362
 msgid ""
 "Albums possibly split across different Album Artists, or albums with "
 "inconsistent compilation flags."
 msgstr ""
+"Альбоми, які, можливо, розділено між різними виконавцями альбому, або "
+"альбоми з неузгодженими позначками компіляції."
 
 #. #19480
 #: viewHandlers.js:8447
@@ -3634,10 +3516,13 @@ msgid ""
 "preferred location, image order, format, or maximum resolution in Options > "
 "Tags & Playlists."
 msgstr ""
+"Ілюстрації відрізняються між доріжками альбому або не відповідають бажаному "
+"розташуванню, порядку зображень, формату чи максимальній роздільній "
+"здатності в розділі Налаштування > Теґи та списки відтворення."
 
 #: viewHandlers.js:8466
 msgid "Synced (timed) lyrics variant is not present."
-msgstr ""
+msgstr "Немає синхронізованого (з мітками часу) варіанта тексту пісні."
 
 #: viewHandlers.js:8469
 msgid "Files have been deleted or moved."
@@ -3717,18 +3602,16 @@ msgid ""
 "This addon cannot be disabled or uninstalled because it is currently "
 "providing core functionality."
 msgstr ""
+"Цей додаток неможливо вимкнути або видалити, оскільки він забезпечує основні "
+"функції програми."
 
 #: controls/addonListView.js:112
-#, fuzzy
-#| msgid "Install"
 msgid "Uninstall"
-msgstr "Встановити"
+msgstr "Видалити"
 
 #: controls/addonListView.js:120
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "Встановити"
+msgstr "Встановлено"
 
 #: controls/addonListView.js:132 controls/buttons.js:505
 msgid "Install"
@@ -3746,16 +3629,20 @@ msgstr "Встановлення оновлення"
 #: controls/albumIssuesHeader.js:18
 msgid "These settings apply to Inconsistent Albums and its album nodes."
 msgstr ""
+"Ці налаштування застосовуються до вузла \"Неузгоджені альбоми\" та його "
+"вузлів альбомів."
 
 #: controls/albumIssuesHeader.js:30
 msgid "Match album year"
-msgstr ""
+msgstr "Збіг року альбому"
 
 #: controls/albumIssuesHeader.js:31
 msgid ""
 "Require the same album year when looking for albums split across different "
 "Album Artists."
 msgstr ""
+"Вимагати однаковий рік альбому під час пошуку альбомів, розділених між "
+"різними виконавцями альбому."
 
 #. to allow pasting artwork
 #. So that this div can be drawn above a scrollbar
@@ -3934,10 +3821,8 @@ msgstr "Помилка завантаження"
 
 #. MusicBrainz data type
 #: controls/artistViewHeader.js:22
-#, fuzzy
-#| msgid "Website link:"
 msgid "Website"
-msgstr "Посилання на вебсайт:"
+msgstr "Вебсайт"
 
 #. so it always take this control for actions
 #: controls/artistViewHeader.js:387 controls/publisherViewHeader.js:194
@@ -4014,10 +3899,8 @@ msgstr "Дозволити редагування"
 #. to refresh also the layout (for the newly found lyrics)
 #: controls/artWindow.js:1730 controls/artWindow.js:1746
 #: controls/artWindow.js:2601 controls/lyricsWindow.js:97
-#, fuzzy
-#| msgid "Lyrics not found"
 msgid "Synced lyrics not found"
-msgstr "Текст не знайдено"
+msgstr "Синхронізований текст не знайдено"
 
 #. search link is present only if searching artwork in album a not on web (when searchMissingArtwork is false)
 #. artwork was not loaded - file was already deleted or artwork removed from tag outside MM5, or file with artwork overwritten
@@ -4045,10 +3928,8 @@ msgstr "Вибране"
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. csFile
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:21
-#, fuzzy
-#| msgid "Use in"
 msgid "Use for"
-msgstr "Використовувати в"
+msgstr "Використовувати для"
 
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:25
 msgid "Image type"
@@ -4057,19 +3938,15 @@ msgstr "Тип зображення"
 #. #17514
 #: controls/artworkList.js:286
 msgid "Move external image(s) to tag"
-msgstr ""
+msgstr "Перемістити зовнішні зображення до теґу"
 
 #: controls/artworkList.js:295
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Move tagged image(s) to file"
-msgstr "Зберегти зображення у теці файлів"
+msgstr "Перемістити зображення з теґу до файлу"
 
 #: controls/artworkList.js:307
-#, fuzzy
-#| msgid "Con&vert format"
 msgid "Convert to preferred format"
-msgstr "Пере&творити формат"
+msgstr "Перетворити на бажаний формат"
 
 #. needed, otherwise load event is not called sometimes
 #. source
@@ -4116,10 +3993,8 @@ msgid "Artwork (original)"
 msgstr "Ілюстрації (оригінал)"
 
 #: controls/backgroundImage.js:246 dialogs/dlgManageArtistImages.js:732
-#, fuzzy
-#| msgid "artist image"
 msgid "Manage artist images"
-msgstr "зображення виконавця"
+msgstr "Керувати зображеннями виконавця"
 
 #. #16618
 #: controls/backgroundImage.js:283 controls/buttons.js:429
@@ -4129,10 +4004,8 @@ msgid "Ignore"
 msgstr "Ігнорувати"
 
 #: controls/backgroundImage.js:299 dialogs\dlgManageArtistImages.html:24
-#, fuzzy
-#| msgid "Open file"
 msgid "Open folder"
-msgstr "Відкрити файл"
+msgstr "Відкрити теку"
 
 #
 #. this.typeActions = [this.showArtistsAction, this.showAlbumAction];
@@ -4143,7 +4016,7 @@ msgstr "Фонове зображення"
 #: controls/barGraph.js:58 controls/clockGraph.js:74
 #: controls/coolGraphView.js:195 controls/coolGraphView.js:483
 msgid "No data"
-msgstr ""
+msgstr "Немає даних"
 
 #. Tooltip functions
 #: controls/barGraph.js:65 controls/statusbar.js:156 controls/statusbar.js:163
@@ -4153,10 +4026,8 @@ msgid "file"
 msgstr "файл"
 
 #: controls/baseVis.js:296
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Show synced lyrics"
-msgstr "Зберегти текст"
+msgstr "Показувати синхронізований текст"
 
 #. F10 - toggle automatic preset change
 #: controls/baseVis.js:645 controls/baseVis.js:646
@@ -4269,13 +4140,11 @@ msgstr "Автоперетворення"
 
 #: controls/clockGraph.js:78
 msgid "AM"
-msgstr ""
+msgstr "дп"
 
 #: controls/clockGraph.js:78
-#, fuzzy
-#| msgid "BPM"
 msgid "PM"
-msgstr "BPM"
+msgstr "пп"
 
 #: controls/clockGraph.js:89 controls/columnGraph.js:84
 #: controls/coolGraphView.js:182 controls/coolGraphView.js:183
@@ -4286,85 +4155,73 @@ msgstr "BPM"
 #: controls/coolGraphView.js:471 controls/coolGraphView.js:472
 #: controls/coolGraphView.js:473 controls/coolGraphView.js:475
 #: controls/coolGraphView.js:483 controls/coolGraphView.js:484
-#, fuzzy
-#| msgid "playlist"
 msgid "plays"
-msgstr "список відтворення"
+msgstr "відтворень"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Mono"
 msgid "Mon"
-msgstr "Моно"
+msgstr "Пн"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "iTunes"
 msgid "Tue"
-msgstr "iTunes"
+msgstr "Вт"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Web"
 msgid "Wed"
-msgstr "Веб"
+msgstr "Ср"
 
 #: controls/columnGraph.js:40
 msgid "Thu"
-msgstr ""
+msgstr "Чт"
 
 #: controls/columnGraph.js:40
 msgid "Fri"
-msgstr ""
+msgstr "Пт"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Status"
 msgid "Sat"
-msgstr "Статус"
+msgstr "Сб"
 
 #: controls/columnGraph.js:40
 msgid "Sun"
-msgstr ""
+msgstr "Нд"
 
 #: controls/columnGraph.js:41
 msgid "Monday"
-msgstr ""
+msgstr "Понеділок"
 
 #: controls/columnGraph.js:41
 msgid "Tuesday"
-msgstr ""
+msgstr "Вівторок"
 
 #: controls/columnGraph.js:41
 msgid "Wednesday"
-msgstr ""
+msgstr "Середа"
 
 #: controls/columnGraph.js:41
 msgid "Thursday"
-msgstr ""
+msgstr "Четвер"
 
 #: controls/columnGraph.js:41
 msgid "Friday"
-msgstr ""
+msgstr "П'ятниця"
 
 #: controls/columnGraph.js:41
 msgid "Saturday"
-msgstr ""
+msgstr "Субота"
 
 #: controls/columnGraph.js:41
 msgid "Sunday"
-msgstr ""
+msgstr "Неділя"
 
 #. Tooltip functions
 #: controls/columnGraph.js:84
 msgid "This year"
-msgstr ""
+msgstr "Цього року"
 
 #: controls/columnGraph.js:84 controls\barGraph.html:11
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last year"
-msgstr "Останнє відтворення"
+msgstr "Минулого року"
 
 #. get parent listview
 #. Explicit edits also sort protected lists, just like a header click.
@@ -4415,30 +4272,22 @@ msgstr "Відкрити DevTools у Chrome"
 
 #
 #: controls/coolGraphView.js:180 controls/coolGraphView.js:194
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played genres"
-msgstr "Найпопулярніші (50)"
+msgstr "Найпопулярніші жанри"
 
 #
 #: controls/coolGraphView.js:467 controls/coolGraphView.js:482
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played artists"
-msgstr "Найпопулярніші (50)"
+msgstr "Найпопулярніші виконавці"
 
 #: controls/coolGraphView.js:534
-#, fuzzy
-#| msgid "Last access"
 msgid "Last active days"
-msgstr "Останній доступ"
+msgstr "Останні активні дні"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:153
-#, fuzzy
-#| msgid "playlist"
 msgid "play"
-msgstr "список відтворення"
+msgstr "відтворення"
 
 #. so that is not used for another dataSource meanwhile (or destroyed)
 #: controls/deviceConfig.js:65
@@ -4451,10 +4300,8 @@ msgstr "Бажаєте застосувати ці зміни?"
 
 #. this.loadTab(key, true /*reload*/ );
 #: controls/deviceConfig.js:246
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not save the sync profile."
-msgstr "Не вдалося встановити потрібну швидкість"
+msgstr "Не вдалося зберегти профіль синхронізації."
 
 #: controls/deviceConfig.js:301 controls/deviceConfig.js:306
 #: dialogs/dlgMigrateWizard.js:80 helpers/mediaSync.js:3432 ResStrings.pas:564
@@ -4617,11 +4464,11 @@ msgstr "порожній"
 #. this happened in crash log A14AD65E, why?
 #: controls/editors.js:662
 msgid "Read-only"
-msgstr ""
+msgstr "Лише для читання"
 
 #: controls/editors.js:663
 msgid "Ctrl+Enter to apply, Esc to cancel"
-msgstr ""
+msgstr "Ctrl+Enter - застосувати, Esc - скасувати"
 
 #: controls/equalizer.js:111 MediaMonkeyApp.pas:13131 MediaMonkeyApp.pas:13133
 #: MusicUtils.pas:963 controls\autoConvertConfig.html:11
@@ -4658,16 +4505,12 @@ msgid "Balance:"
 msgstr "Баланс:"
 
 #: controls/feedlistview.js:22
-#, fuzzy
-#| msgid "Unsubscribe"
 msgid "Subscribe"
-msgstr "Скасувати підписку"
+msgstr "Підписатися"
 
 #: controls/feedlistview.js:33
-#, fuzzy
-#| msgid "Are you sure you want to unsubscribe"
 msgid "Are you sure you want to subscribe to %d podcast feeds?"
-msgstr "Ви дійсно бажаєте скасувати підписку"
+msgstr "Ви впевнені, що хочете підписатися на %d каналів подкастів?"
 
 #: controls/feedlistview.js:83
 msgid "feed"
@@ -4745,11 +4588,11 @@ msgstr "Закрити вкладки праворуч"
 
 #: controls/maintabs.js:78 controls/maintabs.js:274
 msgid "Tabs"
-msgstr ""
+msgstr "Вкладки"
 
 #: controls/maintabs.js:324
 msgid "Tab"
-msgstr ""
+msgstr "Вкладка"
 
 #: controls/maskEditWizard.js:70
 msgid "Main directory:"
@@ -4797,10 +4640,8 @@ msgstr "Фокусувати вузли дерева під час перегл�
 
 #. do not notify about focus of this LV
 #: controls/menuToggleButton.js:26 controls/menuToggleButton.js:27
-#, fuzzy
-#| msgid "Choose fields"
 msgid "Choose view"
-msgstr "Вибрати поля"
+msgstr "Вибрати вигляд"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. data.subViews = oldPreset.subViews;
@@ -4870,10 +4711,8 @@ msgstr "Видимий"
 
 #. to hide mutual exclusive sub-view before showing our sub-view
 #: controls/multiview.js:350
-#, fuzzy
-#| msgid "Elements"
 msgid "Sub-elements"
-msgstr "Елементи"
+msgstr "Піделементи"
 
 #: controls/multiview.js:363 helpers/views.js:573
 #: dialogs\dlgAutoConvertRule.html:39
@@ -4947,22 +4786,16 @@ msgid "Choose layout"
 msgstr "Вибрати розташування"
 
 #: controls/partialDateEdit.js:80 QueryManage.pas:4446 QueryManage.pas:4455
-#, fuzzy
-#| msgid "Monthly"
 msgid "Month"
-msgstr "Щомісяця"
+msgstr "Місяць"
 
 #: controls/partialDateEdit.js:81 QueryManage.pas:4464 QueryManage.pas:4473
-#, fuzzy
-#| msgid "Daily"
 msgid "Day"
-msgstr "Щодня"
+msgstr "День"
 
 #: controls/partialDateEdit.js:120 dialogs/dlgManageArtistImages.js:293
-#, fuzzy
-#| msgid "&Clear"
 msgid "Clear"
-msgstr "&Очистити"
+msgstr "Очистити"
 
 #. 401769 = 31.12.2999 23:59:59
 #. 401769 = 31.12.2999 23:59:59
@@ -4978,16 +4811,12 @@ msgstr "Присутній"
 
 #: controls/partialDateEdit.js:548 controls/partialDateEdit.js:554
 #: dialogs/dlgTrackProperties.js:1743 dialogs/dlgOptions/pnl_Appearance.js:25
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Invalid date"
-msgstr "Недійсний Додаток!"
+msgstr "Недійсна дата"
 
 #: controls/pieGraph.js:163 Scripts/vis_artwork/vis_artwork.js:105
-#, fuzzy
-#| msgid "Totals"
 msgid "Total"
-msgstr "Всього"
+msgstr "Загалом"
 
 #: controls/player.js:216 Scripts/vis_artwork/vis_artwork.js:96
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:86
@@ -5138,16 +4967,12 @@ msgid "Type"
 msgstr "Тип"
 
 #: controls/publisherViewHeader.js:355
-#, fuzzy
-#| msgid "Label"
 msgid "Label code"
-msgstr "Етикетка"
+msgstr "Код лейбла"
 
 #: controls/publisherViewHeader.js:358
-#, fuzzy
-#| msgid "Activate"
 msgid "Active"
-msgstr "Активувати"
+msgstr "Роки діяльності"
 
 #: controls/publisherViewHeader.js:516 dialogs/dlgSearchImage.js:201
 msgid "image"
@@ -5297,10 +5122,8 @@ msgid "Random album"
 msgstr "Випадковий альбом"
 
 #: controls/searchEditor.js:936
-#, fuzzy
-#| msgid "Refresh"
 msgid "%s to refresh"
-msgstr "Оновити"
+msgstr "%s - оновити"
 
 #: controls/searchEditor.js:942 dialogs/dlgEditView.js:492
 msgid "A..Z"
@@ -5311,10 +5134,8 @@ msgid "Z..A"
 msgstr "Z..A"
 
 #: controls/searchEditor.js:959 controls/searchEditor.js:988
-#, fuzzy
-#| msgid "Random album (auto-refresh)"
 msgid "Random (auto-refresh)"
-msgstr "Випадковий альбом (автоматичне оновлення)"
+msgstr "Випадковий (автоматичне оновлення)"
 
 #. set loaded flag
 #. show results immediatelly
@@ -5350,26 +5171,20 @@ msgid "episode"
 msgstr "епізод"
 
 #: controls/seriesViewHeader.js:646
-#, fuzzy
-#| msgid "Library"
 msgid "in Library"
-msgstr "Бібліотека"
+msgstr "у Бібліотеці"
 
 #: controls/seriesViewHeader.js:744
-#, fuzzy
-#| msgid "File length"
 msgid "Episode length"
-msgstr "Довжина файлу"
+msgstr "Тривалість епізоду"
 
 #: controls/seriesViewHeader.js:795
-#, fuzzy
-#| msgid "Edit series in TVDB"
 msgid "Open series on TVDB"
-msgstr "Редагувати серію в TVDB"
+msgstr "Відкрити серіал на TVDB"
 
 #: controls/seriesViewHeader.js:798
 msgid "Open series on IMDb"
-msgstr ""
+msgstr "Відкрити серіал на IMDb"
 
 #. load values:
 #: controls/serverConfig.js:80
@@ -5406,13 +5221,11 @@ msgstr "Обрано %d з %d"
 #. The toast animation changes bottom; position it inside a fixed host.
 #: controls/toastMessage.js:346
 msgid "MediaMonkey is not your default media player"
-msgstr ""
+msgstr "MediaMonkey не є вашим типовим медіапрогравачем"
 
 #: controls/toastMessage.js:349
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Set as default"
-msgstr "Скинути до типового значення"
+msgstr "Зробити типовим"
 
 #. save as recently used
 #: controls/tracklistFilter.js:381
@@ -5487,10 +5300,8 @@ msgstr "Групи"
 #: controls/trackListView.js:162 MaskHelper.pas:3300 MaskHelper.pas:3932
 #: MaskHelper.pas:4092 QueryManage.pas:5229
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "Subtitles"
 msgid "Subtitle"
-msgstr "Субтитри"
+msgstr "Підзаголовок"
 
 #: controls/trackListView.js:229 MaskHelper.pas:3272 ResStrings.pas:471
 #: ResStrings.pas:529
@@ -5603,10 +5414,8 @@ msgstr "Розширення"
 
 #. this field should not be used for whole album, specific for each track
 #: controls/trackListView.js:1022 MaskHelper.pas:4090 ResStrings.pas:466
-#, fuzzy
-#| msgid "File Format"
 msgid "File created"
-msgstr "Формат файлу"
+msgstr "Файл створено"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. this field should not be used for whole album, specific for each track
@@ -5675,10 +5484,8 @@ msgstr "Оригінальний Автор слів"
 #: controls/trackListView.js:1405 dialogs/dlgAutotag.js:2414
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:215 DBStructure.pas:673
 #: MaskHelper.pas:3301 QueryManage.pas:5209
-#, fuzzy
-#| msgid "Confirmation"
 msgid "Compilation"
-msgstr "Підтвердження"
+msgstr "Збірка"
 
 #: controls/trackListView.js:1429 MaskHelper.pas:3302 MaskHelper.pas:3720
 #: MaskHelper.pas:4039 QueryManage.pas:5228 ResStrings.pas:499
@@ -6033,16 +5840,12 @@ msgid "Image download failed"
 msgstr "Не вдалося завантажити зображення"
 
 #: dialogs/dlgArtworkDetail.js:190
-#, fuzzy
-#| msgid "Previous file"
 msgid "Previous page"
-msgstr "Попередній файл"
+msgstr "Попередня сторінка"
 
 #: dialogs/dlgArtworkDetail.js:192
-#, fuzzy
-#| msgid "Next file"
 msgid "Next page"
-msgstr "Наступний файл"
+msgstr "Наступна сторінка"
 
 #: dialogs/dlgAutoConvertRule.js:89 FormatsManage.pas:4789
 #: FormatsManage.pas:4823 FormatsManage.pas:4879 controls\searchEditor.html:12
@@ -6128,6 +5931,8 @@ msgid ""
 "No metadata source is enabled. Please enable a suitable metadata source for "
 "%s."
 msgstr ""
+"Не ввімкнено жодного джерела метаданих. Увімкніть відповідне джерело "
+"метаданих для %s."
 
 #: dialogs/dlgAutotag.js:205 dialogs/dlgAutotag.js:225 DBStructure.pas:883
 #: DBStructure.pas:1747
@@ -6148,10 +5953,8 @@ msgid "Save"
 msgstr "Зберегти"
 
 #: dialogs/dlgAutotag.js:504 dialogs\dlgAutotag.html:20
-#, fuzzy
-#| msgid "Tag & Continue"
 msgid "Save & Continue"
-msgstr "Позначити та продовжити"
+msgstr "Зберегти та продовжити"
 
 #: dialogs/dlgAutotag.js:520
 msgid "Tracks %d to %d of %d"
@@ -6255,10 +6058,8 @@ msgid "Visible if content exists"
 msgstr "Видно, якщо вміст існує"
 
 #: dialogs/dlgCollectionOptions.js:94
-#, fuzzy
-#| msgid "Fixed"
 msgid "Mixed"
-msgstr "Закріплено"
+msgstr "Змішаний"
 
 #: dialogs/dlgCollectionOptions.js:94 GlobVars.pas:2131
 msgid "Classical Music"
@@ -6401,10 +6202,8 @@ msgstr "Налаштування синхронізації"
 
 #. grouped summary column rendered by templates.groupTotalTimeFunc.
 #: dialogs/dlgEditView.js:424
-#, fuzzy
-#| msgid "Total Files"
 msgid "Total time"
-msgstr "Усього файлів"
+msgstr "Загальний час"
 
 #: dialogs/dlgEditView.js:747 dialogs/dlgOptions/pnl_VSTEffects.js:345
 #: dialogs\dlgOptions\pnl_LayoutToolbar.html:8
@@ -6417,22 +6216,20 @@ msgstr "Показано"
 
 #. Translate scope and View names as separate labels, with the scope first.
 #: dialogs/dlgEditView.js:799
-#, fuzzy
-#| msgid "Save to: %s"
 msgid "Applies to: %s"
-msgstr "Зберегти в: %s"
+msgstr "Застосовується до: %s"
 
 #: dialogs/dlgEditView.js:800
-#, fuzzy
-#| msgid "Views"
 msgid "Views: %s"
-msgstr "Перегляди"
+msgstr "Вигляди: %s"
 
 #: dialogs/dlgEditView.js:806
 msgid ""
 "Sorting is applied temporarily, and only affects display order (not play "
 "order) for this view."
 msgstr ""
+"Сортування застосовується тимчасово і впливає лише на порядок показу (не на "
+"порядок відтворення) в цьому вигляді."
 
 #: dialogs/dlgEditView.js:1277
 msgid "Everywhere"
@@ -6456,10 +6253,8 @@ msgid "Get more addons"
 msgstr "Отримати більше додатків"
 
 #: dialogs/dlgExtensions.js:14
-#, fuzzy
-#| msgid "Web"
 msgid "web"
-msgstr "Веб"
+msgstr "веб"
 
 #: dialogs/dlgExtensions.js:29
 msgid "Find more addons"
@@ -6523,10 +6318,8 @@ msgid "Monthly"
 msgstr "Щомісяця"
 
 #: dialogs/dlgManageArtistImages.js:483 dialogs/dlgManageArtistImages.js:734
-#, fuzzy
-#| msgid "Ignore"
 msgid "Ignored"
-msgstr "Ігнорувати"
+msgstr "Ігноровані"
 
 #: dialogs/dlgManageArtistImages.js:491 dialogs/dlgManageArtistImages.js:596
 #: QueryManage.pas:4830
@@ -6535,10 +6328,8 @@ msgstr "Локально"
 
 #: dialogs/dlgManageArtistImages.js:691 dialogs/dlgManageArtistImages.js:793
 #: dialogs/dlgTrackProperties/tabArtwork.js:76
-#, fuzzy
-#| msgid "Registration failed"
 msgid "The operation failed."
-msgstr "Не вдалося зареєструватися"
+msgstr "Не вдалося виконати операцію."
 
 #: dialogs/dlgManageViews.js:17 helpers/views.js:574
 msgid "Manage views"
@@ -6816,10 +6607,8 @@ msgid "Install Now"
 msgstr "Встановити зараз"
 
 #: dialogs/dlgNewVersion.js:58
-#, fuzzy
-#| msgid "GPU Info"
 msgid "Info"
-msgstr "Інформація про графічний процесор"
+msgstr "Інформація"
 
 #: dialogs/dlgOptions.js:8
 msgid "Hotkeys"
@@ -6889,7 +6678,7 @@ msgstr "Інтеграція ОС"
 
 #: dialogs/dlgOptions.js:151
 msgid "VST3 Effects"
-msgstr ""
+msgstr "Ефекти VST3"
 
 #: dialogs/dlgPodcastSubscription.js:55
 msgid "Please enter the Podcast's title and URL to subscribe."
@@ -6914,16 +6703,16 @@ msgstr "Реєструвати MediaMonkey Gold"
 
 #: dialogs/dlgRemoveDuplicates.js:232
 msgid "Duplicates: %d group found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "Дублікати: знайдено %d групу, для видалення вибрано %d/%d дублікатів"
 
 #: dialogs/dlgRemoveDuplicates.js:233
 msgid "Duplicates: %d groups found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "Дублікати: знайдено груп: %d, для видалення вибрано %d/%d дублікатів"
 
 #. any (OR)
 #: dialogs/dlgRemoveDuplicates.js:266
 msgid "Metadata similarity"
-msgstr ""
+msgstr "Схожість метаданих"
 
 #: dialogs/dlgRemoveDuplicates.js:328 dialogs/dlgRemoveDuplicates.js:617
 #: dialogs/dlgSupportedFormat.js:9 controls\autoConvertConfig.html:20
@@ -6931,21 +6720,17 @@ msgid "Set formats"
 msgstr "Встановити формати"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs\dlgRemoveDuplicates.html:51
-#, fuzzy
-#| msgid "Image location"
 msgid "Set locations"
-msgstr "Розташування зображення"
+msgstr "Задати розташування"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs/dlgRemoveDuplicates.js:428
 #: dialogs/dlgRemoveDuplicates.js:617
 msgid "Order"
-msgstr ""
+msgstr "Порядок"
 
 #: dialogs/dlgRemoveDuplicates.js:428 dialogs\dlgRemoveDuplicates.html:39
-#, fuzzy
-#| msgid "Output quality"
 msgid "Set quality"
-msgstr "Вихідна якість"
+msgstr "Задати якість"
 
 #: dialogs/dlgScanResults.js:8
 msgid "Scan results"
@@ -7016,14 +6801,12 @@ msgid "File types"
 msgstr "Типи файлів"
 
 #: dialogs/dlgSelectLocations.js:162
-#, fuzzy
-#| msgid "Select an Action"
 msgid "Select locations"
-msgstr "Вибрати Дію"
+msgstr "Вибрати розташування"
 
 #: dialogs/dlgSelectLocations.js:170 dialogs\dlgSelectLocations.html:14
 msgid "Add..."
-msgstr ""
+msgstr "Додати..."
 
 #: dialogs/dlgSelectPlaylist.js:4 dialogs\dlgSelectPlaylist.html:10
 msgid "Select playlist"
@@ -7066,10 +6849,8 @@ msgid "Sleep timer can be used only with Gold!"
 msgstr "Таймер сну можна використовувати лише з Gold!"
 
 #: dialogs/dlgSupportedFormat.js:15 dialogs/dlgSupportedFormat.js:20
-#, fuzzy
-#| msgid "Incompatible"
 msgid "Compatible"
-msgstr "Несумісний"
+msgstr "Сумісні"
 
 #: dialogs/dlgSupportedFormats.js:9
 msgid "Compatible media formats"
@@ -7118,12 +6899,12 @@ msgid ""
 "Selected files contain multiple different values. Edits will replace the "
 "value for all files."
 msgstr ""
+"Вибрані файли містять різні значення. Зміни замінять значення для всіх "
+"файлів."
 
 #: dialogs/dlgTrackProperties.js:548
-#, fuzzy
-#| msgid "Multiple Artist Albums"
 msgid "Multiple values"
-msgstr "Альбоми з різними виконавцями"
+msgstr "Різні значення"
 
 #. track needs conversion
 #. e.g. online/cloud tracks that failed to download
@@ -7144,27 +6925,25 @@ msgid "File Properties"
 msgstr "Властивості файлу"
 
 #: dialogs/dlgUpdateTags.js:12
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "Update tags in %d selected files to match the Library."
-msgstr "Оновити вибрані файли в базі даних"
+msgstr "Оновити теґи у %d вибраних файлах відповідно до Бібліотеки."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid ""
 "This will remove existing tags from the selected files, then rewrite "
 "metadata and artwork using current settings."
 msgstr ""
+"Наявні теґи буде вилучено з вибраних файлів, а метадані й ілюстрації "
+"записано заново згідно з поточними налаштуваннями."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid "Information not stored in the Library may be lost."
-msgstr ""
+msgstr "Інформацію, яка не зберігається в Бібліотеці, може бути втрачено."
 
 #. Keep the warning's space reserved so toggling does not resize the dialog.
 #: dialogs/dlgUpdateTags.js:21
-#, fuzzy
-#| msgid "Remove &duplicates"
 msgid "Remove & rewrite"
-msgstr "Вилучити &дублікати"
+msgstr "Вилучити й перезаписати"
 
 #: dialogs/dlgUpdateTags.js:21 dialogs\dlgMovedFiles.html:38
 msgid "Update"
@@ -7201,16 +6980,14 @@ msgstr "Відкриття бази даних"
 
 #. Menu callbacks can run in the popup window's native context.
 #: dialogs/miniPlayer.js:26
-#, fuzzy
-#| msgid "Always retain the"
 msgid "Always on top"
-msgstr "Завжди зберігати"
+msgstr "Завжди зверху"
 
 #: dialogs/dlgOptions/pnl_Appearance.js:7
 #: dialogs/dlgOptions/pnl_Appearance.js:34
 #: dialogs\dlgOptions\pnl_Appearance.html:37
 msgid "System"
-msgstr ""
+msgstr "Системний"
 
 #: dialogs/dlgOptions/pnl_AutoOrganize.js:12
 msgid "Automatically organize files (during scans or edits)"
@@ -7458,11 +7235,9 @@ msgstr "Видалити збірку"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:64
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:65
-#, fuzzy
-#| msgid "To automatically update tags, please upgrade to MediaMonkey Gold!"
 msgid "To automatically save metadata, please upgrade to MediaMonkey Gold!"
 msgstr ""
-"Для автоматичного оновлення теґів, будь ласка, перейдіть на MediaMonkey Gold!"
+"Щоб автоматично зберігати метадані, оновіть програму до MediaMonkey Gold!"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:129
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:39
@@ -7471,10 +7246,8 @@ msgstr "Джерела тексту пісень"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:144
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:44
-#, fuzzy
-#| msgid "Lyrics sources"
 msgid "Synced lyrics sources"
-msgstr "Джерела тексту пісень"
+msgstr "Джерела синхронізованих текстів пісень"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:158
 msgid "Auto-tag metadata sources"
@@ -7485,10 +7258,8 @@ msgid "Album Summary"
 msgstr "Короткий опис альбому"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:301
-#, fuzzy
-#| msgid "Tags to look up"
 msgid "Fields to look up"
-msgstr "Теґи для пошуку"
+msgstr "Поля для пошуку"
 
 #. #20905
 #: dialogs/dlgOptions/pnl_OSIntegration.js:15 FileAssoc.pas:839
@@ -7542,16 +7313,12 @@ msgid "Unsupported by %s."
 msgstr "Не підтримується через %s."
 
 #: dialogs/dlgOptions/pnl_Player.js:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "System default"
-msgstr "Скинути до типового значення"
+msgstr "Системний типовий"
 
 #: dialogs/dlgOptions/pnl_Player.js:16
-#, fuzzy
-#| msgid "Available"
 msgid "Unavailable"
-msgstr "Доступні"
+msgstr "Недоступний"
 
 #: dialogs/dlgOptions/pnl_Search.js:9
 msgid "When typing in a view:"
@@ -7611,56 +7378,54 @@ msgstr "Автоматично аналізує гучність доріжок 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:8
 msgid "32-bit"
-msgstr ""
+msgstr "32-розрядні"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:7
 msgid "64-bit"
-msgstr ""
+msgstr "64-розрядні"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Included in playback chain"
-msgstr ""
+msgstr "Включено в ланцюжок відтворення"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Excluded from playback chain"
-msgstr ""
+msgstr "Виключено з ланцюжка відтворення"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:349
-#, fuzzy
-#| msgid "Check"
 msgid "Checking"
-msgstr "Перевірити"
+msgstr "Перевірка"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:351
 msgid "Missing"
-msgstr ""
+msgstr "Відсутній"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:355
-#, fuzzy
-#| msgid "Metadata"
 msgid "Metadata only"
-msgstr "Метадані"
+msgstr "Лише метадані"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:358
 msgid ""
 "This plug-in is no longer available. Use Rescan to remove it from the "
 "catalog."
 msgstr ""
+"Цей плагін більше недоступний. Натисніть \"Пересканувати\", щоб вилучити "
+"його з каталогу."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:360
 msgid "Checking plug-in availability"
-msgstr ""
+msgstr "Перевірка доступності плагіна"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:362
-#, fuzzy
-#| msgid "Plug-in %s could not be opened."
 msgid "Plug-in availability could not be determined"
-msgstr "Не вдалося відкрити плагін %s."
+msgstr "Не вдалося визначити доступність плагіна"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:364
 msgid "This entry has metadata only and cannot participate in playback."
 msgstr ""
+"Цей запис містить лише метадані й не може використовуватися під час "
+"відтворення."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:574 helpers/mediaSync.js:826
 #: helpers/mediaSync.js:3357
@@ -7668,112 +7433,96 @@ msgid "Scanning"
 msgstr "Сканування"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:617
-#, fuzzy
-#| msgid "Image location"
 msgid "VST3 scan locations"
-msgstr "Розташування зображення"
+msgstr "Розташування для сканування VST3"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:618
-#, fuzzy
-#| msgid "Scan the following locations for media: "
 msgid "Scan these locations for VST3 effects:"
-msgstr "Перевірити наступні місця на наявність носіїв: "
+msgstr "Шукати ефекти VST3 у цих розташуваннях:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:718
 msgid "Vendor"
-msgstr ""
+msgstr "Розробник"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "faster"
 msgid "Poster"
-msgstr "швидше"
+msgstr "Постер"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Backup"
 msgid "Backdrop"
-msgstr "Резервне копіювання"
+msgstr "Фон"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Dinner"
 msgid "Banner"
-msgstr "Вечеря"
+msgstr "Банер"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Logout"
 msgid "Logo"
-msgstr "Вийти з системи"
+msgstr "Логотип"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Save thumbnail"
 msgid "Thumbnail"
-msgstr "Зберегти мініатюру"
+msgstr "Мініатюра"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "&Clear"
 msgid "ClearArt"
-msgstr "&Очистити"
+msgstr "ClearArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
 msgid "KeyArt"
-msgstr ""
+msgstr "KeyArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
-#, fuzzy
-#| msgid "Disc"
 msgid "DiscArt"
-msgstr "Диск"
+msgstr "DiscArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:36
 msgid "Movie"
-msgstr ""
+msgstr "Фільм"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:50
 msgid "Landscape"
-msgstr ""
+msgstr "Горизонтальне зображення"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:96
-#, fuzzy
-#| msgid "Standard read"
 msgid "Standard artwork"
-msgstr "Стандартне читання"
+msgstr "Стандартна ілюстрація"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:110
 msgid ""
 "This image format is not supported for external video artwork. Convert it to "
 "JPG or PNG."
 msgstr ""
+"Цей формат зображення не підтримується для зовнішніх ілюстрацій відео. "
+"Перетворіть його на JPG або PNG."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:124
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The converted artwork could not be saved."
-msgstr "Не вдалося встановити макет."
+msgstr "Не вдалося зберегти перетворену ілюстрацію."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:139
 msgid "This artwork can be used by other videos in the same series or season."
 msgstr ""
+"Цю ілюстрацію можуть використовувати інші відео того самого серіалу або "
+"сезону."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:166
 msgid ""
 "This artwork file will be deleted when the changes are saved. Do you want to "
 "proceed?"
 msgstr ""
+"Цей файл ілюстрації буде видалено під час збереження змін. Бажаєте "
+"продовжити?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:193
 msgid "Change the role and standard filename of this artwork?"
-msgstr ""
+msgstr "Змінити роль і стандартне ім'я файлу цієї ілюстрації?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:215
 msgid "This artwork file is already listed."
-msgstr ""
+msgstr "Цей файл ілюстрації вже є у списку."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:631
 msgid ""
@@ -7859,14 +7608,12 @@ msgid "period"
 msgstr "період"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:383
-#, fuzzy
-#| msgid "Image size"
 msgid "Invalid tag name."
-msgstr "Розмір зображення"
+msgstr "Недійсне ім'я теґу."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:388
 msgid "Invalid CUESHEET."
-msgstr ""
+msgstr "Недійсний CUESHEET."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:716
 msgid "Tag name"
@@ -7879,7 +7626,7 @@ msgstr "Ім'я теґу"
 #: dialogs/dlgTrackProperties/tabCustom.js:810
 #: dialogs/dlgTrackProperties/tabCustom.js:1074
 msgid "CUESHEET cannot be edited for more than one physical file at a time."
-msgstr ""
+msgstr "CUESHEET не можна редагувати одночасно для кількох фізичних файлів."
 
 #. do not save
 #: dialogs/dlgTrackProperties/tabCustom.js:782
@@ -7889,19 +7636,19 @@ msgstr "Значення теґу"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:787
 msgid "The native FLAC CUESHEET is read-only."
-msgstr ""
+msgstr "Вбудований CUESHEET FLAC доступний лише для читання."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:866
-#, fuzzy
-#| msgid "Tag name"
 msgid "Raw name"
-msgstr "Ім'я теґу"
+msgstr "Необроблена назва"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:969
 msgid ""
 "Removing CUESHEET will remove the track segmentation after the source is "
 "reloaded."
 msgstr ""
+"Вилучення CUESHEET призведе до втрати поділу на доріжки після "
+"перезавантаження джерела."
 
 #: dialogs/dlgTrackProperties/tabDetails.js:116
 #: dialogs/dlgTrackProperties/tabDetails.js:118 helpers/mediaSync.js:2894
@@ -7914,10 +7661,8 @@ msgid "Not calculated"
 msgstr "Не обчислено"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:277
-#, fuzzy
-#| msgid "Search results"
 msgid "Search canceled"
-msgstr "Результати пошуку"
+msgstr "Пошук скасовано"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:296
 #: dialogs/dlgTrackProperties/tabLyrics.js:302
@@ -7960,80 +7705,75 @@ msgstr "Не показувати інформацію"
 
 #. Settle every path, but only the current request may publish or clear the cache.
 #: helpers/albumIssues.js:2
-#, fuzzy
-#| msgid "Albums - compilation"
 msgid "Album Artist / compilation inconsistencies"
-msgstr "Альбоми - компіляція"
+msgstr "Невідповідності виконавця альбому / компіляції"
 
 #: helpers/albumIssues.js:2
 msgid ""
 "Albums possibly split across different Album Artists, or with compilation "
 "flag set on only some tracks."
 msgstr ""
+"Альбоми, можливо розділені між різними виконавцями альбому, або з позначкою "
+"компіляції лише на частині доріжок."
 
 #: helpers/albumIssues.js:3
-#, fuzzy
-#| msgid "Collapse albums"
 msgid "Ungrouped albums"
-msgstr "Згорнути альбоми"
+msgstr "Незгруповані альбоми"
 
 #: helpers/albumIssues.js:3
 msgid "One album name split across different Album Artists."
-msgstr ""
+msgstr "Одна назва альбому розділена між різними виконавцями альбому."
 
 #: helpers/albumIssues.js:4
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent compilation flags"
-msgstr "Несумісна Обкладинка"
+msgstr "Неузгоджені позначки компіляції"
 
 #: helpers/albumIssues.js:4
 msgid "Albums with compilation flag set on some tracks but not others."
 msgstr ""
+"Альбоми, у яких позначку компіляції встановлено лише для частини доріжок."
 
 #: helpers/albumIssues.js:5
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Missing Album Artist"
-msgstr "Виконавець Альбому"
+msgstr "Відсутній виконавець альбому"
 
 #: helpers/albumIssues.js:5
 msgid "Tracks with an album name and no Album Artist."
-msgstr ""
+msgstr "Доріжки з назвою альбому, але без виконавця альбому."
 
 #: helpers/albumIssues.js:6
 msgid "Various Artists without compilation flag"
-msgstr ""
+msgstr "Різні виконавці без позначки компіляції"
 
 #: helpers/albumIssues.js:6 helpers/albumIssues.js:318
 msgid ""
 "Tracks with Album Artist set to Various Artists and compilation flag not set."
 msgstr ""
+"Доріжки, у яких виконавцем альбому вказано \"Різні виконавці\", а позначку "
+"компіляції не встановлено."
 
 #. The last consumer releases listeners, pending work and the cached native list.
 #. Observe once per generation, including when only the track view uses it.
 #: helpers/albumIssues.js:101 helpers/albumIssues.js:120 dblistutils.pas:2471
 msgid "Album detection did not complete."
-msgstr ""
+msgstr "Не вдалося завершити виявлення альбомів."
 
 #. also reloads the focused tree node and can overlap these two loads.
 #: helpers/albumIssues.js:314
 msgid "Possible album split across different Album Artists."
-msgstr ""
+msgstr "Можливо, альбом розділено між різними виконавцями альбому."
 
 #: helpers/albumIssues.js:316
 msgid "Compilation flag is set on %d of %d tracks."
-msgstr ""
+msgstr "Позначку компіляції встановлено для %d з %d доріжок."
 
 #: helpers/albumIssues.js:320
 msgid "Album Artist is missing on %d of %d tracks."
-msgstr ""
+msgstr "Виконавець альбому відсутній у %d з %d доріжок."
 
 #: helpers/albumIssues.js:324
-#, fuzzy
-#| msgid "Album Artists"
 msgid "Album Artist \"%s\": %d tracks."
-msgstr "Виконавці Альбому"
+msgstr "Виконавець альбому \"%s\": %d доріжок."
 
 #: helpers/artistDataSource.js:18
 msgid "artist info"
@@ -8360,40 +8100,42 @@ msgid ""
 "will be added separately from the original library entries. To preserve "
 "those entries, use Media Properties or Locate moved/missing files instead."
 msgstr ""
+"Відстежувати диск, зараз підключений як %s, як нове розташування? Його файли "
+"буде додано окремо від наявних записів Бібліотеки. Щоб зберегти ці записи, "
+"скористайтеся командою \"Властивості Носія\" або \"Знайти переміщені/"
+"відсутні файли\"."
 
 #: helpers/monitoringMedia.js:40
 msgid "The drive changed or is unavailable. Monitoring remains paused."
-msgstr ""
+msgstr "Диск змінено або він недоступний. Відстеження залишається призупиненим."
 
 #: helpers/monitoringMedia.js:47
 msgid "Monitored media at %s is missing. Monitoring is paused."
-msgstr ""
+msgstr "Відстежуваний носій у %s відсутній. Відстеження призупинено."
 
 #: helpers/monitoringMedia.js:49
 msgid ""
 "A different drive is connected at %s. Monitoring is paused to protect your "
 "existing library."
 msgstr ""
+"До %s підключено інший диск. Відстеження призупинено, щоб захистити вашу "
+"наявну Бібліотеку."
 
 #: helpers/monitoringMedia.js:51
 msgid "The library media for %s could not be identified. Monitoring is paused."
-msgstr ""
+msgstr "Не вдалося визначити носій Бібліотеки для %s. Відстеження призупинено."
 
 #: helpers/monitoringMedia.js:54
 msgid "Monitor this drive as a new location"
-msgstr ""
+msgstr "Відстежувати цей диск як нове розташування"
 
 #: helpers/monitoringMedia.js:59
-#, fuzzy
-#| msgid "Image location"
 msgid "Check locations"
-msgstr "Розташування зображення"
+msgstr "Перевірити розташування"
 
 #: helpers/publisherDataSource.js:97
-#, fuzzy
-#| msgid "publisher"
 msgid "publisher info"
-msgstr "видавець"
+msgstr "інформації про видавця"
 
 #: helpers/searchCommon.js:380
 msgid "Pairing"
@@ -8418,58 +8160,44 @@ msgstr ""
 "виберіть іншу комбінацію кольорів."
 
 #: helpers/views.js:145
-#, fuzzy
-#| msgid "Lyricist"
 msgid "Lyricists"
-msgstr "Лірик"
+msgstr "Автори слів"
 
 #: helpers/views.js:146
-#, fuzzy
-#| msgid "Screenwriter"
 msgid "Screenwriters"
-msgstr "Сценарист"
+msgstr "Сценаристи"
 
 #: helpers/views.js:154
 msgid "Decades"
-msgstr ""
+msgstr "Десятиліття"
 
 #: helpers/views.js:162 dialogs\dlgChooseFields.html:10
 msgid "File type"
 msgstr "Тип файлу"
 
 #: helpers/views.js:166
-#, fuzzy
-#| msgid "all episodes"
 msgid "all nodes"
-msgstr "усі епізоди"
+msgstr "усі вузли"
 
 #: helpers/views.js:167 helpers/views.js:168
-#, fuzzy
-#| msgid "File list"
 msgid "This list"
-msgstr "Список файлів"
+msgstr "Цей список"
 
 #: helpers/views.js:170
 msgid "Wherever this custom view is used"
-msgstr ""
+msgstr "Усюди, де використовується цей користувацький вигляд"
 
 #: helpers/views.js:172 dialogs\dlgOptions\pnl_Appearance.html:62
-#, fuzzy
-#| msgid "From other applications..."
 msgid "the entire application"
-msgstr "З інших програм..."
+msgstr "усієї програми"
 
 #: helpers/views.js:174 dialogs\dlgOptions\pnl_Appearance.html:63
-#, fuzzy
-#| msgid "All Collections"
 msgid "all Collections"
-msgstr "Усі Колекції"
+msgstr "усіх Колекцій"
 
 #: helpers/views.js:176
-#, fuzzy
-#| msgid "Configure Collections and nodes"
 msgid "the Collection: %s > all nodes"
-msgstr "Кофігурувати Колекції та вузли"
+msgstr "Колекції: %s > усі вузли"
 
 #. prepare innerplayer object
 #: helpers/views.js:182 Scripts/youtube/controls/youtubeWindow.js:463
@@ -8479,12 +8207,12 @@ msgstr "Результати пошуку"
 #: helpers/waveformData.js:669
 msgid "Preview: The audio device is unavailable. It may be in exclusive use."
 msgstr ""
+"Попередній перегляд: аудіопристрій недоступний. Можливо, він "
+"використовується в ексклюзивному режимі."
 
 #: helpers/waveformData.js:670
-#, fuzzy
-#| msgid "Level playback volume"
 msgid "Preview playback failed."
-msgstr "Вирівняти гучність відтворення"
+msgstr "Помилка відтворення попереднього перегляду."
 
 #: Scripts/artAndDetailsLayout/controls/artWindow_add.js:6
 msgid "Side by side"
@@ -8516,22 +8244,16 @@ msgid "Select tracks to be updated"
 msgstr "Вибрати доріжки для оновлення"
 
 #: Scripts/export/actions_add.js:9
-#, fuzzy
-#| msgid "Country"
 msgid "Count"
-msgstr "Кантрі"
+msgstr "Кількість"
 
 #: Scripts/export/actions_add.js:75
-#, fuzzy
-#| msgid "is not accessible"
 msgid "File is not accessible for writing"
-msgstr "недоступний"
+msgstr "Файл недоступний для запису"
 
 #: Scripts/export/actions_add.js:76
-#, fuzzy
-#| msgid "portable"
 msgid "Export failed"
-msgstr "портативний"
+msgstr "Помилка експорту"
 
 #: Scripts/export/actions_add.js:151 Scripts/export/actions_add.js:171
 #: Scripts/export/actions_add.js:183
@@ -8578,14 +8300,12 @@ msgid "Select where to export all M3U files"
 msgstr "Вибрати куди експортувати всі файли M3U"
 
 #: Scripts/exportPlaylists/actions_add.js:60
-#, fuzzy
-#| msgid "Image search"
 msgid "Save hierarchy"
-msgstr "Пошук зображень"
+msgstr "Зберегти ієрархію"
 
 #: Scripts/exportPlaylists/actions_add.js:61
 msgid "Saves child playlists in subfolders"
-msgstr ""
+msgstr "Зберігає вкладені списки відтворення в підтеках"
 
 #: Scripts/exportPodcasts/actions_add.js:2
 msgid "Export subscribed podcasts"
@@ -8759,10 +8479,8 @@ msgstr "Синхронізувати кореневу теку"
 #: Scripts/undockControls/actions_add.js:105
 #: Scripts/undockControls/actions_add.js:145
 #: Scripts/undockControls/controls/nowPlayingView_add.js:29
-#, fuzzy
-#| msgid "&Undo"
 msgid "Undock"
-msgstr "&Відмінити"
+msgstr "Відкріпити"
 
 #: Scripts/vis_artwork/vis_artwork.js:32 MediaMonkeyApp.pas:15233
 #: dialogs\dlgConvertFormat.html:31
@@ -8776,58 +8494,44 @@ msgid "Background"
 msgstr "Тло"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "artwork"
 msgid "Blurred artwork"
-msgstr "оформлення"
+msgstr "Розмита обкладинка"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Artwork only"
 msgid "Artwork colors"
-msgstr "Тільки обкладинка альбому"
+msgstr "Кольори обкладинки"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Solid color"
-msgstr "Недійсний Додаток!"
+msgstr "Суцільний колір"
 
 #: Scripts/vis_artwork/vis_artwork.js:93
 msgid "Fill area (crop artwork)"
-msgstr ""
+msgstr "Заповнити область (обрізати обкладинку)"
 
 #: Scripts/vis_artwork/vis_artwork.js:95
-#, fuzzy
-#| msgid "In progress"
 msgid "Show progress"
-msgstr "В процесі"
+msgstr "Показати хід відтворення"
 
 #: Scripts/vis_artwork/vis_artwork.js:103
-#, fuzzy
-#| msgid "Collapse"
 msgid "Elapsed"
-msgstr "Згорнути"
+msgstr "Минуло"
 
 #: Scripts/vis_artwork/vis_artwork.js:104
-#, fuzzy
-#| msgid "Remaining time"
 msgid "Remaining"
-msgstr "Час, що залишився"
+msgstr "Залишилося"
 
 #: Scripts/vis_goom/vis_goom.js:158
 msgid "Goom engine render failed"
-msgstr ""
+msgstr "Помилка відмальовування в рушії Goom"
 
 #: Scripts/vis_goom/vis_goom.js:381
 msgid "Goom engine failed to initialize"
-msgstr ""
+msgstr "Не вдалося ініціалізувати рушій Goom"
 
 #: Scripts/vis_goom/dialogs/dlgGoomConfig.js:15
-#, fuzzy
-#| msgid "Visualization"
 msgid "Goom visualization"
-msgstr "Візуалізація"
+msgstr "Візуалізація Goom"
 
 #: Scripts/vis_milkshake/vis_milkshake.js:142
 msgid "Milkshake requires Hardware Acceleration to be enabled"
@@ -8873,6 +8577,7 @@ msgstr "Усі Жанри"
 #: AutoOrganize.pas:1455 MediaManage.pas:3250
 msgid "Some external video metadata files could not be moved along with %s."
 msgstr ""
+"Деякі зовнішні файли метаданих відео не вдалося перемістити разом із %s."
 
 #: AutoOrganize.pas:1590
 msgid "All Collections"
@@ -8884,15 +8589,13 @@ msgstr "Всі списки відтворення"
 
 #. No queue, file or metadata lock is held while building/showing the log.
 #: BackgroundStuff.pas:230
-#, fuzzy
-#| msgid "There was a problem downloading the following file(s):"
 msgid "There was a problem updating tags for the following files:"
-msgstr "Під час завантаження наступних файлів сталася помилка:"
+msgstr "Під час оновлення теґів у таких файлах сталася помилка:"
 
 #. Translation and exception handling must run outside the admission lock.
 #: BackgroundStuff.pas:345
 msgid "The application is closing. Changes were not saved."
-msgstr ""
+msgstr "Програма закривається. Зміни не збережено."
 
 #: BackgroundStuff.pas:1424
 msgid "%d files to be tagged"
@@ -8905,6 +8608,8 @@ msgid ""
 "Metadata changes were requested while closing. Closing was canceled; please "
 "save your changes again."
 msgstr ""
+"Під час закриття було запитано зміну метаданих. Закриття скасовано; "
+"збережіть зміни ще раз."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. The transaction is still owned by another task.
@@ -8917,6 +8622,8 @@ msgid ""
 "The library database could not be saved. Closing was canceled; changes "
 "remain queued."
 msgstr ""
+"Не вдалося зберегти базу даних Бібліотеки. Закриття скасовано; зміни "
+"залишаються в черзі."
 
 #. Missing consent must preserve the queued changes.
 #: BaseApp.pas:9161
@@ -8924,11 +8631,13 @@ msgid ""
 "Some tag changes could not be saved to the files. Retry, or ignore them and "
 "close?"
 msgstr ""
+"Деякі зміни теґів не вдалося зберегти у файлах. Повторити спробу чи "
+"ігнорувати їх і закрити?"
 
 #. Discard is reachable only through the explicit Ignore choice.
 #: BaseApp.pas:9179
 msgid "Closing canceled."
-msgstr ""
+msgstr "Закриття скасовано."
 
 #. also releases this wait as soon as the background work settles.
 #: BaseApp.pas:9380
@@ -8940,6 +8649,8 @@ msgid ""
 "Saving tags to files is disabled. Click Enable to write these changes to the "
 "affected files."
 msgstr ""
+"Збереження теґів у файлах вимкнено. Натисніть \"Увімкнути\", щоб записати ці "
+"зміни у відповідні файли."
 
 #. we don't know parent playlist id yet
 #: BaseMedia.pas:4904 Importers.pas:152 M3Umanage.pas:627 MP3Utils.pas:1856
@@ -8977,39 +8688,33 @@ msgid "Please try again later."
 msgstr "Будь ласка, спробуйте ще раз пізніше."
 
 #: CDDBUtils.pas:448
-#, fuzzy
-#| msgid "The feed is no longer available"
 msgid "The service is temporarily unavailable."
-msgstr "Цей канал більше не доступний"
+msgstr "Служба тимчасово недоступна."
 
 #: CDDBUtils.pas:450
 msgid "The service is receiving too many requests."
-msgstr ""
+msgstr "Служба отримує забагато запитів."
 
 #: CDDBUtils.pas:453
-#, fuzzy
-#| msgid "The server is not running"
 msgid "The server did not respond in time."
-msgstr "Сервер не працює"
+msgstr "Сервер не відповів вчасно."
 
 #: CDDBUtils.pas:457
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not connect to the server."
-msgstr "Не вдалося встановити потрібну швидкість"
+msgstr "Не вдалося підключитися до сервера."
 
 #: CDDBUtils.pas:458
 msgid "Check your internet connection and try again."
-msgstr ""
+msgstr "Перевірте з'єднання з Інтернетом і повторіть спробу."
 
 #: CDDBUtils.pas:461
 msgid "The server returned incomplete or invalid information."
-msgstr ""
+msgstr "Сервер повернув неповні або недійсні дані."
 
 #. Toasts render HTML. Escape translated text and server names before adding markup.
 #: CDDBUtils.pas:468
 msgid "Could not retrieve CD information from %s."
-msgstr ""
+msgstr "Не вдалося отримати інформацію про компакт-диск із %s."
 
 #: CDDBUtils.pas:893 CDDBUtils.pas:1375
 msgid "Retrieving result %d of %d"
@@ -9028,22 +8733,16 @@ msgid "The media for the Freedb query is unavailable."
 msgstr "Носій для запиту Freedb відсутній."
 
 #: CDDBUtils.pas:2384
-#, fuzzy
-#| msgid "Please select an Audio CD before requesting information from Freedb."
 msgid "Please select an audio CD before requesting information from Freedb."
-msgstr ""
-"Будь ласка, виберіть аудіокомпакт-диск, перш ніж запитувати інформацію у "
-"Freedb."
+msgstr "Виберіть аудіо-CD, перш ніж запитувати інформацію з Freedb."
 
 #: CDDBUtils.pas:2401
 msgid "Requesting information for %s (%d of %d)"
 msgstr "Запит інформації для %s (%d з %d)"
 
 #: CDDBUtils.pas:2449 CDDBUtils.pas:2474
-#, fuzzy
-#| msgid "This Audio CD was not found in Freedb."
 msgid "This audio CD was not found in Freedb."
-msgstr "Цей аудіокомпакт-диск не знайдено у Freedb."
+msgstr "Цей аудіо-CD не знайдено у Freedb."
 
 #. not found
 #: CDUtils.pas:1594 CDUtils.pas:1597 CDUtils.pas:1600 CDUtils.pas:1607
@@ -9264,10 +8963,8 @@ msgid "Inconsistent Artwork"
 msgstr "Несумісна Обкладинка"
 
 #: dblistutils.pas:2599
-#, fuzzy
-#| msgid "Unknown Series"
 msgid "Unknown Synced Lyrics"
-msgstr "Невідомі Серії"
+msgstr "Невідомий синхронізований текст пісні"
 
 #: dblistutils.pas:2600
 msgid "Multiple Artist Albums"
@@ -9323,16 +9020,12 @@ msgstr "Невідома Якість"
 
 #. BPS was added in the past, check a offer rescan
 #: DBStructure.pas:672 DBStructure.pas:1716
-#, fuzzy
-#| msgid ""
-#| "This version of MediaMonkey supports new tag(s) (%s). Would you like to "
-#| "rescan files now in order to read these tags?"
 msgid ""
 "This version of MediaMonkey supports the following new tags: %s. Would you "
 "like to rescan files now to read these tags?"
 msgstr ""
-"Ця версія MediaMonkey підтримує нові теґи (%s). Бажаєте пересканувати файли, "
-"щоб прочитати ці теґи?"
+"Ця версія MediaMonkey підтримує такі нові теґи: %s. Бажаєте пересканувати "
+"файли зараз, щоб зчитати ці теґи?"
 
 #. in order to skip all -- when user canceled DB upgrade
 #: DBStructure.pas:1163
@@ -9385,17 +9078,13 @@ msgid "Are you sure you want to reset this profile to its default settings?"
 msgstr "Ви впевнені, що хочете скинути цей профіль до типових налаштувань?"
 
 #: Devices.pas:7916
-#, fuzzy
-#| msgid "downloading"
 msgid "Downloading"
-msgstr "завантаження"
+msgstr "Завантаження"
 
 #. delete the old one
 #: Devices.pas:7930 Devices.pas:7952
-#, fuzzy
-#| msgid "Exporting"
 msgid "Extracting"
-msgstr "Використати шкалу прогресу, щоб повідомити користувача про поточну дію"
+msgstr "Розпакування"
 
 #: Devices.pas:9192
 msgid "The device '%s' cannot be stopped now as it appears to be in use."
@@ -9475,10 +9164,8 @@ msgid "File %s is not supported by the device"
 msgstr "Файл %s не підтримується пристроєм"
 
 #: Devices.pas:16115
-#, fuzzy
-#| msgid "Select image files"
 msgid "Deleting files on \"%s\""
-msgstr "Обрати файли зображення"
+msgstr "Видалення файлів на \"%s\""
 
 #. no track being converted, see the tracks being downloaded from cloud
 #: Devices.pas:16167
@@ -9491,10 +9178,8 @@ msgid "Conversion of file %s failed"
 msgstr "Спроба перетворення файлу %s зазнала невдачі"
 
 #: ebur128.pas:165
-#, fuzzy
-#| msgid "%s cannot be reached"
 msgid "%s cannot be loaded"
-msgstr "%s поза досяжністю"
+msgstr "Неможливо завантажити %s"
 
 #: ErrHandlers.pas:118
 msgid "File %s is read-only. Do you want to change it?"
@@ -9546,27 +9231,16 @@ msgid "Result"
 msgstr "Результат"
 
 #: ErrHandlers.pas:390
-#, fuzzy
-#| msgid ""
-#| "One or more tracks could not be ripped or verified. Select track(s) you "
-#| "wish to retry:"
 msgid "One or more tracks could not be ripped or verified."
-msgstr ""
-"Не можливо копіювати чи перевірити одну або декілька доріжок. Виберіть трек(-"
-"и), з якого(-их) ви бажаєте повторити спробу:"
+msgstr "Не вдалося скопіювати або перевірити одну чи кілька доріжок."
 
 #: ErrHandlers.pas:391
-#, fuzzy
-#| msgid "There was a problem ripping or verifying the following track(s):"
 msgid "There was a problem ripping or verifying the following files:"
-msgstr "Виникла проблема з копіюванням або перевіркою таких доріжок:"
+msgstr "Під час копіювання або перевірки таких файлів сталася помилка:"
 
 #: ErrHandlers.pas:392
-#, fuzzy
-#| msgid "Select the folders you want to scan for media files:"
 msgid "Select the tracks you want to retry:"
-msgstr ""
-"Вибрати теки, які потрібно перевірити на наявність мультимедійних файлів:"
+msgstr "Виберіть доріжки для повторної спроби:"
 
 #: ErrHandlers.pas:393
 msgid ""
@@ -9706,20 +9380,16 @@ msgid "Sync device"
 msgstr "Пристрій синхронізації"
 
 #: FileAssoc.pas:843
-#, fuzzy
-#| msgid "Play Audio CD"
 msgid "Play audio CD"
-msgstr "Відтворити аудіокомпакт-диск"
+msgstr "Відтворити аудіо-CD"
 
 #: FileAssoc.pas:844
 msgid "Burn CD/DVD/BD"
 msgstr "Запис CD/DVD/BD"
 
 #: FileAssoc.pas:846
-#, fuzzy
-#| msgid "Rip Audio CD"
 msgid "Rip audio CD"
-msgstr "Копіювати аудіокомпакт-диск"
+msgstr "Копіювати аудіо-CD"
 
 #: FileAssoc.pas:848
 msgid "&Install MediaMonkey package"
@@ -10020,10 +9690,8 @@ msgstr "Помилка відтворення: %s недоступний."
 
 #. The helper is gone after the failed seek, but the file can still play from the beginning.
 #: FullPlayer.pas:5961
-#, fuzzy
-#| msgid "Seek bar"
 msgid "Seek failed"
-msgstr "Панель пошуку"
+msgstr "Помилка перемотування"
 
 #. and DLL diagnostics in the log while presenting the source's reason.
 #: FullPlayer.pas:5984 FullPlayer.pas:5997
@@ -10076,23 +9744,17 @@ msgstr ""
 "списку \"Відтворення\"."
 
 #: FullPlayer.pas:10140
-#, fuzzy
-#| msgid ""
-#| "File %s is now playing. Deleting it will interrupt playback. Are you sure "
-#| "you want to delete it?"
 msgid ""
 "File %s is now playing. Removing it from the Playing list will interrupt "
 "playback. Are you sure you want to proceed?"
 msgstr ""
-"Зараз відтворюється файл %s. Видалення призведе до переривання відтворення. "
-"Ви дійсно бажаєте видалити його?"
+"Файл %s зараз відтворюється. Вилучення його зі списку \"Відтворення\" "
+"перерве відтворення. Ви впевнені, що хочете продовжити?"
 
 #. prepare audio streams menu
 #: FullPlayer.pas:11160
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey is unable to switch audio streams."
-msgstr "MediaMonkey не може показати субтитри."
+msgstr "MediaMonkey не може перемкнути аудіопотоки."
 
 #: FullPlayer.pas:11792
 msgid "Computing waveform for file %s"
@@ -10299,7 +9961,7 @@ msgstr ""
 #. Keep the sequence on this browser window so renderer reloads start fresh.
 #: HTMLWindow.pas:8045 HTMLWindow_OSX.pas:1173
 msgid "Ready to play"
-msgstr ""
+msgstr "Готово до відтворення"
 
 #. Do not show this message while the application is launching.
 #: HTMLWindow.pas:15986
@@ -10316,16 +9978,12 @@ msgid "Alert"
 msgstr "Увага"
 
 #: HTMLWindow_OSX.pas:845 HTMLWindow_OSX.pas:850
-#, fuzzy
-#| msgid "Player controls"
 msgid "Player options"
-msgstr "Елементи керування Програвачем"
+msgstr "Налаштування програвача"
 
 #: HTMLWindow_OSX.pas:853
-#, fuzzy
-#| msgid "Minimize to MiniPlayer"
 msgid "Minimize to miniplayer"
-msgstr "Мінімізувати до Міні програвача"
+msgstr "Згорнути в Мініпрогравач"
 
 #: Importers.pas:234
 msgid ""
@@ -10377,7 +10035,7 @@ msgstr "Обробка списків відтворення"
 
 #: MacNetworkSmbDiscovery.pas:355
 msgid "Refresh after connecting to the network source"
-msgstr ""
+msgstr "Оновіть після підключення до мережевого джерела"
 
 #: MaskHelper.pas:3275 ResStrings.pas:545
 msgid "Auto Number"
@@ -10454,7 +10112,7 @@ msgstr "Пропущено#"
 #. This is a special case, the file isn't part of the filesystem, but can be downloaded from device using one of our device plug-ins
 #: MediaManage.pas:3281
 msgid "Some external video metadata files could not be copied with %s."
-msgstr ""
+msgstr "Деякі зовнішні файли метаданих відео не вдалося скопіювати разом із %s."
 
 #: MediaManage.pas:3328
 msgid "An error occured while moving file %s to %s. Do you want to try again?"
@@ -10510,7 +10168,7 @@ msgstr "Спроба створення теки \"%s\" зазнала невд�
 
 #: MediaMonkeyApp.pas:8040
 msgid "Remove & rewrite tags & artwork"
-msgstr ""
+msgstr "Вилучення та перезапис теґів і ілюстрацій"
 
 #. suppress calling handleUnusedItems with notifyCommonChange, will be called once at the end
 #: MediaMonkeyApp.pas:8443 MediaMonkeyApp.pas:8447
@@ -10647,21 +10305,17 @@ msgstr "Проблема під час оновлення списку відт�
 #. Programmer's name for it: SUnbalancedOperation
 #: MMCollections.pas:32
 msgid "Unbalanced call to BeginUpdate/EndUpdate"
-msgstr ""
+msgstr "Незбалансований виклик BeginUpdate/EndUpdate"
 
 #. Programmer's name for it: SGenericItemNotFound
 #: MMCollections.pas:33
-#, fuzzy
-#| msgid "not found!"
 msgid "Item not found"
-msgstr "не знайдено!"
+msgstr "Елемент не знайдено"
 
 #. Programmer's name for it: SGenericDuplicateItem
 #: MMCollections.pas:34
-#, fuzzy
-#| msgid "Duplicate Titles"
 msgid "Duplicates not allowed"
-msgstr "Дублювати Назви"
+msgstr "Дублікати не дозволені"
 
 #: MP3Manage.pas:449
 msgid "Compatible: CBR   96 kbps - Fair Quality"
@@ -10718,10 +10372,8 @@ msgid "Updating file %d of %d."
 msgstr "Оновлення файлу %d з %d."
 
 #: MP3Utils.pas:1770
-#, fuzzy
-#| msgid "Updating file %d of %d."
 msgid "Updating file creation date"
-msgstr "Оновлення файлу %d з %d."
+msgstr "Оновлення дати створення файлу"
 
 #. fail of this isn't a reason for terminating scanning
 #: MP3Utils.pas:1960 MP3Utils.pas:3948 MP3Utils.pas:3971
@@ -10754,6 +10406,8 @@ msgid ""
 "Tag update failed: external video metadata for %s could not be safely "
 "updated."
 msgstr ""
+"Помилка оновлення теґу: не вдалося безпечно оновити зовнішні метадані відео "
+"для %s."
 
 #. wrong file format, no neeed for next attempt
 #: MP3Utils.pas:4945
@@ -10762,22 +10416,16 @@ msgstr "Помилка оновлення теґу: %s має неправиль
 
 #. Repeat in case the track is only temporarily locked.
 #: MP3Utils.pas:5053
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Tag removal failed: %s is inaccessible."
-msgstr "Помилка оновлення тегу: %s недоступний."
+msgstr "Помилка вилучення теґів: %s недоступний."
 
 #: MP3Utils.pas:5066
-#, fuzzy
-#| msgid "Tag update failed: %s has wrong format."
 msgid "Tag removal failed: %s has an invalid format."
-msgstr "Помилка оновлення теґу: %s має неправильний формат."
+msgstr "Помилка вилучення теґів: %s має недійсний формат."
 
 #: MP3Utils.pas:5114
-#, fuzzy
-#| msgid "Removing %s tags %d of %d (%s)"
 msgid "Removing tags %d of %d (%s)"
-msgstr "Вилучення %s теґів %d з %d (%s)"
+msgstr "Вилучення теґів %d з %d (%s)"
 
 #. No need to check
 #: MP3Utils.pas:5198
@@ -10803,10 +10451,8 @@ msgid "trial-expired"
 msgstr "пробний вичерпано"
 
 #: MusicUtils.pas:541 MusicUtils.pas:588
-#, fuzzy
-#| msgid "Calculating signatures..."
 msgid "Calculating hash/fingerprint..."
-msgstr "Обчислення підписів..."
+msgstr "Обчислення хешу/відбитка..."
 
 #: MusicUtils.pas:992 Utils.pas:4610
 msgid "Yesterday"
@@ -11022,10 +10668,8 @@ msgid "It does not seem to be an OPML directory."
 msgstr "Здається, це не каталог OPML."
 
 #: PodcastManage.pas:2982
-#, fuzzy
-#| msgid "Unsupported by %s."
 msgid "Unsupported file type"
-msgstr "Не підтримується через %s."
+msgstr "Непідтримуваний тип файлу"
 
 #. eliminate the word
 #. Replace OR operator by ; (it has the same meaning)
@@ -11109,11 +10753,11 @@ msgstr "< (годин тому)"
 #. Regular playlist membership is stored directly in PlaylistSongs.
 #: QueryManage.pas:4779
 msgid "is any static playlist"
-msgstr ""
+msgstr "є будь-яким статичним списком відтворення"
 
 #: QueryManage.pas:4790
 msgid "is not any static playlist"
-msgstr ""
+msgstr "не є жодним статичним списком відтворення"
 
 # #-#-#-#-#  htmladd.po (PACKAGE VERSION)  #-#-#-#-#
 # temporarily added here
@@ -11242,7 +10886,7 @@ msgstr ""
 
 #: RegManage.pas:638
 msgid "Your license is for a different product."
-msgstr ""
+msgstr "Ваша ліцензія призначена для іншого продукту."
 
 #: RegManage.pas:639
 msgid "Activation failed"
@@ -11402,10 +11046,8 @@ msgid "Analyzing volume"
 msgstr "Аналізуємо рівень гучності"
 
 #: ResStrings.pas:566
-#, fuzzy
-#| msgid "No Audio CD was found. Please insert a CD."
 msgid "No audio CD was found. Please insert a CD."
-msgstr "Аудіокомпакт-диск не знайдено. Вставте компакт-диск."
+msgstr "Аудіо-CD не знайдено. Вставте компакт-диск."
 
 #: ResStrings.pas:568
 msgid "Table of Contents of CD-ROM %s: was not read successfully."
@@ -11559,43 +11201,41 @@ msgstr "Програвач MediaMonkey"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1738
-#, fuzzy
-#| msgid "Reset settings"
 msgid "Cannot reset settings."
-msgstr "Скинути налаштування"
+msgstr "Неможливо скинути налаштування."
 
 #: Settings.pas:3482
 msgid ""
 "A backup of this installation was found. Do you want to restore the database "
 "and settings from it?"
 msgstr ""
+"Знайдено резервну копію цієї установки. Бажаєте відновити з неї базу даних і "
+"налаштування?"
 
 #: Settings.pas:3484
-#, fuzzy
-#| msgid ""
-#| "Do you want to use the database and settings from an existing "
-#| "installation of MediaMonkey?"
 msgid "Do you want to restore the database and settings from a backup?"
-msgstr ""
-"Бажаєте використовувати базу даних і налаштування з існуючого встановлення "
-"MediaMonkey?"
+msgstr "Бажаєте відновити базу даних і налаштування з резервної копії?"
 
 #: Settings.pas:3510
 msgid ""
 "Restore database and settings from %s? This will replace the current "
 "database and settings."
 msgstr ""
+"Відновити базу даних і налаштування з %s? Поточну базу даних і налаштування "
+"буде замінено."
 
 #. Programming errors must retain their original exception and stack.
 #: Settings.pas:3553
 msgid "Cannot load settings from %s."
-msgstr ""
+msgstr "Неможливо завантажити налаштування з %s."
 
 #: Settings.pas:3559
 msgid ""
 "Click Retry to read the file again, or Cancel to restore from a backup or "
 "exit."
 msgstr ""
+"Натисніть \"Повторити спробу\", щоб прочитати файл ще раз, або "
+"\"Скасувати\", щоб відновити з резервної копії чи вийти."
 
 #: Shutdowner.pas:172
 msgid "Your computer is going to shutdown"
@@ -11707,10 +11347,8 @@ msgid "The %s player is turned off or inaccessible."
 msgstr "Програвач %s вимкнений або недоступний."
 
 #: UpNp.pas:9703
-#, fuzzy
-#| msgid "Buffering on"
 msgid "Buffering"
-msgstr "Буферизація увімкнена"
+msgstr "Буферизація"
 
 #: UpNp.pas:9901
 msgid "Multi-zone"
@@ -11742,14 +11380,12 @@ msgid "The link/URL entered does not point to a media server device"
 msgstr "Введене посилання/URL-адреса не вказує на пристрій медіа сервера"
 
 #: UpNp.pas:12124
-#, fuzzy
-#| msgid "Play"
 msgid "AirPlay"
-msgstr "Відтворити"
+msgstr "AirPlay"
 
 #: UpNp.pas:12124
 msgid "Select one or more AirPlay speakers."
-msgstr ""
+msgstr "Виберіть один або кілька динаміків AirPlay."
 
 #: UpNp.pas:13828
 msgid "Playing to %s has failed"
@@ -11865,11 +11501,8 @@ msgstr ""
 "видаляти їх зі списку \"Відтворення\", Бібліотеки та комп'ютерної системи."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:15
-#, fuzzy
-#| msgid "Confirm desired options on removal of files from the 'Playing' list"
 msgid "Confirm removal of currently playing file from the 'Playing' list"
-msgstr ""
-"Підтвердити бажані параметри видалення файлів зі списку \"Відтворення\""
+msgstr "Підтверджувати вилучення відтворюваного файлу зі списку \"Відтворення\""
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:22
 msgid "Applies the changes made to an existing Hotkey entry"
@@ -11892,20 +11525,13 @@ msgstr ""
 "Шлях\" дасть кращі результати."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:2
-#, fuzzy
-#| msgid ""
-#| "If enabled, will prompt for a password when attempting to exit Party Mode."
 msgid ""
 "If enabled, will prompt for a password when attempting to exit Party mode."
-msgstr ""
-"Якщо увімкнено, під час спроби вийти з Режиму Вечірки з’явиться запит на "
-"введення пароля."
+msgstr "Якщо увімкнено, під час виходу з режиму вечірки запитується пароль."
 
 #: dialogs\dlgOptions\pnl_Player.html:50
-#, fuzzy
-#| msgid "Volume"
 msgid "Volume:"
-msgstr "Гучність"
+msgstr "Гучність:"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:21
 msgid "ID3v2 text encoding:"
@@ -11916,10 +11542,8 @@ msgid "ID3v2.3 tags"
 msgstr "Теґи ID3v2.3"
 
 #: controls\barGraph.html:8
-#, fuzzy
-#| msgid "period"
 msgid "Period"
-msgstr "період"
+msgstr "Період"
 
 #: controls\devicesView.html:15
 msgid "Add"
@@ -11964,10 +11588,8 @@ msgid "Confirm All"
 msgstr "Підтвердити все"
 
 #: dialogs\dlgCollectionOptions.html:21
-#, fuzzy
-#| msgid "Content"
 msgid "Content type"
-msgstr "Вміст"
+msgstr "Тип вмісту"
 
 #: dialogs\dlgConvertFormat.html:38
 msgid "Rip type"
@@ -11980,10 +11602,8 @@ msgstr ""
 "Визначає, скільки нових епізодів завантажується, якщо виявлено нові епізоди"
 
 #: dialogs\dlgRemoveDuplicates.html:15
-#, fuzzy
-#| msgid "Small"
 msgid "all"
-msgstr "Маленький"
+msgstr "кожен"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:15
 msgid "Causes the Hotkey to function even when MediaMonkey isn't in focus"
@@ -12010,7 +11630,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:26
 msgid "MediaMonkey will recommend images closest to the chosen size"
-msgstr ""
+msgstr "MediaMonkey рекомендуватиме зображення, найближчі до вибраного розміру"
 
 #: dialogs\dlgOptions\pnl_Performance.html:31
 msgid "Lower"
@@ -12044,17 +11664,15 @@ msgstr ""
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:14
 msgid "100px - 1440px"
-msgstr ""
+msgstr "100 px - 1440 px"
 
 #: controls\windowtitle.html:17
 msgid "Restore window"
 msgstr "Відновити вікно"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:15
-#, fuzzy
-#| msgid "Remove artwork from tags if larger than:"
 msgid "Remove artwork from file folders if larger than:"
-msgstr "Вилучити ілюстрації з теґів, якщо вони більші за:"
+msgstr "Вилучити ілюстрації з тек файлів, якщо вони більші за:"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:29
 msgid "Max. resolution"
@@ -12092,13 +11710,15 @@ msgstr ""
 
 #: dialogs\dlgManageArtwork.html:12
 msgid "Remove external images if a tagged image exists"
-msgstr ""
+msgstr "Вилучити зовнішні зображення, якщо є зображення в теґах"
 
 #: dialogs\dlgPadNumbersWithZeros.html:9
 msgid ""
 "Pad number fields (Track #, Disc #) with leading zeros to make all numbers "
 "the same length."
 msgstr ""
+"Доповнити числові поля (Доріжка #, Диск #) початковими нулями, щоб усі числа "
+"мали однакову довжину."
 
 #: dialogs\dlgSleep.html:28
 msgid "Action at end:"
@@ -12125,20 +11745,16 @@ msgid "Only for files with changed timestamp or size"
 msgstr "Тільки для файлів зі зміненою позначкою часу або розміром"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:18
-#, fuzzy
-#| msgid "This locks the current configuration of Party Mode."
 msgid "This locks the current configuration of Party mode."
-msgstr "Це блокує поточну конфігурацію Режиму Вечірки."
+msgstr "Блокує поточну конфігурацію режиму вечірки."
 
 #: dialogs\dlgOptions\pnl_Performance.html:18
 msgid "Volume analysis"
 msgstr "Аналіз гучності"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
-#, fuzzy
-#| msgid "Disable crossfading"
 msgid "Smart crossfading"
-msgstr "Вимкнути перехресне затухання"
+msgstr "Розумне перехресне затухання"
 
 #: dialogs\dlgOptions\pnl_Search.html:10
 msgid "Show results only after pressing ENTER"
@@ -12177,10 +11793,8 @@ msgid "1 week"
 msgstr "1 тиждень"
 
 #: dialogs\dlgRemoveDuplicates.html:43
-#, fuzzy
-#| msgid "Format on the target"
 msgid "Formats, in this order:"
-msgstr "Перетворення на адресаті"
+msgstr "Формати в такому порядку:"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:9
 msgid "Confirm desired options on removal of files from Playlist"
@@ -12192,12 +11806,6 @@ msgid "Check for updates (when connected)"
 msgstr "Перевірити наявність оновлень (при підключенні)"
 
 #: dialogs\dlgOptions\pnl_Library.html:76
-#, fuzzy
-#| msgid ""
-#| "This creates a digital signature, for the audio content of each track "
-#| "(tags are ignored), so that each track can be uniquely identified. If any "
-#| "two tracks are duplicates (i.e. they have matching signatures) they will "
-#| "appear in the Files to Edit - Duplicate Content view."
 msgid ""
 "This creates a digital signature (hash) of the audio stream of each track "
 "during scanning, and an audio fingerprint as each track is played, to "
@@ -12205,10 +11813,10 @@ msgid ""
 "fingerprints, they'll appear in the Duplicate manager and in the Files to "
 "Edit - Duplicate Content view."
 msgstr ""
-"Це створює цифровий підпис для звукового вмісту кожної доріжки (теги "
-"ігноруються), так що кожна доріжка може бути ідентифікована однозначно. Якщо "
-"будь-які дві доріжки є дублікатами (тобто у них є схожі підписи), вони "
-"з’являться у вікні Файли для редагування - Повторюваний Вміст."
+"Під час сканування створює цифровий підпис (хеш) аудіопотоку кожної доріжки, "
+"а під час відтворення - акустичний відбиток, щоб однозначно ідентифікувати "
+"доріжки. Доріжки зі збіжними хешами/відбитками з'являться в Менеджері "
+"дублікатів і у вузлі \"Файли для редагування - Дубльований вміст\"."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:51
 msgid ""
@@ -12224,10 +11832,8 @@ msgid "Enable speed adjustment"
 msgstr "Увімкнути регулювання швидкості"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15
-#, fuzzy
-#| msgid "Show 'Playing' list"
 msgid "Show lyrics later"
-msgstr "Показати список \"Відтворення.\""
+msgstr "Показувати текст пізніше"
 
 #: dialogs\dlgWizard\pnlRegistration.html:8
 msgid ""
@@ -12242,10 +11848,8 @@ msgid "Customize case for these phrases mid-string"
 msgstr "Налаштувати регістр для цих фраз середнього рядка"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:13
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Small window resolution"
-msgstr "Макс. роздільна здатність"
+msgstr "Роздільна здатність малого вікна"
 
 #: controls\windowtitle.html:16
 msgid "Maximize window"
@@ -12285,7 +11889,7 @@ msgstr "Сортування"
 
 #: dialogs\dlgEditView.html:71
 msgid "Applies to Browser and Grid views throughout the application"
-msgstr ""
+msgstr "Застосовується до виглядів \"Браузер\" і \"Сітка\" в усій програмі"
 
 #: dialogs\dlgMaintainLibrary.html:18
 msgid "Retain backups:"
@@ -12293,7 +11897,7 @@ msgstr "Зберегти резервні копії:"
 
 #: dialogs\dlgManageArtwork.html:10
 msgid "Make album artwork consistent with the first track that has artwork"
-msgstr ""
+msgstr "Узгодити обкладинку альбому з першою доріжкою, що має обкладинку"
 
 #: dialogs\dlgMP3Settings.html:18
 msgid "Use manual settings"
@@ -12358,10 +11962,8 @@ msgid "Level ripped tracks:"
 msgstr "Рівень записуваних доріжок:"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:247
-#, fuzzy
-#| msgid "Fingerprinting"
 msgid "Fingerprint"
-msgstr "Читання відбитку"
+msgstr "Акустичний відбиток"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:37
 msgid "Capitalize common abbreviations"
@@ -12400,10 +12002,8 @@ msgid "Trim long paths/filenames"
 msgstr "Обрізати довгі шляхи/назви файлів"
 
 #: dialogs\dlgMaintainLibrary.html:44
-#, fuzzy
-#| msgid "Manage views"
 msgid "Manage"
-msgstr "Керувати переглядами"
+msgstr "Керування"
 
 #: dialogs\dlgMovedFiles.html:9
 msgid "Update the Library with the new location for the following files:"
@@ -12415,7 +12015,7 @@ msgstr "Інфо/Купити"
 
 #: dialogs\dlgRemoveDuplicates.html:49
 msgid "Locations, in this order:"
-msgstr ""
+msgstr "Розташування в такому порядку:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:11
 msgid ""
@@ -12460,10 +12060,8 @@ msgstr "З інших програм..."
 
 # f_video plugin
 #: dialogs\dlgOptions\pnl_Player.html:44
-#, fuzzy
-#| msgid "Output audio device"
 msgid "Output device:"
-msgstr "Вихідний аудіопристрій"
+msgstr "Пристрій виведення:"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18
 msgid "Notify last.fm about playing tracks"
@@ -12506,10 +12104,8 @@ msgid "Only if rating is less than"
 msgstr "Тільки, якщо рейтинг менший, ніж"
 
 #: dialogs\dlgSelectLocations.html:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset to defaults"
-msgstr "Скинути до типового значення"
+msgstr "Скинути до типових"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:62
 msgid ""
@@ -12517,6 +12113,10 @@ msgid ""
 "Playing, and Search results (though sort order is ignored for Playing and "
 "playlists, and the Playing panel's settings are separate)."
 msgstr ""
+"Застосовує ці налаштування вигляду до всіх Колекцій, а також до Тек, Списків "
+"відтворення, \"Відтворення\" та Результатів пошуку (проте порядок сортування "
+"ігнорується для \"Відтворення\" та списків відтворення, а панель "
+"\"Відтворення\" має окремі налаштування)."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:12
 msgid ""
@@ -12537,14 +12137,12 @@ msgid "Download podcasts to:"
 msgstr "Завантажити подкасти до:"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:12
-#, fuzzy
-#| msgid ""
-#| "Drag available elements to a panel to be displayed, or to re-order them."
 msgid ""
 "Drag elements to the area of the UI where they should display, or to re-"
 "order them."
 msgstr ""
-"Перетягніть наявні елементи на панель для показу або, щоб змінити їх порядок."
+"Перетягуйте елементи в ту область інтерфейсу, де вони мають відображатися, "
+"або щоб змінити їхній порядок."
 
 #: dialogs\dlgOptions\pnl_Performance.html:26
 msgid ""
@@ -12567,19 +12165,14 @@ msgstr ""
 "вибраного типу."
 
 #: dialogs\dlgOptions\pnl_Player.html:32
-#, fuzzy
-#| msgid ""
-#| "This determines what files are played when the 'Play now' command is run "
-#| "for a single file. Party Mode and Playback rule settings can override "
-#| "this default."
 msgid ""
 "This determines what files are played when the 'Play now' command is run for "
 "a single file. Party mode and Playback rule settings can override this "
 "default."
 msgstr ""
-"Цей параметр визначає, які файли відтворюватимуться під час виконання "
-"команди \"Відтворити зараз\" для окремого файлу. Налаштування режиму вечірки "
-"та правил відтворення можуть змінити цей параметр за замовчуванням."
+"Визначає, які файли відтворюватимуться, коли виконується команда "
+"\"Відтворити зараз\" для окремого файлу. Налаштування режиму вечірки та "
+"правил відтворення можуть заміняти цю типову дію."
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:11
 msgid "ID3v1 tags"
@@ -12606,10 +12199,8 @@ msgid "My Library"
 msgstr "Моя Бібліотека"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:34
-#, fuzzy
-#| msgid "Encoding quality"
 msgid "JPEG quality"
-msgstr "Якість кодування"
+msgstr "Якість JPEG"
 
 #: dialogs\dlgAutoorganize.html:27
 msgid "Resulting directories and filenames:"
@@ -12704,8 +12295,6 @@ msgid "(Unknown)"
 msgstr "(Невідомо)"
 
 #: maincontent.html:42
-#, fuzzy
-#| msgid "Top panel"
 msgid "Top bar"
 msgstr "Верхня панель"
 
@@ -12756,16 +12345,12 @@ msgid "Verifies ripped tracks against the AccurateRip.com database"
 msgstr "Перевірка записаних доріжок у базі даних AccurateRip.com"
 
 #: dialogs\dlgMaintainLibrary.html:22
-#, fuzzy
-#| msgid "Include addons"
 msgid "Include"
-msgstr "Включити додатки"
+msgstr "Включити"
 
 #: dialogs\dlgManageArtwork.html:22
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Position 'Cover (front)' first"
-msgstr "Обкладинка (передня)"
+msgstr "Розміщувати \"Обкладинка (передня)\" першою"
 
 #: dialogs\dlgMP3Settings.html:50
 msgid "Use advanced settings"
@@ -12828,10 +12413,8 @@ msgid "DLNA Settings"
 msgstr "Налаштування DLNA"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:102
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Part of a compilation"
-msgstr "Дозволити компіляції"
+msgstr "Частина компіляції"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:32
 msgid "Scrobble content that"
@@ -12868,6 +12451,8 @@ msgstr ""
 #: controls\deviceConfig\options\pnl_Tagging.html:33
 msgid "Sets the JPEG quality used when an image must be encoded or resized."
 msgstr ""
+"Встановлює якість JPEG, яка використовується, коли зображення потрібно "
+"закодувати або змінити його розмір."
 
 #: dialogs\dlgAutotagFromFilename.html:26
 msgid "Update empty fields only"
@@ -12878,10 +12463,8 @@ msgid "Encode tracks with volume leveled"
 msgstr "Кодування доріжок з вирівнюванням гучності"
 
 #: dialogs\dlgManageArtwork.html:24
-#, fuzzy
-#| msgid "Destination"
 msgid "Position"
-msgstr "Пункт призначення"
+msgstr "Розміщувати"
 
 #: dialogs\dlgPodcastSubscription.html:44
 msgid "Login"
@@ -12901,10 +12484,8 @@ msgid "Update & Previous song (Alt-Left)"
 msgstr "Оновити та Попередня пісня (Alt-Left)"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:65
-#, fuzzy
-#| msgid "Each Node in each Collection"
 msgid "each node type in each Collection"
-msgstr "Кожен вузол у кожній колекції"
+msgstr "кожного типу вузла в кожній Колекції"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:3
 msgid "Confirm desired options on copy of Library folders"
@@ -12938,10 +12519,8 @@ msgstr ""
 "MediaMonkey"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:110
-#, fuzzy
-#| msgid "Image search"
 msgid "Image order"
-msgstr "Пошук зображень"
+msgstr "Порядок зображень"
 
 #: dialogs\dlgWizard\pnlRegistration.html:6
 msgid ""
@@ -12961,6 +12540,8 @@ msgstr ""
 msgid ""
 "This determines the text encoding used when MediaMonkey saves playlists."
 msgstr ""
+"Визначає кодування тексту, яке MediaMonkey використовує під час збереження "
+"списків відтворення."
 
 #: dialogs\dlgAddonInstall.html:48
 msgid "I accept the terms in the license agreement"
@@ -13021,7 +12602,7 @@ msgstr "Зберігає зміни без підтвердження."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefer synced lyrics"
-msgstr ""
+msgstr "Надавати перевагу синхронізованим текстам"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:16
 msgid "Fade out"
@@ -13036,6 +12617,8 @@ msgid ""
 "Limits the longer edge of converted images. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Обмежує довшу сторону перетворених зображень. Залиште порожнім, щоб зберегти "
+"оригінальні розміри."
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:10
 msgid "Logout"
@@ -13046,6 +12629,8 @@ msgid ""
 "Set internal render resolutions. Higher values improve detail, but increase "
 "CPU usage significantly. "
 msgstr ""
+"Встановіть внутрішню роздільну здатність візуалізації. Вищі значення "
+"покращують деталізацію, але значно збільшують навантаження на ЦП. "
 
 #: controls\artistAlbums.html:28
 msgid "Albums - soundtrack"
@@ -13057,13 +12642,15 @@ msgstr "Синґл"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:34
 msgid "UTF-16"
-msgstr ""
+msgstr "UTF-16"
 
 #: dialogs\dlgAddArtwork.html:54
 msgid ""
 "Limits the longer edge of the saved image. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Обмежує довшу сторону збереженого зображення. Залиште порожнім, щоб зберегти "
+"оригінальні розміри."
 
 #: dialogs\dlgAddonInstall.html:34
 msgid "Product type"
@@ -13079,13 +12666,11 @@ msgstr "Перевірити записані доріжки"
 
 #: dialogs\dlgConvertFormat.html:50
 msgid "Rip as single file (CUE)"
-msgstr ""
+msgstr "Копіювати як один файл (CUE)"
 
 #: dialogs\dlgMaintainLibrary.html:63
-#, fuzzy
-#| msgid "Running"
 msgid "Run"
-msgstr "Виконується"
+msgstr "Виконати"
 
 #: dialogs\dlgMovedFiles.html:17
 msgid "Unlocatable files"
@@ -13131,10 +12716,8 @@ msgstr ""
 "додаючи файли, які змінилися за розміром або позначкою часу."
 
 #: dialogs\dlgOptions\pnl_Library.html:52
-#, fuzzy
-#| msgid "Ignore files smaller than"
 msgid "Ignore hidden files and folders"
-msgstr "Ігнорувати файли менші ніж"
+msgstr "Ігнорувати приховані файли та теки"
 
 #: dialogs\dlgOptions\pnl_Library.html:70
 msgid "Update file info from tags when rescanning files"
@@ -13174,7 +12757,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:11
 msgid "Open VST editors in use when playback starts"
-msgstr ""
+msgstr "Відкривати редактори задіяних VST на початку відтворення"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:153
 msgid "Start time"
@@ -13193,16 +12776,12 @@ msgstr ""
 "обмежена 30 хвилинами за раз)."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:27
-#, fuzzy
-#| msgid "Displayed"
 msgid "Display fps"
-msgstr "Показано"
+msgstr "Показувати fps"
 
 #: controls\barGraph.html:10
-#, fuzzy
-#| msgid "All files"
 msgid "All time"
-msgstr "Всі файли"
+msgstr "За весь час"
 
 #: controls\devicesView.html:18
 msgid "No storage configured."
@@ -13241,20 +12820,16 @@ msgid "On the fly audio burning"
 msgstr "Запис аудіо на льоту"
 
 #: dialogs\dlgManageArtwork.html:26
-#, fuzzy
-#| msgid "Save image"
 msgid "tagged images"
-msgstr "Зберегти зображення"
+msgstr "зображення з теґів"
 
 #: dialogs\dlgMP3Settings.html:70
 msgid "Bitrate (min)"
 msgstr "Швидкість потоку (мін.)"
 
 #: dialogs\dlgRemoveDuplicates.html:14
-#, fuzzy
-#| msgid "Any"
 msgid "any"
-msgstr "Будь-який"
+msgstr "будь-який"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:12
 msgid "Ignore prefixes:"
@@ -13358,20 +12933,16 @@ msgid "Create playlists of tracks newly added to the library"
 msgstr "Створити списки відтворення доріжок, щойно доданих до бібліотеки"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "course title"
 msgid "Secondary title"
-msgstr "назва курсу"
+msgstr "Додаткова назва"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:145
 msgid "Producer(s)"
 msgstr "Продюсер(и)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Add new"
 msgid "Add time"
-msgstr "Додати новий"
+msgstr "Додати час"
 
 #: controls\autoConvertConfig.html:9
 msgid "Target volume level"
@@ -13416,10 +12987,8 @@ msgid "Install addon from file"
 msgstr "Встановити додаток з файлу"
 
 #: dialogs\dlgManageArtwork.html:27
-#, fuzzy
-#| msgid "Generated image"
 msgid "external images"
-msgstr "Сформоване зображення"
+msgstr "зовнішні зображення"
 
 #: dialogs\dlgMP3Settings.html:95
 msgid "Strict ISO compliance"
@@ -13458,10 +13027,8 @@ msgstr ""
 "та пов 'язує їх з композиціями, коли вони додаються до Бібліотеки."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:27
-#, fuzzy
-#| msgid "Artwork"
 msgid "Artwork size"
-msgstr "Оформлення"
+msgstr "Розмір ілюстрацій"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:126
 msgid ""
@@ -13491,10 +13058,8 @@ msgid "Search the following fields via the Search bar:"
 msgstr "Шукати наступні поля через вікно Пошуку:"
 
 #: dialogs\dlgOptions\pnl_Search.html:26
-#, fuzzy
-#| msgid "Always show tray icon"
 msgid "Always show search bar"
-msgstr "Завжди показувати піктограму лотка"
+msgstr "Завжди показувати рядок пошуку"
 
 #: dialogs\dlgTrackProperties\tabArtwork.html:8
 msgid "Apply to all selected"
@@ -13528,6 +13093,11 @@ msgid ""
 "Column filter, etc.), along with which columns to display and the associated "
 "sort order."
 msgstr ""
+"Вигляди дають змогу вибрати, як показувати різні типи вмісту: списком, з "
+"групуванням за альбомом, сіткою тощо. Вигляди також визначають, які "
+"\"Елементи\" буде включено (наприклад, метадані з Wikipedia, \"Пов'язані "
+"виконавці\", \"Фільтр стовпців\" тощо), а також які стовпці показувати та в "
+"якому порядку сортувати."
 
 #: dialogs\dlgMovedFiles.html:24
 msgid "Update selected files in the database"
@@ -13544,10 +13114,8 @@ msgstr ""
 "некоректно. "
 
 #: dialogs\dlgRemoveDuplicates.html:12
-#, fuzzy
-#| msgid "Find updates"
 msgid "Find duplicates if"
-msgstr "Знайти оновлення"
+msgstr "Знайти дублікати, якщо збігається"
 
 #: dialogs\dlgSleep.html:17
 msgid "Start fading in"
@@ -13655,18 +13223,16 @@ msgstr ""
 "вимкнути, оскільки така дія може знизити якість закодованих файлів."
 
 #: dialogs\dlgManageArtwork.html:29
-#, fuzzy
-#| msgid "highest"
 msgid "higher"
-msgstr "найвищий"
+msgstr "вище"
 
 #: dialogs\dlgManageArtwork.html:11
 msgid "Remove external images if inaccessible"
-msgstr ""
+msgstr "Вилучити зовнішні зображення, якщо вони недоступні"
 
 #: dialogs\dlgManageArtwork.html:33
 msgid "Convert images to the preferred format"
-msgstr ""
+msgstr "Перетворити зображення на бажаний формат"
 
 #: dialogs\dlgSleep.html:24
 msgid "% of current volume"
@@ -13764,10 +13330,8 @@ msgid "Show confirmation dialog"
 msgstr "Показати діалогове вікно підтвердження"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:29
-#, fuzzy
-#| msgid "No playlist found"
 msgid "M3U playlist encoding"
-msgstr "Не знайдено жодного списку відтворення"
+msgstr "Кодування списків відтворення M3U"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:40
 msgid "Force files to resync whenever the source file has changed (slower)"
@@ -13798,10 +13362,8 @@ msgid "Only if they have been listened to"
 msgstr "Лише якщо їх прослуховували"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:32
-#, fuzzy
-#| msgid "Content to display"
 msgid "Date display"
-msgstr "Вміст для показу"
+msgstr "Показ дати"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:18
 msgid "Confirm rename operations that exceed 64 character CD limit"
@@ -13836,7 +13398,7 @@ msgstr "Аналізувати лише файли з невідомим Рег�
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
 msgid "Rescan"
-msgstr ""
+msgstr "Пересканувати"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:173
 msgid "Play counter"
@@ -13847,10 +13409,8 @@ msgid "Scan the following locations for media: "
 msgstr "Перевірити наступні місця на наявність носіїв: "
 
 #: controls\curveGraph.html:18
-#, fuzzy
-#| msgid "Active layout"
 msgid "active days"
-msgstr "Активна структура"
+msgstr "активних днів"
 
 #: controls\deviceConfig.html:8
 msgid "Sync now"
@@ -13858,7 +13418,7 @@ msgstr "Синхронізувати зараз"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:31
 msgid "ASCII"
-msgstr ""
+msgstr "ASCII"
 
 #: controls\serverConfig\content.html:4
 msgid "(global settings)"
@@ -13871,16 +13431,16 @@ msgstr "Скремблювати до last.fm, якщо скремблюванн
 #: dialogs\dlgAddArtwork.html:59
 msgid "Sets the JPEG quality used when the image must be encoded or resized."
 msgstr ""
+"Встановлює якість JPEG, яка використовується, коли зображення потрібно "
+"закодувати або змінити його розмір."
 
 #: dialogs\dlgConvertFormat.html:42
 msgid "Secure read (takes extra time)"
 msgstr "Безпечне читання (займає більше часу)"
 
 #: dialogs\dlgManageArtistImages.html:22
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save online images to the artist folder"
-msgstr "Зберегти зображення у теці файлів"
+msgstr "Зберегти зображення з Інтернету в теку виконавця"
 
 #: dialogs\dlgMovedFiles.html:16
 msgid "Unmoved files"
@@ -13965,10 +13525,8 @@ msgid "Broadcasts"
 msgstr "Трансляції"
 
 #: controls\clockGraph.html:52
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last day"
-msgstr "Останнє відтворення"
+msgstr "Останній день"
 
 #: controls\windowtitle.html:15
 msgid "Minimize window"
@@ -14014,19 +13572,15 @@ msgstr "Щоб розблокувати функції Gold, введіть ре
 
 #: dialogs\dlgRemoveDuplicates.html:20
 msgid "Audio content (identical hash or fingerprint)"
-msgstr ""
+msgstr "Аудіовміст (однаковий хеш або відбиток)"
 
 #: dialogs\dlgRemoveDuplicates.html:33
-#, fuzzy
-#| msgid "is not accessible"
 msgid "Files that are accessible"
-msgstr "недоступний"
+msgstr "Доступні файли"
 
 #: dialogs\dlgSupportedFormat.html:27
-#, fuzzy
-#| msgid "Audio format"
 msgid "Audio formats"
-msgstr "Формат аудіо"
+msgstr "Аудіоформати"
 
 #: dialogs\dlgSupportedFormat.html:51
 msgid "Min"
@@ -14041,14 +13595,14 @@ msgid "Show scan results dialog"
 msgstr "Показати діалогове вікно результатів сканування"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:14
-#, fuzzy
-#| msgid "Reading metadata"
 msgid "Save metadata"
-msgstr "Читання метаданих"
+msgstr "Зберігати метадані"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefers synced (timed) lyrics during lookup."
 msgstr ""
+"Під час пошуку надає перевагу синхронізованим (з мітками часу) текстам "
+"пісень."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:130
 msgid "Replace existing information if confidence > "
@@ -14089,6 +13643,8 @@ msgid ""
 "Set the current line start and shift all following timestamps by the same "
 "amount (Alt+Shift+F8)"
 msgstr ""
+"Задати початок поточного рядка та зсунути всі наступні мітки часу на ту саму "
+"величину (Alt+Shift+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48
 msgid "subdirectory for each playlist type"
@@ -14107,13 +13663,6 @@ msgstr ""
 "синхронізувалися б як один рядок (наприклад, \"Rock;Pop;Accoustic\")"
 
 #: dialogs\dlgAutotag.html:10
-#, fuzzy
-#| msgid ""
-#| "Auto-tag looks up track metadata (e.g. Artist, Genre, Album) based on the "
-#| "Title and track length, and Album metadata (e.g. Album Artist, Date) "
-#| "based on the Album. If the Title is missing it's looked up via an audio "
-#| "fingerprint. Change the recommendations if needed, and select which "
-#| "tracks to tag."
 msgid ""
 "Auto-tag looks up track metadata (e.g. Artist, Genre, Album, Series) based "
 "on the Title and track length, and Album metadata (e.g. Album Artist, Date) "
@@ -14121,17 +13670,15 @@ msgid ""
 "fingerprint. Change the recommendations if needed, and select which tracks "
 "to update."
 msgstr ""
-"Автоматичний теґ шукає метадані доріжки (наприклад, виконавець, жанр, "
-"альбом) на основі назви та тривалості доріжки, а також метадані альбому "
-"(наприклад, виконавець альбому, дата) на основі альбому. Якщо Назва "
-"відсутня, він переглядається за допомогою відбитка аудіо. Змініть "
-"рекомендації, якщо потрібно, і виберіть, які доріжки слід позначити теґом."
+"Автотеґування шукає метадані доріжки (наприклад, виконавця, жанр, альбом, "
+"серіал) за назвою й тривалістю доріжки, а метадані альбому (наприклад, "
+"виконавця альбому, дату) - за альбомом. Якщо назви немає, пошук виконується "
+"за акустичним відбитком. За потреби змініть рекомендації та виберіть "
+"доріжки, які слід оновити."
 
 #: dialogs\dlgErrorLog.html:13
-#, fuzzy
-#| msgid "Skip counter"
 msgid "Stop countdown"
-msgstr "Пропустити лічильник"
+msgstr "Зупинити відлік"
 
 #: dialogs\dlgMaintainLibrary.html:46
 msgid "Maintenance"
@@ -14162,6 +13709,8 @@ msgid ""
 "Shares these View settings across all Collections. Special nodes such as "
 "Folders and Playing have separate settings."
 msgstr ""
+"Ці налаштування вигляду спільні для всіх Колекцій. Спеціальні вузли, як-от "
+"\"Теки\" та \"Відтворення\", мають окремі налаштування."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:2
 msgid ""
@@ -14249,7 +13798,7 @@ msgstr "Відео Подкасти"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:32
 msgid "UTF-8 with BOM"
-msgstr ""
+msgstr "UTF-8 з BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:21
 msgid "Convert artwork to"
@@ -14281,6 +13830,10 @@ msgid ""
 "nodes per Collection, except that custom view settings apply globally and "
 "special nodes such as Folders and Playing have separate settings."
 msgstr ""
+"Налаштування вигляду (стовпці, поля біля обкладинки, сортування) спільні для "
+"всіх вузлів у межах кожної Колекції, за винятком того, що налаштування "
+"користувацьких виглядів застосовуються глобально, а спеціальні вузли, як-от "
+"\"Теки\" та \"Відтворення\", мають окремі налаштування."
 
 #: dialogs\dlgOptions\pnl_AutoDJ.html:7
 msgid "Automatically maintain at least"
@@ -14316,10 +13869,8 @@ msgid "Idle"
 msgstr "Бездіяльний"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
-#, fuzzy
-#| msgid "Set as sync target"
 msgid "Set line start"
-msgstr "Встановити як адресу синхронізації"
+msgstr "Задати початок рядка"
 
 #: dialogs\dlgWizard\pnlRegistration.html:11
 msgid "use custom Collections for sub-libraries"
@@ -14367,26 +13918,20 @@ msgid "View type"
 msgstr "Тип перегляду"
 
 #: dialogs\dlgManageArtwork.html:18
-#, fuzzy
-#| msgid "Select image files"
 msgid "Move tagged images to files"
-msgstr "Обрати файли зображення"
+msgstr "Перемістити зображення з теґів у файли"
 
 #: dialogs\dlgRemoveDuplicates.html:37
-#, fuzzy
-#| msgid "0 - Highest quality, very slow"
 msgid "Higher quality, in this order:"
-msgstr "0 - Найвища якість, дуже повільно"
+msgstr "Вища якість у такому порядку:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:35
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Display format"
-msgstr "Формат Списку відтворення"
+msgstr "Формат показу"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:57
 msgid "Column, field, and sort configuration scope"
-msgstr ""
+msgstr "Область застосування налаштувань стовпців, полів і сортування"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:9
 msgid "Choose the action for which a Hotkey should be created"
@@ -14421,10 +13966,8 @@ msgid "Sets the size of the gap or overlap between tracks"
 msgstr "Встановлює розмір проміжку або перекриття між доріжками"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
-#, fuzzy
-#| msgid "Crossfades during seek operation"
 msgid "Crossfade during manual skips"
-msgstr "Перехресне затухання під час операції пошуку"
+msgstr "Перехресне затухання під час ручного пропуску"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:7
 msgid "Level playback / sync volume:"
@@ -14456,20 +13999,16 @@ msgstr ""
 "пристрою, який намагається з 'єднатися."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23
-#, fuzzy
-#| msgid "Audio streams"
 msgid "Audio sensitivity"
-msgstr "Аудіопотоки"
+msgstr "Чутливість до звуку"
 
 #: controls\barGraph.html:12
-#, fuzzy
-#| msgid "1 month"
 msgid "Last month"
-msgstr "1 місяць"
+msgstr "Останній місяць"
 
 #: controls\curveGraph.html:11
 msgid "Last"
-msgstr ""
+msgstr "Останні"
 
 #: controls\deviceConfig\options\pnl_FileLocations.html:80
 msgid ""
@@ -14510,6 +14049,9 @@ msgid ""
 "MM, MMM, or MMMM for month, and yy or yyyy for year. This does not change "
 "the values stored in files."
 msgstr ""
+"Визначає, як показуються поля \"Дата\" і \"Початкова дата\". Використовуйте "
+"d або dd для дня, M, MM, MMM або MMMM для місяця та yy або yyyy для року. "
+"Значення, збережені у файлах, не змінюються."
 
 #: dialogs\dlgOptions\pnl_InputPlugins.html:10
 msgid "Download more input plug-ins..."
@@ -14558,11 +14100,11 @@ msgstr "Закладка"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
 msgid "Set line start and shift the rest"
-msgstr ""
+msgstr "Задати початок рядка та зсунути решту"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:24
 msgid "0.5x - 4x"
-msgstr ""
+msgstr "0,5x - 4x"
 
 #: controls\deviceConfig\syncToDevice.html:18
 msgid ""
@@ -14602,6 +14144,8 @@ msgid ""
 "Replaces artwork on the selected tracks in each album using the first track "
 "with artwork, in disc and track order."
 msgstr ""
+"Замінює обкладинку вибраних доріжок кожного альбому обкладинкою першої "
+"доріжки, що її має, за порядком дисків і доріжок."
 
 #: dialogs\videoConvSettings.html:102
 msgid "Preserve aspect ratio"
@@ -14631,10 +14175,8 @@ msgid "Also checks for addon updates."
 msgstr "Також перевіряє наявність оновлень для додатків."
 
 #: dialogs\dlgOptions\pnl_General.html:25
-#, fuzzy
-#| msgid "OS integration"
 msgid "YouTube integration"
-msgstr "Інтеграція ОС"
+msgstr "Інтеграція з YouTube"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:83
 msgid "Auto-tagging"
@@ -14664,7 +14206,7 @@ msgstr "Диригент(и)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:14
 msgid "Show lyrics earlier"
-msgstr ""
+msgstr "Показувати текст раніше"
 
 #: dialogs\dlgWizard\pnlRegistration.html:3
 msgid ""
@@ -14675,10 +14217,8 @@ msgstr ""
 "отримати додаткові функції:"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:18
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Large window resolution"
-msgstr "Макс. роздільна здатність"
+msgstr "Роздільна здатність великого вікна"
 
 #: controls\windowtitle.html:18
 msgid "Close window"
@@ -14726,7 +14266,7 @@ msgstr "Нова версія"
 
 #: dialogs\dlgPadNumbersWithZeros.html:17
 msgid "Number of digits"
-msgstr ""
+msgstr "Кількість цифр"
 
 #: dialogs\dlgPodcastSubscription.html:66
 msgid "Defines which episodes are to be deleted"
@@ -14750,6 +14290,9 @@ msgid ""
 "similar nodes per Collection. Exception: Each Custom view has separate "
 "settings that apply globally."
 msgstr ""
+"Налаштування вигляду (стовпці, поля біля обкладинки, сортування) спільні "
+"лише для однотипних вузлів у межах кожної Колекції. Виняток: кожен "
+"користувацький вигляд має окремі налаштування, що застосовуються глобально."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:3
 msgid "Organize files according to the following rules"
@@ -14775,7 +14318,7 @@ msgstr "Джерела"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:24
 msgid "Preferences"
-msgstr ""
+msgstr "Уподобання"
 
 #: dialogs\dlgOptions\pnl_OSIntegration.html:15
 msgid "Determines which actions are presented when a disk is inserted"
@@ -14793,6 +14336,8 @@ msgstr "Прозорість"
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:114
 msgid "When both ordering rules are enabled, 'Cover (front)' takes priority."
 msgstr ""
+"Якщо увімкнено обидва правила впорядкування, пріоритет має \"Обкладинка "
+"(передня)\"."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:65
 msgid ""
@@ -14811,10 +14356,8 @@ msgid "When analyzing Track volume, also analyze Album volume"
 msgstr "При аналізі гучності Доріжки також проаналізуйте гучність Альбому"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:258
-#, fuzzy
-#| msgid "Audio channels"
 msgid "Audio hash"
-msgstr "Аудіоканали"
+msgstr "Хеш аудіо"
 
 #: samples\genreTextLayour.html:3
 msgid "Alternative Rock"
@@ -14851,7 +14394,7 @@ msgstr "Стандартне читання"
 
 #: dialogs\dlgManageViews.html:11
 msgid "Choose a View to apply to the current node"
-msgstr ""
+msgstr "Виберіть вигляд, який буде застосовано до поточного вузла"
 
 #: dialogs\dlgPodcastSubscription.html:96
 msgid ""
@@ -14861,7 +14404,7 @@ msgstr "Викликає перезапис даних з каналу, вбуд
 
 #: dialogs\dlgRemoveDuplicates.html:65
 msgid "Copy missing metadata from deleted tracks"
-msgstr ""
+msgstr "Копіювати відсутні метадані з видалених доріжок"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:15
 msgid "when sorting by"
@@ -14870,6 +14413,7 @@ msgstr "при сортуванні за"
 #: dialogs\dlgOptions\pnl_Appearance.html:59
 msgid "Share column, field, and sort settings for each view across"
 msgstr ""
+"Спільні налаштування стовпців, полів і сортування для кожного вигляду в межах"
 
 #: dialogs\dlgOptions\pnl_Download.html:21
 msgid "Every week"
@@ -14897,12 +14441,12 @@ msgstr "Спливне вікно"
 msgid ""
 "This determines the text encoding used when MediaMonkey saves .m3u files."
 msgstr ""
+"Визначає кодування тексту, яке MediaMonkey використовує під час збереження "
+"файлів .m3u."
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Start time"
 msgid "Subtract time"
-msgstr "Час початку"
+msgstr "Відняти час"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:25
 msgid "Choose which files to update"
@@ -14920,7 +14464,7 @@ msgstr ""
 
 #: controls\deviceConfig\options\pnl_Playlists.html:33
 msgid "UTF-8 without BOM"
-msgstr ""
+msgstr "UTF-8 без BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:10
 msgid "Remove artwork from tags if larger than:"
@@ -15112,10 +14656,8 @@ msgid "Use presets"
 msgstr "Використовувати попередні налаштування"
 
 #: dialogs\dlgRemoveDuplicates.html:17
-#, fuzzy
-#| msgid "Use %s for the next match"
 msgid "of these match:"
-msgstr "Використати %s для наступного збігу"
+msgstr "із цих критеріїв:"
 
 #: dialogs\videoConvSettings.html:49
 msgid "large"
@@ -15148,24 +14690,22 @@ msgid "Looks up artwork if it's missing"
 msgstr "Шукає ілюстрацію альбому, якщо її немає"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Sync artwork to file folders"
 msgid "Save synced lyrics to the file's folder"
-msgstr "Синхронізувати ілюстрації з теками файлів"
+msgstr "Зберігати синхронізовані тексти пісень у теці файлу"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
 msgid "Applies crossfading rules also when manually skipping tracks"
 msgstr ""
+"Застосовує правила перехресного затухання також під час ручного пропуску "
+"доріжок"
 
 #: dialogs\dlgOptions\pnl_Streaming.html:25
 msgid "Cache remote content when streaming:"
 msgstr "Кешувати віддалений вміст під час потокового передавання:"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
-#, fuzzy
-#| msgid "Image location"
 msgid "Scan locations"
-msgstr "Розташування зображення"
+msgstr "Розташування для сканування"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:182
 msgid "Skip counter"
@@ -15185,11 +14725,11 @@ msgstr "Виштовхнути носій після процесу запису
 
 #: dialogs\dlgManageArtwork.html:17
 msgid "Move external images to tags"
-msgstr ""
+msgstr "Перемістити зовнішні зображення в теґи"
 
 #: dialogs\dlgRemoveDuplicates.html:30
 msgid "Recommend which copy to keep, preferring (in priority order):"
-msgstr ""
+msgstr "Рекомендувати, яку копію залишити, з перевагою (за пріоритетом):"
 
 #: dialogs\dlgSupportedFormat.html:67
 msgid "Video format"
@@ -15197,26 +14737,20 @@ msgstr "Формат відео"
 
 #: dialogs\dlgUpdateTags.html:11
 msgid "Remove existing tags and embedded artwork before updating"
-msgstr ""
+msgstr "Вилучити наявні теґи та вбудовані ілюстрації перед оновленням"
 
 #: dialogs\videoConvSettings.html:97
 msgid "Fit size exactly"
 msgstr "Точно підібрати розмір"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:14
-#, fuzzy
-#| msgid ""
-#| "If enabled, MediaMonkey will prompt you whether to delete the currently "
-#| "playing file from the system, since doing so will cause an interruption "
-#| "of playback."
 msgid ""
 "If enabled, MediaMonkey will prompt you whether to remove the currently "
 "playing file from the 'Playing' list, since doing so will cause an "
 "interruption of playback."
 msgstr ""
-"Якщо увімкнено, MediaMonkey запитає вас, чи слід видаляти поточний "
-"відтворюваний файл з системи, оскільки це призведе до переривання "
-"відтворення."
+"Якщо увімкнено, MediaMonkey запитає вас, чи вилучати відтворюваний файл зі "
+"списку \"Відтворення\", оскільки це перерве відтворення."
 
 #: dialogs\dlgOptions\pnl_General.html:50
 msgid "Temporary directory:"
@@ -15227,10 +14761,8 @@ msgid ".nfo files, Path and Filenames"
 msgstr ".nfo файли, шлях та імена файлів"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Saves synced (timed) lyrics to the file's folder"
-msgstr "Зберегти зображення у теці файлів"
+msgstr "Зберігає синхронізовані (з мітками часу) тексти пісень у теці файлу"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:12
 msgid "Remove silence at the beginning / end of track"
@@ -15238,7 +14770,7 @@ msgstr "Видалити тишу на початку/в кінці доріжк
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
 msgid "Avoids applying a second fade when the track already fades naturally"
-msgstr ""
+msgstr "Не додає друге затухання, якщо доріжка вже затухає природно"
 
 #: dialogs\dlgWizard\pnlRegistration.html:5
 msgid ""
@@ -15275,10 +14807,8 @@ msgid "Selected Artist nodes"
 msgstr "Вибрані вузли Виконавця"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save synced lyrics to file folders"
-msgstr "Зберегти зображення у теці файлів"
+msgstr "Зберігати синхронізовані тексти пісень у теках файлів"
 
 #: controls\serverConfig\content.html:9
 msgid "Show index for categories with many items"
@@ -15294,17 +14824,15 @@ msgstr "Вилучити підкреслення"
 
 #: dialogs\dlgCollectionOptions.html:24
 msgid "This determines how content in the Collection is presented."
-msgstr ""
+msgstr "Визначає, як буде представлено вміст Колекції."
 
 #: dialogs\dlgConvertFormat.html:46
 msgid "Add converted files to the library"
 msgstr "Додати перетворені файли до бібліотеки"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64
-#, fuzzy
-#| msgid "Each Collection"
 msgid "each Collection"
-msgstr "Кожна колекція"
+msgstr "кожної Колекції"
 
 #: dialogs\dlgOptions\pnl_General.html:10
 msgid "Include beta builds"
@@ -15363,7 +14891,7 @@ msgstr "Востаннє відтворено"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26
 msgid "Set the current line start to the playback position (Alt+F8)"
-msgstr ""
+msgstr "Встановити початок поточного рядка на позицію відтворення (Alt+F8)"
 
 #: dialogs\dlgWizard\pnlRegistration.html:9
 msgid "organize files automatically"
@@ -15374,16 +14902,12 @@ msgid "Fix quotes and apostrophes"
 msgstr "Виправлення лапок та апострофів"
 
 #: maincontent.html:61
-#, fuzzy
-#| msgid "Bottom panel"
 msgid "Bottom bar"
 msgstr "Нижня панель"
 
 #: controls\barGraph.html:13
-#, fuzzy
-#| msgid "Last check:"
 msgid "Last week"
-msgstr "Остання перевірка:"
+msgstr "Останній тиждень"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:39
 msgid ""
@@ -15408,20 +14932,16 @@ msgid "When the format is"
 msgstr "Коли формат є"
 
 #: dialogs\dlgMaintainLibrary.html:13
-#, fuzzy
-#| msgid "Save to tag"
 msgid "Save to"
-msgstr "Зберегти до теґу"
+msgstr "Зберегти в"
 
 #: dialogs\dlgManageArtwork.html:15
 msgid "Move images between files and tags:"
-msgstr ""
+msgstr "Переміщувати зображення між файлами та теґами:"
 
 #: dialogs\dlgManageArtwork.html:35
-#, fuzzy
-#| msgid "Configure..."
 msgid "Change..."
-msgstr "Конфігурувати..."
+msgstr "Змінити..."
 
 #: dialogs\dlgRegisterGold.html:32
 msgid "If you don't have a license key, you can"
@@ -15485,6 +15005,8 @@ msgid ""
 "When enabled, numeric fields (Track #, Disc #) are displayed with leading "
 "zeros."
 msgstr ""
+"Якщо увімкнено, числові поля (Доріжка #, Диск #) показуються з початковими "
+"нулями."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:27
 msgid "Target volume for leveling tracks:"
@@ -15515,6 +15037,8 @@ msgid ""
 "Converts this image before saving it. This selection applies only to this "
 "Add cover operation."
 msgstr ""
+"Перетворює це зображення перед збереженням. Цей вибір стосується лише "
+"поточної операції \"Додати обкладинку\"."
 
 #: dialogs\dlgBurn.html:26
 msgid "Cache files from network"
@@ -15549,10 +15073,8 @@ msgid "Maximum cache size"
 msgstr "Максимальний розмір кешу"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:3
-#, fuzzy
-#| msgid "Secure Party Mode with password:"
 msgid "Secure Party mode with password:"
-msgstr "Безпечний Режим Вечірки з паролем:"
+msgstr "Захистити режим вечірки паролем:"
 
 #: dialogs\dlgOptions\pnl_Player.html:125
 msgid "Use default external videoplayer"
@@ -15571,6 +15093,8 @@ msgid ""
 "Converts newly added or changed images before saving them to tags or file "
 "folders."
 msgstr ""
+"Перетворює щойно додані або змінені зображення перед збереженням до теґів "
+"або тек файлів."
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:36
 msgid "Lowercase common short words"
