@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 09:25\n"
-"PO-Revision-Date: 2025-09-17 07:50+0000\n"
-"Last-Translator: Johan Vestlund <johan@gnirpla.se>\n"
+"PO-Revision-Date: 2026-12-04 17:55+0000\n"
+"Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
+"bot@bots.noreply.weblate.org>\n"
 "Language-Team: Swedish <http://translations.mediamonkey.com/projects/"
 "mediamonkey-5-x/application/sv/>\n"
 "Language: sv\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Note: Added in 5.0.2
@@ -273,10 +274,8 @@ msgid "Close to tray"
 msgstr "Avsluta i meddelandefältet"
 
 #: actions.js:860
-#, fuzzy
-#| msgid "Switch to mini/micro player"
 msgid "Switch to MiniPlayer"
-msgstr "Växla till mini-/mikrospelare"
+msgstr "Växla till minispelare"
 
 #: actions.js:900
 msgid "MiniPlayer"
@@ -287,10 +286,8 @@ msgid "Menu bar"
 msgstr "Menyrad"
 
 #: actions.js:931
-#, fuzzy
-#| msgid "Migration Wizard"
 msgid "Navigation bar"
-msgstr "Flyttguide"
+msgstr "Navigeringsfält"
 
 #: actions.js:949 dialogs/dlgOptions.js:90
 msgid "Toolbar"
@@ -408,36 +405,32 @@ msgstr "Organi&sera filer"
 
 #. whenLoaded promise is awaited directly in the dialog
 #: actions.js:1315
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Fill missing Album Artist"
-msgstr "Albumartist"
+msgstr "Fyll i saknad albumartist"
 
 #: actions.js:1316
 msgid ""
 "Fills empty Album Artist fields from a unique existing Album Artist or a "
 "common track Artist."
 msgstr ""
+"Fyller i tomma albumartistfält med en befintlig unik albumartist eller en "
+"artist som är gemensam för spåren."
 
 #: actions.js:1328
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Set compilation flag"
-msgstr "Tillåt urval"
+msgstr "Markera som samlingsalbum"
 
 #: actions.js:1329
 msgid "Sets 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Aktiverar \"Del av ett samlingsalbum\" för de valda spåren."
 
 #: actions.js:1341
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Clear compilation flag"
-msgstr "Tillåt urval"
+msgstr "Avmarkera som samlingsalbum"
 
 #: actions.js:1342
 msgid "Clears 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Inaktiverar \"Del av ett samlingsalbum\" för de valda spåren."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Measure the full content at the fixed CSS width, including the hidden warning.
@@ -459,21 +452,17 @@ msgid "&Clean ID3v1 and v2 tags"
 msgstr "&Rensa ID3v1- och v2-taggar"
 
 #: actions.js:1411
-#, fuzzy
-#| msgid "Remove image"
 msgid "&Remove tags"
-msgstr "Ta bort bild"
+msgstr "Ta &bort taggar"
 
 #: actions.js:1414
 msgid ""
 "Removes tags and embedded artwork while retaining metadata in the database."
-msgstr ""
+msgstr "Tar bort taggar och inbäddade bilder men behåller metadata i databasen."
 
 #: actions.js:1428
-#, fuzzy
-#| msgid "Copy to"
 msgid "Copy tags"
-msgstr "Kopiera till"
+msgstr "Kopiera taggar"
 
 #: actions.js:1428 actions.js:1472 helpers/autoTagFramework.js:299
 msgid "artwork"
@@ -484,18 +473,20 @@ msgid ""
 "Copies metadata / artwork of a track so that it can be pasted into other "
 "tracks."
 msgstr ""
+"Kopierar metadata/bilder från ett spår så att de kan klistras in i andra "
+"spår."
 
 #: actions.js:1472
-#, fuzzy
-#| msgid "Update tags"
 msgid "Paste tags"
-msgstr "Uppdatera taggar"
+msgstr "Klistra in taggar"
 
 #: actions.js:1475
 msgid ""
 "Pastes copied metadata / artwork into the selected tracks, exactly as it was "
 "in the source track."
 msgstr ""
+"Klistrar in kopierade metadata/bilder i de valda spåren, exakt som de var i "
+"källspåret."
 
 #. A failed save must leave the controls and edited values available for retry.
 #: actions.js:1492 actions.js:1532 actions.js:3193 actions.js:8408
@@ -508,70 +499,56 @@ msgid "Error"
 msgstr "Fel"
 
 #: actions.js:1521 dialogs/dlgManageArtwork.js:8
-#, fuzzy
-#| msgid "artwork"
 msgid "Manage artwork"
-msgstr "bild"
+msgstr "Hantera bilder"
 
 #. Keep the original selection and finish each operation before starting the next.
 #: actions.js:1560
 msgid "Remove missing external artwork"
-msgstr ""
+msgstr "Ta bort saknade externa bilder"
 
 #: actions.js:1574
 msgid "Delete external artwork files if embedded artwork exists"
-msgstr ""
+msgstr "Radera externa bildfiler om inbäddade bilder finns"
 
 #: actions.js:1588
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Move Cover (front) to top"
-msgstr "Omslag (framsida)"
+msgstr "Flytta Omslag (framsida) överst"
 
 #: actions.js:1602
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move embedded artwork to top"
-msgstr "Konvertera bild till"
+msgstr "Flytta inbäddade bilder överst"
 
 #: actions.js:1616
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move external artwork to top"
-msgstr "Konvertera bild till"
+msgstr "Flytta externa bilder överst"
 
 #: actions.js:1630
 msgid "Embed external artwork"
-msgstr ""
+msgstr "Bädda in externa bilder"
 
 #: actions.js:1644
 msgid "Extract embedded artwork to file"
-msgstr ""
+msgstr "Extrahera inbäddade bilder till fil"
 
 #: actions.js:1658 dialogs/dlgConvertArtwork.js:8
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Convert artwork"
-msgstr "Konvertera bild till"
+msgstr "Konvertera bilder"
 
 #: actions.js:1692
-#, fuzzy
-#| msgid "Rebuild database"
 msgid "Rebuild artwork cache"
-msgstr "Återskapa databas"
+msgstr "Återskapa bildcache"
 
 #: actions.js:1706 dialogs/dlgPadNumbersWithZeros.js:8
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:39
 msgid "Pad numbers with leading zeros"
-msgstr ""
+msgstr "Fyll ut nummer med inledande nollor"
 
 #: actions.js:1735
 msgid "Con&vert format"
 msgstr "Kon&vertera format"
 
 #: actions.js:1758 actions.js:1765
-#, fuzzy
-#| msgid "&Open URL or File"
 msgid "&Open URL or file"
 msgstr "&Öppna URL eller fil"
 
@@ -611,10 +588,8 @@ msgstr "&Lägg till/skanna om filer till Mediabiblioteket"
 
 #. #21447
 #: actions.js:1950
-#, fuzzy
-#| msgid "Open in Explorer"
 msgid "Open in Finder"
-msgstr "Öppna i filutforskare"
+msgstr "Öppna i Finder"
 
 #: actions.js:1950
 msgid "Open in Explorer"
@@ -632,48 +607,42 @@ msgstr "Nytt katalognamn"
 #. Native details toggles bypass the layout notifications used by ListView.
 #: actions.js:1991 actions.js:1998 actions.js:2025 actions.js:2030
 #: dialogs/dlgRemoveDuplicates.js:216
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Manage duplicates"
-msgstr "Radera dubletter"
+msgstr "Hantera dubbletter"
 
 #: actions.js:2021
 msgid ""
 "Duplicates can be detected based on metadata (Title, Artist, Album, Length), "
 "but more accurately based on audio hashes/fingerprints."
 msgstr ""
+"Dubbletter kan hittas utifrån metadata (titel, artist, album, längd), men "
+"säkrare utifrån ljudhashar/fingeravtryck."
 
 #: actions.js:2022
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "%d of the selected files are missing audio hashes"
-msgstr "Uppdatera valda filer i databasen"
+msgstr "%d av de valda filerna saknar ljudhash"
 
 #: actions.js:2023
 msgid "%d of the selected files are missing fingerprints"
-msgstr ""
+msgstr "%d av de valda filerna saknar fingeravtryck"
 
 #: actions.js:2024
 msgid ""
 "Would you like to manage duplicates even though hashes/fingerprints are "
 "missing?"
-msgstr ""
+msgstr "Vill du hantera dubbletter trots att hashvärden/fingeravtryck saknas?"
 
 #: actions.js:2026
-#, fuzzy
-#| msgid "Analyze files for duplicates (takes extra time)"
 msgid "Analyze files (takes time)"
-msgstr "Hitta dubbletter (tar extra tid)"
+msgstr "Analysera filer (tar tid)"
 
 #: actions.js:2029
 msgid "Include fingerprints (slow)"
-msgstr ""
+msgstr "Inkludera fingeravtryck (långsamt)"
 
 #: actions.js:2030
-#, fuzzy
-#| msgid "Alert"
 msgid "Alert!"
-msgstr "OBS"
+msgstr "OBS!"
 
 #: actions.js:2072 controls/mediaTree.js:346
 msgid "Collapse the tree"
@@ -926,7 +895,7 @@ msgstr "Alla"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Finder"
-msgstr ""
+msgstr "Finder"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Explorer"
@@ -1015,13 +984,15 @@ msgstr "Rensa URL-cache"
 #. default
 #: actions.js:2651 MediaMonkeyApp.pas:15794 dialogs\dlgMaintainLibrary.html:50
 msgid "Convert mapped drives to UNC paths"
-msgstr ""
+msgstr "Konvertera mappade enheter till UNC-sökvägar"
 
 #: actions.js:2654
 msgid ""
 "Converts mapped network drives to their UNC (Universal Naming Convention) "
 "equivalents"
 msgstr ""
+"Konverterar mappade nätverksenheter till motsvarande UNC-sökvägar (Universal "
+"Naming Convention)"
 
 #. default
 #: actions.js:2664 dialogs/dlgMaintainLibrary.js:8
@@ -1029,25 +1000,19 @@ msgid "Manage database"
 msgstr "Hantera databas"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure you want to rebuild the database?"
-msgstr "Vill du verkligen radera"
+msgstr "Är du säker på att du vill återskapa databasen?"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "This will restore the database from a backup."
 msgid "This is only recommended if the database is corrupted."
-msgstr "Detta kommer återskapa databasen från en backup."
+msgstr "Detta rekommenderas endast om databasen är skadad."
 
 #
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Maintenance can finish after the progress panel owner was cleaned up.
 #: actions.js:2719 dialogs\dlgMaintainLibrary.html:29
-#, fuzzy
-#| msgid "Backup"
 msgid "Back up now"
-msgstr "Backup"
+msgstr "Säkerhetskopiera nu"
 
 #: actions.js:2725
 msgid "This will create a backup of the current database"
@@ -1079,10 +1044,12 @@ msgid ""
 "Restoring a backup will replace your current database. MediaMonkey will "
 "restart when the restore is complete."
 msgstr ""
+"Om du återställer en backup ersätts din nuvarande databas. MediaMonkey "
+"startas om när återställningen är klar."
 
 #: actions.js:2760
 msgid "Back up the current database before restoring"
-msgstr ""
+msgstr "Säkerhetskopiera den nuvarande databasen före återställningen"
 
 #: actions.js:2770 Settings.pas:3525
 msgid "Restore FAILED!"
@@ -1142,10 +1109,8 @@ msgstr "&Ny Spellista"
 
 #. navigationHandlers['playlist'].navigate(newplaylist); // navigation is intentionally disabled, so that user can D&D tracks from the current view to the new playlist (#12355)
 #: actions.js:3003
-#, fuzzy
-#| msgid "playlist"
 msgid "Edit playlist"
-msgstr "spellista"
+msgstr "Redigera spellista"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. do not show in fullwindow mode
@@ -1314,13 +1279,11 @@ msgstr "&Hjälp"
 
 #: actions.js:3333
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: actions.js:3345
-#, fuzzy
-#| msgid "Technical Support"
 msgid "Technical support"
-msgstr "Teknisk Support"
+msgstr "Teknisk support"
 
 #: actions.js:3357 dialogs\dlgExtensions.html:22
 msgid "Check for updates"
@@ -1336,10 +1299,8 @@ msgid "Debug"
 msgstr "‐Avlusa"
 
 #: actions.js:3389
-#, fuzzy
-#| msgid "Open file"
 msgid "Open"
-msgstr "Öppna fil"
+msgstr "Öppna"
 
 #: actions.js:3395
 msgid "Send logs"
@@ -1385,22 +1346,16 @@ msgstr "Justera hastighet"
 
 #. Saving notifies the speed badge, which reads the live player values.
 #: actions.js:3572
-#, fuzzy
-#| msgid "Speed"
 msgid "Speed up"
-msgstr "Hastighet"
+msgstr "Öka hastighet"
 
 #: actions.js:3596
-#, fuzzy
-#| msgid "Move down"
 msgid "Slow down"
-msgstr "Flytta ner"
+msgstr "Sänk hastighet"
 
 #: actions.js:3620
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch up"
-msgstr "Tonhöjd"
+msgstr "Höj tonhöjd"
 
 #: actions.js:3632 actions.js:3656 dialogs/dlgSpeedPitch.js:28
 msgid "Adjust pitch"
@@ -1411,18 +1366,14 @@ msgid "semitones"
 msgstr "halvtoner"
 
 #: actions.js:3644
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch down"
-msgstr "Tonhöjd"
+msgstr "Sänk tonhöjd"
 
 #: actions.js:3668
 msgid "Reset speed/pitch"
-msgstr ""
+msgstr "Återställ hastighet/tonhöjd"
 
 #: actions.js:3709
-#, fuzzy
-#| msgid "&Rip Audio CD"
 msgid "&Rip audio CD"
 msgstr "&Rippa ljud-CD"
 
@@ -1437,10 +1388,8 @@ msgid "Burn"
 msgstr "Bränn"
 
 #: actions.js:3780 dialogs/dlgCDDBResult.js:8 CDDBUtils.pas:1035
-#, fuzzy
-#| msgid "Lookup Audio CD metadata"
 msgid "Lookup audio CD metadata"
-msgstr "Slå upp Ljud-CD-metadata"
+msgstr "Slå upp metadata för ljud-CD"
 
 #. = check all drives
 #: actions.js:3797
@@ -1690,10 +1639,8 @@ msgid "New tab"
 msgstr "Ny flik"
 
 #: actions.js:4641
-#, fuzzy
-#| msgid "Close tab"
 msgid "Reopen closed tab"
-msgstr "Stäng flik"
+msgstr "Öppna stängd flik igen"
 
 #. the initial refresh to hide the 'loading...' in case the players are loaded from the last time
 #. #22348: only new playlists need the editor opened by Send to
@@ -1738,10 +1685,8 @@ msgid "Playlist"
 msgstr "Spellista"
 
 #: actions.js:4825
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Playlist (export)"
-msgstr "Spellistformat"
+msgstr "Spellista (export)"
 
 #. if not uninstalled
 #: actions.js:4838
@@ -1766,22 +1711,16 @@ msgid "Anal&yze volume"
 msgstr "Anal&ysera volym"
 
 #: actions.js:4919
-#, fuzzy
-#| msgid "&Level Track volume"
 msgid "&Level track volume"
-msgstr "&Ställ in ljudstyrka på spåret"
+msgstr "&Justera spårets ljudstyrka"
 
 #: actions.js:4927
-#, fuzzy
-#| msgid ""
-#| "Leveling Track volume irreversibly modifies the track. Are you sure you "
-#| "want to level the volume of the selected Tracks?"
 msgid ""
 "Leveling track volume irreversibly modifies the track. Are you sure you want "
 "to level the volume of the selected tracks?"
 msgstr ""
-"Volymnivåjustering modifierar spåret permanent. Är du säker på att du vill "
-"nivåjustera de valda Spåren?"
+"Justering av spårets ljudstyrka ändrar spåret permanent. Är du säker på att "
+"du vill justera ljudstyrkan för de valda spåren?"
 
 #. @ts-ignore
 #: actions.js:4951
@@ -1802,10 +1741,8 @@ msgstr "Visa filter"
 
 #. Include the current filter before switching to another one (#22371).
 #: actions.js:5005
-#, fuzzy
-#| msgid "View filter"
 msgid "New filter"
-msgstr "Visa filter"
+msgstr "Nytt filter"
 
 #. "Any text"
 #: actions.js:5070 QueryManage.pas:3000 QueryManage.pas:3004 ResStrings.pas:552
@@ -1821,7 +1758,7 @@ msgstr "Avancerad sökning"
 #. so that it is right most to the includeSubfolders action (with iconPriority 10)
 #: actions.js:5154 actions.js:5194 controls\mainTabContent.html:3
 msgid "Left sidebar"
-msgstr ""
+msgstr "Vänster sidopanel"
 
 #: actions.js:5215 layouts/Touch/actions_add.js:7
 #: controls\mainTabContent.html:4
@@ -1830,7 +1767,7 @@ msgstr "Mediaträd"
 
 #: actions.js:5300 actions.js:5329 maincontent.html:49
 msgid "Right sidebar"
-msgstr ""
+msgstr "Höger sidofält"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. standard lyrics
@@ -1899,14 +1836,10 @@ msgstr "Uppdatera"
 
 #. @ts-ignore
 #: actions.js:5576
-#, fuzzy
-#| msgid "New AutoPlay&list"
 msgid "Refresh AutoPlaylist"
-msgstr "Ny AutoSpe&llista"
+msgstr "Uppdatera AutoSpellista"
 
 #: actions.js:5599 dialogs/dlgOptions.js:16
-#, fuzzy
-#| msgid "Party Mode"
 msgid "Party mode"
 msgstr "Partyläge"
 
@@ -2078,10 +2011,8 @@ msgid "Extra large"
 msgstr "Extra stor"
 
 #: actions.js:6337 viewHandlers.js:4098 controls\playlistHeader.html:8
-#, fuzzy
-#| msgid "Save new order"
 msgid "Play in order"
-msgstr "Spara ny ordning"
+msgstr "Spela i ordning"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. adds shuffle menu commands to button context menu
@@ -2158,10 +2089,8 @@ msgstr "Redigera taggar"
 
 #. some items placed by scripts here
 #: actions.js:7420 MediaMonkeyApp.pas:7646
-#, fuzzy
-#| msgid "Album Comment"
 msgid "Album metadata"
-msgstr "Albumkommentar"
+msgstr "Albummetadata"
 
 #: actions.js:7471
 msgid "&Tools"
@@ -2178,21 +2107,21 @@ msgstr "Skaffa MediaMonkey Gold"
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:7931
 msgid "Check Local Network access"
-msgstr ""
+msgstr "Kontrollera åtkomst till Lokalt nätverk"
 
 #. relevant System Settings panel instead.
 #: actions.js:7937
 msgid "The Local Network settings panel could not be opened."
-msgstr ""
+msgstr "Inställningspanelen Lokalt nätverk kunde inte öppnas."
 
 #: actions.js:7943
 msgid "AirPlay speakers"
-msgstr ""
+msgstr "AirPlay-högtalare"
 
 #. discovery and multi-speaker grouping.
 #: actions.js:7951
 msgid "The AirPlay route picker could not be opened. See the log for details."
-msgstr ""
+msgstr "AirPlay-väljaren kunde inte öppnas. Se loggen för mer information."
 
 #. assume always called with this = action
 #. In OSX network connections are done using Finder
@@ -2218,29 +2147,25 @@ msgid ""
 "%d selected tracks were skipped because Album Artist could not be determined "
 "unambiguously."
 msgstr ""
+"%d valda spår hoppades över eftersom albumartisten inte kunde fastställas "
+"entydigt."
 
 #: actions.js:8445
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to remove the %s tag(s) from the selected files "
-#| "(file properties will not be removed from the Library)?"
 msgid ""
 "This will remove all tags from the selected files (file properties will not "
 "be removed from the Library)."
 msgstr ""
-"Vill du radera %s-taggar från de valda spåren (spårinformationen kommer inte "
-"att raderas från Mediabiblioteket)?"
+"Detta tar bort alla taggar från de valda filerna (filegenskaperna tas inte "
+"bort från biblioteket)."
 
 #: actions.js:8445 dialogs/dlgWizard/pnlScan.js:160
 msgid "Are you sure you want to proceed?"
 msgstr "Är du säker på att du vill fortsätta?"
 
 #: actions.js:8448
-#, fuzzy
-#| msgid "Are you sure you want to remove %d selected items?"
 msgid ""
 "Are you sure you want to run the artwork operation on %d selected files?"
-msgstr "Är du säker på att du vill ta bort %d valda poster?"
+msgstr "Är du säker på att du vill köra bildåtgärden på %d valda filer?"
 
 #: actions.js:8451
 msgid ""
@@ -2263,27 +2188,25 @@ msgstr "Vänlig starta om MediaMonkey för att slutföra installationen."
 #. Store the persisted name, including .zip, rather than the addon's ID.
 #: mminit.js:1994
 msgid "The skin could not be loaded. MediaMonkey started in Safe mode."
-msgstr ""
+msgstr "Skinnet kunde inte läsas in. MediaMonkey startades i felsäkert läge."
 
 #: mminit.js:1995
 msgid "The skin could not be loaded. A working skin has been restored."
-msgstr ""
+msgstr "Skinnet kunde inte läsas in. Ett fungerande skinn har återställts."
 
 #: mminit.js:2003
 msgid "The skin could not be updated. The previous appearance has been kept."
-msgstr ""
+msgstr "Skinnet kunde inte uppdateras. Det tidigare utseendet har behållits."
 
 #. Keep the recovery marker until a successful start; never restart in a loop.
 #: mminit.js:2013
 msgid "The skin could not be loaded even in Safe mode."
-msgstr ""
+msgstr "Skinnet kunde inte läsas in ens i felsäkert läge."
 
 #. CSS is already usable. A disk/cache failure must not change skins.
 #: mminit.js:2303
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The skin was loaded, but its cache could not be saved."
-msgstr "Layouten kunde inte ställas in."
+msgstr "Skinnet lästes in, men dess cache kunde inte sparas."
 
 #. add remaining disabled stars
 #. LS: previsouly was as 'var utils = app.utils' in templateFormats.js
@@ -2488,10 +2411,8 @@ msgstr "Letar"
 #: templates.js:752 controls/artWindow.js:1674 controls/artWindow.js:2591
 #: controls/artWindow.js:2859 DBStructure.pas:673
 #: dialogs\dlgTrackProperties\tabLyrics.html:7
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Synced lyrics"
-msgstr "Spara texter"
+msgstr "Synkroniserad sångtext"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Prefer an unsaved synced result to plain lyrics, just as Preview does.
@@ -2504,10 +2425,8 @@ msgid "Lookup"
 msgstr "Slå upp"
 
 #: templates.js:1001 controls/artWindow.js:2606
-#, fuzzy
-#| msgid "sync"
 msgid "synced"
-msgstr "synkronisera"
+msgstr "synkroniserad"
 
 #. online track not present in the library - toast message and add to the library
 #. online track not present in the library - toast message and add to the library
@@ -2556,10 +2475,8 @@ msgstr "Längd"
 #. to keep data loaded
 #: templates.js:3494 DatabaseManage.pas:5129 MediaMonkeyApp.pas:5908
 #: MediaMonkeyApp.pas:13674
-#, fuzzy
-#| msgid "Auto-conversion rule"
 msgid "Artwork conversion failed"
-msgstr "Autokonverteringsregel"
+msgstr "Konvertering av bild misslyckades"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. row node items used e.g. when showing sub-containers + items in "List view" mode (e.g. playlists, folders)
@@ -2578,18 +2495,16 @@ msgid "kbps"
 msgstr "kbps"
 
 #: templates.js:3889 controls/seriesViewHeader.js:70
-#, fuzzy
-#| msgid "Casting"
 msgid "Cast"
-msgstr "Kastning"
+msgstr "Rollista"
 
 #: templates.js:3906 templates.js:3920
 msgid "Less"
-msgstr ""
+msgstr "Mindre"
 
 #: templates.js:3906 templates.js:3920
 msgid "More"
-msgstr ""
+msgstr "Mer"
 
 #. no image
 #: templates.js:3946 templates.js:4766
@@ -2598,22 +2513,16 @@ msgid "Season"
 msgstr "Säsong"
 
 #: templates.js:3948 dialogs/dlgTrackProperties/tabArtwork.js:36
-#, fuzzy
-#| msgid "Episodes"
 msgid "Episode"
 msgstr "Avsnitt"
 
 #: templates.js:3971
-#, fuzzy
-#| msgid "Criteria"
 msgid "Writer"
-msgstr "Kriterie"
+msgstr "Manusförfattare"
 
 #: templates.js:3973 controls/seriesViewHeader.js:738
-#, fuzzy
-#| msgid "Audio"
 msgid "Studio"
-msgstr "Ljud"
+msgstr "Studio"
 
 #: templates.js:3974 viewHandlers.js:7854 controls/publisherViewHeader.js:353
 #: controls/seriesViewHeader.js:741
@@ -2626,8 +2535,6 @@ msgstr "Country"
 #: controls/trackListView.js:1384 helpers/trackDetails.js:79
 #: helpers/views.js:157 DBStructure.pas:673 MaskHelper.pas:3299
 #: MaskHelper.pas:4091 dialogs\dlgTrackProperties\tabDetails.html:14
-#, fuzzy
-#| msgid "Language(s)"
 msgid "Language"
 msgstr "Språk"
 
@@ -2656,10 +2563,8 @@ msgid "fps"
 msgstr "fps"
 
 #: templates.js:4094
-#, fuzzy
-#| msgid "Loading"
 msgid "Loading..."
-msgstr "Laddar"
+msgstr "Laddar..."
 
 #: templates.js:4769
 msgid "Disc"
@@ -2685,6 +2590,8 @@ msgid ""
 "Sorting the 'Playing' list or a playlist doesn't modify the play order. Use "
 "'Save new order' to update the play order."
 msgstr ""
+"Sortering av listan \"Spelar\" eller en spellista ändrar inte spelordningen. "
+"Använd \"Spara ny ordning\" för att uppdatera spelordningen."
 
 #: uitools.js:1424 viewHandlers.js:431 Devices.pas:12058
 #: dialogs\dlgScanResults.html:10
@@ -2698,17 +2605,13 @@ msgstr "%s installerat."
 
 #. reload whole skin
 #: uitools.js:1612
-#, fuzzy
-#| msgid "Please restart MediaMonkey to finish the installation."
 msgid "Please restart MediaMonkey to apply the changes."
-msgstr "Vänlig starta om MediaMonkey för att slutföra installationen."
+msgstr "Starta om MediaMonkey för att tillämpa ändringarna."
 
 #. we are entering party mode
 #: uitools.js:1941
-#, fuzzy
-#| msgid "Exit Party Mode"
 msgid "Exit Party mode"
-msgstr "Lämna Partyläge"
+msgstr "Avsluta partyläge"
 
 #: uitools.js:1948 uitools.js:1949
 msgid "Enter password"
@@ -2760,25 +2663,25 @@ msgstr "Hemsidelänk:"
 
 #: uitools.js:3403
 msgid "Please enter a valid website URL (http:// or https://)."
-msgstr ""
+msgstr "Ange en giltig webbadress (http:// eller https://)."
 
 #: uitools.js:3408
 msgid "The website could not be found. Check the address and try again."
-msgstr ""
+msgstr "Webbplatsen hittades inte. Kontrollera adressen och försök igen."
 
 #. Leave canceled navigations, subframes, local UI and video players alone.
 #: uitools.js:3409 dialogs/dlgInputText.js:27 HTMLWindow.pas:3411
 #: HTMLWindow.pas:3413
 msgid "Unable to open website"
-msgstr ""
+msgstr "Det går inte att öppna webbplatsen"
 
 #: uitools.js:3411
-#, fuzzy
-#| msgid "There is a problem with your internet connection."
 msgid ""
 "The website could not be reached. Check the address and your internet "
 "connection."
-msgstr "Det är problem med internetanslutningen."
+msgstr ""
+"Det gick inte att nå webbplatsen. Kontrollera adressen och "
+"internetanslutningen."
 
 #. if (app.dialogs.openedWindowsCount() > 1) { // reloading can always terminate some processes (even when all other windows are closed (e.g. media sync and all processes from JS code)
 #: uitools.js:3501
@@ -2874,15 +2777,11 @@ msgstr "Lista (efter Innehåll)"
 
 #. Use the same collection scope for the count and analysis (#17227).
 #: viewHandlers.js:427
-#, fuzzy
-#| msgid ""
-#| "%d tracks in your library have not been analyzed for redundancy. Would "
-#| "you like to analyze them now (this takes a fair amount of time)?"
 msgid ""
 "%d tracks in this Collection have not been analyzed for redundancy. Would "
 "you like to analyze them now (this takes a fair amount of time)?"
 msgstr ""
-"%d spår i ditt bibliotek har inte analyserats gällande dubletter. Vill du "
+"%d spår i den här samlingen har inte analyserats för dubbletter. Vill du "
 "analysera dem nu (det tar en del tid)?"
 
 #: viewHandlers.js:428
@@ -2969,16 +2868,12 @@ msgid "Genres"
 msgstr "Genrer"
 
 #: viewHandlers.js:703 viewHandlers.js:705 viewHandlers.js:1359
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Album details"
-msgstr "Albumartist"
+msgstr "Albumdetaljer"
 
 #: viewHandlers.js:710 viewHandlers.js:712
-#, fuzzy
-#| msgid "Series/Title"
 msgid "Series details"
-msgstr "Serie/titel"
+msgstr "Seriedetaljer"
 
 #: viewHandlers.js:716
 msgid "Media Nodes"
@@ -3001,20 +2896,16 @@ msgid "In progress"
 msgstr "Pågående"
 
 #: viewHandlers.js:736 controls\tvCollectionView.html:3
-#, fuzzy
-#| msgid "Continue"
 msgid "Continue watching"
-msgstr "Fortsätt"
+msgstr "Fortsätt titta"
 
 #: viewHandlers.js:740 controls\videoCollectionView.html:10
 msgid "Recently watched"
 msgstr "Nyligen sett"
 
 #: viewHandlers.js:744 controls\tvCollectionView.html:17
-#, fuzzy
-#| msgid "Recently watched"
 msgid "Recently added (unwatched)"
-msgstr "Nyligen sett"
+msgstr "Nyligen tillagda (osedda)"
 
 #: viewHandlers.js:748
 msgid "Column filter"
@@ -3063,37 +2954,31 @@ msgstr "Flikvy"
 
 #: viewHandlers.js:1369
 msgid "Graphs"
-msgstr ""
+msgstr "Diagram"
 
 #: viewHandlers.js:1376 controls/coolGraphView.js:398
 msgid "Listening clock"
-msgstr ""
+msgstr "Lyssningsklocka"
 
 #: viewHandlers.js:1380 controls/coolGraphView.js:231
 msgid "Music played by decade"
-msgstr ""
+msgstr "Spelad musik per årtionde"
 
 #: viewHandlers.js:1384 controls/coolGraphView.js:323
-#, fuzzy
-#| msgid "Weekly"
 msgid "Weekly plays"
-msgstr "Veckovis"
+msgstr "Uppspelningar per vecka"
 
 #: viewHandlers.js:1388 controls/coolGraphView.js:162
-#, fuzzy
-#| msgid "Top %d Genres"
 msgid "Top 5 genres"
-msgstr "Topp %d genrer"
+msgstr "Topp 5 genrer"
 
 #: viewHandlers.js:1392 controls/coolGraphView.js:521
 msgid "Listening trends"
-msgstr ""
+msgstr "Lyssningstrender"
 
 #: viewHandlers.js:1396 controls/coolGraphView.js:448
-#, fuzzy
-#| msgid "Top %d Artists"
 msgid "Top 5 artists"
-msgstr "Topp %d artister"
+msgstr "Topp 5 artister"
 
 #. UI.onlineartistlist.controlClass.oneRow = true;
 #. synchro so set as fast as possible
@@ -3144,14 +3029,12 @@ msgstr "Ta &bort"
 
 #. LS: use copy (so that the original array in the handler is preserved)
 #: viewHandlers.js:3724
-#, fuzzy
-#| msgid "Open Link in New Tab"
 msgid "Open in new tab"
-msgstr "Öppna Länk i en Ny Flik"
+msgstr "Öppna i ny flik"
 
 #: viewHandlers.js:3726
 msgid "click"
-msgstr ""
+msgstr "klick"
 
 #. removes the device profile from database
 #. cannot edit/add release of unknown album
@@ -3211,18 +3094,12 @@ msgid "Do you really want to copy '%s'?"
 msgstr "Vill du kopiera '%s'?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid "Do you really want to copy '%s'?"
 msgid "Do you really want to copy the selected folders?"
-msgstr "Vill du kopiera '%s'?"
+msgstr "Vill du verkligen kopiera de valda mapparna?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to move the selected folders to the recycle bin?"
 msgid "Do you really want to move the selected folders?"
-msgstr ""
-"Är du säker på att du vill flytta de valda mapparna till papperskorgen?"
+msgstr "Vill du verkligen flytta de valda mapparna?"
 
 #: viewHandlers.js:5035
 msgid "Copy Library content only"
@@ -3300,10 +3177,8 @@ msgid "Are you sure you want to move the folder \"%s\" to the recycle bin?"
 msgstr "Är du säker på att du vill flytta mapp \"%s\" till papperskorgen?"
 
 #: viewHandlers.js:5804
-#, fuzzy
-#| msgid "Image location"
 msgid "Saved network location"
-msgstr "Bildsökväg"
+msgstr "Sparad nätverksplats"
 
 #. ignore late results so a retry cannot be overwritten by the old load.
 #. for a detected server. Do not tell the user that the device does not exist.
@@ -3592,19 +3467,19 @@ msgstr "Initial nyckel"
 #: MaskHelper.pas:3287 ResStrings.pas:460 ResStrings.pas:532
 #: dialogs\dlgTrackProperties\tabDetails.html:43
 msgid "Energy"
-msgstr ""
+msgstr "Energi"
 
 #: viewHandlers.js:8359 dblistutils.pas:2604
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent Albums"
-msgstr "Inkonsekvent bild"
+msgstr "Inkonsekventa album"
 
 #: viewHandlers.js:8362
 msgid ""
 "Albums possibly split across different Album Artists, or albums with "
 "inconsistent compilation flags."
 msgstr ""
+"Album som kan vara uppdelade på olika albumartister, eller album med "
+"inkonsekvent samlingsmarkering."
 
 #. #19480
 #: viewHandlers.js:8447
@@ -3632,10 +3507,13 @@ msgid ""
 "preferred location, image order, format, or maximum resolution in Options > "
 "Tags & Playlists."
 msgstr ""
+"Bilderna skiljer sig mellan spåren på ett album eller matchar inte önskad "
+"plats, bildordning, format eller maxupplösning i Inställningar > Taggar och "
+"spellistor."
 
 #: viewHandlers.js:8466
 msgid "Synced (timed) lyrics variant is not present."
-msgstr ""
+msgstr "Synkroniserad (tidsatt) sångtext saknas."
 
 #: viewHandlers.js:8469
 msgid "Files have been deleted or moved."
@@ -3715,18 +3593,16 @@ msgid ""
 "This addon cannot be disabled or uninstalled because it is currently "
 "providing core functionality."
 msgstr ""
+"Det här tillägget kan inte inaktiveras eller avinstalleras eftersom det för "
+"närvarande tillhandahåller grundläggande funktioner."
 
 #: controls/addonListView.js:112
-#, fuzzy
-#| msgid "Install"
 msgid "Uninstall"
-msgstr "Installera"
+msgstr "Avinstallera"
 
 #: controls/addonListView.js:120
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "Installera"
+msgstr "Installerat"
 
 #: controls/addonListView.js:132 controls/buttons.js:505
 msgid "Install"
@@ -3743,17 +3619,19 @@ msgstr "Installerar uppdatering"
 
 #: controls/albumIssuesHeader.js:18
 msgid "These settings apply to Inconsistent Albums and its album nodes."
-msgstr ""
+msgstr "Dessa inställningar gäller för Inkonsekventa album och dess albumnoder."
 
 #: controls/albumIssuesHeader.js:30
 msgid "Match album year"
-msgstr ""
+msgstr "Matcha albumår"
 
 #: controls/albumIssuesHeader.js:31
 msgid ""
 "Require the same album year when looking for albums split across different "
 "Album Artists."
 msgstr ""
+"Kräver samma albumår vid sökning efter album som är uppdelade på olika "
+"albumartister."
 
 #. to allow pasting artwork
 #. So that this div can be drawn above a scrollbar
@@ -3933,10 +3811,8 @@ msgstr "Nerladdningsfel"
 
 #. MusicBrainz data type
 #: controls/artistViewHeader.js:22
-#, fuzzy
-#| msgid "Website link:"
 msgid "Website"
-msgstr "Hemsidelänk:"
+msgstr "Webbplats"
 
 #. so it always take this control for actions
 #: controls/artistViewHeader.js:387 controls/publisherViewHeader.js:194
@@ -4013,10 +3889,8 @@ msgstr "Tillåt redigeringar"
 #. to refresh also the layout (for the newly found lyrics)
 #: controls/artWindow.js:1730 controls/artWindow.js:1746
 #: controls/artWindow.js:2601 controls/lyricsWindow.js:97
-#, fuzzy
-#| msgid "Lyrics not found"
 msgid "Synced lyrics not found"
-msgstr "Sångtext hittades inte"
+msgstr "Synkroniserad sångtext hittades inte"
 
 #. search link is present only if searching artwork in album a not on web (when searchMissingArtwork is false)
 #. artwork was not loaded - file was already deleted or artwork removed from tag outside MM5, or file with artwork overwritten
@@ -4044,10 +3918,8 @@ msgstr "Vald(a)"
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. csFile
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:21
-#, fuzzy
-#| msgid "Fade to"
 msgid "Use for"
-msgstr "Tona till"
+msgstr "Använd för"
 
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:25
 msgid "Image type"
@@ -4056,19 +3928,15 @@ msgstr "Bildtyp"
 #. #17514
 #: controls/artworkList.js:286
 msgid "Move external image(s) to tag"
-msgstr ""
+msgstr "Flytta extern(a) bild(er) till tagg"
 
 #: controls/artworkList.js:295
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Move tagged image(s) to file"
-msgstr "Spara bild till filmapp"
+msgstr "Flytta taggad(e) bild(er) till fil"
 
 #: controls/artworkList.js:307
-#, fuzzy
-#| msgid "Con&vert format"
 msgid "Convert to preferred format"
-msgstr "Kon&vertera format"
+msgstr "Konvertera till önskat format"
 
 #. needed, otherwise load event is not called sometimes
 #. source
@@ -4116,10 +3984,8 @@ msgid "Artwork (original)"
 msgstr "Bilder (original)"
 
 #: controls/backgroundImage.js:246 dialogs/dlgManageArtistImages.js:732
-#, fuzzy
-#| msgid "artist image"
 msgid "Manage artist images"
-msgstr "artistbild"
+msgstr "Hantera artistbilder"
 
 #. #16618
 #: controls/backgroundImage.js:283 controls/buttons.js:429
@@ -4129,10 +3995,8 @@ msgid "Ignore"
 msgstr "&Ignorera"
 
 #: controls/backgroundImage.js:299 dialogs\dlgManageArtistImages.html:24
-#, fuzzy
-#| msgid "Open file"
 msgid "Open folder"
-msgstr "Öppna fil"
+msgstr "Öppna mapp"
 
 #
 #. this.typeActions = [this.showArtistsAction, this.showAlbumAction];
@@ -4143,7 +4007,7 @@ msgstr "Bakgrundsbild"
 #: controls/barGraph.js:58 controls/clockGraph.js:74
 #: controls/coolGraphView.js:195 controls/coolGraphView.js:483
 msgid "No data"
-msgstr ""
+msgstr "Inga data"
 
 #. Tooltip functions
 #: controls/barGraph.js:65 controls/statusbar.js:156 controls/statusbar.js:163
@@ -4153,10 +4017,8 @@ msgid "file"
 msgstr "fil"
 
 #: controls/baseVis.js:296
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Show synced lyrics"
-msgstr "Spara texter"
+msgstr "Visa synkroniserad sångtext"
 
 #. F10 - toggle automatic preset change
 #: controls/baseVis.js:645 controls/baseVis.js:646
@@ -4267,13 +4129,11 @@ msgstr "Autokonvertering"
 
 #: controls/clockGraph.js:78
 msgid "AM"
-msgstr ""
+msgstr "fm"
 
 #: controls/clockGraph.js:78
-#, fuzzy
-#| msgid "BPM"
 msgid "PM"
-msgstr "BPM"
+msgstr "em"
 
 #: controls/clockGraph.js:89 controls/columnGraph.js:84
 #: controls/coolGraphView.js:182 controls/coolGraphView.js:183
@@ -4284,85 +4144,73 @@ msgstr "BPM"
 #: controls/coolGraphView.js:471 controls/coolGraphView.js:472
 #: controls/coolGraphView.js:473 controls/coolGraphView.js:475
 #: controls/coolGraphView.js:483 controls/coolGraphView.js:484
-#, fuzzy
-#| msgid "playlist"
 msgid "plays"
-msgstr "spellista"
+msgstr "uppspelningar"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Mono"
 msgid "Mon"
-msgstr "Mono"
+msgstr "Mån"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "iTunes"
 msgid "Tue"
-msgstr "iTunes"
+msgstr "Tis"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Web"
 msgid "Wed"
-msgstr "Webbplatser"
+msgstr "Ons"
 
 #: controls/columnGraph.js:40
 msgid "Thu"
-msgstr ""
+msgstr "Tor"
 
 #: controls/columnGraph.js:40
 msgid "Fri"
-msgstr ""
+msgstr "Fre"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Status"
 msgid "Sat"
-msgstr "Status"
+msgstr "Lör"
 
 #: controls/columnGraph.js:40
 msgid "Sun"
-msgstr ""
+msgstr "Sön"
 
 #: controls/columnGraph.js:41
 msgid "Monday"
-msgstr ""
+msgstr "Måndag"
 
 #: controls/columnGraph.js:41
 msgid "Tuesday"
-msgstr ""
+msgstr "Tisdag"
 
 #: controls/columnGraph.js:41
 msgid "Wednesday"
-msgstr ""
+msgstr "Onsdag"
 
 #: controls/columnGraph.js:41
 msgid "Thursday"
-msgstr ""
+msgstr "Torsdag"
 
 #: controls/columnGraph.js:41
 msgid "Friday"
-msgstr ""
+msgstr "Fredag"
 
 #: controls/columnGraph.js:41
 msgid "Saturday"
-msgstr ""
+msgstr "Lördag"
 
 #: controls/columnGraph.js:41
 msgid "Sunday"
-msgstr ""
+msgstr "Söndag"
 
 #. Tooltip functions
 #: controls/columnGraph.js:84
 msgid "This year"
-msgstr ""
+msgstr "I år"
 
 #: controls/columnGraph.js:84 controls\barGraph.html:11
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last year"
-msgstr "Senast spelad"
+msgstr "Förra året"
 
 #. get parent listview
 #. Explicit edits also sort protected lists, just like a header click.
@@ -4413,30 +4261,22 @@ msgstr "Öppna DevTools i Chrome"
 
 #
 #: controls/coolGraphView.js:180 controls/coolGraphView.js:194
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played genres"
-msgstr "Mest spelade (50)"
+msgstr "Mest spelade genrer"
 
 #
 #: controls/coolGraphView.js:467 controls/coolGraphView.js:482
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played artists"
-msgstr "Mest spelade (50)"
+msgstr "Mest spelade artister"
 
 #: controls/coolGraphView.js:534
-#, fuzzy
-#| msgid "Last access"
 msgid "Last active days"
-msgstr "Senaste åtkomst"
+msgstr "Senaste aktiva dagar"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:153
-#, fuzzy
-#| msgid "playlist"
 msgid "play"
-msgstr "spellista"
+msgstr "uppspelning(ar)"
 
 #. so that is not used for another dataSource meanwhile (or destroyed)
 #: controls/deviceConfig.js:65
@@ -4449,10 +4289,8 @@ msgstr "Vill du tillämpa dessa ändringar?"
 
 #. this.loadTab(key, true /*reload*/ );
 #: controls/deviceConfig.js:246
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not save the sync profile."
-msgstr "Kunde inte ställa in önskad hastighet"
+msgstr "Det gick inte att spara synkroniseringsprofilen."
 
 #: controls/deviceConfig.js:301 controls/deviceConfig.js:306
 #: dialogs/dlgMigrateWizard.js:80 helpers/mediaSync.js:3432 ResStrings.pas:564
@@ -4613,11 +4451,11 @@ msgstr "tomt"
 #. this happened in crash log A14AD65E, why?
 #: controls/editors.js:662
 msgid "Read-only"
-msgstr ""
+msgstr "Skrivskyddad"
 
 #: controls/editors.js:663
 msgid "Ctrl+Enter to apply, Esc to cancel"
-msgstr ""
+msgstr "Ctrl+Enter för att tillämpa, Esc för att avbryta"
 
 #: controls/equalizer.js:111 MediaMonkeyApp.pas:13131 MediaMonkeyApp.pas:13133
 #: MusicUtils.pas:963 controls\autoConvertConfig.html:11
@@ -4654,16 +4492,12 @@ msgid "Balance:"
 msgstr "Balans:"
 
 #: controls/feedlistview.js:22
-#, fuzzy
-#| msgid "Unsubscribe"
 msgid "Subscribe"
-msgstr "Avsluta prenumeration"
+msgstr "Prenumerera"
 
 #: controls/feedlistview.js:33
-#, fuzzy
-#| msgid "Are you sure you want to unsubscribe"
 msgid "Are you sure you want to subscribe to %d podcast feeds?"
-msgstr "Är du säker på att du vill avsluta prenumerationen"
+msgstr "Är du säker på att du vill prenumerera på %d podcastflöden?"
 
 #: controls/feedlistview.js:83
 msgid "feed"
@@ -4741,11 +4575,11 @@ msgstr "Stäng flikar till höger"
 
 #: controls/maintabs.js:78 controls/maintabs.js:274
 msgid "Tabs"
-msgstr ""
+msgstr "Flikar"
 
 #: controls/maintabs.js:324
 msgid "Tab"
-msgstr ""
+msgstr "Flik"
 
 #: controls/maskEditWizard.js:70
 msgid "Main directory:"
@@ -4793,10 +4627,8 @@ msgstr "Fokusera trädnoder när du bläddrar i innehåll"
 
 #. do not notify about focus of this LV
 #: controls/menuToggleButton.js:26 controls/menuToggleButton.js:27
-#, fuzzy
-#| msgid "Choose fields"
 msgid "Choose view"
-msgstr "Välj fält"
+msgstr "Välj vy"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. data.subViews = oldPreset.subViews;
@@ -4866,10 +4698,8 @@ msgstr "Synlig"
 
 #. to hide mutual exclusive sub-view before showing our sub-view
 #: controls/multiview.js:350
-#, fuzzy
-#| msgid "Elements"
 msgid "Sub-elements"
-msgstr "Element"
+msgstr "Underelement"
 
 #: controls/multiview.js:363 helpers/views.js:573
 #: dialogs\dlgAutoConvertRule.html:39
@@ -4943,22 +4773,16 @@ msgid "Choose layout"
 msgstr "Välj layout"
 
 #: controls/partialDateEdit.js:80 QueryManage.pas:4446 QueryManage.pas:4455
-#, fuzzy
-#| msgid "Monthly"
 msgid "Month"
-msgstr "Månadsvis"
+msgstr "Månad"
 
 #: controls/partialDateEdit.js:81 QueryManage.pas:4464 QueryManage.pas:4473
-#, fuzzy
-#| msgid "Daily"
 msgid "Day"
-msgstr "Dagligen"
+msgstr "Dag"
 
 #: controls/partialDateEdit.js:120 dialogs/dlgManageArtistImages.js:293
-#, fuzzy
-#| msgid "&Clear"
 msgid "Clear"
-msgstr "&Töm"
+msgstr "Rensa"
 
 #. 401769 = 31.12.2999 23:59:59
 #. 401769 = 31.12.2999 23:59:59
@@ -4974,14 +4798,10 @@ msgstr "Nuvarande"
 
 #: controls/partialDateEdit.js:548 controls/partialDateEdit.js:554
 #: dialogs/dlgTrackProperties.js:1743 dialogs/dlgOptions/pnl_Appearance.js:25
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Invalid date"
-msgstr "Ogiltigt tillägg!"
+msgstr "Ogiltigt datum"
 
 #: controls/pieGraph.js:163 Scripts/vis_artwork/vis_artwork.js:105
-#, fuzzy
-#| msgid "Totals"
 msgid "Total"
 msgstr "Totalt"
 
@@ -5131,16 +4951,12 @@ msgid "Type"
 msgstr "Typ"
 
 #: controls/publisherViewHeader.js:355
-#, fuzzy
-#| msgid "Label"
 msgid "Label code"
-msgstr "Etikett"
+msgstr "Labelkod"
 
 #: controls/publisherViewHeader.js:358
-#, fuzzy
-#| msgid "Activate"
 msgid "Active"
-msgstr "Aktivera"
+msgstr "Aktivt"
 
 #: controls/publisherViewHeader.js:516 dialogs/dlgSearchImage.js:201
 msgid "image"
@@ -5287,10 +5103,8 @@ msgid "Random album"
 msgstr "Slumpmässigt album"
 
 #: controls/searchEditor.js:936
-#, fuzzy
-#| msgid "Refresh"
 msgid "%s to refresh"
-msgstr "Uppdatera"
+msgstr "%s för att uppdatera"
 
 #: controls/searchEditor.js:942 dialogs/dlgEditView.js:492
 msgid "A..Z"
@@ -5301,10 +5115,8 @@ msgid "Z..A"
 msgstr "Z..A"
 
 #: controls/searchEditor.js:959 controls/searchEditor.js:988
-#, fuzzy
-#| msgid "Random album (auto-refresh)"
 msgid "Random (auto-refresh)"
-msgstr "Slumpmässigt album (automatisk uppdatering)"
+msgstr "Slumpmässig (automatisk uppdatering)"
 
 #. set loaded flag
 #. show results immediatelly
@@ -5340,26 +5152,20 @@ msgid "episode"
 msgstr "episod"
 
 #: controls/seriesViewHeader.js:646
-#, fuzzy
-#| msgid "Library"
 msgid "in Library"
-msgstr "Mediabibliotek"
+msgstr "i biblioteket"
 
 #: controls/seriesViewHeader.js:744
-#, fuzzy
-#| msgid "File length"
 msgid "Episode length"
-msgstr "Fillängd"
+msgstr "Avsnittslängd"
 
 #: controls/seriesViewHeader.js:795
-#, fuzzy
-#| msgid "Edit series in TVDB"
 msgid "Open series on TVDB"
-msgstr "Redigera serie i TVDB"
+msgstr "Öppna serien på TVDB"
 
 #: controls/seriesViewHeader.js:798
 msgid "Open series on IMDb"
-msgstr ""
+msgstr "Öppna serien på IMDb"
 
 #. load values:
 #: controls/serverConfig.js:80
@@ -5396,13 +5202,11 @@ msgstr "Vald %d av %d"
 #. The toast animation changes bottom; position it inside a fixed host.
 #: controls/toastMessage.js:346
 msgid "MediaMonkey is not your default media player"
-msgstr ""
+msgstr "MediaMonkey är inte din standardmediaspelare"
 
 #: controls/toastMessage.js:349
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Set as default"
-msgstr "Återställ till standard"
+msgstr "Ange som standard"
 
 #. save as recently used
 #: controls/tracklistFilter.js:381
@@ -5477,10 +5281,8 @@ msgstr "Grupper"
 #: controls/trackListView.js:162 MaskHelper.pas:3300 MaskHelper.pas:3932
 #: MaskHelper.pas:4092 QueryManage.pas:5229
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "Subtitles"
 msgid "Subtitle"
-msgstr "Undertexter"
+msgstr "Undertitel"
 
 #: controls/trackListView.js:229 MaskHelper.pas:3272 ResStrings.pas:471
 #: ResStrings.pas:529
@@ -5593,10 +5395,8 @@ msgstr "Förlängning"
 
 #. this field should not be used for whole album, specific for each track
 #: controls/trackListView.js:1022 MaskHelper.pas:4090 ResStrings.pas:466
-#, fuzzy
-#| msgid "File Format"
 msgid "File created"
-msgstr "Filformat"
+msgstr "Fil skapad"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. this field should not be used for whole album, specific for each track
@@ -5665,10 +5465,8 @@ msgstr "Originalets textförfattare"
 #: controls/trackListView.js:1405 dialogs/dlgAutotag.js:2414
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:215 DBStructure.pas:673
 #: MaskHelper.pas:3301 QueryManage.pas:5209
-#, fuzzy
-#| msgid "Confirmation"
 msgid "Compilation"
-msgstr "Bekräftelse"
+msgstr "Samlingsalbum"
 
 #: controls/trackListView.js:1429 MaskHelper.pas:3302 MaskHelper.pas:3720
 #: MaskHelper.pas:4039 QueryManage.pas:5228 ResStrings.pas:499
@@ -6022,16 +5820,12 @@ msgid "Image download failed"
 msgstr "Bildnedladdning misslyckades"
 
 #: dialogs/dlgArtworkDetail.js:190
-#, fuzzy
-#| msgid "Previous file"
 msgid "Previous page"
-msgstr "Föregående fil"
+msgstr "Föregående sida"
 
 #: dialogs/dlgArtworkDetail.js:192
-#, fuzzy
-#| msgid "Next file"
 msgid "Next page"
-msgstr "Nästa fil"
+msgstr "Nästa sida"
 
 #: dialogs/dlgAutoConvertRule.js:89 FormatsManage.pas:4789
 #: FormatsManage.pas:4823 FormatsManage.pas:4879 controls\searchEditor.html:12
@@ -6117,6 +5911,7 @@ msgid ""
 "No metadata source is enabled. Please enable a suitable metadata source for "
 "%s."
 msgstr ""
+"Ingen metadatakälla är aktiverad. Aktivera en lämplig metadatakälla för %s."
 
 #: dialogs/dlgAutotag.js:205 dialogs/dlgAutotag.js:225 DBStructure.pas:883
 #: DBStructure.pas:1747
@@ -6137,10 +5932,8 @@ msgid "Save"
 msgstr "Spara"
 
 #: dialogs/dlgAutotag.js:504 dialogs\dlgAutotag.html:20
-#, fuzzy
-#| msgid "Tag & Continue"
 msgid "Save & Continue"
-msgstr "Tagga och fortsätt"
+msgstr "Spara och fortsätt"
 
 #: dialogs/dlgAutotag.js:520
 msgid "Tracks %d to %d of %d"
@@ -6244,10 +6037,8 @@ msgid "Visible if content exists"
 msgstr "Synlig om innehåll finns"
 
 #: dialogs/dlgCollectionOptions.js:94
-#, fuzzy
-#| msgid "Fixed"
 msgid "Mixed"
-msgstr "Inbyggd"
+msgstr "Blandad"
 
 #: dialogs/dlgCollectionOptions.js:94 GlobVars.pas:2131
 msgid "Classical Music"
@@ -6390,10 +6181,8 @@ msgstr "Synkroniseringsinställningar"
 
 #. grouped summary column rendered by templates.groupTotalTimeFunc.
 #: dialogs/dlgEditView.js:424
-#, fuzzy
-#| msgid "Total Files"
 msgid "Total time"
-msgstr "Totalt antal filer"
+msgstr "Total tid"
 
 #: dialogs/dlgEditView.js:747 dialogs/dlgOptions/pnl_VSTEffects.js:345
 #: dialogs\dlgOptions\pnl_LayoutToolbar.html:8
@@ -6406,22 +6195,20 @@ msgstr "Visad"
 
 #. Translate scope and View names as separate labels, with the scope first.
 #: dialogs/dlgEditView.js:799
-#, fuzzy
-#| msgid "Save to: %s"
 msgid "Applies to: %s"
-msgstr "Spara till: %s"
+msgstr "Gäller: %s"
 
 #: dialogs/dlgEditView.js:800
-#, fuzzy
-#| msgid "Views"
 msgid "Views: %s"
-msgstr "Vyer"
+msgstr "Vyer: %s"
 
 #: dialogs/dlgEditView.js:806
 msgid ""
 "Sorting is applied temporarily, and only affects display order (not play "
 "order) for this view."
 msgstr ""
+"Sorteringen är tillfällig och påverkar bara visningsordningen (inte "
+"spelordningen) i den här vyn."
 
 #: dialogs/dlgEditView.js:1277
 msgid "Everywhere"
@@ -6445,10 +6232,8 @@ msgid "Get more addons"
 msgstr "Skaffa fler tillägg"
 
 #: dialogs/dlgExtensions.js:14
-#, fuzzy
-#| msgid "Web"
 msgid "web"
-msgstr "Webbplatser"
+msgstr "webb"
 
 #: dialogs/dlgExtensions.js:29
 msgid "Find more addons"
@@ -6512,10 +6297,8 @@ msgid "Monthly"
 msgstr "Månadsvis"
 
 #: dialogs/dlgManageArtistImages.js:483 dialogs/dlgManageArtistImages.js:734
-#, fuzzy
-#| msgid "Ignore"
 msgid "Ignored"
-msgstr "&Ignorera"
+msgstr "Ignorerade"
 
 #: dialogs/dlgManageArtistImages.js:491 dialogs/dlgManageArtistImages.js:596
 #: QueryManage.pas:4830
@@ -6524,10 +6307,8 @@ msgstr "Lokal"
 
 #: dialogs/dlgManageArtistImages.js:691 dialogs/dlgManageArtistImages.js:793
 #: dialogs/dlgTrackProperties/tabArtwork.js:76
-#, fuzzy
-#| msgid "Registration"
 msgid "The operation failed."
-msgstr "Registrering"
+msgstr "Åtgärden misslyckades."
 
 #: dialogs/dlgManageViews.js:17 helpers/views.js:574
 msgid "Manage views"
@@ -6805,10 +6586,8 @@ msgid "Install Now"
 msgstr "Installera nu"
 
 #: dialogs/dlgNewVersion.js:58
-#, fuzzy
-#| msgid "GPU Info"
 msgid "Info"
-msgstr "GPU-info"
+msgstr "Info"
 
 #: dialogs/dlgOptions.js:8
 msgid "Hotkeys"
@@ -6878,7 +6657,7 @@ msgstr "OS-integration"
 
 #: dialogs/dlgOptions.js:151
 msgid "VST3 Effects"
-msgstr ""
+msgstr "VST3-effekter"
 
 #: dialogs/dlgPodcastSubscription.js:55
 msgid "Please enter the Podcast's title and URL to subscribe."
@@ -6903,16 +6682,17 @@ msgstr "Registrera MediaMonkey Gold"
 
 #: dialogs/dlgRemoveDuplicates.js:232
 msgid "Duplicates: %d group found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "Dubbletter: %d grupp hittades, %d/%d dubbletter markerade för radering"
 
 #: dialogs/dlgRemoveDuplicates.js:233
 msgid "Duplicates: %d groups found, %d/%d duplicates selected for deletion"
 msgstr ""
+"Dubbletter: %d grupper hittades, %d/%d dubbletter markerade för radering"
 
 #. any (OR)
 #: dialogs/dlgRemoveDuplicates.js:266
 msgid "Metadata similarity"
-msgstr ""
+msgstr "Metadatalikhet"
 
 #: dialogs/dlgRemoveDuplicates.js:328 dialogs/dlgRemoveDuplicates.js:617
 #: dialogs/dlgSupportedFormat.js:9 controls\autoConvertConfig.html:20
@@ -6920,21 +6700,17 @@ msgid "Set formats"
 msgstr "Ställ in format"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs\dlgRemoveDuplicates.html:51
-#, fuzzy
-#| msgid "Image location"
 msgid "Set locations"
-msgstr "Bildsökväg"
+msgstr "Ställ in platser"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs/dlgRemoveDuplicates.js:428
 #: dialogs/dlgRemoveDuplicates.js:617
 msgid "Order"
-msgstr ""
+msgstr "Ordning"
 
 #: dialogs/dlgRemoveDuplicates.js:428 dialogs\dlgRemoveDuplicates.html:39
-#, fuzzy
-#| msgid "Output quality"
 msgid "Set quality"
-msgstr "Utgångskvalitet"
+msgstr "Ställ in kvalitet"
 
 #: dialogs/dlgScanResults.js:8
 msgid "Scan results"
@@ -7006,14 +6782,12 @@ msgid "File types"
 msgstr "Filtyper"
 
 #: dialogs/dlgSelectLocations.js:162
-#, fuzzy
-#| msgid "Select an Action"
 msgid "Select locations"
-msgstr "Välj en åtgärd"
+msgstr "Välj platser"
 
 #: dialogs/dlgSelectLocations.js:170 dialogs\dlgSelectLocations.html:14
 msgid "Add..."
-msgstr ""
+msgstr "Lägg till..."
 
 #: dialogs/dlgSelectPlaylist.js:4 dialogs\dlgSelectPlaylist.html:10
 msgid "Select playlist"
@@ -7056,10 +6830,8 @@ msgid "Sleep timer can be used only with Gold!"
 msgstr "Strömsparlägestimer kan endast användas med MM guld!"
 
 #: dialogs/dlgSupportedFormat.js:15 dialogs/dlgSupportedFormat.js:20
-#, fuzzy
-#| msgid "Incompatible"
 msgid "Compatible"
-msgstr "Inkompatibel"
+msgstr "Kompatibla"
 
 #: dialogs/dlgSupportedFormats.js:9
 msgid "Compatible media formats"
@@ -7109,12 +6881,11 @@ msgid ""
 "Selected files contain multiple different values. Edits will replace the "
 "value for all files."
 msgstr ""
+"De valda filerna har olika värden. Ändringar ersätter värdet i alla filer."
 
 #: dialogs/dlgTrackProperties.js:548
-#, fuzzy
-#| msgid "Multiple Artist Albums"
 msgid "Multiple values"
-msgstr "Flerartistalbum"
+msgstr "Flera värden"
 
 #. track needs conversion
 #. e.g. online/cloud tracks that failed to download
@@ -7135,27 +6906,25 @@ msgid "File Properties"
 msgstr "Filegenskaper"
 
 #: dialogs/dlgUpdateTags.js:12
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "Update tags in %d selected files to match the Library."
-msgstr "Uppdatera valda filer i databasen"
+msgstr "Uppdatera taggarna i %d valda filer så att de matchar biblioteket."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid ""
 "This will remove existing tags from the selected files, then rewrite "
 "metadata and artwork using current settings."
 msgstr ""
+"Detta tar bort befintliga taggar från de valda filerna och skriver sedan om "
+"metadata och bilder med aktuella inställningar."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid "Information not stored in the Library may be lost."
-msgstr ""
+msgstr "Information som inte finns i biblioteket kan gå förlorad."
 
 #. Keep the warning's space reserved so toggling does not resize the dialog.
 #: dialogs/dlgUpdateTags.js:21
-#, fuzzy
-#| msgid "Remove &duplicates"
 msgid "Remove & rewrite"
-msgstr "Radera &dubletter"
+msgstr "Ta bort och skriv om"
 
 #: dialogs/dlgUpdateTags.js:21 dialogs\dlgMovedFiles.html:38
 msgid "Update"
@@ -7192,16 +6961,14 @@ msgstr "Öppnar databas"
 
 #. Menu callbacks can run in the popup window's native context.
 #: dialogs/miniPlayer.js:26
-#, fuzzy
-#| msgid "Always retain the"
 msgid "Always on top"
-msgstr "Behåll alltid"
+msgstr "Alltid överst"
 
 #: dialogs/dlgOptions/pnl_Appearance.js:7
 #: dialogs/dlgOptions/pnl_Appearance.js:34
 #: dialogs\dlgOptions\pnl_Appearance.html:37
 msgid "System"
-msgstr ""
+msgstr "System"
 
 #: dialogs/dlgOptions/pnl_AutoOrganize.js:12
 msgid "Automatically organize files (during scans or edits)"
@@ -7453,12 +7220,8 @@ msgstr "Radera samling"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:64
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:65
-#, fuzzy
-#| msgid "To automatically update tags, please upgrade to MediaMonkey Gold!"
 msgid "To automatically save metadata, please upgrade to MediaMonkey Gold!"
-msgstr ""
-"För att automatiskt uppdatera taggar, så behöver du uppgradera till "
-"MediaMonkey Gold!"
+msgstr "Uppgradera till MediaMonkey Gold för att spara metadata automatiskt!"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:129
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:39
@@ -7467,10 +7230,8 @@ msgstr "Källor till låttexter"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:144
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:44
-#, fuzzy
-#| msgid "Lyrics sources"
 msgid "Synced lyrics sources"
-msgstr "Källor till låttexter"
+msgstr "Källor för synkroniserade sångtexter"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:158
 msgid "Auto-tag metadata sources"
@@ -7481,10 +7242,8 @@ msgid "Album Summary"
 msgstr "Albumsammanfattning"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:301
-#, fuzzy
-#| msgid "Tags to look up"
 msgid "Fields to look up"
-msgstr "Taggar att slå upp"
+msgstr "Fält att slå upp"
 
 #. #20905
 #: dialogs/dlgOptions/pnl_OSIntegration.js:15 FileAssoc.pas:839
@@ -7538,16 +7297,12 @@ msgid "Unsupported by %s."
 msgstr "Stöds inte av %s."
 
 #: dialogs/dlgOptions/pnl_Player.js:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "System default"
-msgstr "Återställ till standard"
+msgstr "Systemstandard"
 
 #: dialogs/dlgOptions/pnl_Player.js:16
-#, fuzzy
-#| msgid "Available"
 msgid "Unavailable"
-msgstr "Tillgänglig"
+msgstr "Inte tillgänglig"
 
 #: dialogs/dlgOptions/pnl_Search.js:9
 msgid "When typing in a view:"
@@ -7608,56 +7363,54 @@ msgstr "Analyserar automatiskt ljudstyrkan för spår som en bakgrundsprocess"
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:8
 msgid "32-bit"
-msgstr ""
+msgstr "32-bitars"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:7
 msgid "64-bit"
-msgstr ""
+msgstr "64-bitars"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Included in playback chain"
-msgstr ""
+msgstr "Ingår i uppspelningskedjan"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Excluded from playback chain"
-msgstr ""
+msgstr "Ingår inte i uppspelningskedjan"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:349
-#, fuzzy
-#| msgid "Check"
 msgid "Checking"
-msgstr "Kontrollera"
+msgstr "Kontrollerar"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:351
 msgid "Missing"
-msgstr ""
+msgstr "Saknas"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:355
-#, fuzzy
-#| msgid "Metadata"
 msgid "Metadata only"
-msgstr "Metadata"
+msgstr "Endast metadata"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:358
 msgid ""
 "This plug-in is no longer available. Use Rescan to remove it from the "
 "catalog."
 msgstr ""
+"Detta plugin är inte längre tillgängligt. Använd Skanna om för att ta bort "
+"det från katalogen."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:360
 msgid "Checking plug-in availability"
-msgstr ""
+msgstr "Kontrollerar om pluginet är tillgängligt"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:362
-#, fuzzy
-#| msgid "Plug-in %s could not be opened."
 msgid "Plug-in availability could not be determined"
-msgstr "Plugin %s kan inte öppnas."
+msgstr "Det gick inte att avgöra om pluginet är tillgängligt"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:364
 msgid "This entry has metadata only and cannot participate in playback."
 msgstr ""
+"Den här posten innehåller endast metadata och kan inte användas vid "
+"uppspelning."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:574 helpers/mediaSync.js:826
 #: helpers/mediaSync.js:3357
@@ -7665,112 +7418,92 @@ msgid "Scanning"
 msgstr "Skannar"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:617
-#, fuzzy
-#| msgid "Image location"
 msgid "VST3 scan locations"
-msgstr "Bildsökväg"
+msgstr "Skanningsplatser för VST3"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:618
-#, fuzzy
-#| msgid "Scan the following locations for media: "
 msgid "Scan these locations for VST3 effects:"
-msgstr "Skanna följande platser för media: "
+msgstr "Skanna dessa platser efter VST3-effekter:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:718
 msgid "Vendor"
-msgstr ""
+msgstr "Tillverkare"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "faster"
 msgid "Poster"
-msgstr "snabbare"
+msgstr "Affisch"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Backup"
 msgid "Backdrop"
-msgstr "Backup"
+msgstr "Bakgrund"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Dinner"
 msgid "Banner"
-msgstr "Middag"
+msgstr "Banner"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Logout"
 msgid "Logo"
-msgstr "Logga ut"
+msgstr "Logotyp"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Save thumbnail"
 msgid "Thumbnail"
-msgstr "Spara miniatyrbild"
+msgstr "Miniatyrbild"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "&Clear"
 msgid "ClearArt"
-msgstr "&Töm"
+msgstr "ClearArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
 msgid "KeyArt"
-msgstr ""
+msgstr "KeyArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
-#, fuzzy
-#| msgid "Disc"
 msgid "DiscArt"
-msgstr "Skiva"
+msgstr "DiscArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:36
 msgid "Movie"
-msgstr ""
+msgstr "Film"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:50
 msgid "Landscape"
-msgstr ""
+msgstr "Liggande"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:96
-#, fuzzy
-#| msgid "Standard read"
 msgid "Standard artwork"
-msgstr "Standardläsning"
+msgstr "Standardbild"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:110
 msgid ""
 "This image format is not supported for external video artwork. Convert it to "
 "JPG or PNG."
 msgstr ""
+"Det här bildformatet stöds inte för externa videobilder. Konvertera bilden "
+"till JPG eller PNG."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:124
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The converted artwork could not be saved."
-msgstr "Layouten kunde inte ställas in."
+msgstr "Den konverterade bilden kunde inte sparas."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:139
 msgid "This artwork can be used by other videos in the same series or season."
-msgstr ""
+msgstr "Bilden kan användas av andra videor i samma serie eller säsong."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:166
 msgid ""
 "This artwork file will be deleted when the changes are saved. Do you want to "
 "proceed?"
-msgstr ""
+msgstr "Bildfilen raderas när ändringarna sparas. Vill du fortsätta?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:193
 msgid "Change the role and standard filename of this artwork?"
-msgstr ""
+msgstr "Vill du ändra bildens roll och standardfilnamn?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:215
 msgid "This artwork file is already listed."
-msgstr ""
+msgstr "Den här bildfilen finns redan i listan."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:631
 msgid ""
@@ -7858,14 +7591,12 @@ msgid "period"
 msgstr "period"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:383
-#, fuzzy
-#| msgid "Playlist name"
 msgid "Invalid tag name."
-msgstr "Spellistans namn"
+msgstr "Ogiltigt taggnamn."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:388
 msgid "Invalid CUESHEET."
-msgstr ""
+msgstr "Ogiltig CUESHEET."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:716
 msgid "Tag name"
@@ -7878,7 +7609,7 @@ msgstr "Taggnamn"
 #: dialogs/dlgTrackProperties/tabCustom.js:810
 #: dialogs/dlgTrackProperties/tabCustom.js:1074
 msgid "CUESHEET cannot be edited for more than one physical file at a time."
-msgstr ""
+msgstr "CUESHEET kan inte redigeras för mer än en fysisk fil åt gången."
 
 #. do not save
 #: dialogs/dlgTrackProperties/tabCustom.js:782
@@ -7888,19 +7619,18 @@ msgstr "Taggvärde"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:787
 msgid "The native FLAC CUESHEET is read-only."
-msgstr ""
+msgstr "FLAC:s inbyggda CUESHEET är skrivskyddad."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:866
-#, fuzzy
-#| msgid "Tag name"
 msgid "Raw name"
-msgstr "Taggnamn"
+msgstr "Rått namn"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:969
 msgid ""
 "Removing CUESHEET will remove the track segmentation after the source is "
 "reloaded."
 msgstr ""
+"Om du tar bort CUESHEET försvinner spåruppdelningen när källan läses in igen."
 
 #: dialogs/dlgTrackProperties/tabDetails.js:116
 #: dialogs/dlgTrackProperties/tabDetails.js:118 helpers/mediaSync.js:2894
@@ -7913,10 +7643,8 @@ msgid "Not calculated"
 msgstr "Inte beräknat"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:277
-#, fuzzy
-#| msgid "Search results"
 msgid "Search canceled"
-msgstr "Sökresultat"
+msgstr "Sökningen avbröts"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:296
 #: dialogs/dlgTrackProperties/tabLyrics.js:302
@@ -7958,80 +7686,74 @@ msgstr "Visa inte information"
 
 #. Settle every path, but only the current request may publish or clear the cache.
 #: helpers/albumIssues.js:2
-#, fuzzy
-#| msgid "Albums - compilation"
 msgid "Album Artist / compilation inconsistencies"
-msgstr "Album - sammanställning"
+msgstr "Inkonsekvenser i albumartist/samlingsalbum"
 
 #: helpers/albumIssues.js:2
 msgid ""
 "Albums possibly split across different Album Artists, or with compilation "
 "flag set on only some tracks."
 msgstr ""
+"Album som kan vara uppdelade på olika albumartister, eller där "
+"samlingsalbumflaggan bara är satt på vissa spår."
 
 #: helpers/albumIssues.js:3
-#, fuzzy
-#| msgid "Collapse albums"
 msgid "Ungrouped albums"
-msgstr "Minimera album"
+msgstr "Ej grupperade album"
 
 #: helpers/albumIssues.js:3
 msgid "One album name split across different Album Artists."
-msgstr ""
+msgstr "Ett albumnamn uppdelat på olika albumartister."
 
 #: helpers/albumIssues.js:4
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent compilation flags"
-msgstr "Inkonsekvent bild"
+msgstr "Inkonsekventa samlingsalbumflaggor"
 
 #: helpers/albumIssues.js:4
 msgid "Albums with compilation flag set on some tracks but not others."
-msgstr ""
+msgstr "Album där samlingsalbumflaggan är satt på vissa spår men inte på andra."
 
 #: helpers/albumIssues.js:5
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Missing Album Artist"
-msgstr "Albumartist"
+msgstr "Albumartist saknas"
 
 #: helpers/albumIssues.js:5
 msgid "Tracks with an album name and no Album Artist."
-msgstr ""
+msgstr "Spår med albumnamn men utan albumartist."
 
 #: helpers/albumIssues.js:6
 msgid "Various Artists without compilation flag"
-msgstr ""
+msgstr "Blandade artister utan samlingsalbumflagga"
 
 #: helpers/albumIssues.js:6 helpers/albumIssues.js:318
 msgid ""
 "Tracks with Album Artist set to Various Artists and compilation flag not set."
 msgstr ""
+"Spår där albumartisten är \"Blandade artister\" men samlingsalbumflaggan "
+"inte är satt."
 
 #. The last consumer releases listeners, pending work and the cached native list.
 #. Observe once per generation, including when only the track view uses it.
 #: helpers/albumIssues.js:101 helpers/albumIssues.js:120 dblistutils.pas:2471
 msgid "Album detection did not complete."
-msgstr ""
+msgstr "Albumidentifieringen slutfördes inte."
 
 #. also reloads the focused tree node and can overlap these two loads.
 #: helpers/albumIssues.js:314
 msgid "Possible album split across different Album Artists."
-msgstr ""
+msgstr "Albumet kan vara uppdelat på olika albumartister."
 
 #: helpers/albumIssues.js:316
 msgid "Compilation flag is set on %d of %d tracks."
-msgstr ""
+msgstr "Samlingsalbumflaggan är satt på %d av %d spår."
 
 #: helpers/albumIssues.js:320
 msgid "Album Artist is missing on %d of %d tracks."
-msgstr ""
+msgstr "Albumartist saknas på %d av %d spår."
 
 #: helpers/albumIssues.js:324
-#, fuzzy
-#| msgid "Album Artists"
 msgid "Album Artist \"%s\": %d tracks."
-msgstr "Albumartister"
+msgstr "Albumartist \"%s\": %d spår."
 
 #: helpers/artistDataSource.js:18
 msgid "artist info"
@@ -8361,40 +8083,45 @@ msgid ""
 "will be added separately from the original library entries. To preserve "
 "those entries, use Media Properties or Locate moved/missing files instead."
 msgstr ""
+"Vill du övervaka enheten som just nu är ansluten till %s som en ny plats? "
+"Dess filer läggs till separat från de ursprungliga posterna i biblioteket. "
+"Använd i stället Mediaegenskaper eller Hitta flyttade/saknade filer om du "
+"vill behålla dessa poster."
 
 #: helpers/monitoringMedia.js:40
 msgid "The drive changed or is unavailable. Monitoring remains paused."
 msgstr ""
+"Enheten har ändrats eller är inte tillgänglig. Övervakningen är fortfarande "
+"pausad."
 
 #: helpers/monitoringMedia.js:47
 msgid "Monitored media at %s is missing. Monitoring is paused."
-msgstr ""
+msgstr "Det övervakade mediet på %s saknas. Övervakningen är pausad."
 
 #: helpers/monitoringMedia.js:49
 msgid ""
 "A different drive is connected at %s. Monitoring is paused to protect your "
 "existing library."
 msgstr ""
+"En annan enhet är ansluten till %s. Övervakningen är pausad för att skydda "
+"ditt befintliga bibliotek."
 
 #: helpers/monitoringMedia.js:51
 msgid "The library media for %s could not be identified. Monitoring is paused."
 msgstr ""
+"Biblioteksmediet för %s kunde inte identifieras. Övervakningen är pausad."
 
 #: helpers/monitoringMedia.js:54
 msgid "Monitor this drive as a new location"
-msgstr ""
+msgstr "Övervaka denna enhet som en ny plats"
 
 #: helpers/monitoringMedia.js:59
-#, fuzzy
-#| msgid "Image location"
 msgid "Check locations"
-msgstr "Bildsökväg"
+msgstr "Kontrollera platser"
 
 #: helpers/publisherDataSource.js:97
-#, fuzzy
-#| msgid "publisher"
 msgid "publisher info"
-msgstr "Förlag"
+msgstr "förlagsinfo"
 
 #: helpers/searchCommon.js:380
 msgid "Pairing"
@@ -8418,58 +8145,44 @@ msgstr ""
 "Välj en annan färgkombination. Den du valde skulle göra texten oläslig."
 
 #: helpers/views.js:145
-#, fuzzy
-#| msgid "Lyricist"
 msgid "Lyricists"
 msgstr "Textförfattare"
 
 #: helpers/views.js:146
-#, fuzzy
-#| msgid "Screenwriter"
 msgid "Screenwriters"
 msgstr "Manusförfattare"
 
 #: helpers/views.js:154
 msgid "Decades"
-msgstr ""
+msgstr "Decennier"
 
 #: helpers/views.js:162 dialogs\dlgChooseFields.html:10
 msgid "File type"
 msgstr "Filtyp"
 
 #: helpers/views.js:166
-#, fuzzy
-#| msgid "all episodes"
 msgid "all nodes"
-msgstr "alla episoder"
+msgstr "alla noder"
 
 #: helpers/views.js:167 helpers/views.js:168
-#, fuzzy
-#| msgid "File list"
 msgid "This list"
-msgstr "Fillista"
+msgstr "Denna lista"
 
 #: helpers/views.js:170
 msgid "Wherever this custom view is used"
-msgstr ""
+msgstr "Överallt där denna anpassade vy används"
 
 #: helpers/views.js:172 dialogs\dlgOptions\pnl_Appearance.html:62
-#, fuzzy
-#| msgid "From other applications..."
 msgid "the entire application"
-msgstr "Från andra applikationer..."
+msgstr "hela programmet"
 
 #: helpers/views.js:174 dialogs\dlgOptions\pnl_Appearance.html:63
-#, fuzzy
-#| msgid "All Collections"
 msgid "all Collections"
-msgstr "Alla samlingar"
+msgstr "alla samlingar"
 
 #: helpers/views.js:176
-#, fuzzy
-#| msgid "Configure Collections and nodes"
 msgid "the Collection: %s > all nodes"
-msgstr "Konfigurera samlingar och noder"
+msgstr "samlingen: %s > alla noder"
 
 #. prepare innerplayer object
 #: helpers/views.js:182 Scripts/youtube/controls/youtubeWindow.js:463
@@ -8479,12 +8192,12 @@ msgstr "Sökresultat"
 #: helpers/waveformData.js:669
 msgid "Preview: The audio device is unavailable. It may be in exclusive use."
 msgstr ""
+"Förhandsvisning: Ljudenheten är inte tillgänglig. Den kan användas i "
+"exklusivt läge."
 
 #: helpers/waveformData.js:670
-#, fuzzy
-#| msgid "Level playback volume"
 msgid "Preview playback failed."
-msgstr "Reglera uppspelningsljudstyrka"
+msgstr "Förhandsuppspelningen misslyckades."
 
 #: Scripts/artAndDetailsLayout/controls/artWindow_add.js:6
 msgid "Side by side"
@@ -8516,22 +8229,16 @@ msgid "Select tracks to be updated"
 msgstr "Välj spår som ska uppdateras"
 
 #: Scripts/export/actions_add.js:9
-#, fuzzy
-#| msgid "Country"
 msgid "Count"
-msgstr "Country"
+msgstr "Antal"
 
 #: Scripts/export/actions_add.js:75
-#, fuzzy
-#| msgid "is not accessible"
 msgid "File is not accessible for writing"
-msgstr "är ej tillgänglig"
+msgstr "Filen är inte tillgänglig för skrivning"
 
 #: Scripts/export/actions_add.js:76
-#, fuzzy
-#| msgid "portable"
 msgid "Export failed"
-msgstr "flyttbar"
+msgstr "Exporten misslyckades"
 
 #: Scripts/export/actions_add.js:151 Scripts/export/actions_add.js:171
 #: Scripts/export/actions_add.js:183
@@ -8578,14 +8285,12 @@ msgid "Select where to export all M3U files"
 msgstr "Välj vart alla M3U-filer ska exporteras"
 
 #: Scripts/exportPlaylists/actions_add.js:60
-#, fuzzy
-#| msgid "Image search"
 msgid "Save hierarchy"
-msgstr "Bildsökning"
+msgstr "Spara hierarki"
 
 #: Scripts/exportPlaylists/actions_add.js:61
 msgid "Saves child playlists in subfolders"
-msgstr ""
+msgstr "Sparar underordnade spellistor i undermappar"
 
 #: Scripts/exportPodcasts/actions_add.js:2
 msgid "Export subscribed podcasts"
@@ -8760,10 +8465,8 @@ msgstr "Synkroniseringsrotkatalog"
 #: Scripts/undockControls/actions_add.js:105
 #: Scripts/undockControls/actions_add.js:145
 #: Scripts/undockControls/controls/nowPlayingView_add.js:29
-#, fuzzy
-#| msgid "&Undo"
 msgid "Undock"
-msgstr "&Ångra"
+msgstr "Koppla loss"
 
 #: Scripts/vis_artwork/vis_artwork.js:32 MediaMonkeyApp.pas:15233
 #: dialogs\dlgConvertFormat.html:31
@@ -8777,56 +8480,44 @@ msgid "Background"
 msgstr "Bakgrund"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "artwork"
 msgid "Blurred artwork"
-msgstr "bild"
+msgstr "Suddig bild"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Artwork only"
 msgid "Artwork colors"
-msgstr "Endast bilder"
+msgstr "Bildfärger"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
 msgid "Solid color"
-msgstr ""
+msgstr "Enfärgad"
 
 #: Scripts/vis_artwork/vis_artwork.js:93
 msgid "Fill area (crop artwork)"
-msgstr ""
+msgstr "Fyll ytan (beskär bilden)"
 
 #: Scripts/vis_artwork/vis_artwork.js:95
-#, fuzzy
-#| msgid "In progress"
 msgid "Show progress"
-msgstr "Pågående"
+msgstr "Visa förlopp"
 
 #: Scripts/vis_artwork/vis_artwork.js:103
-#, fuzzy
-#| msgid "Collapse"
 msgid "Elapsed"
-msgstr "Minimera"
+msgstr "Förfluten"
 
 #: Scripts/vis_artwork/vis_artwork.js:104
-#, fuzzy
-#| msgid "Remaining time"
 msgid "Remaining"
-msgstr "Återstående tid"
+msgstr "Återstående"
 
 #: Scripts/vis_goom/vis_goom.js:158
 msgid "Goom engine render failed"
-msgstr ""
+msgstr "Goom-motorn kunde inte rendera"
 
 #: Scripts/vis_goom/vis_goom.js:381
 msgid "Goom engine failed to initialize"
-msgstr ""
+msgstr "Goom-motorn kunde inte initieras"
 
 #: Scripts/vis_goom/dialogs/dlgGoomConfig.js:15
-#, fuzzy
-#| msgid "&Visualization"
 msgid "Goom visualization"
-msgstr "&Visualisering"
+msgstr "Goom-visualisering"
 
 #: Scripts/vis_milkshake/vis_milkshake.js:142
 msgid "Milkshake requires Hardware Acceleration to be enabled"
@@ -8872,6 +8563,7 @@ msgstr "Alla genrer"
 #: AutoOrganize.pas:1455 MediaManage.pas:3250
 msgid "Some external video metadata files could not be moved along with %s."
 msgstr ""
+"Vissa externa metadatafiler för video kunde inte flyttas tillsammans med %s."
 
 #: AutoOrganize.pas:1590
 msgid "All Collections"
@@ -8883,15 +8575,13 @@ msgstr "Alla spellistor"
 
 #. No queue, file or metadata lock is held while building/showing the log.
 #: BackgroundStuff.pas:230
-#, fuzzy
-#| msgid "There was a problem downloading the following file(s):"
 msgid "There was a problem updating tags for the following files:"
-msgstr "Problem att ladda ned följande fil(er):"
+msgstr "Det uppstod ett problem med att uppdatera taggar för följande filer:"
 
 #. Translation and exception handling must run outside the admission lock.
 #: BackgroundStuff.pas:345
 msgid "The application is closing. Changes were not saved."
-msgstr ""
+msgstr "Programmet stängs. Ändringarna sparades inte."
 
 #: BackgroundStuff.pas:1424
 msgid "%d files to be tagged"
@@ -8904,6 +8594,8 @@ msgid ""
 "Metadata changes were requested while closing. Closing was canceled; please "
 "save your changes again."
 msgstr ""
+"Metadataändringar begärdes under stängningen. Stängningen avbröts; spara "
+"ändringarna igen."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. The transaction is still owned by another task.
@@ -8916,6 +8608,8 @@ msgid ""
 "The library database could not be saved. Closing was canceled; changes "
 "remain queued."
 msgstr ""
+"Biblioteksdatabasen kunde inte sparas. Stängningen avbröts; ändringarna "
+"ligger kvar i kön."
 
 #. Missing consent must preserve the queued changes.
 #: BaseApp.pas:9161
@@ -8923,11 +8617,13 @@ msgid ""
 "Some tag changes could not be saved to the files. Retry, or ignore them and "
 "close?"
 msgstr ""
+"Vissa taggändringar kunde inte sparas i filerna. Försök igen, eller ignorera "
+"dem och stäng?"
 
 #. Discard is reachable only through the explicit Ignore choice.
 #: BaseApp.pas:9179
 msgid "Closing canceled."
-msgstr ""
+msgstr "Stängningen avbröts."
 
 #. also releases this wait as soon as the background work settles.
 #: BaseApp.pas:9380
@@ -8939,6 +8635,8 @@ msgid ""
 "Saving tags to files is disabled. Click Enable to write these changes to the "
 "affected files."
 msgstr ""
+"Att spara taggar i filer är inaktiverat. Klicka på Aktivera för att skriva "
+"ändringarna till de berörda filerna."
 
 #. we don't know parent playlist id yet
 #: BaseMedia.pas:4904 Importers.pas:152 M3Umanage.pas:627 MP3Utils.pas:1856
@@ -8976,39 +8674,33 @@ msgid "Please try again later."
 msgstr "Var god försök igen senare."
 
 #: CDDBUtils.pas:448
-#, fuzzy
-#| msgid "The feed is no longer available"
 msgid "The service is temporarily unavailable."
-msgstr "Strömmen är inte längre tillgänglig"
+msgstr "Tjänsten är inte tillgänglig för tillfället."
 
 #: CDDBUtils.pas:450
 msgid "The service is receiving too many requests."
-msgstr ""
+msgstr "Tjänsten tar emot för många förfrågningar."
 
 #: CDDBUtils.pas:453
-#, fuzzy
-#| msgid "The server is not running"
 msgid "The server did not respond in time."
-msgstr "Servern körs inte"
+msgstr "Servern svarade inte i tid."
 
 #: CDDBUtils.pas:457
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not connect to the server."
-msgstr "Kunde inte ställa in önskad hastighet"
+msgstr "Det gick inte att ansluta till servern."
 
 #: CDDBUtils.pas:458
 msgid "Check your internet connection and try again."
-msgstr ""
+msgstr "Kontrollera internetanslutningen och försök igen."
 
 #: CDDBUtils.pas:461
 msgid "The server returned incomplete or invalid information."
-msgstr ""
+msgstr "Servern returnerade ofullständig eller ogiltig information."
 
 #. Toasts render HTML. Escape translated text and server names before adding markup.
 #: CDDBUtils.pas:468
 msgid "Could not retrieve CD information from %s."
-msgstr ""
+msgstr "Det gick inte att hämta CD-information från %s."
 
 #: CDDBUtils.pas:893 CDDBUtils.pas:1375
 msgid "Retrieving result %d of %d"
@@ -9027,20 +8719,16 @@ msgid "The media for the Freedb query is unavailable."
 msgstr "Mediat för Freedb-efterfrågan är inte tillgängligt."
 
 #: CDDBUtils.pas:2384
-#, fuzzy
-#| msgid "Please select an Audio CD before requesting information from Freedb."
 msgid "Please select an audio CD before requesting information from Freedb."
-msgstr "Var god välj en Ljud-CD innan du frågar Freedb om information."
+msgstr "Välj en ljud-CD innan du begär information från Freedb."
 
 #: CDDBUtils.pas:2401
 msgid "Requesting information for %s (%d of %d)"
 msgstr "Begär information för %s (%d av %d)"
 
 #: CDDBUtils.pas:2449 CDDBUtils.pas:2474
-#, fuzzy
-#| msgid "This Audio CD was not found in Freedb."
 msgid "This audio CD was not found in Freedb."
-msgstr "Denna Ljud-CD kunde inte hittas hos Freedb."
+msgstr "Denna ljud-CD hittades inte i Freedb."
 
 #. not found
 #: CDUtils.pas:1594 CDUtils.pas:1597 CDUtils.pas:1600 CDUtils.pas:1607
@@ -9261,10 +8949,8 @@ msgid "Inconsistent Artwork"
 msgstr "Inkonsekvent bild"
 
 #: dblistutils.pas:2599
-#, fuzzy
-#| msgid "Unknown Series"
 msgid "Unknown Synced Lyrics"
-msgstr "Okänd serie"
+msgstr "Okänd synkroniserad sångtext"
 
 #: dblistutils.pas:2600
 msgid "Multiple Artist Albums"
@@ -9320,16 +9006,12 @@ msgstr "Okänd kvalitet"
 
 #. BPS was added in the past, check a offer rescan
 #: DBStructure.pas:672 DBStructure.pas:1716
-#, fuzzy
-#| msgid ""
-#| "This version of MediaMonkey supports new tag(s) (%s). Would you like to "
-#| "rescan files now in order to read these tags?"
 msgid ""
 "This version of MediaMonkey supports the following new tags: %s. Would you "
 "like to rescan files now to read these tags?"
 msgstr ""
-"Denna version av MediaMonkey stöder nya taggar(%s). Vill du skanna om filer "
-"nu för att läsa dessa taggar?"
+"Den här versionen av MediaMonkey stöder följande nya taggar: %s. Vill du "
+"skanna om filerna nu för att läsa in dessa taggar?"
 
 #. in order to skip all -- when user canceled DB upgrade
 #: DBStructure.pas:1163
@@ -9384,17 +9066,13 @@ msgstr ""
 "standardinställningarna?"
 
 #: Devices.pas:7916
-#, fuzzy
-#| msgid "downloading"
 msgid "Downloading"
-msgstr "laddar ner"
+msgstr "Laddar ner"
 
 #. delete the old one
 #: Devices.pas:7930 Devices.pas:7952
-#, fuzzy
-#| msgid "Exporting"
 msgid "Extracting"
-msgstr "Exporterar"
+msgstr "Packar upp"
 
 #: Devices.pas:9192
 msgid "The device '%s' cannot be stopped now as it appears to be in use."
@@ -9472,10 +9150,8 @@ msgid "File %s is not supported by the device"
 msgstr "Filen %s stöds inte av enheten"
 
 #: Devices.pas:16115
-#, fuzzy
-#| msgid "Select image files"
 msgid "Deleting files on \"%s\""
-msgstr "Välj bildfiler"
+msgstr "Raderar filer på \"%s\""
 
 #. no track being converted, see the tracks being downloaded from cloud
 #: Devices.pas:16167
@@ -9488,10 +9164,8 @@ msgid "Conversion of file %s failed"
 msgstr "Konvertering av filen %s misslyckades"
 
 #: ebur128.pas:165
-#, fuzzy
-#| msgid "%s cannot be reached"
 msgid "%s cannot be loaded"
-msgstr "Ingen åtkomst till %s"
+msgstr "%s kan inte läsas in"
 
 #: ErrHandlers.pas:118
 msgid "File %s is read-only. Do you want to change it?"
@@ -9543,27 +9217,16 @@ msgid "Result"
 msgstr "Resultat"
 
 #: ErrHandlers.pas:390
-#, fuzzy
-#| msgid ""
-#| "One or more tracks could not be ripped or verified. Select track(s) you "
-#| "wish to retry:"
 msgid "One or more tracks could not be ripped or verified."
-msgstr ""
-"Ett eller flera spår kunde inte läsas/rippas eller verifieras. Välj spår om "
-"du vill försöka igen:"
+msgstr "Ett eller flera spår kunde inte rippas eller verifieras."
 
 #: ErrHandlers.pas:391
-#, fuzzy
-#| msgid "There was a problem ripping or verifying the following track(s):"
 msgid "There was a problem ripping or verifying the following files:"
-msgstr ""
-"Det uppstod problem med att avläsa/rippa eller verifiera följande spår:"
+msgstr "Det uppstod ett problem med att rippa eller verifiera följande filer:"
 
 #: ErrHandlers.pas:392
-#, fuzzy
-#| msgid "Select the folders you want to scan for media files:"
 msgid "Select the tracks you want to retry:"
-msgstr "Välj de mappar du vill skanna mediefiler i:"
+msgstr "Välj de spår du vill försöka igen med:"
 
 #: ErrHandlers.pas:393
 msgid ""
@@ -9703,20 +9366,16 @@ msgid "Sync device"
 msgstr "Synkronisera enhet"
 
 #: FileAssoc.pas:843
-#, fuzzy
-#| msgid "Play Audio CD"
 msgid "Play audio CD"
-msgstr "Spela upp ljud-CD"
+msgstr "Spela ljud-CD"
 
 #: FileAssoc.pas:844
 msgid "Burn CD/DVD/BD"
 msgstr "Bränn CD/DVD/BD"
 
 #: FileAssoc.pas:846
-#, fuzzy
-#| msgid "Rip Audio CD"
 msgid "Rip audio CD"
-msgstr "Läs av/Rippa ljud-CD"
+msgstr "Rippa ljud-CD"
 
 #: FileAssoc.pas:848
 msgid "&Install MediaMonkey package"
@@ -10018,10 +9677,8 @@ msgstr "Uppspelning misslyckades: %s är inte tillgänglig."
 
 #. The helper is gone after the failed seek, but the file can still play from the beginning.
 #: FullPlayer.pas:5961
-#, fuzzy
-#| msgid "Seek bar"
 msgid "Seek failed"
-msgstr "Spelposition"
+msgstr "Spolning misslyckades"
 
 #. and DLL diagnostics in the log while presenting the source's reason.
 #: FullPlayer.pas:5984 FullPlayer.pas:5997
@@ -10073,23 +9730,17 @@ msgstr ""
 "använd \"Ångra\" för att återställa ändringar i uppspelningslistan."
 
 #: FullPlayer.pas:10140
-#, fuzzy
-#| msgid ""
-#| "File %s is now playing. Deleting it will interrupt playback. Are you sure "
-#| "you want to delete it?"
 msgid ""
 "File %s is now playing. Removing it from the Playing list will interrupt "
 "playback. Are you sure you want to proceed?"
 msgstr ""
-"Fil %s spelas för närvarande. Om du raderar den så kommer det att orsaka ett "
-"avbrott i i uppspelningen. Vill du verkligen radera den?"
+"Filen %s spelas nu. Om du tar bort den från uppspelningslistan avbryts "
+"uppspelningen. Är du säker på att du vill fortsätta?"
 
 #. prepare audio streams menu
 #: FullPlayer.pas:11160
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey is unable to switch audio streams."
-msgstr "MediaMonkey kan inte visa undertexter."
+msgstr "MediaMonkey kan inte byta ljudström."
 
 #: FullPlayer.pas:11792
 msgid "Computing waveform for file %s"
@@ -10296,7 +9947,7 @@ msgstr ""
 #. Keep the sequence on this browser window so renderer reloads start fresh.
 #: HTMLWindow.pas:8045 HTMLWindow_OSX.pas:1173
 msgid "Ready to play"
-msgstr ""
+msgstr "Redo att spela"
 
 #. Do not show this message while the application is launching.
 #: HTMLWindow.pas:15986
@@ -10313,14 +9964,10 @@ msgid "Alert"
 msgstr "OBS"
 
 #: HTMLWindow_OSX.pas:845 HTMLWindow_OSX.pas:850
-#, fuzzy
-#| msgid "Player controls"
 msgid "Player options"
-msgstr "Spelarkontroller"
+msgstr "Spelarinställningar"
 
 #: HTMLWindow_OSX.pas:853
-#, fuzzy
-#| msgid "Minimize to MiniPlayer"
 msgid "Minimize to miniplayer"
 msgstr "Minimera till minispelare"
 
@@ -10374,7 +10021,7 @@ msgstr "Bearbetar spellistor"
 
 #: MacNetworkSmbDiscovery.pas:355
 msgid "Refresh after connecting to the network source"
-msgstr ""
+msgstr "Uppdatera när du har anslutit till nätverkskällan"
 
 #: MaskHelper.pas:3275 ResStrings.pas:545
 msgid "Auto Number"
@@ -10453,6 +10100,7 @@ msgstr "Överhoppad#"
 #: MediaManage.pas:3281
 msgid "Some external video metadata files could not be copied with %s."
 msgstr ""
+"Vissa externa metadatafiler för video kunde inte kopieras tillsammans med %s."
 
 #: MediaManage.pas:3328
 msgid "An error occured while moving file %s to %s. Do you want to try again?"
@@ -10508,7 +10156,7 @@ msgstr "Det gick inte att skapa mappen \"%s\""
 
 #: MediaMonkeyApp.pas:8040
 msgid "Remove & rewrite tags & artwork"
-msgstr ""
+msgstr "Ta bort och skriv om taggar och bilder"
 
 #. suppress calling handleUnusedItems with notifyCommonChange, will be called once at the end
 #: MediaMonkeyApp.pas:8443 MediaMonkeyApp.pas:8447
@@ -10645,21 +10293,17 @@ msgstr "Problem vid uppdatering av spellista %s: %s"
 #. Programmer's name for it: SUnbalancedOperation
 #: MMCollections.pas:32
 msgid "Unbalanced call to BeginUpdate/EndUpdate"
-msgstr ""
+msgstr "Unbalanced call to BeginUpdate/EndUpdate"
 
 #. Programmer's name for it: SGenericItemNotFound
 #: MMCollections.pas:33
-#, fuzzy
-#| msgid "not found!"
 msgid "Item not found"
-msgstr "hittades inte!"
+msgstr "Objektet hittades inte"
 
 #. Programmer's name for it: SGenericDuplicateItem
 #: MMCollections.pas:34
-#, fuzzy
-#| msgid "Duplicate Titles"
 msgid "Duplicates not allowed"
-msgstr "Dublett-titlar"
+msgstr "Dubbletter tillåts inte"
 
 #: MP3Manage.pas:449
 msgid "Compatible: CBR   96 kbps - Fair Quality"
@@ -10715,10 +10359,8 @@ msgid "Updating file %d of %d."
 msgstr "Uppdaterar fil %d av %d."
 
 #: MP3Utils.pas:1770
-#, fuzzy
-#| msgid "Updating file %d of %d."
 msgid "Updating file creation date"
-msgstr "Uppdaterar fil %d av %d."
+msgstr "Uppdaterar filens skapandedatum"
 
 #. fail of this isn't a reason for terminating scanning
 #: MP3Utils.pas:1960 MP3Utils.pas:3948 MP3Utils.pas:3971
@@ -10751,6 +10393,8 @@ msgid ""
 "Tag update failed: external video metadata for %s could not be safely "
 "updated."
 msgstr ""
+"Tagguppdatering misslyckades: externa metadata för video för %s kunde inte "
+"uppdateras på ett säkert sätt."
 
 #. wrong file format, no neeed for next attempt
 #: MP3Utils.pas:4945
@@ -10759,22 +10403,16 @@ msgstr "Tagguppdatering misslyckades: %s har fel format."
 
 #. Repeat in case the track is only temporarily locked.
 #: MP3Utils.pas:5053
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Tag removal failed: %s is inaccessible."
-msgstr "Tagguppdatering misslyckades: %s är inte tillgänglig."
+msgstr "Borttagning av taggar misslyckades: %s är inte tillgänglig."
 
 #: MP3Utils.pas:5066
-#, fuzzy
-#| msgid "Tag update failed: %s has wrong format."
 msgid "Tag removal failed: %s has an invalid format."
-msgstr "Tagguppdatering misslyckades: %s har fel format."
+msgstr "Borttagning av taggar misslyckades: %s har ett ogiltigt format."
 
 #: MP3Utils.pas:5114
-#, fuzzy
-#| msgid "Removing %s tags %d of %d (%s)"
 msgid "Removing tags %d of %d (%s)"
-msgstr "Raderar %s taggar %d av %d (%s)"
+msgstr "Tar bort taggar %d av %d (%s)"
 
 #. No need to check
 #: MP3Utils.pas:5198
@@ -10800,10 +10438,8 @@ msgid "trial-expired"
 msgstr "Testperioden har löpt ut"
 
 #: MusicUtils.pas:541 MusicUtils.pas:588
-#, fuzzy
-#| msgid "Calculating signatures..."
 msgid "Calculating hash/fingerprint..."
-msgstr "Beräknar signaturer..."
+msgstr "Beräknar hash/fingeravtryck..."
 
 #: MusicUtils.pas:992 Utils.pas:4610
 msgid "Yesterday"
@@ -11020,10 +10656,8 @@ msgid "It does not seem to be an OPML directory."
 msgstr "Det verkar inte vara en OPML-katalog."
 
 #: PodcastManage.pas:2982
-#, fuzzy
-#| msgid "Unsupported by %s."
 msgid "Unsupported file type"
-msgstr "Stöds inte av %s."
+msgstr "Filtypen stöds inte"
 
 #. eliminate the word
 #. Replace OR operator by ; (it has the same meaning)
@@ -11107,11 +10741,11 @@ msgstr "< (timmar sedan)"
 #. Regular playlist membership is stored directly in PlaylistSongs.
 #: QueryManage.pas:4779
 msgid "is any static playlist"
-msgstr ""
+msgstr "finns i någon statisk spellista"
 
 #: QueryManage.pas:4790
 msgid "is not any static playlist"
-msgstr ""
+msgstr "finns inte i någon statisk spellista"
 
 # #-#-#-#-#  htmladd.po (PACKAGE VERSION)  #-#-#-#-#
 # temporarily added here
@@ -11240,7 +10874,7 @@ msgstr ""
 
 #: RegManage.pas:638
 msgid "Your license is for a different product."
-msgstr ""
+msgstr "Din licens gäller en annan produkt."
 
 #: RegManage.pas:639
 msgid "Activation failed"
@@ -11400,10 +11034,8 @@ msgid "Analyzing volume"
 msgstr "Analyserar ljudstyrka"
 
 #: ResStrings.pas:566
-#, fuzzy
-#| msgid "No Audio CD was found. Please insert a CD."
 msgid "No audio CD was found. Please insert a CD."
-msgstr "Ljud-CD kunde ej hittas. Var vänlig att stoppa i en sådan."
+msgstr "Ingen ljud-CD hittades. Sätt i en CD."
 
 #: ResStrings.pas:568
 msgid "Table of Contents of CD-ROM %s: was not read successfully."
@@ -11557,43 +11189,41 @@ msgstr "MediaMonkeyspelare"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1738
-#, fuzzy
-#| msgid "Reset settings"
 msgid "Cannot reset settings."
-msgstr "Återställ inställningar"
+msgstr "Det går inte att återställa inställningarna."
 
 #: Settings.pas:3482
 msgid ""
 "A backup of this installation was found. Do you want to restore the database "
 "and settings from it?"
 msgstr ""
+"En backup av den här installationen hittades. Vill du återställa databasen "
+"och inställningarna från den?"
 
 #: Settings.pas:3484
-#, fuzzy
-#| msgid ""
-#| "Do you want to use the database and settings from an existing "
-#| "installation of MediaMonkey?"
 msgid "Do you want to restore the database and settings from a backup?"
-msgstr ""
-"Vill du använda databasen och inställningarna från en befintlig installation "
-"av MediaMonkey?"
+msgstr "Vill du återställa databasen och inställningarna från en backup?"
 
 #: Settings.pas:3510
 msgid ""
 "Restore database and settings from %s? This will replace the current "
 "database and settings."
 msgstr ""
+"Vill du återställa databas och inställningar från %s? Den aktuella databasen "
+"och inställningarna ersätts."
 
 #. Programming errors must retain their original exception and stack.
 #: Settings.pas:3553
 msgid "Cannot load settings from %s."
-msgstr ""
+msgstr "Det går inte att läsa in inställningar från %s."
 
 #: Settings.pas:3559
 msgid ""
 "Click Retry to read the file again, or Cancel to restore from a backup or "
 "exit."
 msgstr ""
+"Klicka på Försök igen för att läsa filen igen, eller på Avbryt för att "
+"återställa från en backup eller avsluta."
 
 #: Shutdowner.pas:172
 msgid "Your computer is going to shutdown"
@@ -11704,10 +11334,8 @@ msgid "The %s player is turned off or inaccessible."
 msgstr "%s -spelaren är avstängd eller otillgänglig."
 
 #: UpNp.pas:9703
-#, fuzzy
-#| msgid "Buffering on"
 msgid "Buffering"
-msgstr "Buffring på"
+msgstr "Buffrar"
 
 #: UpNp.pas:9901
 msgid "Multi-zone"
@@ -11739,14 +11367,12 @@ msgid "The link/URL entered does not point to a media server device"
 msgstr "Den angivna länken/webbadressen pekar inte på en mediaserverenhet"
 
 #: UpNp.pas:12124
-#, fuzzy
-#| msgid "Play"
 msgid "AirPlay"
-msgstr "Spela"
+msgstr "AirPlay"
 
 #: UpNp.pas:12124
 msgid "Select one or more AirPlay speakers."
-msgstr ""
+msgstr "Välj en eller flera AirPlay-högtalare."
 
 #: UpNp.pas:13828
 msgid "Playing to %s has failed"
@@ -11863,10 +11489,8 @@ msgstr ""
 "mediabiblioteket och datorn."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:15
-#, fuzzy
-#| msgid "Confirm desired options on removal of files from the 'Playing' list"
 msgid "Confirm removal of currently playing file from the 'Playing' list"
-msgstr "Visa bekräftelsedialog vid borttagning av spår från uppspelningslista"
+msgstr "Bekräfta borttagning av filen som spelas nu från listan \"Spelar\""
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:22
 msgid "Applies the changes made to an existing Hotkey entry"
@@ -11889,19 +11513,13 @@ msgstr ""
 "Sökväg' ge bättre resultat."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:2
-#, fuzzy
-#| msgid ""
-#| "If enabled, will prompt for a password when attempting to exit Party Mode."
 msgid ""
 "If enabled, will prompt for a password when attempting to exit Party mode."
-msgstr ""
-"Frågar efter lösenord när användaren försöker lämna Partyläget för detta val."
+msgstr "Om aktiverad krävs ett lösenord för att avsluta partyläget."
 
 #: dialogs\dlgOptions\pnl_Player.html:50
-#, fuzzy
-#| msgid "Volume"
 msgid "Volume:"
-msgstr "Volym"
+msgstr "Ljudstyrka:"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:21
 msgid "ID3v2 text encoding:"
@@ -11912,10 +11530,8 @@ msgid "ID3v2.3 tags"
 msgstr "ID3v2.3-taggar"
 
 #: controls\barGraph.html:8
-#, fuzzy
-#| msgid "period"
 msgid "Period"
-msgstr "period"
+msgstr "Period"
 
 #: controls\devicesView.html:15
 msgid "Add"
@@ -11961,10 +11577,8 @@ msgid "Confirm All"
 msgstr "Bekräfta alla"
 
 #: dialogs\dlgCollectionOptions.html:21
-#, fuzzy
-#| msgid "Content"
 msgid "Content type"
-msgstr "Innehåll"
+msgstr "Innehållstyp"
 
 #: dialogs\dlgConvertFormat.html:38
 msgid "Rip type"
@@ -11977,10 +11591,8 @@ msgstr ""
 "Definierar hur många nya episoder som laddas ner om nya sådana upptäcks"
 
 #: dialogs\dlgRemoveDuplicates.html:15
-#, fuzzy
-#| msgid "Small"
 msgid "all"
-msgstr "Liten"
+msgstr "alla"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:15
 msgid "Causes the Hotkey to function even when MediaMonkey isn't in focus"
@@ -12004,7 +11616,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:26
 msgid "MediaMonkey will recommend images closest to the chosen size"
-msgstr ""
+msgstr "MediaMonkey föreslår bilder som ligger närmast den valda storleken"
 
 #: dialogs\dlgOptions\pnl_Performance.html:31
 msgid "Lower"
@@ -12038,17 +11650,15 @@ msgstr ""
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:14
 msgid "100px - 1440px"
-msgstr ""
+msgstr "100px - 1440px"
 
 #: controls\windowtitle.html:17
 msgid "Restore window"
 msgstr "Återställ fönster"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:15
-#, fuzzy
-#| msgid "Remove artwork from tags if larger than:"
 msgid "Remove artwork from file folders if larger than:"
-msgstr "Ta bort bilder från taggar om de är större än:"
+msgstr "Ta bort bilder från filmappar om de är större än:"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:29
 msgid "Max. resolution"
@@ -12086,13 +11696,15 @@ msgstr ""
 
 #: dialogs\dlgManageArtwork.html:12
 msgid "Remove external images if a tagged image exists"
-msgstr ""
+msgstr "Ta bort externa bilder om det finns en taggad bild"
 
 #: dialogs\dlgPadNumbersWithZeros.html:9
 msgid ""
 "Pad number fields (Track #, Disc #) with leading zeros to make all numbers "
 "the same length."
 msgstr ""
+"Fyll ut nummerfält (Spår #, Skiva #) med inledande nollor så att alla nummer "
+"blir lika långa."
 
 #: dialogs\dlgSleep.html:28
 msgid "Action at end:"
@@ -12119,10 +11731,8 @@ msgid "Only for files with changed timestamp or size"
 msgstr "Endast för filer med ändrad datumstämpel eller storlek"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:18
-#, fuzzy
-#| msgid "This locks the current configuration of Party Mode."
 msgid "This locks the current configuration of Party mode."
-msgstr "Detta låser de nuvarande inställningarna för Partyläget."
+msgstr "Låser partylägets aktuella konfiguration."
 
 #: dialogs\dlgOptions\pnl_Performance.html:18
 msgid "Volume analysis"
@@ -12130,10 +11740,8 @@ msgstr "Volymanalys"
 
 # string till 5.0.2 version only
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
-#, fuzzy
-#| msgid "Disable crossfading"
 msgid "Smart crossfading"
-msgstr "Inaktivera tonande spårövergångar"
+msgstr "Smart tonande spårövergång"
 
 #: dialogs\dlgOptions\pnl_Search.html:10
 msgid "Show results only after pressing ENTER"
@@ -12172,10 +11780,8 @@ msgid "1 week"
 msgstr "1 vecka"
 
 #: dialogs\dlgRemoveDuplicates.html:43
-#, fuzzy
-#| msgid "Format on the target"
 msgid "Formats, in this order:"
-msgstr "Format på målenhet"
+msgstr "Format, i denna ordning:"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:9
 msgid "Confirm desired options on removal of files from Playlist"
@@ -12186,12 +11792,6 @@ msgid "Check for updates (when connected)"
 msgstr "Sök efter nya versioner (när ansluten)"
 
 #: dialogs\dlgOptions\pnl_Library.html:76
-#, fuzzy
-#| msgid ""
-#| "This creates a digital signature, for the audio content of each track "
-#| "(tags are ignored), so that each track can be uniquely identified. If any "
-#| "two tracks are duplicates (i.e. they have matching signatures) they will "
-#| "appear in the Files to Edit - Duplicate Content view."
 msgid ""
 "This creates a digital signature (hash) of the audio stream of each track "
 "during scanning, and an audio fingerprint as each track is played, to "
@@ -12199,10 +11799,10 @@ msgid ""
 "fingerprints, they'll appear in the Duplicate manager and in the Files to "
 "Edit - Duplicate Content view."
 msgstr ""
-"Detta skapar en digital signatur för ljudinnehållet i varje spår (taggar "
-"ignoreras), så att varje spår kan identifieras unikt. Om två spår är "
-"dubbletter (dvs. de har matchande signaturer) kommer de att visas i vyn "
-"Filer att redigera - Duplicera innehåll."
+"Skapar en digital signatur (hash) av varje spårs ljudström vid skanning, och "
+"ett ljudfingeravtryck när spåret spelas, för att identifiera spår entydigt. "
+"Om två spår har matchande hashar/fingeravtryck visas de i Hantera dubbletter "
+"och i vyn Filer att Redigera - Dublettinnehåll."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:51
 msgid ""
@@ -12217,10 +11817,8 @@ msgid "Enable speed adjustment"
 msgstr "Aktivera hastighetsjustering"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15
-#, fuzzy
-#| msgid "Show 'Playing' list"
 msgid "Show lyrics later"
-msgstr "Visa uppspelningslista"
+msgstr "Visa sångtext senare"
 
 #: dialogs\dlgWizard\pnlRegistration.html:8
 msgid ""
@@ -12235,10 +11833,8 @@ msgid "Customize case for these phrases mid-string"
 msgstr "Anpassa skiftläge för dessa fraser mitt i strängen"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:13
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Small window resolution"
-msgstr "Max upplösning"
+msgstr "Upplösning i litet fönster"
 
 #: controls\windowtitle.html:16
 msgid "Maximize window"
@@ -12278,7 +11874,7 @@ msgstr "Sortering"
 
 #: dialogs\dlgEditView.html:71
 msgid "Applies to Browser and Grid views throughout the application"
-msgstr ""
+msgstr "Gäller läsar- och rutnätsvyer i hela programmet"
 
 #: dialogs\dlgMaintainLibrary.html:18
 msgid "Retain backups:"
@@ -12286,7 +11882,7 @@ msgstr "Behåll säkerhetskopior:"
 
 #: dialogs\dlgManageArtwork.html:10
 msgid "Make album artwork consistent with the first track that has artwork"
-msgstr ""
+msgstr "Gör albumbilderna enhetliga med det första spåret som har en bild"
 
 #: dialogs\dlgMP3Settings.html:18
 msgid "Use manual settings"
@@ -12352,8 +11948,6 @@ msgid "Level ripped tracks:"
 msgstr "Utjämna ljudstyrka på avkopierade/rippade spår:"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:247
-#, fuzzy
-#| msgid "Fingerprinting"
 msgid "Fingerprint"
 msgstr "Fingeravtryck"
 
@@ -12394,10 +11988,8 @@ msgid "Trim long paths/filenames"
 msgstr "Trimma långa sökvägar/filnamn"
 
 #: dialogs\dlgMaintainLibrary.html:44
-#, fuzzy
-#| msgid "Manage views"
 msgid "Manage"
-msgstr "Hantera vyer"
+msgstr "Hantera"
 
 #: dialogs\dlgMovedFiles.html:9
 msgid "Update the Library with the new location for the following files:"
@@ -12409,7 +12001,7 @@ msgstr "Info/köp"
 
 #: dialogs\dlgRemoveDuplicates.html:49
 msgid "Locations, in this order:"
-msgstr ""
+msgstr "Platser, i denna ordning:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:11
 msgid ""
@@ -12453,10 +12045,8 @@ msgstr "Från andra applikationer..."
 
 # f_video plugin
 #: dialogs\dlgOptions\pnl_Player.html:44
-#, fuzzy
-#| msgid "Output audio device"
 msgid "Output device:"
-msgstr "Ljudutgång"
+msgstr "Utgångsenhet:"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18
 msgid "Notify last.fm about playing tracks"
@@ -12499,8 +12089,6 @@ msgid "Only if rating is less than"
 msgstr "Endast om betyg är lägre än"
 
 #: dialogs\dlgSelectLocations.html:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset to defaults"
 msgstr "Återställ till standard"
 
@@ -12510,6 +12098,9 @@ msgid ""
 "Playing, and Search results (though sort order is ignored for Playing and "
 "playlists, and the Playing panel's settings are separate)."
 msgstr ""
+"Delar dessa vyinställningar mellan alla samlingar samt Mappar, Spellistor, "
+"Spelar och Sökresultat (sorteringsordningen ignoreras dock för Spelar och "
+"spellistor, och panelen Spelar har egna inställningar)."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:12
 msgid ""
@@ -12530,15 +12121,12 @@ msgid "Download podcasts to:"
 msgstr "Ladda ner podcasts till:"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:12
-#, fuzzy
-#| msgid ""
-#| "Drag available elements to a panel to be displayed, or to re-order them."
 msgid ""
 "Drag elements to the area of the UI where they should display, or to re-"
 "order them."
 msgstr ""
-"Dra tillgängliga element till en panel som ska visas, eller för att ordna om "
-"dem."
+"Dra element till den del av gränssnittet där de ska visas, eller för att "
+"ändra deras ordning."
 
 #: dialogs\dlgOptions\pnl_Performance.html:26
 msgid ""
@@ -12561,19 +12149,14 @@ msgstr ""
 "typen."
 
 #: dialogs\dlgOptions\pnl_Player.html:32
-#, fuzzy
-#| msgid ""
-#| "This determines what files are played when the 'Play now' command is run "
-#| "for a single file. Party Mode and Playback rule settings can override "
-#| "this default."
 msgid ""
 "This determines what files are played when the 'Play now' command is run for "
 "a single file. Party mode and Playback rule settings can override this "
 "default."
 msgstr ""
 "Detta bestämmer vilka filer som spelas upp när kommandot \"Spela nu\" körs "
-"för en enda fil. Inställningar för partyläge och uppspelningsregel kan "
-"åsidosätta denna standard."
+"för en enstaka fil. Inställningar för partyläge och uppspelningsregler kan "
+"åsidosätta detta standardval."
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:11
 msgid "ID3v1 tags"
@@ -12600,10 +12183,8 @@ msgid "My Library"
 msgstr "Mitt bibliotek"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:34
-#, fuzzy
-#| msgid "Encoding quality"
 msgid "JPEG quality"
-msgstr "Kodningskvalitet"
+msgstr "JPEG-kvalitet"
 
 #: dialogs\dlgAutoorganize.html:27
 msgid "Resulting directories and filenames:"
@@ -12697,10 +12278,8 @@ msgid "(Unknown)"
 msgstr "(Okänd)"
 
 #: maincontent.html:42
-#, fuzzy
-#| msgid "Top panel"
 msgid "Top bar"
-msgstr "Toppanel"
+msgstr "Övre fält"
 
 #: controls\artistAlbums.html:34
 msgid "EPs"
@@ -12749,16 +12328,12 @@ msgid "Verifies ripped tracks against the AccurateRip.com database"
 msgstr "Verifierar avkopierade/rippade spår mot AccurateRip.com-databasen"
 
 #: dialogs\dlgMaintainLibrary.html:22
-#, fuzzy
-#| msgid "Include addons"
 msgid "Include"
-msgstr "Inkludera tillägg"
+msgstr "Inkludera"
 
 #: dialogs\dlgManageArtwork.html:22
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Position 'Cover (front)' first"
-msgstr "Omslag (framsida)"
+msgstr "Placera \"Omslag (framsida)\" först"
 
 #: dialogs\dlgMP3Settings.html:50
 msgid "Use advanced settings"
@@ -12821,10 +12396,8 @@ msgid "DLNA Settings"
 msgstr "DLNA-inställningar"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:102
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Part of a compilation"
-msgstr "Tillåt urval"
+msgstr "Del av ett samlingsalbum"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:32
 msgid "Scrobble content that"
@@ -12860,6 +12433,8 @@ msgstr "Beskriver alla andra kataloger som ska skannas för media."
 #: controls\deviceConfig\options\pnl_Tagging.html:33
 msgid "Sets the JPEG quality used when an image must be encoded or resized."
 msgstr ""
+"Anger JPEG-kvaliteten som används när en bild måste kodas eller "
+"storleksändras."
 
 #: dialogs\dlgAutotagFromFilename.html:26
 msgid "Update empty fields only"
@@ -12870,10 +12445,8 @@ msgid "Encode tracks with volume leveled"
 msgstr "Koda spåren med ljudstyrkejustering"
 
 #: dialogs\dlgManageArtwork.html:24
-#, fuzzy
-#| msgid "Destination"
 msgid "Position"
-msgstr "Destination"
+msgstr "Placera"
 
 #: dialogs\dlgPodcastSubscription.html:44
 msgid "Login"
@@ -12892,10 +12465,8 @@ msgid "Update & Previous song (Alt-Left)"
 msgstr "Uppdatera & Föregående spår (Alt+vänsterpil)"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:65
-#, fuzzy
-#| msgid "Each Node in each Collection"
 msgid "each node type in each Collection"
-msgstr "Varje nod i varje samling"
+msgstr "varje nodtyp i varje samling"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:3
 msgid "Confirm desired options on copy of Library folders"
@@ -12928,10 +12499,8 @@ msgstr ""
 "Spela videor via systemets standardvideospelare istället för i MediaMonkey"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:110
-#, fuzzy
-#| msgid "Image search"
 msgid "Image order"
-msgstr "Bildsökning"
+msgstr "Bildordning"
 
 #: dialogs\dlgWizard\pnlRegistration.html:6
 msgid ""
@@ -12950,7 +12519,7 @@ msgstr ""
 #: controls\deviceConfig\options\pnl_Playlists.html:28
 msgid ""
 "This determines the text encoding used when MediaMonkey saves playlists."
-msgstr ""
+msgstr "Anger vilken textkodning MediaMonkey använder när spellistor sparas."
 
 #: dialogs\dlgAddonInstall.html:48
 msgid "I accept the terms in the license agreement"
@@ -13009,7 +12578,7 @@ msgstr "Sparar ändringen utan bekräftelse."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefer synced lyrics"
-msgstr ""
+msgstr "Föredra synkroniserade sångtexter"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:16
 msgid "Fade out"
@@ -13024,6 +12593,8 @@ msgid ""
 "Limits the longer edge of converted images. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Begränsar den längre sidan av konverterade bilder. Lämna tomt för att "
+"behålla originalstorleken."
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:10
 msgid "Logout"
@@ -13034,6 +12605,8 @@ msgid ""
 "Set internal render resolutions. Higher values improve detail, but increase "
 "CPU usage significantly. "
 msgstr ""
+"Ställ in interna renderingsupplösningar. Högre värden ger mer detaljer men "
+"ökar processoranvändningen avsevärt. "
 
 #: controls\artistAlbums.html:28
 msgid "Albums - soundtrack"
@@ -13045,13 +12618,15 @@ msgstr "Singlar"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:34
 msgid "UTF-16"
-msgstr ""
+msgstr "UTF-16"
 
 #: dialogs\dlgAddArtwork.html:54
 msgid ""
 "Limits the longer edge of the saved image. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Begränsar den längre sidan av den sparade bilden. Lämna tomt för att behålla "
+"originalstorleken."
 
 #: dialogs\dlgAddonInstall.html:34
 msgid "Product type"
@@ -13067,13 +12642,11 @@ msgstr "Verifiera avlästa/rippade spår"
 
 #: dialogs\dlgConvertFormat.html:50
 msgid "Rip as single file (CUE)"
-msgstr ""
+msgstr "Rippa som en enda fil (CUE)"
 
 #: dialogs\dlgMaintainLibrary.html:63
-#, fuzzy
-#| msgid "Running"
 msgid "Run"
-msgstr "Körs"
+msgstr "Kör"
 
 #: dialogs\dlgMovedFiles.html:17
 msgid "Unlocatable files"
@@ -13119,10 +12692,8 @@ msgstr ""
 "indexera filer som har ändrad storlek eller datumstämpel."
 
 #: dialogs\dlgOptions\pnl_Library.html:52
-#, fuzzy
-#| msgid "Ignore files smaller than"
 msgid "Ignore hidden files and folders"
-msgstr "Ignorera filer mindre än"
+msgstr "Ignorera dolda filer och mappar"
 
 #: dialogs\dlgOptions\pnl_Library.html:70
 msgid "Update file info from tags when rescanning files"
@@ -13160,7 +12731,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:11
 msgid "Open VST editors in use when playback starts"
-msgstr ""
+msgstr "Öppna VST-redigerare som används när uppspelningen startar"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:153
 msgid "Start time"
@@ -13179,16 +12750,12 @@ msgstr ""
 "minuter åt gången)."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:27
-#, fuzzy
-#| msgid "Displayed"
 msgid "Display fps"
-msgstr "Visad"
+msgstr "Visa fps"
 
 #: controls\barGraph.html:10
-#, fuzzy
-#| msgid "All files"
 msgid "All time"
-msgstr "Alla filer"
+msgstr "Alla tider"
 
 #: controls\devicesView.html:18
 msgid "No storage configured."
@@ -13227,20 +12794,16 @@ msgid "On the fly audio burning"
 msgstr "'On-the-fly'-bränning"
 
 #: dialogs\dlgManageArtwork.html:26
-#, fuzzy
-#| msgid "Save image"
 msgid "tagged images"
-msgstr "Spara bild"
+msgstr "taggade bilder"
 
 #: dialogs\dlgMP3Settings.html:70
 msgid "Bitrate (min)"
 msgstr "Bithastighet (min)"
 
 #: dialogs\dlgRemoveDuplicates.html:14
-#, fuzzy
-#| msgid "Any"
 msgid "any"
-msgstr "Vilken som helst"
+msgstr "något"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:12
 msgid "Ignore prefixes:"
@@ -13341,20 +12904,16 @@ msgid "Create playlists of tracks newly added to the library"
 msgstr "Skapa spellistor för spår nyligen tillagda i biblioteket"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "course title"
 msgid "Secondary title"
-msgstr "kurstitel"
+msgstr "Sekundär titel"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:145
 msgid "Producer(s)"
 msgstr "Producent(er)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Add new"
 msgid "Add time"
-msgstr "Lägg till ny"
+msgstr "Lägg till tid"
 
 #: controls\autoConvertConfig.html:9
 msgid "Target volume level"
@@ -13396,10 +12955,8 @@ msgid "Install addon from file"
 msgstr "Installera tillägg från fil"
 
 #: dialogs\dlgManageArtwork.html:27
-#, fuzzy
-#| msgid "Generated image"
 msgid "external images"
-msgstr "Genererad bild"
+msgstr "externa bilder"
 
 #: dialogs\dlgMP3Settings.html:95
 msgid "Strict ISO compliance"
@@ -13438,10 +12995,8 @@ msgstr ""
 "dem till spår som läggs till i Mediabiblioteket."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:27
-#, fuzzy
-#| msgid "Artwork"
 msgid "Artwork size"
-msgstr "Bild"
+msgstr "Bildstorlek"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:126
 msgid ""
@@ -13471,10 +13026,8 @@ msgid "Search the following fields via the Search bar:"
 msgstr "Sök i följande fält via sökfältet:"
 
 #: dialogs\dlgOptions\pnl_Search.html:26
-#, fuzzy
-#| msgid "Always show tray icon"
 msgid "Always show search bar"
-msgstr "Visa alltid ikon i aktivitetsfältet"
+msgstr "Visa alltid sökfältet"
 
 #: dialogs\dlgTrackProperties\tabArtwork.html:8
 msgid "Apply to all selected"
@@ -13508,6 +13061,10 @@ msgid ""
 "Column filter, etc.), along with which columns to display and the associated "
 "sort order."
 msgstr ""
+"Med vyer väljer du hur olika typer av innehåll ska visas: som en lista, "
+"grupperat efter album, som rutnät osv. Vyerna avgör också vilka element som "
+"ingår (t.ex. metadata från Wikipedia, Relaterade artister, ett kolumnfilter "
+"osv.), samt vilka kolumner som visas och deras sorteringsordning."
 
 #: dialogs\dlgMovedFiles.html:24
 msgid "Update selected files in the database"
@@ -13524,10 +13081,8 @@ msgstr ""
 "korrekt. "
 
 #: dialogs\dlgRemoveDuplicates.html:12
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Find duplicates if"
-msgstr "Radera dubletter"
+msgstr "Hitta dubbletter om"
 
 #: dialogs\dlgSleep.html:17
 msgid "Start fading in"
@@ -13632,18 +13187,16 @@ msgstr ""
 "ljudkvaliteten; vissa (äldre) CD-läsare kan få problem."
 
 #: dialogs\dlgManageArtwork.html:29
-#, fuzzy
-#| msgid "highest"
 msgid "higher"
-msgstr "högsta"
+msgstr "högre upp"
 
 #: dialogs\dlgManageArtwork.html:11
 msgid "Remove external images if inaccessible"
-msgstr ""
+msgstr "Ta bort externa bilder som inte är tillgängliga"
 
 #: dialogs\dlgManageArtwork.html:33
 msgid "Convert images to the preferred format"
-msgstr ""
+msgstr "Konvertera bilder till önskat format"
 
 #: dialogs\dlgSleep.html:24
 msgid "% of current volume"
@@ -13737,10 +13290,8 @@ msgid "Show confirmation dialog"
 msgstr "Visa bekräftelsedialogruta"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:29
-#, fuzzy
-#| msgid "No playlist found"
 msgid "M3U playlist encoding"
-msgstr "Ingen spellista funnen"
+msgstr "Kodning för M3U-spellistor"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:40
 msgid "Force files to resync whenever the source file has changed (slower)"
@@ -13769,10 +13320,8 @@ msgid "Only if they have been listened to"
 msgstr "Endast om de har lyssnats på"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:32
-#, fuzzy
-#| msgid "Content to display"
 msgid "Date display"
-msgstr "Innehåll att visa"
+msgstr "Datumvisning"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:18
 msgid "Confirm rename operations that exceed 64 character CD limit"
@@ -13806,7 +13355,7 @@ msgstr "Analysera endast filer med okänd ljudstyrka"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
 msgid "Rescan"
-msgstr ""
+msgstr "Skanna om"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:173
 msgid "Play counter"
@@ -13817,10 +13366,8 @@ msgid "Scan the following locations for media: "
 msgstr "Skanna följande platser för media: "
 
 #: controls\curveGraph.html:18
-#, fuzzy
-#| msgid "Active layout"
 msgid "active days"
-msgstr "Aktiv layout"
+msgstr "aktiva dagarna"
 
 #: controls\deviceConfig.html:8
 msgid "Sync now"
@@ -13828,7 +13375,7 @@ msgstr "Synkronisera nu"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:31
 msgid "ASCII"
-msgstr ""
+msgstr "ASCII"
 
 #: controls\serverConfig\content.html:4
 msgid "(global settings)"
@@ -13841,16 +13388,15 @@ msgstr "Skrobbla till last.fm om skrobbling är aktiverat"
 #: dialogs\dlgAddArtwork.html:59
 msgid "Sets the JPEG quality used when the image must be encoded or resized."
 msgstr ""
+"Anger JPEG-kvaliteten som används när bilden måste kodas eller skalas om."
 
 #: dialogs\dlgConvertFormat.html:42
 msgid "Secure read (takes extra time)"
 msgstr "Säker läsning (tar extra tid)"
 
 #: dialogs\dlgManageArtistImages.html:22
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save online images to the artist folder"
-msgstr "Spara bild till filmapp"
+msgstr "Spara onlinebilder i artistmappen"
 
 #: dialogs\dlgMovedFiles.html:16
 msgid "Unmoved files"
@@ -13934,10 +13480,8 @@ msgid "Broadcasts"
 msgstr "Sändningar"
 
 #: controls\clockGraph.html:52
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last day"
-msgstr "Senast spelad"
+msgstr "Senaste dygnet"
 
 #: controls\windowtitle.html:15
 msgid "Minimize window"
@@ -13982,17 +13526,13 @@ msgstr "Ange licensregistreringsinformation för att låsa upp Gold-funktioner:"
 
 #: dialogs\dlgRemoveDuplicates.html:20
 msgid "Audio content (identical hash or fingerprint)"
-msgstr ""
+msgstr "Ljudinnehåll (identisk hash eller identiskt fingeravtryck)"
 
 #: dialogs\dlgRemoveDuplicates.html:33
-#, fuzzy
-#| msgid "is not accessible"
 msgid "Files that are accessible"
-msgstr "är ej tillgänglig"
+msgstr "Filer som är tillgängliga"
 
 #: dialogs\dlgSupportedFormat.html:27
-#, fuzzy
-#| msgid "Audio format"
 msgid "Audio formats"
 msgstr "Ljudformat"
 
@@ -14009,14 +13549,12 @@ msgid "Show scan results dialog"
 msgstr "Visa dialogruta för skanningsresultat"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:14
-#, fuzzy
-#| msgid "Reading metadata"
 msgid "Save metadata"
-msgstr "Läser metadata"
+msgstr "Spara metadata"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefers synced (timed) lyrics during lookup."
-msgstr ""
+msgstr "Föredrar synkroniserade (tidsatta) sångtexter vid uppslag."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:130
 msgid "Replace existing information if confidence > "
@@ -14055,6 +13593,8 @@ msgid ""
 "Set the current line start and shift all following timestamps by the same "
 "amount (Alt+Shift+F8)"
 msgstr ""
+"Ställ in starttid för aktuell rad och flytta alla efterföljande tidsstämplar "
+"lika mycket (Alt+Shift+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48
 msgid "subdirectory for each playlist type"
@@ -14073,13 +13613,6 @@ msgstr ""
 "genrer synkroniseras som en enda sträng (t.ex. \"Rock;Pop;Akustisk\")"
 
 #: dialogs\dlgAutotag.html:10
-#, fuzzy
-#| msgid ""
-#| "Auto-tag looks up track metadata (e.g. Artist, Genre, Album) based on the "
-#| "Title and track length, and Album metadata (e.g. Album Artist, Date) "
-#| "based on the Album. If the Title is missing it's looked up via an audio "
-#| "fingerprint. Change the recommendations if needed, and select which "
-#| "tracks to tag."
 msgid ""
 "Auto-tag looks up track metadata (e.g. Artist, Genre, Album, Series) based "
 "on the Title and track length, and Album metadata (e.g. Album Artist, Date) "
@@ -14087,17 +13620,14 @@ msgid ""
 "fingerprint. Change the recommendations if needed, and select which tracks "
 "to update."
 msgstr ""
-"Automatisk taggning söker upp spårmetadata (t.ex. artist, genre, album) "
-"baserat på titel och spårlängd, och albummetadata (t.ex. albumartist, datum) "
-"baserat på albumet. Om titeln saknas, så slås den upp via ett "
-"ljudfingeravtryck. Ändra rekommendationerna vid behov och välj vilka spår "
-"som ska taggas."
+"Auto-tagga slår upp metadata för spår (t.ex. artist, genre, album, serie) "
+"utifrån titel och spårlängd, och albummetadata (t.ex. albumartist, datum) "
+"utifrån albumet. Om titeln saknas slås den upp via ett ljudfingeravtryck. "
+"Ändra förslagen vid behov och välj vilka spår som ska uppdateras."
 
 #: dialogs\dlgErrorLog.html:13
-#, fuzzy
-#| msgid "Skip counter"
 msgid "Stop countdown"
-msgstr "Hoppa över räknare"
+msgstr "Stoppa nedräkningen"
 
 #: dialogs\dlgMaintainLibrary.html:46
 msgid "Maintenance"
@@ -14128,6 +13658,8 @@ msgid ""
 "Shares these View settings across all Collections. Special nodes such as "
 "Folders and Playing have separate settings."
 msgstr ""
+"Delar dessa vyinställningar mellan alla samlingar. Specialnoder som Mappar "
+"och Spelar har egna inställningar."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:2
 msgid ""
@@ -14215,7 +13747,7 @@ msgstr "Videopoddsändningar"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:32
 msgid "UTF-8 with BOM"
-msgstr ""
+msgstr "UTF-8 med BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:21
 msgid "Convert artwork to"
@@ -14247,6 +13779,9 @@ msgid ""
 "nodes per Collection, except that custom view settings apply globally and "
 "special nodes such as Folders and Playing have separate settings."
 msgstr ""
+"Delar vyinställningar (kolumner, fält bredvid bilden, sortering) mellan alla "
+"noder inom varje samling, förutom att anpassade vyinställningar gäller "
+"globalt och att specialnoder som Mappar och Spelar har egna inställningar."
 
 #: dialogs\dlgOptions\pnl_AutoDJ.html:7
 msgid "Automatically maintain at least"
@@ -14282,10 +13817,8 @@ msgid "Idle"
 msgstr "Vänteläge"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
-#, fuzzy
-#| msgid "Set as sync target"
 msgid "Set line start"
-msgstr "Ställ in som synkroniseringsmål"
+msgstr "Ställ in radstart"
 
 #: dialogs\dlgWizard\pnlRegistration.html:11
 msgid "use custom Collections for sub-libraries"
@@ -14332,26 +13865,20 @@ msgid "View type"
 msgstr "Visa typ"
 
 #: dialogs\dlgManageArtwork.html:18
-#, fuzzy
-#| msgid "Select image files"
 msgid "Move tagged images to files"
-msgstr "Välj bildfiler"
+msgstr "Flytta taggade bilder till filer"
 
 #: dialogs\dlgRemoveDuplicates.html:37
-#, fuzzy
-#| msgid "0 - Highest quality, very slow"
 msgid "Higher quality, in this order:"
-msgstr "0 - Högsta kvalitet, mycket långsam"
+msgstr "Högre kvalitet, i denna ordning:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:35
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Display format"
-msgstr "Spellistformat"
+msgstr "Visningsformat"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:57
 msgid "Column, field, and sort configuration scope"
-msgstr ""
+msgstr "Omfattning för kolumn-, fält- och sorteringsinställningar"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:9
 msgid "Choose the action for which a Hotkey should be created"
@@ -14387,10 +13914,8 @@ msgstr ""
 "Ställer in storleken på mellanrummet eller överlappningen mellan spåren"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
-#, fuzzy
-#| msgid "Crossfades during seek operation"
 msgid "Crossfade during manual skips"
-msgstr "Tonande spårövergångar vid sökning"
+msgstr "Tonande spårövergång vid manuella spårbyten"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:7
 msgid "Level playback / sync volume:"
@@ -14422,20 +13947,16 @@ msgstr ""
 "försöker ansluta."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23
-#, fuzzy
-#| msgid "Audio streams"
 msgid "Audio sensitivity"
-msgstr "Ljudströmmar"
+msgstr "Ljudkänslighet"
 
 #: controls\barGraph.html:12
-#, fuzzy
-#| msgid "1 month"
 msgid "Last month"
-msgstr "1 månad"
+msgstr "Senaste månaden"
 
 #: controls\curveGraph.html:11
 msgid "Last"
-msgstr ""
+msgstr "Senaste"
 
 #: controls\deviceConfig\options\pnl_FileLocations.html:80
 msgid ""
@@ -14475,6 +13996,9 @@ msgid ""
 "MM, MMM, or MMMM for month, and yy or yyyy for year. This does not change "
 "the values stored in files."
 msgstr ""
+"Styr hur Datum och Ursprungsdatum visas. Använd d eller dd för dag, M, MM, "
+"MMM eller MMMM för månad och yy eller yyyy för år. Värdena som lagras i "
+"filerna ändras inte."
 
 #: dialogs\dlgOptions\pnl_InputPlugins.html:10
 msgid "Download more input plug-ins..."
@@ -14522,11 +14046,11 @@ msgstr "Bokmärke"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
 msgid "Set line start and shift the rest"
-msgstr ""
+msgstr "Ange radens start och flytta resten"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:24
 msgid "0.5x - 4x"
-msgstr ""
+msgstr "0,5x - 4x"
 
 #: controls\deviceConfig\syncToDevice.html:18
 msgid ""
@@ -14564,6 +14088,8 @@ msgid ""
 "Replaces artwork on the selected tracks in each album using the first track "
 "with artwork, in disc and track order."
 msgstr ""
+"Ersätter bilderna på de valda spåren i varje album med bilderna från det "
+"första spåret som har bilder, i skiv- och spårordning."
 
 #: dialogs\videoConvSettings.html:102
 msgid "Preserve aspect ratio"
@@ -14594,10 +14120,8 @@ msgid "Also checks for addon updates."
 msgstr "Sök också efter tilläggsuppdateringar."
 
 #: dialogs\dlgOptions\pnl_General.html:25
-#, fuzzy
-#| msgid "OS integration"
 msgid "YouTube integration"
-msgstr "OS-integration"
+msgstr "YouTube-integration"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:83
 msgid "Auto-tagging"
@@ -14627,7 +14151,7 @@ msgstr "Dirigent(er)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:14
 msgid "Show lyrics earlier"
-msgstr ""
+msgstr "Visa sångtexten tidigare"
 
 #: dialogs\dlgWizard\pnlRegistration.html:3
 msgid ""
@@ -14638,10 +14162,8 @@ msgstr ""
 "MediaMonkey Gold:"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:18
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Large window resolution"
-msgstr "Max upplösning"
+msgstr "Upplösning för stort fönster"
 
 #: controls\windowtitle.html:18
 msgid "Close window"
@@ -14687,7 +14209,7 @@ msgstr "Ny version"
 
 #: dialogs\dlgPadNumbersWithZeros.html:17
 msgid "Number of digits"
-msgstr ""
+msgstr "Antal siffror"
 
 #: dialogs\dlgPodcastSubscription.html:66
 msgid "Defines which episodes are to be deleted"
@@ -14711,6 +14233,9 @@ msgid ""
 "similar nodes per Collection. Exception: Each Custom view has separate "
 "settings that apply globally."
 msgstr ""
+"Delar vyinställningar (kolumner, fält bredvid bilder, sortering) endast "
+"mellan likadana noder inom varje samling. Undantag: varje anpassad vy har "
+"egna inställningar som gäller globalt."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:3
 msgid "Organize files according to the following rules"
@@ -14736,7 +14261,7 @@ msgstr "Källor"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:24
 msgid "Preferences"
-msgstr ""
+msgstr "Inställningar"
 
 #: dialogs\dlgOptions\pnl_OSIntegration.html:15
 msgid "Determines which actions are presented when a disk is inserted"
@@ -14753,6 +14278,7 @@ msgstr "Genomskinlighet"
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:114
 msgid "When both ordering rules are enabled, 'Cover (front)' takes priority."
 msgstr ""
+"När båda ordningsreglerna är aktiverade har \"Omslag (framsida)\" företräde."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:65
 msgid ""
@@ -14771,10 +14297,8 @@ msgid "When analyzing Track volume, also analyze Album volume"
 msgstr "Analysera albumljudstyrka också när spårljudstyrka analyseras"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:258
-#, fuzzy
-#| msgid "Audio channels"
 msgid "Audio hash"
-msgstr "Ljudkanaler"
+msgstr "Ljudhash"
 
 #: samples\genreTextLayour.html:3
 msgid "Alternative Rock"
@@ -14809,7 +14333,7 @@ msgstr "Standardläsning"
 
 #: dialogs\dlgManageViews.html:11
 msgid "Choose a View to apply to the current node"
-msgstr ""
+msgstr "Välj en vy att tillämpa på aktuell nod"
 
 #: dialogs\dlgPodcastSubscription.html:96
 msgid ""
@@ -14821,7 +14345,7 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:65
 msgid "Copy missing metadata from deleted tracks"
-msgstr ""
+msgstr "Kopiera saknad metadata från raderade spår"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:15
 msgid "when sorting by"
@@ -14829,7 +14353,7 @@ msgstr "vid sortering efter"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:59
 msgid "Share column, field, and sort settings for each view across"
-msgstr ""
+msgstr "Dela kolumn-, fält- och sorteringsinställningar för varje vy inom"
 
 #: dialogs\dlgOptions\pnl_Download.html:21
 msgid "Every week"
@@ -14855,13 +14379,11 @@ msgstr "Popup-display"
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:51
 msgid ""
 "This determines the text encoding used when MediaMonkey saves .m3u files."
-msgstr ""
+msgstr "Anger vilken textkodning MediaMonkey använder när .m3u-filer sparas."
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Start time"
 msgid "Subtract time"
-msgstr "Starttid"
+msgstr "Dra av tid"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:25
 msgid "Choose which files to update"
@@ -14880,7 +14402,7 @@ msgstr ""
 
 #: controls\deviceConfig\options\pnl_Playlists.html:33
 msgid "UTF-8 without BOM"
-msgstr ""
+msgstr "UTF-8 utan BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:10
 msgid "Remove artwork from tags if larger than:"
@@ -15069,10 +14591,8 @@ msgid "Use presets"
 msgstr "Använd förinställningar"
 
 #: dialogs\dlgRemoveDuplicates.html:17
-#, fuzzy
-#| msgid "Use %s for the next match"
 msgid "of these match:"
-msgstr "Använd %s för nästa matchning"
+msgstr "av dessa överensstämmer:"
 
 #: dialogs\videoConvSettings.html:49
 msgid "large"
@@ -15103,24 +14623,20 @@ msgid "Looks up artwork if it's missing"
 msgstr "Slår upp bild om den saknas"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Sync artwork to file folders"
 msgid "Save synced lyrics to the file's folder"
-msgstr "Synkronisera bilder till filmappar"
+msgstr "Spara synkroniserade sångtexter i filens mapp"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
 msgid "Applies crossfading rules also when manually skipping tracks"
-msgstr ""
+msgstr "Tillämpar reglerna för tonande spårövergång även vid manuella spårbyten"
 
 #: dialogs\dlgOptions\pnl_Streaming.html:25
 msgid "Cache remote content when streaming:"
 msgstr "Cachelagra fjärrinnehåll vid strömning:"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
-#, fuzzy
-#| msgid "Image location"
 msgid "Scan locations"
-msgstr "Bildsökväg"
+msgstr "Skanna platser"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:182
 msgid "Skip counter"
@@ -15140,11 +14656,13 @@ msgstr "Mata ut media efter bränningsprocessen"
 
 #: dialogs\dlgManageArtwork.html:17
 msgid "Move external images to tags"
-msgstr ""
+msgstr "Flytta externa bilder till taggar"
 
 #: dialogs\dlgRemoveDuplicates.html:30
 msgid "Recommend which copy to keep, preferring (in priority order):"
 msgstr ""
+"Föreslå vilken kopia som ska behållas, med företräde för (i "
+"prioritetsordning):"
 
 #: dialogs\dlgSupportedFormat.html:67
 msgid "Video format"
@@ -15152,26 +14670,20 @@ msgstr "Videoformat"
 
 #: dialogs\dlgUpdateTags.html:11
 msgid "Remove existing tags and embedded artwork before updating"
-msgstr ""
+msgstr "Ta bort befintliga taggar och inbäddade bilder före uppdatering"
 
 #: dialogs\videoConvSettings.html:97
 msgid "Fit size exactly"
 msgstr "Passa storlek exakt"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:14
-#, fuzzy
-#| msgid ""
-#| "If enabled, MediaMonkey will prompt you whether to delete the currently "
-#| "playing file from the system, since doing so will cause an interruption "
-#| "of playback."
 msgid ""
 "If enabled, MediaMonkey will prompt you whether to remove the currently "
 "playing file from the 'Playing' list, since doing so will cause an "
 "interruption of playback."
 msgstr ""
-"Om alternativet är valt så kommer MediaMonkey att fråga om du vill ta bort "
-"det aktuella spåret från datorn, då det kommer att orsaka ett avbrott i "
-"uppspelningen."
+"Om aktiverad frågar MediaMonkey om den fil som spelas ska tas bort från "
+"listan \"Spelar\", eftersom det avbryter uppspelningen."
 
 #: dialogs\dlgOptions\pnl_General.html:50
 msgid "Temporary directory:"
@@ -15182,10 +14694,8 @@ msgid ".nfo files, Path and Filenames"
 msgstr ".nfo-filer, sökväg och filnamn"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Saves synced (timed) lyrics to the file's folder"
-msgstr "Spara bild till filmapp"
+msgstr "Sparar synkroniserade (tidsstämplade) sångtexter i filens mapp"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:12
 msgid "Remove silence at the beginning / end of track"
@@ -15194,6 +14704,7 @@ msgstr "Ta bort tystnad i början/slutet av spår"
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
 msgid "Avoids applying a second fade when the track already fades naturally"
 msgstr ""
+"Undviker att lägga på en extra uttoning när spåret redan tonar ut naturligt"
 
 #: dialogs\dlgWizard\pnlRegistration.html:5
 msgid ""
@@ -15228,10 +14739,8 @@ msgid "Selected Artist nodes"
 msgstr "Valda artistnoder"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save synced lyrics to file folders"
-msgstr "Spara bild till filmapp"
+msgstr "Spara synkroniserade sångtexter i filmappar"
 
 #: controls\serverConfig\content.html:9
 msgid "Show index for categories with many items"
@@ -15247,17 +14756,15 @@ msgstr "Ta bort radunderstreck"
 
 #: dialogs\dlgCollectionOptions.html:24
 msgid "This determines how content in the Collection is presented."
-msgstr ""
+msgstr "Anger hur innehållet i samlingen presenteras."
 
 #: dialogs\dlgConvertFormat.html:46
 msgid "Add converted files to the library"
 msgstr "Lägg till konverterade filer i biblioteket"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64
-#, fuzzy
-#| msgid "Each Collection"
 msgid "each Collection"
-msgstr "Varje samling"
+msgstr "varje samling"
 
 #: dialogs\dlgOptions\pnl_General.html:10
 msgid "Include beta builds"
@@ -15316,7 +14823,7 @@ msgstr "Senast spelad"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26
 msgid "Set the current line start to the playback position (Alt+F8)"
-msgstr ""
+msgstr "Sätt aktuell rads start till uppspelningspositionen (Alt+F8)"
 
 #: dialogs\dlgWizard\pnlRegistration.html:9
 msgid "organize files automatically"
@@ -15327,16 +14834,12 @@ msgid "Fix quotes and apostrophes"
 msgstr "Korrigera citat och apostrofer"
 
 #: maincontent.html:61
-#, fuzzy
-#| msgid "Bottom panel"
 msgid "Bottom bar"
-msgstr "Nedre panel"
+msgstr "Nedre fält"
 
 #: controls\barGraph.html:13
-#, fuzzy
-#| msgid "Last check:"
 msgid "Last week"
-msgstr "Senaste kontroll:"
+msgstr "Senaste veckan"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:39
 msgid ""
@@ -15359,20 +14862,16 @@ msgid "When the format is"
 msgstr "När formatet är"
 
 #: dialogs\dlgMaintainLibrary.html:13
-#, fuzzy
-#| msgid "Save to tag"
 msgid "Save to"
-msgstr "Spara till tagg"
+msgstr "Spara till"
 
 #: dialogs\dlgManageArtwork.html:15
 msgid "Move images between files and tags:"
-msgstr ""
+msgstr "Flytta bilder mellan filer och taggar:"
 
 #: dialogs\dlgManageArtwork.html:35
-#, fuzzy
-#| msgid "Configure..."
 msgid "Change..."
-msgstr "Konfigurera..."
+msgstr "Ändra..."
 
 #: dialogs\dlgRegisterGold.html:32
 msgid "If you don't have a license key, you can"
@@ -15433,6 +14932,7 @@ msgid ""
 "When enabled, numeric fields (Track #, Disc #) are displayed with leading "
 "zeros."
 msgstr ""
+"Om aktiverad visas numeriska fält (Spår #, Skiva #) med inledande nollor."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:27
 msgid "Target volume for leveling tracks:"
@@ -15463,6 +14963,8 @@ msgid ""
 "Converts this image before saving it. This selection applies only to this "
 "Add cover operation."
 msgstr ""
+"Konverterar bilden innan den sparas. Valet gäller endast för den här "
+"åtgärden \"Lägg till omslag\"."
 
 #: dialogs\dlgBurn.html:26
 msgid "Cache files from network"
@@ -15497,10 +14999,8 @@ msgid "Maximum cache size"
 msgstr "Maximal cachestorlek"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:3
-#, fuzzy
-#| msgid "Secure Party Mode with password:"
 msgid "Secure Party mode with password:"
-msgstr "Lås Partyläget med lösenord:"
+msgstr "Skydda partyläge med lösenord:"
 
 #: dialogs\dlgOptions\pnl_Player.html:125
 msgid "Use default external videoplayer"
@@ -15519,6 +15019,8 @@ msgid ""
 "Converts newly added or changed images before saving them to tags or file "
 "folders."
 msgstr ""
+"Konverterar nyligen tillagda eller ändrade bilder innan de sparas i taggar "
+"eller filmappar."
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:36
 msgid "Lowercase common short words"
