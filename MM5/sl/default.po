@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-03 09:25\n"
-"PO-Revision-Date: 2025-09-17 07:50+0000\n"
-"Last-Translator: rusty <rs@mediamonkey.com>\n"
+"PO-Revision-Date: 2026-12-04 17:54+0000\n"
+"Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
+"bot@bots.noreply.weblate.org>\n"
 "Language-Team: Slovenian <http://translations.mediamonkey.com/projects/"
 "mediamonkey-5-x/application/sl/>\n"
 "Language: sl\n"
@@ -18,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || "
 "n%100==4 ? 2 : 3;\n"
-"X-Generator: Weblate 5.13\n"
+"X-Generator: Weblate 2026.6.1\n"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Note: Added in 5.0.2
@@ -274,10 +275,8 @@ msgid "Close to tray"
 msgstr "Zapri v pladenj"
 
 #: actions.js:860
-#, fuzzy
-#| msgid "Switch to mini/micro player"
 msgid "Switch to MiniPlayer"
-msgstr "Preklopi v mini/mikro predvajalnik"
+msgstr "Preklopi v Mini predvajalnik"
 
 #: actions.js:900
 msgid "MiniPlayer"
@@ -288,10 +287,8 @@ msgid "Menu bar"
 msgstr "Menijska vrstica"
 
 #: actions.js:931
-#, fuzzy
-#| msgid "Migration Wizard"
 msgid "Navigation bar"
-msgstr "Čarovnik za selitev"
+msgstr "Navigacijska vrstica"
 
 #: actions.js:949 dialogs/dlgOptions.js:90
 msgid "Toolbar"
@@ -409,36 +406,32 @@ msgstr "Ure&di datoteke"
 
 #. whenLoaded promise is awaited directly in the dialog
 #: actions.js:1315
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Fill missing Album Artist"
-msgstr "Izvajalec albuma"
+msgstr "Izpolni manjkajoče izvajalce albuma"
 
 #: actions.js:1316
 msgid ""
 "Fills empty Album Artist fields from a unique existing Album Artist or a "
 "common track Artist."
 msgstr ""
+"Izpolni prazna polja Izvajalec albuma z edinim obstoječim izvajalcem albuma "
+"ali s skupnim izvajalcem skladb."
 
 #: actions.js:1328
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Set compilation flag"
-msgstr "Dovoli kompilacije"
+msgstr "Označi kot kompilacijo"
 
 #: actions.js:1329
 msgid "Sets 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Za izbrane skladbe nastavi 'Del kompilacije'."
 
 #: actions.js:1341
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Clear compilation flag"
-msgstr "Dovoli kompilacije"
+msgstr "Počisti oznako kompilacije"
 
 #: actions.js:1342
 msgid "Clears 'Part of a compilation' for the selected tracks."
-msgstr ""
+msgstr "Za izbrane skladbe počisti 'Del kompilacije'."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Measure the full content at the fixed CSS width, including the hidden warning.
@@ -460,21 +453,19 @@ msgid "&Clean ID3v1 and v2 tags"
 msgstr "&Počisti oznake ID3v1 in v2"
 
 #: actions.js:1411
-#, fuzzy
-#| msgid "Remove image"
 msgid "&Remove tags"
-msgstr "Odstrani sliko"
+msgstr "&Odstrani oznake"
 
 #: actions.js:1414
 msgid ""
 "Removes tags and embedded artwork while retaining metadata in the database."
 msgstr ""
+"Odstrani oznake in vdelane naslovnice, metapodatki v zbirki podatkov pa se "
+"ohranijo."
 
 #: actions.js:1428
-#, fuzzy
-#| msgid "Copy to"
 msgid "Copy tags"
-msgstr "Kopiraj do"
+msgstr "Kopiraj oznake"
 
 #: actions.js:1428 actions.js:1472 helpers/autoTagFramework.js:299
 msgid "artwork"
@@ -485,18 +476,20 @@ msgid ""
 "Copies metadata / artwork of a track so that it can be pasted into other "
 "tracks."
 msgstr ""
+"Kopira metapodatke / naslovnico skladbe, da jih lahko prilepite v druge "
+"skladbe."
 
 #: actions.js:1472
-#, fuzzy
-#| msgid "Update tags"
 msgid "Paste tags"
-msgstr "Posodobi oznake"
+msgstr "Prilepi oznake"
 
 #: actions.js:1475
 msgid ""
 "Pastes copied metadata / artwork into the selected tracks, exactly as it was "
 "in the source track."
 msgstr ""
+"V izbrane skladbe prilepi kopirane metapodatke / naslovnico natanko tako, "
+"kot so bili v izvorni skladbi."
 
 #. A failed save must leave the controls and edited values available for retry.
 #: actions.js:1492 actions.js:1532 actions.js:3193 actions.js:8408
@@ -509,70 +502,56 @@ msgid "Error"
 msgstr "Napaka"
 
 #: actions.js:1521 dialogs/dlgManageArtwork.js:8
-#, fuzzy
-#| msgid "artwork"
 msgid "Manage artwork"
-msgstr "naslovnica"
+msgstr "Upravljanje naslovnic"
 
 #. Keep the original selection and finish each operation before starting the next.
 #: actions.js:1560
 msgid "Remove missing external artwork"
-msgstr ""
+msgstr "Odstrani manjkajoče zunanje naslovnice"
 
 #: actions.js:1574
 msgid "Delete external artwork files if embedded artwork exists"
-msgstr ""
+msgstr "Izbriši zunanje datoteke naslovnic, če obstaja vdelana naslovnica"
 
 #: actions.js:1588
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Move Cover (front) to top"
-msgstr "Ovitek (spredaj)"
+msgstr "Premakni Ovitek (spredaj) na vrh"
 
 #: actions.js:1602
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move embedded artwork to top"
-msgstr "Pretvori naslovnico v"
+msgstr "Premakni vdelano naslovnico na vrh"
 
 #: actions.js:1616
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Move external artwork to top"
-msgstr "Pretvori naslovnico v"
+msgstr "Premakni zunanjo naslovnico na vrh"
 
 #: actions.js:1630
 msgid "Embed external artwork"
-msgstr ""
+msgstr "Vdelaj zunanjo naslovnico"
 
 #: actions.js:1644
 msgid "Extract embedded artwork to file"
-msgstr ""
+msgstr "Izvleci vdelano naslovnico v datoteko"
 
 #: actions.js:1658 dialogs/dlgConvertArtwork.js:8
-#, fuzzy
-#| msgid "Convert artwork to"
 msgid "Convert artwork"
-msgstr "Pretvori naslovnico v"
+msgstr "Pretvori naslovnice"
 
 #: actions.js:1692
-#, fuzzy
-#| msgid "Rebuild database"
 msgid "Rebuild artwork cache"
-msgstr "Obnovi zbirko podatkov"
+msgstr "Obnovi predpomnilnik naslovnic"
 
 #: actions.js:1706 dialogs/dlgPadNumbersWithZeros.js:8
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:39
 msgid "Pad numbers with leading zeros"
-msgstr ""
+msgstr "Dopolni številke z vodilnimi ničlami"
 
 #: actions.js:1735
 msgid "Con&vert format"
 msgstr "Pret&vori obliko zapisa"
 
 #: actions.js:1758 actions.js:1765
-#, fuzzy
-#| msgid "&Open URL or File"
 msgid "&Open URL or file"
 msgstr "&Odpri URL ali datoteko"
 
@@ -612,10 +591,8 @@ msgstr "&Dodaj/znova preglej datoteke v knjižnico"
 
 #. #21447
 #: actions.js:1950
-#, fuzzy
-#| msgid "Open in Explorer"
 msgid "Open in Finder"
-msgstr "Odpri v Raziskovalcu"
+msgstr "Odpri v Finderju"
 
 #: actions.js:1950
 msgid "Open in Explorer"
@@ -633,48 +610,45 @@ msgstr "Novo ime mape"
 #. Native details toggles bypass the layout notifications used by ListView.
 #: actions.js:1991 actions.js:1998 actions.js:2025 actions.js:2030
 #: dialogs/dlgRemoveDuplicates.js:216
-#, fuzzy
-#| msgid "Remove duplicates"
 msgid "Manage duplicates"
-msgstr "Odstrani podvojene datoteke"
+msgstr "Upravljanje dvojnikov"
 
 #: actions.js:2021
 msgid ""
 "Duplicates can be detected based on metadata (Title, Artist, Album, Length), "
 "but more accurately based on audio hashes/fingerprints."
 msgstr ""
+"Dvojnike je mogoče zaznati na podlagi metapodatkov (naslov, izvajalec, "
+"album, dolžina), natančneje pa na podlagi zvočnih zgoščenih vrednosti/"
+"prstnih odtisov."
 
 #: actions.js:2022
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "%d of the selected files are missing audio hashes"
-msgstr "Posodobite izbrane datoteke v zbirki podatkov"
+msgstr "Izbrane datoteke brez zvočnih zgoščenih vrednosti: %d"
 
 #: actions.js:2023
 msgid "%d of the selected files are missing fingerprints"
-msgstr ""
+msgstr "Izbrane datoteke brez prstnih odtisov: %d"
 
 #: actions.js:2024
 msgid ""
 "Would you like to manage duplicates even though hashes/fingerprints are "
 "missing?"
 msgstr ""
+"Ali želite upravljati dvojnike, čeprav zgoščene vrednosti/prstni odtisi "
+"manjkajo?"
 
 #: actions.js:2026
-#, fuzzy
-#| msgid "Analyze files for duplicates (takes extra time)"
 msgid "Analyze files (takes time)"
-msgstr "Analiziraj datoteke glede podvojitev (traja več časa)"
+msgstr "Analiziraj datoteke (traja več časa)"
 
 #: actions.js:2029
 msgid "Include fingerprints (slow)"
-msgstr ""
+msgstr "Vključi prstne odtise (počasi)"
 
 #: actions.js:2030
-#, fuzzy
-#| msgid "Alert"
 msgid "Alert!"
-msgstr "Opozorilo"
+msgstr "Opozorilo!"
 
 #: actions.js:2072 controls/mediaTree.js:346
 msgid "Collapse the tree"
@@ -927,7 +901,7 @@ msgstr "Vse"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Finder"
-msgstr ""
+msgstr "Finder"
 
 #: actions.js:2398 uitools.js:2455
 msgid "Explorer"
@@ -1016,13 +990,15 @@ msgstr "Izbriši pomnilnik URL"
 #. default
 #: actions.js:2651 MediaMonkeyApp.pas:15794 dialogs\dlgMaintainLibrary.html:50
 msgid "Convert mapped drives to UNC paths"
-msgstr ""
+msgstr "Pretvori preslikane pogone v poti UNC"
 
 #: actions.js:2654
 msgid ""
 "Converts mapped network drives to their UNC (Universal Naming Convention) "
 "equivalents"
 msgstr ""
+"Pretvori preslikane omrežne pogone v ustrezne poti UNC (Universal Naming "
+"Convention)"
 
 #. default
 #: actions.js:2664 dialogs/dlgMaintainLibrary.js:8
@@ -1030,25 +1006,19 @@ msgid "Manage database"
 msgstr "Upravljanje zbirke podatkov"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure you want to rebuild the database?"
-msgstr "Ste prepričani, da želite izbrisati"
+msgstr "Ali ste prepričani, da želite obnoviti zbirko podatkov?"
 
 #: actions.js:2692
-#, fuzzy
-#| msgid "This will restore the database from a backup."
 msgid "This is only recommended if the database is corrupted."
-msgstr "S tem boste obnovili zbirko podatkov iz varnostne kopije."
+msgstr "To je priporočljivo le, če je zbirka podatkov poškodovana."
 
 #
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Maintenance can finish after the progress panel owner was cleaned up.
 #: actions.js:2719 dialogs\dlgMaintainLibrary.html:29
-#, fuzzy
-#| msgid "Backup"
 msgid "Back up now"
-msgstr "Varnostna kopija"
+msgstr "Ustvari varnostno kopijo zdaj"
 
 #: actions.js:2725
 msgid "This will create a backup of the current database"
@@ -1080,10 +1050,12 @@ msgid ""
 "Restoring a backup will replace your current database. MediaMonkey will "
 "restart when the restore is complete."
 msgstr ""
+"Obnovitev iz varnostne kopije bo zamenjala trenutno zbirko podatkov. Po "
+"končani obnovitvi se bo MediaMonkey znova zagnal."
 
 #: actions.js:2760
 msgid "Back up the current database before restoring"
-msgstr ""
+msgstr "Pred obnovitvijo ustvari varnostno kopijo trenutne zbirke podatkov"
 
 #: actions.js:2770 Settings.pas:3525
 msgid "Restore FAILED!"
@@ -1143,10 +1115,8 @@ msgstr "Nov &seznam predvajanja"
 
 #. navigationHandlers['playlist'].navigate(newplaylist); // navigation is intentionally disabled, so that user can D&D tracks from the current view to the new playlist (#12355)
 #: actions.js:3003
-#, fuzzy
-#| msgid "playlist"
 msgid "Edit playlist"
-msgstr "Seznam predvajanja"
+msgstr "Uredi seznam predvajanja"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. do not show in fullwindow mode
@@ -1315,11 +1285,9 @@ msgstr "&Pomoč"
 
 #: actions.js:3333
 msgid "Forum"
-msgstr ""
+msgstr "Forum"
 
 #: actions.js:3345
-#, fuzzy
-#| msgid "Technical Support"
 msgid "Technical support"
 msgstr "Tehnična podpora"
 
@@ -1337,10 +1305,8 @@ msgid "Debug"
 msgstr "Razhroščevanje"
 
 #: actions.js:3389
-#, fuzzy
-#| msgid "Open file"
 msgid "Open"
-msgstr "Odpri datoteko"
+msgstr "Odpri"
 
 #: actions.js:3395
 msgid "Send logs"
@@ -1386,22 +1352,16 @@ msgstr "Prilagodi hitrost"
 
 #. Saving notifies the speed badge, which reads the live player values.
 #: actions.js:3572
-#, fuzzy
-#| msgid "Speed"
 msgid "Speed up"
-msgstr "hitrost predvajanja"
+msgstr "Pospeši"
 
 #: actions.js:3596
-#, fuzzy
-#| msgid "Move down"
 msgid "Slow down"
-msgstr "Premakni dol"
+msgstr "Upočasni"
 
 #: actions.js:3620
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch up"
-msgstr "Višina tona"
+msgstr "Zvišaj ton"
 
 #: actions.js:3632 actions.js:3656 dialogs/dlgSpeedPitch.js:28
 msgid "Adjust pitch"
@@ -1412,20 +1372,16 @@ msgid "semitones"
 msgstr "poltoni"
 
 #: actions.js:3644
-#, fuzzy
-#| msgid "Pitch"
 msgid "Pitch down"
-msgstr "Višina tona"
+msgstr "Znižaj ton"
 
 #: actions.js:3668
 msgid "Reset speed/pitch"
-msgstr ""
+msgstr "Ponastavi hitrost/višino tona"
 
 #: actions.js:3709
-#, fuzzy
-#| msgid "&Rip Audio CD"
 msgid "&Rip audio CD"
-msgstr "&Kopiraj s CD-ja"
+msgstr "&Kopiraj z glasbenega CD-ja"
 
 #. to break the loop (#19401)
 #: actions.js:3757 viewHandlers.js:5600 helpers/views.js:184 CDUtils.pas:829
@@ -1438,10 +1394,8 @@ msgid "Burn"
 msgstr "Zapiši"
 
 #: actions.js:3780 dialogs/dlgCDDBResult.js:8 CDDBUtils.pas:1035
-#, fuzzy
-#| msgid "Lookup Audio CD metadata"
 msgid "Lookup audio CD metadata"
-msgstr "Iskanje metapodatkov zvočnega CD-ja"
+msgstr "Poišči metapodatke glasbenega CD-ja"
 
 #. = check all drives
 #: actions.js:3797
@@ -1691,10 +1645,8 @@ msgid "New tab"
 msgstr "Nov zavihek"
 
 #: actions.js:4641
-#, fuzzy
-#| msgid "Close tab"
 msgid "Reopen closed tab"
-msgstr "Zapri zavihek"
+msgstr "Znova odpri zaprti zavihek"
 
 #. the initial refresh to hide the 'loading...' in case the players are loaded from the last time
 #. #22348: only new playlists need the editor opened by Send to
@@ -1739,10 +1691,8 @@ msgid "Playlist"
 msgstr "Seznam predvajanja"
 
 #: actions.js:4825
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Playlist (export)"
-msgstr "Oblika seznama predvajanja"
+msgstr "Seznam predvajanja (izvoz)"
 
 #. if not uninstalled
 #: actions.js:4838
@@ -1767,22 +1717,16 @@ msgid "Anal&yze volume"
 msgstr "Anal&iziraj glasnost"
 
 #: actions.js:4919
-#, fuzzy
-#| msgid "&Level Track volume"
 msgid "&Level track volume"
-msgstr "&Izenači glasnost skladb"
+msgstr "&Izenači glasnost skladbe"
 
 #: actions.js:4927
-#, fuzzy
-#| msgid ""
-#| "Leveling Track volume irreversibly modifies the track. Are you sure you "
-#| "want to level the volume of the selected Tracks?"
 msgid ""
 "Leveling track volume irreversibly modifies the track. Are you sure you want "
 "to level the volume of the selected tracks?"
 msgstr ""
-"Izravnava glasnosti nepopravljivo spremeni skladbo. Ali ste prepričani, da "
-"želite izravnati glasnost izbranim skladbam?"
+"Izenačevanje glasnosti skladbo nepovratno spremeni. Ali ste prepričani, da "
+"želite izenačiti glasnost izbranih skladb?"
 
 #. @ts-ignore
 #: actions.js:4951
@@ -1803,10 +1747,8 @@ msgstr "Prikaži filter"
 
 #. Include the current filter before switching to another one (#22371).
 #: actions.js:5005
-#, fuzzy
-#| msgid "View filter"
 msgid "New filter"
-msgstr "Prikaži filter"
+msgstr "Nov filter"
 
 #. "Any text"
 #: actions.js:5070 QueryManage.pas:3000 QueryManage.pas:3004 ResStrings.pas:552
@@ -1822,7 +1764,7 @@ msgstr "Napredno iskanje"
 #. so that it is right most to the includeSubfolders action (with iconPriority 10)
 #: actions.js:5154 actions.js:5194 controls\mainTabContent.html:3
 msgid "Left sidebar"
-msgstr ""
+msgstr "Leva stranska vrstica"
 
 #: actions.js:5215 layouts/Touch/actions_add.js:7
 #: controls\mainTabContent.html:4
@@ -1831,7 +1773,7 @@ msgstr "Medijsko drevo"
 
 #: actions.js:5300 actions.js:5329 maincontent.html:49
 msgid "Right sidebar"
-msgstr ""
+msgstr "Desna stranska vrstica"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. standard lyrics
@@ -1900,14 +1842,10 @@ msgstr "Osveži"
 
 #. @ts-ignore
 #: actions.js:5576
-#, fuzzy
-#| msgid "New AutoPlay&list"
 msgid "Refresh AutoPlaylist"
-msgstr "Nov samodejni &seznam predvajanja"
+msgstr "Osveži samodejni seznam predvajanja"
 
 #: actions.js:5599 dialogs/dlgOptions.js:16
-#, fuzzy
-#| msgid "Party Mode"
 msgid "Party mode"
 msgstr "Način zabave"
 
@@ -2079,10 +2017,8 @@ msgid "Extra large"
 msgstr "Zelo veliko"
 
 #: actions.js:6337 viewHandlers.js:4098 controls\playlistHeader.html:8
-#, fuzzy
-#| msgid "Save new order"
 msgid "Play in order"
-msgstr "Shrani novo ureditev"
+msgstr "Predvajaj po vrsti"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. adds shuffle menu commands to button context menu
@@ -2159,10 +2095,8 @@ msgstr "Uredi oznake"
 
 #. some items placed by scripts here
 #: actions.js:7420 MediaMonkeyApp.pas:7646
-#, fuzzy
-#| msgid "Album Comment"
 msgid "Album metadata"
-msgstr "Komentar albuma"
+msgstr "Metapodatki albuma"
 
 #: actions.js:7471
 msgid "&Tools"
@@ -2179,21 +2113,23 @@ msgstr "Nakup MediaMonkey Gold"
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:7931
 msgid "Check Local Network access"
-msgstr ""
+msgstr "Preveri dostop do lokalnega omrežja"
 
 #. relevant System Settings panel instead.
 #: actions.js:7937
 msgid "The Local Network settings panel could not be opened."
-msgstr ""
+msgstr "Nastavitev Lokalno omrežje ni bilo mogoče odpreti."
 
 #: actions.js:7943
 msgid "AirPlay speakers"
-msgstr ""
+msgstr "Zvočniki AirPlay"
 
 #. discovery and multi-speaker grouping.
 #: actions.js:7951
 msgid "The AirPlay route picker could not be opened. See the log for details."
 msgstr ""
+"Izbirnika izhoda AirPlay ni bilo mogoče odpreti. Podrobnosti najdete v "
+"dnevniku."
 
 #. assume always called with this = action
 #. In OSX network connections are done using Finder
@@ -2219,29 +2155,27 @@ msgid ""
 "%d selected tracks were skipped because Album Artist could not be determined "
 "unambiguously."
 msgstr ""
+"Preskočene izbrane skladbe (izvajalca albuma ni bilo mogoče nedvoumno "
+"določiti): %d."
 
 #: actions.js:8445
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to remove the %s tag(s) from the selected files "
-#| "(file properties will not be removed from the Library)?"
 msgid ""
 "This will remove all tags from the selected files (file properties will not "
 "be removed from the Library)."
 msgstr ""
-"Ali ste prepričani, da želite odstraniti %s oznake iz izbranih datotek "
-"(lastnosti datotek ne bodo odstranjene iz knjižnice)?"
+"S tem boste odstranili vse oznake iz izbranih datotek (lastnosti datotek ne "
+"bodo odstranjene iz knjižnice)."
 
 #: actions.js:8445 dialogs/dlgWizard/pnlScan.js:160
 msgid "Are you sure you want to proceed?"
 msgstr "Ali ste prepričani, da želite nadaljevati?"
 
 #: actions.js:8448
-#, fuzzy
-#| msgid "Are you sure you want to remove %d selected items?"
 msgid ""
 "Are you sure you want to run the artwork operation on %d selected files?"
-msgstr "Ali ste prepričani, da želite odstraniti toliko predmetov: %d?"
+msgstr ""
+"Ali ste prepričani, da želite izvesti postopek z naslovnicami na toliko "
+"izbranih datotekah: %d?"
 
 #: actions.js:8451
 msgid ""
@@ -2265,26 +2199,28 @@ msgstr "Za končanje namestitve ponovno zaženite MediaMonkey."
 #: mminit.js:1994
 msgid "The skin could not be loaded. MediaMonkey started in Safe mode."
 msgstr ""
+"Preobleke ni bilo mogoče naložiti. MediaMonkey se je zagnal v varnem načinu."
 
 #: mminit.js:1995
 msgid "The skin could not be loaded. A working skin has been restored."
 msgstr ""
+"Preobleke ni bilo mogoče naložiti. Obnovljena je bila delujoča preobleka."
 
 #: mminit.js:2003
 msgid "The skin could not be updated. The previous appearance has been kept."
-msgstr ""
+msgstr "Preobleke ni bilo mogoče posodobiti. Ohranjen je bil prejšnji videz."
 
 #. Keep the recovery marker until a successful start; never restart in a loop.
 #: mminit.js:2013
 msgid "The skin could not be loaded even in Safe mode."
-msgstr ""
+msgstr "Preobleke ni bilo mogoče naložiti niti v varnem načinu."
 
 #. CSS is already usable. A disk/cache failure must not change skins.
 #: mminit.js:2303
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The skin was loaded, but its cache could not be saved."
-msgstr "Postavitve ni bilo mogoče nastaviti."
+msgstr ""
+"Preobleka je bila naložena, vendar njenega predpomnilnika ni bilo mogoče "
+"shraniti."
 
 #. add remaining disabled stars
 #. LS: previsouly was as 'var utils = app.utils' in templateFormats.js
@@ -2489,10 +2425,8 @@ msgstr "Iskanje"
 #: templates.js:752 controls/artWindow.js:1674 controls/artWindow.js:2591
 #: controls/artWindow.js:2859 DBStructure.pas:673
 #: dialogs\dlgTrackProperties\tabLyrics.html:7
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Synced lyrics"
-msgstr "Shrani besedila"
+msgstr "Sinhronizirana besedila"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. Prefer an unsaved synced result to plain lyrics, just as Preview does.
@@ -2505,10 +2439,8 @@ msgid "Lookup"
 msgstr "Poišči"
 
 #: templates.js:1001 controls/artWindow.js:2606
-#, fuzzy
-#| msgid "sync"
 msgid "synced"
-msgstr "sinhroniziraj"
+msgstr "sinhronizirano"
 
 #. online track not present in the library - toast message and add to the library
 #. online track not present in the library - toast message and add to the library
@@ -2557,10 +2489,8 @@ msgstr "Dolžina"
 #. to keep data loaded
 #: templates.js:3494 DatabaseManage.pas:5129 MediaMonkeyApp.pas:5908
 #: MediaMonkeyApp.pas:13674
-#, fuzzy
-#| msgid "Auto-conversion rule"
 msgid "Artwork conversion failed"
-msgstr "Pravilo samodejne pretvorbe"
+msgstr "Pretvorba naslovnice ni uspela"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. row node items used e.g. when showing sub-containers + items in "List view" mode (e.g. playlists, folders)
@@ -2579,18 +2509,16 @@ msgid "kbps"
 msgstr "kb/s"
 
 #: templates.js:3889 controls/seriesViewHeader.js:70
-#, fuzzy
-#| msgid "Casting"
 msgid "Cast"
-msgstr "Predvajanje"
+msgstr "Igralci"
 
 #: templates.js:3906 templates.js:3920
 msgid "Less"
-msgstr ""
+msgstr "Manj"
 
 #: templates.js:3906 templates.js:3920
 msgid "More"
-msgstr ""
+msgstr "Več"
 
 #. no image
 #: templates.js:3946 templates.js:4766
@@ -2599,22 +2527,16 @@ msgid "Season"
 msgstr "Sezona"
 
 #: templates.js:3948 dialogs/dlgTrackProperties/tabArtwork.js:36
-#, fuzzy
-#| msgid "Episodes"
 msgid "Episode"
-msgstr "Epizode"
+msgstr "Epizoda"
 
 #: templates.js:3971
-#, fuzzy
-#| msgid "Criteria"
 msgid "Writer"
-msgstr "Merila"
+msgstr "Scenarist"
 
 #: templates.js:3973 controls/seriesViewHeader.js:738
-#, fuzzy
-#| msgid "Audio"
 msgid "Studio"
-msgstr "Avdio"
+msgstr "Studio"
 
 #: templates.js:3974 viewHandlers.js:7854 controls/publisherViewHeader.js:353
 #: controls/seriesViewHeader.js:741
@@ -2627,10 +2549,8 @@ msgstr "country"
 #: controls/trackListView.js:1384 helpers/trackDetails.js:79
 #: helpers/views.js:157 DBStructure.pas:673 MaskHelper.pas:3299
 #: MaskHelper.pas:4091 dialogs\dlgTrackProperties\tabDetails.html:14
-#, fuzzy
-#| msgid "Language(s)"
 msgid "Language"
-msgstr "Jezik/-i"
+msgstr "Jezik"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. don't save
@@ -2657,10 +2577,8 @@ msgid "fps"
 msgstr "sličic na sekundo"
 
 #: templates.js:4094
-#, fuzzy
-#| msgid "Loading"
 msgid "Loading..."
-msgstr "Nalaganje"
+msgstr "Nalaganje ..."
 
 #: templates.js:4769
 msgid "Disc"
@@ -2686,6 +2604,9 @@ msgid ""
 "Sorting the 'Playing' list or a playlist doesn't modify the play order. Use "
 "'Save new order' to update the play order."
 msgstr ""
+"Razvrščanje seznama 'Predvajanje' ali seznama predvajanja ne spremeni "
+"vrstnega reda predvajanja. Za posodobitev vrstnega reda predvajanja "
+"uporabite 'Shrani novo ureditev'."
 
 #: uitools.js:1424 viewHandlers.js:431 Devices.pas:12058
 #: dialogs\dlgScanResults.html:10
@@ -2699,17 +2620,13 @@ msgstr "Namestitev %s je uspela."
 
 #. reload whole skin
 #: uitools.js:1612
-#, fuzzy
-#| msgid "Please restart MediaMonkey to finish the installation."
 msgid "Please restart MediaMonkey to apply the changes."
-msgstr "Za končanje namestitve ponovno zaženite MediaMonkey."
+msgstr "Za uveljavitev sprememb ponovno zaženite MediaMonkey."
 
 #. we are entering party mode
 #: uitools.js:1941
-#, fuzzy
-#| msgid "Exit Party Mode"
 msgid "Exit Party mode"
-msgstr "Izhod iz načina zabave"
+msgstr "Zapri način zabave"
 
 #: uitools.js:1948 uitools.js:1949
 msgid "Enter password"
@@ -2761,25 +2678,26 @@ msgstr "Povezava do spletne strani:"
 
 #: uitools.js:3403
 msgid "Please enter a valid website URL (http:// or https://)."
-msgstr ""
+msgstr "Vnesite veljaven URL spletne strani (http:// ali https://)."
 
 #: uitools.js:3408
 msgid "The website could not be found. Check the address and try again."
 msgstr ""
+"Spletne strani ni bilo mogoče najti. Preverite naslov in poskusite znova."
 
 #. Leave canceled navigations, subframes, local UI and video players alone.
 #: uitools.js:3409 dialogs/dlgInputText.js:27 HTMLWindow.pas:3411
 #: HTMLWindow.pas:3413
 msgid "Unable to open website"
-msgstr ""
+msgstr "Spletne strani ni mogoče odpreti"
 
 #: uitools.js:3411
-#, fuzzy
-#| msgid "There is a problem with your internet connection."
 msgid ""
 "The website could not be reached. Check the address and your internet "
 "connection."
-msgstr "Prišlo je do težave z vašo spletno povezavo."
+msgstr ""
+"Spletne strani ni bilo mogoče doseči. Preverite naslov in internetno "
+"povezavo."
 
 #. if (app.dialogs.openedWindowsCount() > 1) { // reloading can always terminate some processes (even when all other windows are closed (e.g. media sync and all processes from JS code)
 #: uitools.js:3501
@@ -2875,16 +2793,12 @@ msgstr "Seznam (po vsebini)"
 
 #. Use the same collection scope for the count and analysis (#17227).
 #: viewHandlers.js:427
-#, fuzzy
-#| msgid ""
-#| "%d tracks in your library have not been analyzed for redundancy. Would "
-#| "you like to analyze them now (this takes a fair amount of time)?"
 msgid ""
 "%d tracks in this Collection have not been analyzed for redundancy. Would "
 "you like to analyze them now (this takes a fair amount of time)?"
 msgstr ""
-"Toliko skladb v vaši knjižici ni bilo preverjenih glede dvojnikov: %d. Ali "
-"jih želite preveriti zdaj (to lahko traja kar precej časa)?"
+"Toliko skladb v tej zbirki še ni bilo analiziranih glede dvojnikov: %d. Ali "
+"jih želite analizirati zdaj (to lahko traja kar precej časa)?"
 
 #: viewHandlers.js:428
 msgid ""
@@ -2970,16 +2884,12 @@ msgid "Genres"
 msgstr "Zvrsti"
 
 #: viewHandlers.js:703 viewHandlers.js:705 viewHandlers.js:1359
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Album details"
-msgstr "Izvajalec albuma"
+msgstr "Podrobnosti albuma"
 
 #: viewHandlers.js:710 viewHandlers.js:712
-#, fuzzy
-#| msgid "Series/Title"
 msgid "Series details"
-msgstr "Serija/Naslov"
+msgstr "Podrobnosti serije"
 
 #: viewHandlers.js:716
 msgid "Media Nodes"
@@ -3002,20 +2912,16 @@ msgid "In progress"
 msgstr "V teku"
 
 #: viewHandlers.js:736 controls\tvCollectionView.html:3
-#, fuzzy
-#| msgid "Continue"
 msgid "Continue watching"
-msgstr "Nadaljuj"
+msgstr "Nadaljuj z ogledom"
 
 #: viewHandlers.js:740 controls\videoCollectionView.html:10
 msgid "Recently watched"
 msgstr "Nedavno gledano"
 
 #: viewHandlers.js:744 controls\tvCollectionView.html:17
-#, fuzzy
-#| msgid "Recently watched"
 msgid "Recently added (unwatched)"
-msgstr "Nedavno gledano"
+msgstr "Nedavno dodano (neogledano)"
 
 #: viewHandlers.js:748
 msgid "Column filter"
@@ -3064,37 +2970,31 @@ msgstr "Pogled z zavihki"
 
 #: viewHandlers.js:1369
 msgid "Graphs"
-msgstr ""
+msgstr "Grafi"
 
 #: viewHandlers.js:1376 controls/coolGraphView.js:398
 msgid "Listening clock"
-msgstr ""
+msgstr "Ura poslušanja"
 
 #: viewHandlers.js:1380 controls/coolGraphView.js:231
 msgid "Music played by decade"
-msgstr ""
+msgstr "Predvajana glasba po desetletjih"
 
 #: viewHandlers.js:1384 controls/coolGraphView.js:323
-#, fuzzy
-#| msgid "Weekly"
 msgid "Weekly plays"
-msgstr "Tedensko"
+msgstr "Tedenska predvajanja"
 
 #: viewHandlers.js:1388 controls/coolGraphView.js:162
-#, fuzzy
-#| msgid "Top %d Genres"
 msgid "Top 5 genres"
-msgstr "Najboljših zvrsti: %d"
+msgstr "5 najboljših zvrsti"
 
 #: viewHandlers.js:1392 controls/coolGraphView.js:521
 msgid "Listening trends"
-msgstr ""
+msgstr "Trendi poslušanja"
 
 #: viewHandlers.js:1396 controls/coolGraphView.js:448
-#, fuzzy
-#| msgid "Top %d Artists"
 msgid "Top 5 artists"
-msgstr "Najboljših izvajalcev: %d"
+msgstr "5 najboljših izvajalcev"
 
 #. UI.onlineartistlist.controlClass.oneRow = true;
 #. synchro so set as fast as possible
@@ -3145,14 +3045,12 @@ msgstr "&Odstrani"
 
 #. LS: use copy (so that the original array in the handler is preserved)
 #: viewHandlers.js:3724
-#, fuzzy
-#| msgid "Open Link in New Tab"
 msgid "Open in new tab"
-msgstr "Odpri povezavo v novem zavihku"
+msgstr "Odpri v novem zavihku"
 
 #: viewHandlers.js:3726
 msgid "click"
-msgstr ""
+msgstr "klik"
 
 #. removes the device profile from database
 #. cannot edit/add release of unknown album
@@ -3214,17 +3112,12 @@ msgid "Do you really want to copy '%s'?"
 msgstr "Ali res želite kopirati '%s'?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid "Do you really want to copy '%s'?"
 msgid "Do you really want to copy the selected folders?"
-msgstr "Ali res želite kopirati '%s'?"
+msgstr "Ali res želite kopirati izbrane mape?"
 
 #: viewHandlers.js:5029
-#, fuzzy
-#| msgid ""
-#| "Are you sure you want to move the selected folders to the recycle bin?"
 msgid "Do you really want to move the selected folders?"
-msgstr "Ali res želite premakniti izbrane mape v koš?"
+msgstr "Ali res želite premakniti izbrane mape?"
 
 #: viewHandlers.js:5035
 msgid "Copy Library content only"
@@ -3301,10 +3194,8 @@ msgid "Are you sure you want to move the folder \"%s\" to the recycle bin?"
 msgstr "Ali ste prepričani, da želite premakniti mapo \"%s\" v koš?"
 
 #: viewHandlers.js:5804
-#, fuzzy
-#| msgid "Image location"
 msgid "Saved network location"
-msgstr "Lokacija slike"
+msgstr "Shranjena omrežna lokacija"
 
 #. ignore late results so a retry cannot be overwritten by the old load.
 #. for a detected server. Do not tell the user that the device does not exist.
@@ -3596,19 +3487,19 @@ msgstr "Začetni ključ"
 #: MaskHelper.pas:3287 ResStrings.pas:460 ResStrings.pas:532
 #: dialogs\dlgTrackProperties\tabDetails.html:43
 msgid "Energy"
-msgstr ""
+msgstr "Energija"
 
 #: viewHandlers.js:8359 dblistutils.pas:2604
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent Albums"
-msgstr "Nestalne naslovnice"
+msgstr "Neskladni albumi"
 
 #: viewHandlers.js:8362
 msgid ""
 "Albums possibly split across different Album Artists, or albums with "
 "inconsistent compilation flags."
 msgstr ""
+"Albumi, ki so morda razdeljeni med različne izvajalce albuma, ali albumi z "
+"neskladnimi oznakami kompilacije."
 
 #. #19480
 #: viewHandlers.js:8447
@@ -3636,10 +3527,13 @@ msgid ""
 "preferred location, image order, format, or maximum resolution in Options > "
 "Tags & Playlists."
 msgstr ""
+"Naslovnica ni enaka pri vseh skladbah albuma ali se ne ujema z želeno "
+"lokacijo, vrstnim redom slik, obliko zapisa ali največjo ločljivostjo v "
+"Možnosti > Oznake in seznami predvajanja."
 
 #: viewHandlers.js:8466
 msgid "Synced (timed) lyrics variant is not present."
-msgstr ""
+msgstr "Ni različice sinhroniziranega (časovno usklajenega) besedila."
 
 #: viewHandlers.js:8469
 msgid "Files have been deleted or moved."
@@ -3719,18 +3613,16 @@ msgid ""
 "This addon cannot be disabled or uninstalled because it is currently "
 "providing core functionality."
 msgstr ""
+"Tega dodatka ni mogoče onemogočiti ali odstraniti, ker trenutno zagotavlja "
+"osnovno funkcionalnost."
 
 #: controls/addonListView.js:112
-#, fuzzy
-#| msgid "Install"
 msgid "Uninstall"
-msgstr "Namesti"
+msgstr "Odstrani"
 
 #: controls/addonListView.js:120
-#, fuzzy
-#| msgid "Install"
 msgid "Installed"
-msgstr "Namesti"
+msgstr "Nameščeno"
 
 #: controls/addonListView.js:132 controls/buttons.js:505
 msgid "Install"
@@ -3748,16 +3640,20 @@ msgstr "Nameščanje posodobitve"
 #: controls/albumIssuesHeader.js:18
 msgid "These settings apply to Inconsistent Albums and its album nodes."
 msgstr ""
+"Te nastavitve veljajo za vozlišče Neskladni albumi in njegova vozlišča "
+"albumov."
 
 #: controls/albumIssuesHeader.js:30
 msgid "Match album year"
-msgstr ""
+msgstr "Upoštevaj leto albuma"
 
 #: controls/albumIssuesHeader.js:31
 msgid ""
 "Require the same album year when looking for albums split across different "
 "Album Artists."
 msgstr ""
+"Pri iskanju albumov, razdeljenih med različne izvajalce albuma, zahteva "
+"enako leto albuma."
 
 #. to allow pasting artwork
 #. So that this div can be drawn above a scrollbar
@@ -3936,10 +3832,8 @@ msgstr "Napaka pri prenosu"
 
 #. MusicBrainz data type
 #: controls/artistViewHeader.js:22
-#, fuzzy
-#| msgid "Website link:"
 msgid "Website"
-msgstr "Povezava do spletne strani:"
+msgstr "Spletna stran"
 
 #. so it always take this control for actions
 #: controls/artistViewHeader.js:387 controls/publisherViewHeader.js:194
@@ -4016,10 +3910,8 @@ msgstr "Dovoli urejanje"
 #. to refresh also the layout (for the newly found lyrics)
 #: controls/artWindow.js:1730 controls/artWindow.js:1746
 #: controls/artWindow.js:2601 controls/lyricsWindow.js:97
-#, fuzzy
-#| msgid "Lyrics not found"
 msgid "Synced lyrics not found"
-msgstr "Besedila niso najdena"
+msgstr "Sinhronizirana besedila niso najdena"
 
 #. search link is present only if searching artwork in album a not on web (when searchMissingArtwork is false)
 #. artwork was not loaded - file was already deleted or artwork removed from tag outside MM5, or file with artwork overwritten
@@ -4047,10 +3939,8 @@ msgstr "Izbrano"
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. csFile
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:21
-#, fuzzy
-#| msgid "Fade in"
 msgid "Use for"
-msgstr "Naraščanje"
+msgstr "Uporabi za"
 
 #: controls/artworkList.js:74 dialogs\dlgAddArtwork.html:25
 msgid "Image type"
@@ -4059,19 +3949,15 @@ msgstr "Vrsta slike"
 #. #17514
 #: controls/artworkList.js:286
 msgid "Move external image(s) to tag"
-msgstr ""
+msgstr "Premakni zunanjo sliko/-e v oznako"
 
 #: controls/artworkList.js:295
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Move tagged image(s) to file"
-msgstr "Shrani sliko v datotečno mapo"
+msgstr "Premakni sliko/-e iz oznake v datoteko"
 
 #: controls/artworkList.js:307
-#, fuzzy
-#| msgid "Con&vert format"
 msgid "Convert to preferred format"
-msgstr "Pret&vori obliko zapisa"
+msgstr "Pretvori v prednostno obliko zapisa"
 
 #. needed, otherwise load event is not called sometimes
 #. source
@@ -4118,10 +4004,8 @@ msgid "Artwork (original)"
 msgstr "Naslovnica (izvirna)"
 
 #: controls/backgroundImage.js:246 dialogs/dlgManageArtistImages.js:732
-#, fuzzy
-#| msgid "artist image"
 msgid "Manage artist images"
-msgstr "slika izvajalca"
+msgstr "Upravljanje slik izvajalcev"
 
 #. #16618
 #: controls/backgroundImage.js:283 controls/buttons.js:429
@@ -4131,10 +4015,8 @@ msgid "Ignore"
 msgstr "Spreglej"
 
 #: controls/backgroundImage.js:299 dialogs\dlgManageArtistImages.html:24
-#, fuzzy
-#| msgid "Open file"
 msgid "Open folder"
-msgstr "Odpri datoteko"
+msgstr "Odpri mapo"
 
 #
 #. this.typeActions = [this.showArtistsAction, this.showAlbumAction];
@@ -4145,7 +4027,7 @@ msgstr "Slika ozadja"
 #: controls/barGraph.js:58 controls/clockGraph.js:74
 #: controls/coolGraphView.js:195 controls/coolGraphView.js:483
 msgid "No data"
-msgstr ""
+msgstr "Ni podatkov"
 
 #. Tooltip functions
 #: controls/barGraph.js:65 controls/statusbar.js:156 controls/statusbar.js:163
@@ -4155,10 +4037,8 @@ msgid "file"
 msgstr "datoteka"
 
 #: controls/baseVis.js:296
-#, fuzzy
-#| msgid "Save lyrics"
 msgid "Show synced lyrics"
-msgstr "Shrani besedila"
+msgstr "Pokaži sinhronizirana besedila"
 
 #. F10 - toggle automatic preset change
 #: controls/baseVis.js:645 controls/baseVis.js:646
@@ -4269,13 +4149,11 @@ msgstr "Samodejna pretvorba"
 
 #: controls/clockGraph.js:78
 msgid "AM"
-msgstr ""
+msgstr "dop"
 
 #: controls/clockGraph.js:78
-#, fuzzy
-#| msgid "BPM"
 msgid "PM"
-msgstr "BPM"
+msgstr "pop"
 
 #: controls/clockGraph.js:89 controls/columnGraph.js:84
 #: controls/coolGraphView.js:182 controls/coolGraphView.js:183
@@ -4286,85 +4164,73 @@ msgstr "BPM"
 #: controls/coolGraphView.js:471 controls/coolGraphView.js:472
 #: controls/coolGraphView.js:473 controls/coolGraphView.js:475
 #: controls/coolGraphView.js:483 controls/coolGraphView.js:484
-#, fuzzy
-#| msgid "playlist"
 msgid "plays"
-msgstr "Seznam predvajanja"
+msgstr "predvajanj"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Mono"
 msgid "Mon"
-msgstr "Mono"
+msgstr "Pon"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "iTunes"
 msgid "Tue"
-msgstr "iTunes"
+msgstr "Tor"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Web"
 msgid "Wed"
-msgstr "Mreža"
+msgstr "Sre"
 
 #: controls/columnGraph.js:40
 msgid "Thu"
-msgstr ""
+msgstr "Čet"
 
 #: controls/columnGraph.js:40
 msgid "Fri"
-msgstr ""
+msgstr "Pet"
 
 #: controls/columnGraph.js:40
-#, fuzzy
-#| msgid "Status"
 msgid "Sat"
-msgstr "Stanje"
+msgstr "Sob"
 
 #: controls/columnGraph.js:40
 msgid "Sun"
-msgstr ""
+msgstr "Ned"
 
 #: controls/columnGraph.js:41
 msgid "Monday"
-msgstr ""
+msgstr "Ponedeljek"
 
 #: controls/columnGraph.js:41
 msgid "Tuesday"
-msgstr ""
+msgstr "Torek"
 
 #: controls/columnGraph.js:41
 msgid "Wednesday"
-msgstr ""
+msgstr "Sreda"
 
 #: controls/columnGraph.js:41
 msgid "Thursday"
-msgstr ""
+msgstr "Četrtek"
 
 #: controls/columnGraph.js:41
 msgid "Friday"
-msgstr ""
+msgstr "Petek"
 
 #: controls/columnGraph.js:41
 msgid "Saturday"
-msgstr ""
+msgstr "Sobota"
 
 #: controls/columnGraph.js:41
 msgid "Sunday"
-msgstr ""
+msgstr "Nedelja"
 
 #. Tooltip functions
 #: controls/columnGraph.js:84
 msgid "This year"
-msgstr ""
+msgstr "Letos"
 
 #: controls/columnGraph.js:84 controls\barGraph.html:11
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last year"
-msgstr "Nazadnje predvajano"
+msgstr "Lani"
 
 #. get parent listview
 #. Explicit edits also sort protected lists, just like a header click.
@@ -4415,30 +4281,22 @@ msgstr "Odpri DevTools v Chromu"
 
 #
 #: controls/coolGraphView.js:180 controls/coolGraphView.js:194
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played genres"
-msgstr "Največkrat predvajano (50)"
+msgstr "Največkrat predvajane zvrsti"
 
 #
 #: controls/coolGraphView.js:467 controls/coolGraphView.js:482
-#, fuzzy
-#| msgid "Most played (50)"
 msgid "Most played artists"
-msgstr "Največkrat predvajano (50)"
+msgstr "Največkrat predvajani izvajalci"
 
 #: controls/coolGraphView.js:534
-#, fuzzy
-#| msgid "Last access"
 msgid "Last active days"
-msgstr "Zadnji dostop"
+msgstr "Zadnji aktivni dnevi"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:153
-#, fuzzy
-#| msgid "playlist"
 msgid "play"
-msgstr "Seznam predvajanja"
+msgstr "predv."
 
 #. so that is not used for another dataSource meanwhile (or destroyed)
 #: controls/deviceConfig.js:65
@@ -4451,10 +4309,8 @@ msgstr "Ali želite potrditi te spremembe?"
 
 #. this.loadTab(key, true /*reload*/ );
 #: controls/deviceConfig.js:246
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not save the sync profile."
-msgstr "Zahtevane hitrosti ni bilo mogoče nastaviti"
+msgstr "Profila za sinhronizacijo ni bilo mogoče shraniti."
 
 #: controls/deviceConfig.js:301 controls/deviceConfig.js:306
 #: dialogs/dlgMigrateWizard.js:80 helpers/mediaSync.js:3432 ResStrings.pas:564
@@ -4616,11 +4472,11 @@ msgstr "prazno"
 #. this happened in crash log A14AD65E, why?
 #: controls/editors.js:662
 msgid "Read-only"
-msgstr ""
+msgstr "Samo za branje"
 
 #: controls/editors.js:663
 msgid "Ctrl+Enter to apply, Esc to cancel"
-msgstr ""
+msgstr "Ctrl+Enter za potrditev, Esc za preklic"
 
 #: controls/equalizer.js:111 MediaMonkeyApp.pas:13131 MediaMonkeyApp.pas:13133
 #: MusicUtils.pas:963 controls\autoConvertConfig.html:11
@@ -4657,16 +4513,13 @@ msgid "Balance:"
 msgstr "Ravnovesje:"
 
 #: controls/feedlistview.js:22
-#, fuzzy
-#| msgid "Unsubscribe"
 msgid "Subscribe"
-msgstr "Odjavi"
+msgstr "Naroči se"
 
 #: controls/feedlistview.js:33
-#, fuzzy
-#| msgid "Are you sure you want to unsubscribe"
 msgid "Are you sure you want to subscribe to %d podcast feeds?"
-msgstr "Ali ste prepričani, da se želite odjaviti"
+msgstr ""
+"Ali ste prepričani, da se želite naročiti na toliko virov podkastov: %d?"
 
 #: controls/feedlistview.js:83
 msgid "feed"
@@ -4744,11 +4597,11 @@ msgstr "Zapri desne zavihke"
 
 #: controls/maintabs.js:78 controls/maintabs.js:274
 msgid "Tabs"
-msgstr ""
+msgstr "Zavihki"
 
 #: controls/maintabs.js:324
 msgid "Tab"
-msgstr ""
+msgstr "Zavihek"
 
 #: controls/maskEditWizard.js:70
 msgid "Main directory:"
@@ -4796,10 +4649,8 @@ msgstr "Odpri drevesna vozlišča med brskanjem po vsebini"
 
 #. do not notify about focus of this LV
 #: controls/menuToggleButton.js:26 controls/menuToggleButton.js:27
-#, fuzzy
-#| msgid "Choose fields"
 msgid "Choose view"
-msgstr "Izberi polja"
+msgstr "Izberi pogled"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. data.subViews = oldPreset.subViews;
@@ -4869,10 +4720,8 @@ msgstr "Vidno"
 
 #. to hide mutual exclusive sub-view before showing our sub-view
 #: controls/multiview.js:350
-#, fuzzy
-#| msgid "Elements"
 msgid "Sub-elements"
-msgstr "Predmeti"
+msgstr "Podelementi"
 
 #: controls/multiview.js:363 helpers/views.js:573
 #: dialogs\dlgAutoConvertRule.html:39
@@ -4946,22 +4795,16 @@ msgid "Choose layout"
 msgstr "Izberi postavitev"
 
 #: controls/partialDateEdit.js:80 QueryManage.pas:4446 QueryManage.pas:4455
-#, fuzzy
-#| msgid "Monthly"
 msgid "Month"
-msgstr "Mesečno"
+msgstr "Mesec"
 
 #: controls/partialDateEdit.js:81 QueryManage.pas:4464 QueryManage.pas:4473
-#, fuzzy
-#| msgid "Daily"
 msgid "Day"
-msgstr "Dnevno"
+msgstr "Dan"
 
 #: controls/partialDateEdit.js:120 dialogs/dlgManageArtistImages.js:293
-#, fuzzy
-#| msgid "&Clear"
 msgid "Clear"
-msgstr "&Počisti"
+msgstr "Počisti"
 
 #. 401769 = 31.12.2999 23:59:59
 #. 401769 = 31.12.2999 23:59:59
@@ -4977,14 +4820,10 @@ msgstr "Trenutno"
 
 #: controls/partialDateEdit.js:548 controls/partialDateEdit.js:554
 #: dialogs/dlgTrackProperties.js:1743 dialogs/dlgOptions/pnl_Appearance.js:25
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Invalid date"
-msgstr "Neveljaven dodatek!"
+msgstr "Neveljaven datum"
 
 #: controls/pieGraph.js:163 Scripts/vis_artwork/vis_artwork.js:105
-#, fuzzy
-#| msgid "Totals"
 msgid "Total"
 msgstr "Skupaj"
 
@@ -5137,16 +4976,12 @@ msgid "Type"
 msgstr "Vrsta"
 
 #: controls/publisherViewHeader.js:355
-#, fuzzy
-#| msgid "Label"
 msgid "Label code"
-msgstr "Oznaka"
+msgstr "Koda založbe"
 
 #: controls/publisherViewHeader.js:358
-#, fuzzy
-#| msgid "Activate"
 msgid "Active"
-msgstr "Aktiviraj"
+msgstr "Obdobje delovanja"
 
 #: controls/publisherViewHeader.js:516 dialogs/dlgSearchImage.js:201
 msgid "image"
@@ -5296,10 +5131,8 @@ msgid "Random album"
 msgstr "Naključni album"
 
 #: controls/searchEditor.js:936
-#, fuzzy
-#| msgid "Refresh"
 msgid "%s to refresh"
-msgstr "Osveži"
+msgstr "%s za osvežitev"
 
 #: controls/searchEditor.js:942 dialogs/dlgEditView.js:492
 msgid "A..Z"
@@ -5310,10 +5143,8 @@ msgid "Z..A"
 msgstr "Z..A"
 
 #: controls/searchEditor.js:959 controls/searchEditor.js:988
-#, fuzzy
-#| msgid "Random album (auto-refresh)"
 msgid "Random (auto-refresh)"
-msgstr "Naključni album (samodejna osvežitev)"
+msgstr "Naključno (samodejna osvežitev)"
 
 #. set loaded flag
 #. show results immediatelly
@@ -5349,26 +5180,20 @@ msgid "episode"
 msgstr "epizoda"
 
 #: controls/seriesViewHeader.js:646
-#, fuzzy
-#| msgid "Library"
 msgid "in Library"
-msgstr "Knjižnica"
+msgstr "v knjižnici"
 
 #: controls/seriesViewHeader.js:744
-#, fuzzy
-#| msgid "File length"
 msgid "Episode length"
-msgstr "Dolžina datoteke"
+msgstr "Dolžina epizode"
 
 #: controls/seriesViewHeader.js:795
-#, fuzzy
-#| msgid "Edit series in TVDB"
 msgid "Open series on TVDB"
-msgstr "Urejanje serij v TVDB"
+msgstr "Odpri serijo na TVDB"
 
 #: controls/seriesViewHeader.js:798
 msgid "Open series on IMDb"
-msgstr ""
+msgstr "Odpri serijo na IMDb"
 
 #. load values:
 #: controls/serverConfig.js:80
@@ -5405,13 +5230,11 @@ msgstr "Izbrano: %d od %d"
 #. The toast animation changes bottom; position it inside a fixed host.
 #: controls/toastMessage.js:346
 msgid "MediaMonkey is not your default media player"
-msgstr ""
+msgstr "MediaMonkey ni vaš privzeti predvajalnik predstavnosti"
 
 #: controls/toastMessage.js:349
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Set as default"
-msgstr "Ponastavi na privzeto"
+msgstr "Nastavi kot privzeto"
 
 #. save as recently used
 #: controls/tracklistFilter.js:381
@@ -5486,10 +5309,8 @@ msgstr "Skupine"
 #: controls/trackListView.js:162 MaskHelper.pas:3300 MaskHelper.pas:3932
 #: MaskHelper.pas:4092 QueryManage.pas:5229
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "Subtitles"
 msgid "Subtitle"
-msgstr "Podnapisi"
+msgstr "Podnaslov"
 
 #: controls/trackListView.js:229 MaskHelper.pas:3272 ResStrings.pas:471
 #: ResStrings.pas:529
@@ -5602,10 +5423,8 @@ msgstr "Razširitev"
 
 #. this field should not be used for whole album, specific for each track
 #: controls/trackListView.js:1022 MaskHelper.pas:4090 ResStrings.pas:466
-#, fuzzy
-#| msgid "File Format"
 msgid "File created"
-msgstr "Oblika zapisa datoteke"
+msgstr "Datoteka ustvarjena"
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. this field should not be used for whole album, specific for each track
@@ -5674,10 +5493,8 @@ msgstr "Izvirni avtor besedila"
 #: controls/trackListView.js:1405 dialogs/dlgAutotag.js:2414
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:215 DBStructure.pas:673
 #: MaskHelper.pas:3301 QueryManage.pas:5209
-#, fuzzy
-#| msgid "Confirmation"
 msgid "Compilation"
-msgstr "Potrditev"
+msgstr "Kompilacija"
 
 #: controls/trackListView.js:1429 MaskHelper.pas:3302 MaskHelper.pas:3720
 #: MaskHelper.pas:4039 QueryManage.pas:5228 ResStrings.pas:499
@@ -6029,16 +5846,12 @@ msgid "Image download failed"
 msgstr "Prenos slike ni bil uspešen"
 
 #: dialogs/dlgArtworkDetail.js:190
-#, fuzzy
-#| msgid "Previous file"
 msgid "Previous page"
-msgstr "Prejšnja datoteka"
+msgstr "Prejšnja stran"
 
 #: dialogs/dlgArtworkDetail.js:192
-#, fuzzy
-#| msgid "Next file"
 msgid "Next page"
-msgstr "Naslednja datoteka"
+msgstr "Naslednja stran"
 
 #: dialogs/dlgAutoConvertRule.js:89 FormatsManage.pas:4789
 #: FormatsManage.pas:4823 FormatsManage.pas:4879 controls\searchEditor.html:12
@@ -6124,6 +5937,8 @@ msgid ""
 "No metadata source is enabled. Please enable a suitable metadata source for "
 "%s."
 msgstr ""
+"Noben vir metapodatkov ni omogočen. Omogočite ustrezen vir metapodatkov za "
+"%s."
 
 #: dialogs/dlgAutotag.js:205 dialogs/dlgAutotag.js:225 DBStructure.pas:883
 #: DBStructure.pas:1747
@@ -6144,10 +5959,8 @@ msgid "Save"
 msgstr "Shrani"
 
 #: dialogs/dlgAutotag.js:504 dialogs\dlgAutotag.html:20
-#, fuzzy
-#| msgid "Tag & Continue"
 msgid "Save & Continue"
-msgstr "Označi in nadaljuj"
+msgstr "Shrani in nadaljuj"
 
 #: dialogs/dlgAutotag.js:520
 msgid "Tracks %d to %d of %d"
@@ -6251,10 +6064,8 @@ msgid "Visible if content exists"
 msgstr "Vidno, če vsebina obstaja"
 
 #: dialogs/dlgCollectionOptions.js:94
-#, fuzzy
-#| msgid "Fixed"
 msgid "Mixed"
-msgstr "Nespremenljivo"
+msgstr "Mešana"
 
 #: dialogs/dlgCollectionOptions.js:94 GlobVars.pas:2131
 msgid "Classical Music"
@@ -6397,10 +6208,8 @@ msgstr "Sinhronizacija nastavitev"
 
 #. grouped summary column rendered by templates.groupTotalTimeFunc.
 #: dialogs/dlgEditView.js:424
-#, fuzzy
-#| msgid "Total Files"
 msgid "Total time"
-msgstr "Skupaj datotek"
+msgstr "Skupni čas"
 
 #: dialogs/dlgEditView.js:747 dialogs/dlgOptions/pnl_VSTEffects.js:345
 #: dialogs\dlgOptions\pnl_LayoutToolbar.html:8
@@ -6413,22 +6222,20 @@ msgstr "Prikazano"
 
 #. Translate scope and View names as separate labels, with the scope first.
 #: dialogs/dlgEditView.js:799
-#, fuzzy
-#| msgid "Save to: %s"
 msgid "Applies to: %s"
-msgstr "Shrani v: %s"
+msgstr "Velja za: %s"
 
 #: dialogs/dlgEditView.js:800
-#, fuzzy
-#| msgid "Views"
 msgid "Views: %s"
-msgstr "Pogledi"
+msgstr "Pogledi: %s"
 
 #: dialogs/dlgEditView.js:806
 msgid ""
 "Sorting is applied temporarily, and only affects display order (not play "
 "order) for this view."
 msgstr ""
+"Razvrščanje je začasno in v tem pogledu vpliva le na vrstni red prikaza (ne "
+"na vrstni red predvajanja)."
 
 #: dialogs/dlgEditView.js:1277
 msgid "Everywhere"
@@ -6452,10 +6259,8 @@ msgid "Get more addons"
 msgstr "Več dodatkov"
 
 #: dialogs/dlgExtensions.js:14
-#, fuzzy
-#| msgid "Web"
 msgid "web"
-msgstr "Mreža"
+msgstr "splet"
 
 #: dialogs/dlgExtensions.js:29
 msgid "Find more addons"
@@ -6519,10 +6324,8 @@ msgid "Monthly"
 msgstr "Mesečno"
 
 #: dialogs/dlgManageArtistImages.js:483 dialogs/dlgManageArtistImages.js:734
-#, fuzzy
-#| msgid "Ignore"
 msgid "Ignored"
-msgstr "Spreglej"
+msgstr "Prezrto"
 
 #: dialogs/dlgManageArtistImages.js:491 dialogs/dlgManageArtistImages.js:596
 #: QueryManage.pas:4830
@@ -6531,10 +6334,8 @@ msgstr "Lokalno"
 
 #: dialogs/dlgManageArtistImages.js:691 dialogs/dlgManageArtistImages.js:793
 #: dialogs/dlgTrackProperties/tabArtwork.js:76
-#, fuzzy
-#| msgid "Registration"
 msgid "The operation failed."
-msgstr "Registracija"
+msgstr "Postopek ni uspel."
 
 #: dialogs/dlgManageViews.js:17 helpers/views.js:574
 msgid "Manage views"
@@ -6812,10 +6613,8 @@ msgid "Install Now"
 msgstr "Namesti zdaj"
 
 #: dialogs/dlgNewVersion.js:58
-#, fuzzy
-#| msgid "GPU Info"
 msgid "Info"
-msgstr "Informacije o GPE"
+msgstr "Informacije"
 
 #: dialogs/dlgOptions.js:8
 msgid "Hotkeys"
@@ -6885,7 +6684,7 @@ msgstr "OS integracija"
 
 #: dialogs/dlgOptions.js:151
 msgid "VST3 Effects"
-msgstr ""
+msgstr "Učinki VST3"
 
 #: dialogs/dlgPodcastSubscription.js:55
 msgid "Please enter the Podcast's title and URL to subscribe."
@@ -6910,16 +6709,16 @@ msgstr "Registriraj MediaMonkey Gold"
 
 #: dialogs/dlgRemoveDuplicates.js:232
 msgid "Duplicates: %d group found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "Dvojniki – skupine: %d, izbrano za brisanje: %d/%d"
 
 #: dialogs/dlgRemoveDuplicates.js:233
 msgid "Duplicates: %d groups found, %d/%d duplicates selected for deletion"
-msgstr ""
+msgstr "Dvojniki – skupine: %d, izbrano za brisanje: %d/%d"
 
 #. any (OR)
 #: dialogs/dlgRemoveDuplicates.js:266
 msgid "Metadata similarity"
-msgstr ""
+msgstr "Podobnost metapodatkov"
 
 #: dialogs/dlgRemoveDuplicates.js:328 dialogs/dlgRemoveDuplicates.js:617
 #: dialogs/dlgSupportedFormat.js:9 controls\autoConvertConfig.html:20
@@ -6927,21 +6726,17 @@ msgid "Set formats"
 msgstr "Nastavi oblike zapisa"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs\dlgRemoveDuplicates.html:51
-#, fuzzy
-#| msgid "Image location"
 msgid "Set locations"
-msgstr "Lokacija slike"
+msgstr "Nastavi lokacije"
 
 #: dialogs/dlgRemoveDuplicates.js:414 dialogs/dlgRemoveDuplicates.js:428
 #: dialogs/dlgRemoveDuplicates.js:617
 msgid "Order"
-msgstr ""
+msgstr "Vrstni red"
 
 #: dialogs/dlgRemoveDuplicates.js:428 dialogs\dlgRemoveDuplicates.html:39
-#, fuzzy
-#| msgid "Output quality"
 msgid "Set quality"
-msgstr "Izhodna kakovost"
+msgstr "Nastavi kakovost"
 
 #: dialogs/dlgScanResults.js:8
 msgid "Scan results"
@@ -7012,14 +6807,12 @@ msgid "File types"
 msgstr "Vrste datotek"
 
 #: dialogs/dlgSelectLocations.js:162
-#, fuzzy
-#| msgid "Select an Action"
 msgid "Select locations"
-msgstr "Izberite ukrep"
+msgstr "Izberi lokacije"
 
 #: dialogs/dlgSelectLocations.js:170 dialogs\dlgSelectLocations.html:14
 msgid "Add..."
-msgstr ""
+msgstr "Dodaj ..."
 
 #: dialogs/dlgSelectPlaylist.js:4 dialogs\dlgSelectPlaylist.html:10
 msgid "Select playlist"
@@ -7062,10 +6855,8 @@ msgid "Sleep timer can be used only with Gold!"
 msgstr "Časovnik za spanje lahko uporabljate samo v različici Gold!"
 
 #: dialogs/dlgSupportedFormat.js:15 dialogs/dlgSupportedFormat.js:20
-#, fuzzy
-#| msgid "Incompatible"
 msgid "Compatible"
-msgstr "Nezdružljivo"
+msgstr "Združljive"
 
 #: dialogs/dlgSupportedFormats.js:9
 msgid "Compatible media formats"
@@ -7115,12 +6906,12 @@ msgid ""
 "Selected files contain multiple different values. Edits will replace the "
 "value for all files."
 msgstr ""
+"Izbrane datoteke vsebujejo različne vrednosti. Sprememba bo zamenjala "
+"vrednost v vseh datotekah."
 
 #: dialogs/dlgTrackProperties.js:548
-#, fuzzy
-#| msgid "Multiple Artist Albums"
 msgid "Multiple values"
-msgstr "Albumi več izvajalcev"
+msgstr "Več vrednosti"
 
 #. track needs conversion
 #. e.g. online/cloud tracks that failed to download
@@ -7141,27 +6932,26 @@ msgid "File Properties"
 msgstr "Lastnosti datoteke"
 
 #: dialogs/dlgUpdateTags.js:12
-#, fuzzy
-#| msgid "Update selected files in the database"
 msgid "Update tags in %d selected files to match the Library."
-msgstr "Posodobite izbrane datoteke v zbirki podatkov"
+msgstr ""
+"Posodobi oznake v izbranih datotekah (%d), da se bodo ujemale s knjižnico."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid ""
 "This will remove existing tags from the selected files, then rewrite "
 "metadata and artwork using current settings."
 msgstr ""
+"S tem boste iz izbranih datotek odstranili obstoječe oznake, nato pa "
+"metapodatke in naslovnice znova zapisali s trenutnimi nastavitvami."
 
 #: dialogs/dlgUpdateTags.js:13
 msgid "Information not stored in the Library may be lost."
-msgstr ""
+msgstr "Podatki, ki niso shranjeni v knjižnici, se lahko izgubijo."
 
 #. Keep the warning's space reserved so toggling does not resize the dialog.
 #: dialogs/dlgUpdateTags.js:21
-#, fuzzy
-#| msgid "Remove &duplicates"
 msgid "Remove & rewrite"
-msgstr "Odstrani &podvojene"
+msgstr "Odstrani in znova zapiši"
 
 #: dialogs/dlgUpdateTags.js:21 dialogs\dlgMovedFiles.html:38
 msgid "Update"
@@ -7198,16 +6988,14 @@ msgstr "Odpiranje zbirke podatkov"
 
 #. Menu callbacks can run in the popup window's native context.
 #: dialogs/miniPlayer.js:26
-#, fuzzy
-#| msgid "Always retain the"
 msgid "Always on top"
-msgstr "Vedno ohrani"
+msgstr "Vedno na vrhu"
 
 #: dialogs/dlgOptions/pnl_Appearance.js:7
 #: dialogs/dlgOptions/pnl_Appearance.js:34
 #: dialogs\dlgOptions\pnl_Appearance.html:37
 msgid "System"
-msgstr ""
+msgstr "Sistemsko"
 
 #: dialogs/dlgOptions/pnl_AutoOrganize.js:12
 msgid "Automatically organize files (during scans or edits)"
@@ -7455,10 +7243,8 @@ msgstr "Izbriši Zbirko"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:64
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:65
-#, fuzzy
-#| msgid "To automatically update tags, please upgrade to MediaMonkey Gold!"
 msgid "To automatically save metadata, please upgrade to MediaMonkey Gold!"
-msgstr "Za samodejno posodobitev oznak nadgradite na MediaMonkey Gold!"
+msgstr "Za samodejno shranjevanje metapodatkov nadgradite na MediaMonkey Gold!"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:129
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:39
@@ -7467,10 +7253,8 @@ msgstr "Viri besedil"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:144
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:44
-#, fuzzy
-#| msgid "Lyrics sources"
 msgid "Synced lyrics sources"
-msgstr "Viri besedil"
+msgstr "Viri sinhroniziranih besedil"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:158
 msgid "Auto-tag metadata sources"
@@ -7481,10 +7265,8 @@ msgid "Album Summary"
 msgstr "Povzetek albuma"
 
 #: dialogs/dlgOptions/pnl_MetadataLookup.js:301
-#, fuzzy
-#| msgid "Tags to look up"
 msgid "Fields to look up"
-msgstr "Oznake za iskanje"
+msgstr "Polja za iskanje"
 
 #. #20905
 #: dialogs/dlgOptions/pnl_OSIntegration.js:15 FileAssoc.pas:839
@@ -7539,16 +7321,12 @@ msgid "Unsupported by %s."
 msgstr "%s tega ne podpira."
 
 #: dialogs/dlgOptions/pnl_Player.js:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "System default"
-msgstr "Ponastavi na privzeto"
+msgstr "Sistemsko privzeto"
 
 #: dialogs/dlgOptions/pnl_Player.js:16
-#, fuzzy
-#| msgid "Available"
 msgid "Unavailable"
-msgstr "Na voljo"
+msgstr "Ni na voljo"
 
 #: dialogs/dlgOptions/pnl_Search.js:9
 msgid "When typing in a view:"
@@ -7608,56 +7386,52 @@ msgstr "Samodejno analizira obseg skladb kot proces v ozadju"
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:8
 msgid "32-bit"
-msgstr ""
+msgstr "32-bitno"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:79
 #: dialogs\dlgOptions\pnl_VSTEffects.html:7
 msgid "64-bit"
-msgstr ""
+msgstr "64-bitno"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Included in playback chain"
-msgstr ""
+msgstr "Vključeno v verigo predvajanja"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:346
 msgid "Excluded from playback chain"
-msgstr ""
+msgstr "Izključeno iz verige predvajanja"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:349
-#, fuzzy
-#| msgid "Check"
 msgid "Checking"
-msgstr "Preveri"
+msgstr "Preverjanje"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:351
 msgid "Missing"
-msgstr ""
+msgstr "Manjka"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:355
-#, fuzzy
-#| msgid "Metadata"
 msgid "Metadata only"
-msgstr "Metapodatki"
+msgstr "Samo metapodatki"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:358
 msgid ""
 "This plug-in is no longer available. Use Rescan to remove it from the "
 "catalog."
 msgstr ""
+"Ta vtičnik ni več na voljo. Z gumbom Znova preglej ga odstranite iz kataloga."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:360
 msgid "Checking plug-in availability"
-msgstr ""
+msgstr "Preverjanje razpoložljivosti vtičnika"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:362
-#, fuzzy
-#| msgid "Plug-in %s could not be opened."
 msgid "Plug-in availability could not be determined"
-msgstr "Vtičnika %s ni bilo mogoče odpreti."
+msgstr "Razpoložljivosti vtičnika ni bilo mogoče ugotoviti"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:364
 msgid "This entry has metadata only and cannot participate in playback."
 msgstr ""
+"Ta vnos vsebuje samo metapodatke in ga ni mogoče uporabiti pri predvajanju."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:574 helpers/mediaSync.js:826
 #: helpers/mediaSync.js:3357
@@ -7665,112 +7439,96 @@ msgid "Scanning"
 msgstr "Pregledovanje"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:617
-#, fuzzy
-#| msgid "Image location"
 msgid "VST3 scan locations"
-msgstr "Lokacija slike"
+msgstr "Mesta za pregledovanje VST3"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:618
-#, fuzzy
-#| msgid "Scan the following locations for media: "
 msgid "Scan these locations for VST3 effects:"
-msgstr "Preglej medije na naslednjih mestih: "
+msgstr "Na teh mestih poišči učinke VST3:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:718
 msgid "Vendor"
-msgstr ""
+msgstr "Proizvajalec"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "faster"
 msgid "Poster"
-msgstr "hitreje"
+msgstr "Plakat"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Backup"
 msgid "Backdrop"
-msgstr "Varnostna kopija"
+msgstr "Ozadje"
 
 #
 #: dialogs/dlgTrackProperties/tabArtwork.js:30
-#, fuzzy
-#| msgid "Dinner"
 msgid "Banner"
-msgstr "Večerja"
+msgstr "Pasica"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Logout"
 msgid "Logo"
-msgstr "Odjava"
+msgstr "Logotip"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "Save thumbnail"
 msgid "Thumbnail"
-msgstr "Shrani sličico"
+msgstr "Sličica"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:31
-#, fuzzy
-#| msgid "&Clear"
 msgid "ClearArt"
-msgstr "&Počisti"
+msgstr "ClearArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
 msgid "KeyArt"
-msgstr ""
+msgstr "KeyArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:32
-#, fuzzy
-#| msgid "Disc"
 msgid "DiscArt"
-msgstr "Plošča"
+msgstr "DiscArt"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:36
 msgid "Movie"
-msgstr ""
+msgstr "Film"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:50
 msgid "Landscape"
-msgstr ""
+msgstr "Ležeča slika"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:96
-#, fuzzy
-#| msgid "Standard read"
 msgid "Standard artwork"
-msgstr "Običajno branje"
+msgstr "Običajna naslovnica"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:110
 msgid ""
 "This image format is not supported for external video artwork. Convert it to "
 "JPG or PNG."
 msgstr ""
+"Ta oblika zapisa slike ni podprta za zunanje naslovnice videoposnetkov. "
+"Pretvorite jo v JPG ali PNG."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:124
-#, fuzzy
-#| msgid "The layout could not be set."
 msgid "The converted artwork could not be saved."
-msgstr "Postavitve ni bilo mogoče nastaviti."
+msgstr "Pretvorjene naslovnice ni bilo mogoče shraniti."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:139
 msgid "This artwork can be used by other videos in the same series or season."
 msgstr ""
+"To naslovnico lahko uporabljajo tudi drugi videoposnetki iste serije ali "
+"sezone."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:166
 msgid ""
 "This artwork file will be deleted when the changes are saved. Do you want to "
 "proceed?"
 msgstr ""
+"Ta datoteka z naslovnico bo izbrisana ob shranjevanju sprememb. Ali želite "
+"nadaljevati?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:193
 msgid "Change the role and standard filename of this artwork?"
-msgstr ""
+msgstr "Ali želite spremeniti vlogo in standardno ime datoteke te naslovnice?"
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:215
 msgid "This artwork file is already listed."
-msgstr ""
+msgstr "Ta datoteka z naslovnico je že na seznamu."
 
 #: dialogs/dlgTrackProperties/tabArtwork.js:631
 msgid ""
@@ -7858,14 +7616,12 @@ msgid "period"
 msgstr "perioda"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:383
-#, fuzzy
-#| msgid "Image size"
 msgid "Invalid tag name."
-msgstr "Velikost slike"
+msgstr "Neveljavno ime oznake."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:388
 msgid "Invalid CUESHEET."
-msgstr ""
+msgstr "Neveljaven CUESHEET."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:716
 msgid "Tag name"
@@ -7878,7 +7634,7 @@ msgstr "Ime oznake"
 #: dialogs/dlgTrackProperties/tabCustom.js:810
 #: dialogs/dlgTrackProperties/tabCustom.js:1074
 msgid "CUESHEET cannot be edited for more than one physical file at a time."
-msgstr ""
+msgstr "CUESHEET je mogoče urejati samo za eno fizično datoteko naenkrat."
 
 #. do not save
 #: dialogs/dlgTrackProperties/tabCustom.js:782
@@ -7888,19 +7644,19 @@ msgstr "Vrednost oznake"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:787
 msgid "The native FLAC CUESHEET is read-only."
-msgstr ""
+msgstr "Izvorni CUESHEET FLAC je samo za branje."
 
 #: dialogs/dlgTrackProperties/tabCustom.js:866
-#, fuzzy
-#| msgid "Tag name"
 msgid "Raw name"
-msgstr "Ime oznake"
+msgstr "Surovo ime"
 
 #: dialogs/dlgTrackProperties/tabCustom.js:969
 msgid ""
 "Removing CUESHEET will remove the track segmentation after the source is "
 "reloaded."
 msgstr ""
+"Z odstranitvijo oznake CUESHEET bo po ponovnem nalaganju vira odstranjena "
+"razdelitev na skladbe."
 
 #: dialogs/dlgTrackProperties/tabDetails.js:116
 #: dialogs/dlgTrackProperties/tabDetails.js:118 helpers/mediaSync.js:2894
@@ -7913,10 +7669,8 @@ msgid "Not calculated"
 msgstr "Ni izračunano"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:277
-#, fuzzy
-#| msgid "Search results"
 msgid "Search canceled"
-msgstr "Rezultati iskanja"
+msgstr "Iskanje preklicano"
 
 #: dialogs/dlgTrackProperties/tabLyrics.js:296
 #: dialogs/dlgTrackProperties/tabLyrics.js:302
@@ -7958,80 +7712,75 @@ msgstr "Ne prikazuj informacij"
 
 #. Settle every path, but only the current request may publish or clear the cache.
 #: helpers/albumIssues.js:2
-#, fuzzy
-#| msgid "Albums - compilation"
 msgid "Album Artist / compilation inconsistencies"
-msgstr "Albumi - kompilacija"
+msgstr "Neskladja izvajalca albuma/kompilacije"
 
 #: helpers/albumIssues.js:2
 msgid ""
 "Albums possibly split across different Album Artists, or with compilation "
 "flag set on only some tracks."
 msgstr ""
+"Albumi, ki so morda razdeljeni med različne izvajalce albuma ali imajo "
+"oznako kompilacije nastavljeno le pri nekaterih skladbah."
 
 #: helpers/albumIssues.js:3
-#, fuzzy
-#| msgid "Collapse albums"
 msgid "Ungrouped albums"
-msgstr "Strni albume"
+msgstr "Nezdruženi albumi"
 
 #: helpers/albumIssues.js:3
 msgid "One album name split across different Album Artists."
-msgstr ""
+msgstr "Isto ime albuma, razdeljeno med različne izvajalce albuma."
 
 #: helpers/albumIssues.js:4
-#, fuzzy
-#| msgid "Inconsistent Artwork"
 msgid "Inconsistent compilation flags"
-msgstr "Nestalne naslovnice"
+msgstr "Neskladne oznake kompilacije"
 
 #: helpers/albumIssues.js:4
 msgid "Albums with compilation flag set on some tracks but not others."
 msgstr ""
+"Albumi, pri katerih je oznaka kompilacije nastavljena le pri nekaterih "
+"skladbah."
 
 #: helpers/albumIssues.js:5
-#, fuzzy
-#| msgid "Album Artist"
 msgid "Missing Album Artist"
-msgstr "Izvajalec albuma"
+msgstr "Manjkajoči izvajalec albuma"
 
 #: helpers/albumIssues.js:5
 msgid "Tracks with an album name and no Album Artist."
-msgstr ""
+msgstr "Skladbe z imenom albuma, a brez izvajalca albuma."
 
 #: helpers/albumIssues.js:6
 msgid "Various Artists without compilation flag"
-msgstr ""
+msgstr "Različni izvajalci brez oznake kompilacije"
 
 #: helpers/albumIssues.js:6 helpers/albumIssues.js:318
 msgid ""
 "Tracks with Album Artist set to Various Artists and compilation flag not set."
 msgstr ""
+"Skladbe z izvajalcem albuma Različni izvajalci in brez oznake kompilacije."
 
 #. The last consumer releases listeners, pending work and the cached native list.
 #. Observe once per generation, including when only the track view uses it.
 #: helpers/albumIssues.js:101 helpers/albumIssues.js:120 dblistutils.pas:2471
 msgid "Album detection did not complete."
-msgstr ""
+msgstr "Zaznavanje albumov se ni dokončalo."
 
 #. also reloads the focused tree node and can overlap these two loads.
 #: helpers/albumIssues.js:314
 msgid "Possible album split across different Album Artists."
-msgstr ""
+msgstr "Album je morda razdeljen med različne izvajalce albuma."
 
 #: helpers/albumIssues.js:316
 msgid "Compilation flag is set on %d of %d tracks."
-msgstr ""
+msgstr "Oznaka kompilacije je nastavljena pri skladbah: %d od %d."
 
 #: helpers/albumIssues.js:320
 msgid "Album Artist is missing on %d of %d tracks."
-msgstr ""
+msgstr "Izvajalec albuma manjka pri skladbah: %d od %d."
 
 #: helpers/albumIssues.js:324
-#, fuzzy
-#| msgid "Album Artists"
 msgid "Album Artist \"%s\": %d tracks."
-msgstr "Izvajalci albuma"
+msgstr "Izvajalec albuma \"%s\" – število skladb: %d."
 
 #: helpers/artistDataSource.js:18
 msgid "artist info"
@@ -8361,40 +8110,46 @@ msgid ""
 "will be added separately from the original library entries. To preserve "
 "those entries, use Media Properties or Locate moved/missing files instead."
 msgstr ""
+"Ali želite pogon, ki je trenutno priključen na %s, nadzorovati kot novo "
+"lokacijo? Njegove datoteke bodo dodane ločeno od izvirnih vnosov v "
+"knjižnici. Če želite te vnose ohraniti, raje uporabite Lastnosti medija ali "
+"Poišči premaknjene/manjkajoče datoteke."
 
 #: helpers/monitoringMedia.js:40
 msgid "The drive changed or is unavailable. Monitoring remains paused."
 msgstr ""
+"Pogon se je spremenil ali ni na voljo. Nadzorovanje ostaja začasno "
+"ustavljeno."
 
 #: helpers/monitoringMedia.js:47
 msgid "Monitored media at %s is missing. Monitoring is paused."
-msgstr ""
+msgstr "Nadzorovani medij na %s manjka. Nadzorovanje je začasno ustavljeno."
 
 #: helpers/monitoringMedia.js:49
 msgid ""
 "A different drive is connected at %s. Monitoring is paused to protect your "
 "existing library."
 msgstr ""
+"Na %s je priključen drug pogon. Nadzorovanje je začasno ustavljeno, da se "
+"zaščiti obstoječa knjižnica."
 
 #: helpers/monitoringMedia.js:51
 msgid "The library media for %s could not be identified. Monitoring is paused."
 msgstr ""
+"Medija knjižnice za %s ni bilo mogoče prepoznati. Nadzorovanje je začasno "
+"ustavljeno."
 
 #: helpers/monitoringMedia.js:54
 msgid "Monitor this drive as a new location"
-msgstr ""
+msgstr "Nadzoruj ta pogon kot novo lokacijo"
 
 #: helpers/monitoringMedia.js:59
-#, fuzzy
-#| msgid "Image location"
 msgid "Check locations"
-msgstr "Lokacija slike"
+msgstr "Preveri lokacije"
 
 #: helpers/publisherDataSource.js:97
-#, fuzzy
-#| msgid "publisher"
 msgid "publisher info"
-msgstr "Založnik"
+msgstr "informacij o založniku"
 
 #: helpers/searchCommon.js:380
 msgid "Pairing"
@@ -8419,58 +8174,44 @@ msgstr ""
 "Prosimo, izberite drugo barvno kombinacijo."
 
 #: helpers/views.js:145
-#, fuzzy
-#| msgid "Lyricist"
 msgid "Lyricists"
-msgstr "Avtor besedila skladbe"
+msgstr "Avtorji besedil"
 
 #: helpers/views.js:146
-#, fuzzy
-#| msgid "Screenwriter"
 msgid "Screenwriters"
-msgstr "Scenarist"
+msgstr "Scenaristi"
 
 #: helpers/views.js:154
 msgid "Decades"
-msgstr ""
+msgstr "Desetletja"
 
 #: helpers/views.js:162 dialogs\dlgChooseFields.html:10
 msgid "File type"
 msgstr "Vrsta datoteke"
 
 #: helpers/views.js:166
-#, fuzzy
-#| msgid "all episodes"
 msgid "all nodes"
-msgstr "vse epizode"
+msgstr "vsa vozlišča"
 
 #: helpers/views.js:167 helpers/views.js:168
-#, fuzzy
-#| msgid "File list"
 msgid "This list"
-msgstr "Seznam datotek"
+msgstr "Ta seznam"
 
 #: helpers/views.js:170
 msgid "Wherever this custom view is used"
-msgstr ""
+msgstr "Kjerkoli je uporabljen ta pogled po meri"
 
 #: helpers/views.js:172 dialogs\dlgOptions\pnl_Appearance.html:62
-#, fuzzy
-#| msgid "From other applications..."
 msgid "the entire application"
-msgstr "Iz drugih programov ..."
+msgstr "celoten program"
 
 #: helpers/views.js:174 dialogs\dlgOptions\pnl_Appearance.html:63
-#, fuzzy
-#| msgid "All Collections"
 msgid "all Collections"
-msgstr "Vse zbirke"
+msgstr "vse zbirke"
 
 #: helpers/views.js:176
-#, fuzzy
-#| msgid "Configure Collections and nodes"
 msgid "the Collection: %s > all nodes"
-msgstr "Konfiguriraj zbirke in vozlišča"
+msgstr "zbirko: %s > vsa vozlišča"
 
 #. prepare innerplayer object
 #: helpers/views.js:182 Scripts/youtube/controls/youtubeWindow.js:463
@@ -8480,12 +8221,12 @@ msgstr "Rezultati iskanja"
 #: helpers/waveformData.js:669
 msgid "Preview: The audio device is unavailable. It may be in exclusive use."
 msgstr ""
+"Predogled: zvočna naprava ni na voljo. Morda jo ekskluzivno uporablja drug "
+"program."
 
 #: helpers/waveformData.js:670
-#, fuzzy
-#| msgid "Level playback volume"
 msgid "Preview playback failed."
-msgstr "Raven glasnosti predvajanja"
+msgstr "Predvajanje predogleda ni uspelo."
 
 #: Scripts/artAndDetailsLayout/controls/artWindow_add.js:6
 msgid "Side by side"
@@ -8517,22 +8258,16 @@ msgid "Select tracks to be updated"
 msgstr "Izberite skladbe, ki jih želite posodobiti"
 
 #: Scripts/export/actions_add.js:9
-#, fuzzy
-#| msgid "Country"
 msgid "Count"
-msgstr "country"
+msgstr "Število"
 
 #: Scripts/export/actions_add.js:75
-#, fuzzy
-#| msgid "is not accessible"
 msgid "File is not accessible for writing"
-msgstr "ni dostopno"
+msgstr "Datoteka ni dostopna za pisanje"
 
 #: Scripts/export/actions_add.js:76
-#, fuzzy
-#| msgid "portable"
 msgid "Export failed"
-msgstr "prenosni"
+msgstr "Izvoz ni uspel"
 
 #: Scripts/export/actions_add.js:151 Scripts/export/actions_add.js:171
 #: Scripts/export/actions_add.js:183
@@ -8579,14 +8314,12 @@ msgid "Select where to export all M3U files"
 msgstr "Izberite, kam želite izvoziti vse datoteke M3U"
 
 #: Scripts/exportPlaylists/actions_add.js:60
-#, fuzzy
-#| msgid "Image search"
 msgid "Save hierarchy"
-msgstr "Iskanje slike"
+msgstr "Shrani hierarhijo"
 
 #: Scripts/exportPlaylists/actions_add.js:61
 msgid "Saves child playlists in subfolders"
-msgstr ""
+msgstr "Shrani podrejene sezname predvajanja v podmape"
 
 #: Scripts/exportPodcasts/actions_add.js:2
 msgid "Export subscribed podcasts"
@@ -8759,10 +8492,8 @@ msgstr "Pot sinhronizacije"
 #: Scripts/undockControls/actions_add.js:105
 #: Scripts/undockControls/actions_add.js:145
 #: Scripts/undockControls/controls/nowPlayingView_add.js:29
-#, fuzzy
-#| msgid "&Undo"
 msgid "Undock"
-msgstr "&Razveljavi"
+msgstr "Odsidraj"
 
 #: Scripts/vis_artwork/vis_artwork.js:32 MediaMonkeyApp.pas:15233
 #: dialogs\dlgConvertFormat.html:31
@@ -8776,58 +8507,44 @@ msgid "Background"
 msgstr "V ozadju"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "artwork"
 msgid "Blurred artwork"
-msgstr "naslovnica"
+msgstr "Zamegljena naslovnica"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Artwork only"
 msgid "Artwork colors"
-msgstr "Samo naslovnice"
+msgstr "Barve naslovnice"
 
 #: Scripts/vis_artwork/vis_artwork.js:92
-#, fuzzy
-#| msgid "Invalid Addon!"
 msgid "Solid color"
-msgstr "Neveljaven dodatek!"
+msgstr "Enotna barva"
 
 #: Scripts/vis_artwork/vis_artwork.js:93
 msgid "Fill area (crop artwork)"
-msgstr ""
+msgstr "Zapolni območje (obreži naslovnico)"
 
 #: Scripts/vis_artwork/vis_artwork.js:95
-#, fuzzy
-#| msgid "In progress"
 msgid "Show progress"
-msgstr "V teku"
+msgstr "Pokaži potek"
 
 #: Scripts/vis_artwork/vis_artwork.js:103
-#, fuzzy
-#| msgid "Collapse"
 msgid "Elapsed"
-msgstr "Strni"
+msgstr "Pretečeni"
 
 #: Scripts/vis_artwork/vis_artwork.js:104
-#, fuzzy
-#| msgid "Remaining time"
 msgid "Remaining"
-msgstr "Preostali čas"
+msgstr "Preostali"
 
 #: Scripts/vis_goom/vis_goom.js:158
 msgid "Goom engine render failed"
-msgstr ""
+msgstr "Upodabljanje z mehanizmom Goom ni uspelo"
 
 #: Scripts/vis_goom/vis_goom.js:381
 msgid "Goom engine failed to initialize"
-msgstr ""
+msgstr "Mehanizma Goom ni bilo mogoče inicializirati"
 
 #: Scripts/vis_goom/dialogs/dlgGoomConfig.js:15
-#, fuzzy
-#| msgid "Visualization"
 msgid "Goom visualization"
-msgstr "Vizualizacija"
+msgstr "Vizualizacija Goom"
 
 #: Scripts/vis_milkshake/vis_milkshake.js:142
 msgid "Milkshake requires Hardware Acceleration to be enabled"
@@ -8873,6 +8590,8 @@ msgstr "Vse zvrsti"
 #: AutoOrganize.pas:1455 MediaManage.pas:3250
 msgid "Some external video metadata files could not be moved along with %s."
 msgstr ""
+"Nekaterih zunanjih datotek z metapodatki videoposnetka ni bilo mogoče "
+"premakniti skupaj z %s."
 
 #: AutoOrganize.pas:1590
 msgid "All Collections"
@@ -8884,15 +8603,13 @@ msgstr "Vsi seznami predvajanja"
 
 #. No queue, file or metadata lock is held while building/showing the log.
 #: BackgroundStuff.pas:230
-#, fuzzy
-#| msgid "There was a problem downloading the following file(s):"
 msgid "There was a problem updating tags for the following files:"
-msgstr "Težava pri prenosu naslednjih datotek:"
+msgstr "Težava pri posodabljanju oznak naslednjih datotek:"
 
 #. Translation and exception handling must run outside the admission lock.
 #: BackgroundStuff.pas:345
 msgid "The application is closing. Changes were not saved."
-msgstr ""
+msgstr "Program se zapira. Spremembe niso bile shranjene."
 
 #: BackgroundStuff.pas:1424
 msgid "%d files to be tagged"
@@ -8905,6 +8622,8 @@ msgid ""
 "Metadata changes were requested while closing. Closing was canceled; please "
 "save your changes again."
 msgstr ""
+"Med zapiranjem so bile zahtevane spremembe metapodatkov. Zapiranje je bilo "
+"preklicano; znova shranite spremembe."
 
 #. #-#-#-#-#  default.po (PACKAGE VERSION)  #-#-#-#-#
 #. The transaction is still owned by another task.
@@ -8917,6 +8636,8 @@ msgid ""
 "The library database could not be saved. Closing was canceled; changes "
 "remain queued."
 msgstr ""
+"Knjižnične zbirke podatkov ni bilo mogoče shraniti. Zapiranje je bilo "
+"preklicano; spremembe ostajajo v vrsti."
 
 #. Missing consent must preserve the queued changes.
 #: BaseApp.pas:9161
@@ -8924,11 +8645,13 @@ msgid ""
 "Some tag changes could not be saved to the files. Retry, or ignore them and "
 "close?"
 msgstr ""
+"Nekaterih sprememb oznak ni bilo mogoče shraniti v datoteke. Ali želite "
+"poskusiti ponovno ali jih spregledati in zapreti program?"
 
 #. Discard is reachable only through the explicit Ignore choice.
 #: BaseApp.pas:9179
 msgid "Closing canceled."
-msgstr ""
+msgstr "Zapiranje preklicano."
 
 #. also releases this wait as soon as the background work settles.
 #: BaseApp.pas:9380
@@ -8940,6 +8663,8 @@ msgid ""
 "Saving tags to files is disabled. Click Enable to write these changes to the "
 "affected files."
 msgstr ""
+"Shranjevanje oznak v datoteke je onemogočeno. Kliknite Omogoči, da te "
+"spremembe zapišete v ustrezne datoteke."
 
 #. we don't know parent playlist id yet
 #: BaseMedia.pas:4904 Importers.pas:152 M3Umanage.pas:627 MP3Utils.pas:1856
@@ -8977,39 +8702,33 @@ msgid "Please try again later."
 msgstr "Poskusite ponovno pozneje."
 
 #: CDDBUtils.pas:448
-#, fuzzy
-#| msgid "The feed is no longer available"
 msgid "The service is temporarily unavailable."
-msgstr "Vir ni več na voljo"
+msgstr "Storitev začasno ni na voljo."
 
 #: CDDBUtils.pas:450
 msgid "The service is receiving too many requests."
-msgstr ""
+msgstr "Storitev prejema preveč zahtev."
 
 #: CDDBUtils.pas:453
-#, fuzzy
-#| msgid "The server is not running"
 msgid "The server did not respond in time."
-msgstr "Strežnik ne deluje"
+msgstr "Strežnik se ni pravočasno odzval."
 
 #: CDDBUtils.pas:457
-#, fuzzy
-#| msgid "Could not set the required speed"
 msgid "Could not connect to the server."
-msgstr "Zahtevane hitrosti ni bilo mogoče nastaviti"
+msgstr "Povezave s strežnikom ni bilo mogoče vzpostaviti."
 
 #: CDDBUtils.pas:458
 msgid "Check your internet connection and try again."
-msgstr ""
+msgstr "Preverite internetno povezavo in poskusite znova."
 
 #: CDDBUtils.pas:461
 msgid "The server returned incomplete or invalid information."
-msgstr ""
+msgstr "Strežnik je vrnil nepopolne ali neveljavne podatke."
 
 #. Toasts render HTML. Escape translated text and server names before adding markup.
 #: CDDBUtils.pas:468
 msgid "Could not retrieve CD information from %s."
-msgstr ""
+msgstr "Podatkov o CD-ju ni bilo mogoče pridobiti iz storitve %s."
 
 #: CDDBUtils.pas:893 CDDBUtils.pas:1375
 msgid "Retrieving result %d of %d"
@@ -9028,20 +8747,16 @@ msgid "The media for the Freedb query is unavailable."
 msgstr "Predstavnost Freedb poizvedbe ni na voljo."
 
 #: CDDBUtils.pas:2384
-#, fuzzy
-#| msgid "Please select an Audio CD before requesting information from Freedb."
 msgid "Please select an audio CD before requesting information from Freedb."
-msgstr "Prosimo, izberite glasbeni CD preden zahtevate informacije iz Freedb."
+msgstr "Pred zahtevo za podatke iz Freedb izberite glasbeni CD."
 
 #: CDDBUtils.pas:2401
 msgid "Requesting information for %s (%d of %d)"
 msgstr "Zahteva po informaciji za %s (%d od %d)"
 
 #: CDDBUtils.pas:2449 CDDBUtils.pas:2474
-#, fuzzy
-#| msgid "This Audio CD was not found in Freedb."
 msgid "This audio CD was not found in Freedb."
-msgstr "Glasbeni CD ni bil najden v Freedb."
+msgstr "Tega glasbenega CD-ja ni bilo mogoče najti v Freedb."
 
 #. not found
 #: CDUtils.pas:1594 CDUtils.pas:1597 CDUtils.pas:1600 CDUtils.pas:1607
@@ -9263,10 +8978,8 @@ msgid "Inconsistent Artwork"
 msgstr "Nestalne naslovnice"
 
 #: dblistutils.pas:2599
-#, fuzzy
-#| msgid "Unknown Series"
 msgid "Unknown Synced Lyrics"
-msgstr "Neznana serija"
+msgstr "Neznana sinhronizirana besedila"
 
 #: dblistutils.pas:2600
 msgid "Multiple Artist Albums"
@@ -9322,16 +9035,12 @@ msgstr "Neznana kakovost"
 
 #. BPS was added in the past, check a offer rescan
 #: DBStructure.pas:672 DBStructure.pas:1716
-#, fuzzy
-#| msgid ""
-#| "This version of MediaMonkey supports new tag(s) (%s). Would you like to "
-#| "rescan files now in order to read these tags?"
 msgid ""
 "This version of MediaMonkey supports the following new tags: %s. Would you "
 "like to rescan files now to read these tags?"
 msgstr ""
-"Ta različica MediaMonkey podpira nove oznake (%s). Ali želite zdaj ponovno "
-"pregledati datoteke, da boste lahko prebrali te oznake?"
+"Ta različica programa MediaMonkey podpira naslednje nove oznake: %s. Ali "
+"želite zdaj znova pregledati datoteke in prebrati te oznake?"
 
 #. in order to skip all -- when user canceled DB upgrade
 #: DBStructure.pas:1163
@@ -9385,17 +9094,13 @@ msgstr ""
 "Ali ste prepričani, da želite ponastaviti ta profil na privzete nastavitve?"
 
 #: Devices.pas:7916
-#, fuzzy
-#| msgid "downloading"
 msgid "Downloading"
-msgstr "prenašanje"
+msgstr "Prenašanje"
 
 #. delete the old one
 #: Devices.pas:7930 Devices.pas:7952
-#, fuzzy
-#| msgid "Exporting"
 msgid "Extracting"
-msgstr "Izvažanje"
+msgstr "Razpakiranje"
 
 #: Devices.pas:9192
 msgid "The device '%s' cannot be stopped now as it appears to be in use."
@@ -9474,10 +9179,8 @@ msgid "File %s is not supported by the device"
 msgstr "Datoteko %s naprava ne podpira"
 
 #: Devices.pas:16115
-#, fuzzy
-#| msgid "Select image files"
 msgid "Deleting files on \"%s\""
-msgstr "Izberi slikovne datoteke"
+msgstr "Brisanje datotek na \"%s\""
 
 #. no track being converted, see the tracks being downloaded from cloud
 #: Devices.pas:16167
@@ -9490,10 +9193,8 @@ msgid "Conversion of file %s failed"
 msgstr "Pretvorba datoteke %s ni bila uspešna"
 
 #: ebur128.pas:165
-#, fuzzy
-#| msgid "%s cannot be reached"
 msgid "%s cannot be loaded"
-msgstr "%s ni mogoče doseči"
+msgstr "%s ni mogoče naložiti"
 
 #: ErrHandlers.pas:118
 msgid "File %s is read-only. Do you want to change it?"
@@ -9545,26 +9246,16 @@ msgid "Result"
 msgstr "Rezultat"
 
 #: ErrHandlers.pas:390
-#, fuzzy
-#| msgid ""
-#| "One or more tracks could not be ripped or verified. Select track(s) you "
-#| "wish to retry:"
 msgid "One or more tracks could not be ripped or verified."
-msgstr ""
-"Ene ali več skladb ni bilo mogoče kopirati ali preveriti. Izberite skladbo/"
-"skladbe za ponovni poskus:"
+msgstr "Ene ali več skladb ni bilo mogoče kopirati s CD-ja ali preveriti."
 
 #: ErrHandlers.pas:391
-#, fuzzy
-#| msgid "There was a problem ripping or verifying the following track(s):"
 msgid "There was a problem ripping or verifying the following files:"
-msgstr "Težava pri kopiranju s CD-ja ali preverjanju naslednjih skladb:"
+msgstr "Težava pri kopiranju s CD-ja ali preverjanju naslednjih datotek:"
 
 #: ErrHandlers.pas:392
-#, fuzzy
-#| msgid "Select the folders you want to scan for media files:"
 msgid "Select the tracks you want to retry:"
-msgstr "Izberite mape, ki jih želite pregledati za predstavnostne datoteke:"
+msgstr "Izberite skladbe, ki jih želite poskusiti znova:"
 
 #: ErrHandlers.pas:393
 msgid ""
@@ -9704,8 +9395,6 @@ msgid "Sync device"
 msgstr "Sinhroniziraj napravo"
 
 #: FileAssoc.pas:843
-#, fuzzy
-#| msgid "Play Audio CD"
 msgid "Play audio CD"
 msgstr "Predvajaj glasbeni CD"
 
@@ -9714,10 +9403,8 @@ msgid "Burn CD/DVD/BD"
 msgstr "Zapiši CD/DVD/BD"
 
 #: FileAssoc.pas:846
-#, fuzzy
-#| msgid "Rip Audio CD"
 msgid "Rip audio CD"
-msgstr "Kopiraj z glasbenega CD-ja"
+msgstr "Kopiraj glasbeni CD"
 
 #: FileAssoc.pas:848
 msgid "&Install MediaMonkey package"
@@ -10019,10 +9706,8 @@ msgstr "Predvajanje ni bilo uspešno: %s ni dostopen."
 
 #. The helper is gone after the failed seek, but the file can still play from the beginning.
 #: FullPlayer.pas:5961
-#, fuzzy
-#| msgid "Seek bar"
 msgid "Seek failed"
-msgstr "Iskalna vrstica"
+msgstr "Previjanje ni uspelo"
 
 #. and DLL diagnostics in the log while presenting the source's reason.
 #: FullPlayer.pas:5984 FullPlayer.pas:5997
@@ -10077,23 +9762,17 @@ msgstr ""
 "spremembe na seznamu 'Predvajanje'."
 
 #: FullPlayer.pas:10140
-#, fuzzy
-#| msgid ""
-#| "File %s is now playing. Deleting it will interrupt playback. Are you sure "
-#| "you want to delete it?"
 msgid ""
 "File %s is now playing. Removing it from the Playing list will interrupt "
 "playback. Are you sure you want to proceed?"
 msgstr ""
-"Datoteka %s se sedaj predvaja. Če jo izbrišete, boste prekinili predvajanje. "
-"Ali ste prepričani, da jo želite izbrisati?"
+"Datoteka %s se trenutno predvaja. Če jo odstranite s seznama 'Predvajanje', "
+"se bo predvajanje prekinilo. Ali ste prepričani, da želite nadaljevati?"
 
 #. prepare audio streams menu
 #: FullPlayer.pas:11160
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey is unable to switch audio streams."
-msgstr "MediaMonkey ne more prikazati podnapisov."
+msgstr "MediaMonkey ne more preklopiti zvočnega toka."
 
 #: FullPlayer.pas:11792
 msgid "Computing waveform for file %s"
@@ -10300,7 +9979,7 @@ msgstr ""
 #. Keep the sequence on this browser window so renderer reloads start fresh.
 #: HTMLWindow.pas:8045 HTMLWindow_OSX.pas:1173
 msgid "Ready to play"
-msgstr ""
+msgstr "Pripravljeno na predvajanje"
 
 #. Do not show this message while the application is launching.
 #: HTMLWindow.pas:15986
@@ -10317,14 +9996,10 @@ msgid "Alert"
 msgstr "Opozorilo"
 
 #: HTMLWindow_OSX.pas:845 HTMLWindow_OSX.pas:850
-#, fuzzy
-#| msgid "Player controls"
 msgid "Player options"
-msgstr "Kontrolniki predvajalnika"
+msgstr "Možnosti predvajalnika"
 
 #: HTMLWindow_OSX.pas:853
-#, fuzzy
-#| msgid "Minimize to MiniPlayer"
 msgid "Minimize to miniplayer"
 msgstr "Minimiraj v Mini predvajalnik"
 
@@ -10378,7 +10053,7 @@ msgstr "Obdelava seznamov predvajanja"
 
 #: MacNetworkSmbDiscovery.pas:355
 msgid "Refresh after connecting to the network source"
-msgstr ""
+msgstr "Osveži po povezavi z omrežnim virom"
 
 #: MaskHelper.pas:3275 ResStrings.pas:545
 msgid "Auto Number"
@@ -10456,6 +10131,8 @@ msgstr "Prekosčeno#"
 #: MediaManage.pas:3281
 msgid "Some external video metadata files could not be copied with %s."
 msgstr ""
+"Nekaterih zunanjih datotek z metapodatki videoposnetka ni bilo mogoče "
+"kopirati skupaj s %s."
 
 #: MediaManage.pas:3328
 msgid "An error occured while moving file %s to %s. Do you want to try again?"
@@ -10512,7 +10189,7 @@ msgstr "Ustvarjanje datoteke \"%s\" ni bilo uspešno"
 
 #: MediaMonkeyApp.pas:8040
 msgid "Remove & rewrite tags & artwork"
-msgstr ""
+msgstr "Odstrani in znova zapiši oznake in naslovnice"
 
 #. suppress calling handleUnusedItems with notifyCommonChange, will be called once at the end
 #: MediaMonkeyApp.pas:8443 MediaMonkeyApp.pas:8447
@@ -10649,21 +10326,17 @@ msgstr "Težava pri posodabljanju seznama predvajanja %s: %s"
 #. Programmer's name for it: SUnbalancedOperation
 #: MMCollections.pas:32
 msgid "Unbalanced call to BeginUpdate/EndUpdate"
-msgstr ""
+msgstr "Neuravnotežen klic BeginUpdate/EndUpdate"
 
 #. Programmer's name for it: SGenericItemNotFound
 #: MMCollections.pas:33
-#, fuzzy
-#| msgid "not found!"
 msgid "Item not found"
-msgstr "ni najdeno!"
+msgstr "Postavke ni mogoče najti"
 
 #. Programmer's name for it: SGenericDuplicateItem
 #: MMCollections.pas:34
-#, fuzzy
-#| msgid "Duplicate Titles"
 msgid "Duplicates not allowed"
-msgstr "Podvojeni naslovi"
+msgstr "Dvojniki niso dovoljeni"
 
 #: MP3Manage.pas:449
 msgid "Compatible: CBR   96 kbps - Fair Quality"
@@ -10719,10 +10392,8 @@ msgid "Updating file %d of %d."
 msgstr "Posodabljanje datoteke %d od %d."
 
 #: MP3Utils.pas:1770
-#, fuzzy
-#| msgid "Updating file %d of %d."
 msgid "Updating file creation date"
-msgstr "Posodabljanje datoteke %d od %d."
+msgstr "Posodabljanje datuma ustvarjanja datoteke"
 
 #. fail of this isn't a reason for terminating scanning
 #: MP3Utils.pas:1960 MP3Utils.pas:3948 MP3Utils.pas:3971
@@ -10755,6 +10426,8 @@ msgid ""
 "Tag update failed: external video metadata for %s could not be safely "
 "updated."
 msgstr ""
+"Posodobitev oznake ni uspela: zunanjih metapodatkov videoposnetka za %s ni "
+"bilo mogoče varno posodobiti."
 
 #. wrong file format, no neeed for next attempt
 #: MP3Utils.pas:4945
@@ -10763,22 +10436,16 @@ msgstr "Posodobitev oznake ni uspela: %s ima napačno obliko zapisa."
 
 #. Repeat in case the track is only temporarily locked.
 #: MP3Utils.pas:5053
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Tag removal failed: %s is inaccessible."
-msgstr "Posodobitev oznake ni uspela: %s ni dostopen."
+msgstr "Odstranjevanje oznake ni uspelo: %s ni dostopen."
 
 #: MP3Utils.pas:5066
-#, fuzzy
-#| msgid "Tag update failed: %s has wrong format."
 msgid "Tag removal failed: %s has an invalid format."
-msgstr "Posodobitev oznake ni uspela: %s ima napačno obliko zapisa."
+msgstr "Odstranjevanje oznake ni uspelo: %s ima neveljavno obliko zapisa."
 
 #: MP3Utils.pas:5114
-#, fuzzy
-#| msgid "Removing %s tags %d of %d (%s)"
 msgid "Removing tags %d of %d (%s)"
-msgstr "Odstranjevanje %s oznak %d od %d (%s)"
+msgstr "Odstranjevanje oznak %d od %d (%s)"
 
 #. No need to check
 #: MP3Utils.pas:5198
@@ -10803,10 +10470,8 @@ msgid "trial-expired"
 msgstr "poskusno obdobje poteklo"
 
 #: MusicUtils.pas:541 MusicUtils.pas:588
-#, fuzzy
-#| msgid "Calculating signatures..."
 msgid "Calculating hash/fingerprint..."
-msgstr "Preračunavanje podpisov ..."
+msgstr "Izračunavanje zgoščene vrednosti/prstnega odtisa ..."
 
 #: MusicUtils.pas:992 Utils.pas:4610
 msgid "Yesterday"
@@ -11023,10 +10688,8 @@ msgid "It does not seem to be an OPML directory."
 msgstr "Ne zdi se, da je to OPML mapa."
 
 #: PodcastManage.pas:2982
-#, fuzzy
-#| msgid "Unsupported by %s."
 msgid "Unsupported file type"
-msgstr "%s tega ne podpira."
+msgstr "Nepodprta vrsta datoteke"
 
 #. eliminate the word
 #. Replace OR operator by ; (it has the same meaning)
@@ -11110,11 +10773,11 @@ msgstr "< (ur nazaj)"
 #. Regular playlist membership is stored directly in PlaylistSongs.
 #: QueryManage.pas:4779
 msgid "is any static playlist"
-msgstr ""
+msgstr "je kateri koli statični seznam predvajanja"
 
 #: QueryManage.pas:4790
 msgid "is not any static playlist"
-msgstr ""
+msgstr "ni noben statični seznam predvajanja"
 
 # #-#-#-#-#  htmladd.po (PACKAGE VERSION)  #-#-#-#-#
 # temporarily added here
@@ -11243,7 +10906,7 @@ msgstr ""
 
 #: RegManage.pas:638
 msgid "Your license is for a different product."
-msgstr ""
+msgstr "Vaša licenca je za drug izdelek."
 
 #: RegManage.pas:639
 msgid "Activation failed"
@@ -11403,10 +11066,8 @@ msgid "Analyzing volume"
 msgstr "Analiziranje glasnosti"
 
 #: ResStrings.pas:566
-#, fuzzy
-#| msgid "No Audio CD was found. Please insert a CD."
 msgid "No audio CD was found. Please insert a CD."
-msgstr "Nobenega glasbenega CD-ja ni bilo mogoče najti. Prosimo, vstavite CD."
+msgstr "Glasbenega CD-ja ni bilo mogoče najti. Vstavite CD."
 
 #: ResStrings.pas:568
 msgid "Table of Contents of CD-ROM %s: was not read successfully."
@@ -11560,43 +11221,41 @@ msgstr "MediaMonkey predvajalnik"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1738
-#, fuzzy
-#| msgid "Reset settings"
 msgid "Cannot reset settings."
-msgstr "Ponastavi nastavitve"
+msgstr "Nastavitev ni mogoče ponastaviti."
 
 #: Settings.pas:3482
 msgid ""
 "A backup of this installation was found. Do you want to restore the database "
 "and settings from it?"
 msgstr ""
+"Najdena je bila varnostna kopija te namestitve. Ali želite iz nje obnoviti "
+"zbirko podatkov in nastavitve?"
 
 #: Settings.pas:3484
-#, fuzzy
-#| msgid ""
-#| "Do you want to use the database and settings from an existing "
-#| "installation of MediaMonkey?"
 msgid "Do you want to restore the database and settings from a backup?"
-msgstr ""
-"Ali želite uporabiti zbirko podatkov in nastavitve iz obstoječe namestitve "
-"MediaMonkey?"
+msgstr "Ali želite obnoviti zbirko podatkov in nastavitve iz varnostne kopije?"
 
 #: Settings.pas:3510
 msgid ""
 "Restore database and settings from %s? This will replace the current "
 "database and settings."
 msgstr ""
+"Ali želite obnoviti zbirko podatkov in nastavitve iz %s? S tem boste "
+"zamenjali trenutno zbirko podatkov in nastavitve."
 
 #. Programming errors must retain their original exception and stack.
 #: Settings.pas:3553
 msgid "Cannot load settings from %s."
-msgstr ""
+msgstr "Nastavitev ni mogoče naložiti iz %s."
 
 #: Settings.pas:3559
 msgid ""
 "Click Retry to read the file again, or Cancel to restore from a backup or "
 "exit."
 msgstr ""
+"Kliknite Poskusi ponovno, da datoteko znova preberete, ali Prekliči, da "
+"obnovite iz varnostne kopije ali zaprete program."
 
 #: Shutdowner.pas:172
 msgid "Your computer is going to shutdown"
@@ -11708,10 +11367,8 @@ msgid "The %s player is turned off or inaccessible."
 msgstr "Predvajalnik %s je izključen ali nedostopen."
 
 #: UpNp.pas:9703
-#, fuzzy
-#| msgid "Buffering on"
 msgid "Buffering"
-msgstr "Predpomnenje pri"
+msgstr "Medpomnjenje"
 
 #: UpNp.pas:9901
 msgid "Multi-zone"
@@ -11743,14 +11400,12 @@ msgid "The link/URL entered does not point to a media server device"
 msgstr "Vpisana povezava/URL ne kaže na napravo predstavnostnega strežnika"
 
 #: UpNp.pas:12124
-#, fuzzy
-#| msgid "Play"
 msgid "AirPlay"
-msgstr "Predvajaj"
+msgstr "AirPlay"
 
 #: UpNp.pas:12124
 msgid "Select one or more AirPlay speakers."
-msgstr ""
+msgstr "Izberite enega ali več zvočnikov AirPlay."
 
 #: UpNp.pas:13828
 msgid "Playing to %s has failed"
@@ -11867,11 +11522,8 @@ msgstr ""
 "sistema."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:15
-#, fuzzy
-#| msgid "Confirm desired options on removal of files from the 'Playing' list"
 msgid "Confirm removal of currently playing file from the 'Playing' list"
-msgstr ""
-"Potrdi željene možnosti pri odstranjevanju datotek iz seznama 'Predvajanje'"
+msgstr "Potrdi odstranitev trenutno predvajane datoteke s seznama 'Predvajanje'"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:22
 msgid "Applies the changes made to an existing Hotkey entry"
@@ -11894,19 +11546,13 @@ msgstr ""
 "rezultate."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:2
-#, fuzzy
-#| msgid ""
-#| "If enabled, will prompt for a password when attempting to exit Party Mode."
 msgid ""
 "If enabled, will prompt for a password when attempting to exit Party mode."
-msgstr ""
-"Če je omogočeno, bo med poskusom izhoda iz načina zabave zahtevano geslo."
+msgstr "Če je omogočeno, bo ob poskusu izhoda iz načina zabave zahtevano geslo."
 
 #: dialogs\dlgOptions\pnl_Player.html:50
-#, fuzzy
-#| msgid "Volume"
 msgid "Volume:"
-msgstr "Glasnost"
+msgstr "Glasnost:"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:21
 msgid "ID3v2 text encoding:"
@@ -11917,10 +11563,8 @@ msgid "ID3v2.3 tags"
 msgstr "Oznake ID3v2.3"
 
 #: controls\barGraph.html:8
-#, fuzzy
-#| msgid "period"
 msgid "Period"
-msgstr "perioda"
+msgstr "Obdobje"
 
 #: controls\devicesView.html:15
 msgid "Add"
@@ -11964,10 +11608,8 @@ msgid "Confirm All"
 msgstr "Potrdi vse"
 
 #: dialogs\dlgCollectionOptions.html:21
-#, fuzzy
-#| msgid "Content"
 msgid "Content type"
-msgstr "Vsebina"
+msgstr "Vrsta vsebine"
 
 #: dialogs\dlgConvertFormat.html:38
 msgid "Rip type"
@@ -11979,10 +11621,8 @@ msgid ""
 msgstr "Določi, koliko epizod naj se prenese, če so odkrite nove epizode"
 
 #: dialogs\dlgRemoveDuplicates.html:15
-#, fuzzy
-#| msgid "Small"
 msgid "all"
-msgstr "Majhno"
+msgstr "vsak"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:15
 msgid "Causes the Hotkey to function even when MediaMonkey isn't in focus"
@@ -12007,7 +11647,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:26
 msgid "MediaMonkey will recommend images closest to the chosen size"
-msgstr ""
+msgstr "MediaMonkey bo priporočil slike, ki so najbližje izbrani velikosti"
 
 #: dialogs\dlgOptions\pnl_Performance.html:31
 msgid "Lower"
@@ -12041,17 +11681,15 @@ msgstr ""
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:14
 msgid "100px - 1440px"
-msgstr ""
+msgstr "100 pik - 1440 pik"
 
 #: controls\windowtitle.html:17
 msgid "Restore window"
 msgstr "Obnovi okno"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:15
-#, fuzzy
-#| msgid "Remove artwork from tags if larger than:"
 msgid "Remove artwork from file folders if larger than:"
-msgstr "Odstrani naslovnico iz oznak, če je večja od:"
+msgstr "Odstrani naslovnico iz datotečnih map, če je večja od:"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:29
 msgid "Max. resolution"
@@ -12089,13 +11727,15 @@ msgstr ""
 
 #: dialogs\dlgManageArtwork.html:12
 msgid "Remove external images if a tagged image exists"
-msgstr ""
+msgstr "Odstrani zunanje slike, če obstaja slika v oznaki"
 
 #: dialogs\dlgPadNumbersWithZeros.html:9
 msgid ""
 "Pad number fields (Track #, Disc #) with leading zeros to make all numbers "
 "the same length."
 msgstr ""
+"Številska polja (Skladba #, Plošča #) dopolni z vodilnimi ničlami, da so vse "
+"številke enako dolge."
 
 #: dialogs\dlgSleep.html:28
 msgid "Action at end:"
@@ -12122,20 +11762,16 @@ msgid "Only for files with changed timestamp or size"
 msgstr "Samo za datoteke s spremenjeno časovno oznako ali velikostjo"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:18
-#, fuzzy
-#| msgid "This locks the current configuration of Party Mode."
 msgid "This locks the current configuration of Party mode."
-msgstr "To zaklene trenutne nastavitve Zabavnega načina."
+msgstr "Zaklene trenutne nastavitve načina zabave."
 
 #: dialogs\dlgOptions\pnl_Performance.html:18
 msgid "Volume analysis"
 msgstr "Analiza glasnosti"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
-#, fuzzy
-#| msgid "Disable crossfading"
 msgid "Smart crossfading"
-msgstr "Izklopi navzkrižno pojemanje"
+msgstr "Pametno prelivanje"
 
 #: dialogs\dlgOptions\pnl_Search.html:10
 msgid "Show results only after pressing ENTER"
@@ -12174,10 +11810,8 @@ msgid "1 week"
 msgstr "1 teden"
 
 #: dialogs\dlgRemoveDuplicates.html:43
-#, fuzzy
-#| msgid "Format on the target"
 msgid "Formats, in this order:"
-msgstr "Oblika zapisa na cilju"
+msgstr "Oblike zapisa, v tem vrstnem redu:"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:9
 msgid "Confirm desired options on removal of files from Playlist"
@@ -12189,12 +11823,6 @@ msgid "Check for updates (when connected)"
 msgstr "Preveri za posodobitve (pri vzpostavljeni povezavi)"
 
 #: dialogs\dlgOptions\pnl_Library.html:76
-#, fuzzy
-#| msgid ""
-#| "This creates a digital signature, for the audio content of each track "
-#| "(tags are ignored), so that each track can be uniquely identified. If any "
-#| "two tracks are duplicates (i.e. they have matching signatures) they will "
-#| "appear in the Files to Edit - Duplicate Content view."
 msgid ""
 "This creates a digital signature (hash) of the audio stream of each track "
 "during scanning, and an audio fingerprint as each track is played, to "
@@ -12202,10 +11830,11 @@ msgid ""
 "fingerprints, they'll appear in the Duplicate manager and in the Files to "
 "Edit - Duplicate Content view."
 msgstr ""
-"Ustvari digitalni podpis za zvočno vsebino posamezne skladbe (oznake so "
-"prezrte), tako da je mogoče vsako skladbo enolično prepoznati. Če sta kateri "
-"koli skladbi podvojeni (tj. imata ujemajoče se podpise), se prikažeta v "
-"pogledu Datoteke za urejanje - Podvojena vsebina."
+"Med pregledovanjem ustvari digitalni podpis (zgoščeno vrednost) zvočnega "
+"toka vsake skladbe, med predvajanjem pa še zvočni prstni odtis, s katerim se "
+"skladbe enolično prepoznajo. Če imata dve skladbi enaki zgoščeni vrednosti/"
+"prstna odtisa, se prikažeta v upravitelju dvojnikov in v pogledu Datoteke za "
+"urejanje - Podvojena vsebina."
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:51
 msgid ""
@@ -12220,10 +11849,8 @@ msgid "Enable speed adjustment"
 msgstr "Omogoči nastavitev hitrosti"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15
-#, fuzzy
-#| msgid "Show 'Playing' list"
 msgid "Show lyrics later"
-msgstr "Pokaži seznam 'Predvajanje'"
+msgstr "Prikaži besedilo pozneje"
 
 #: dialogs\dlgWizard\pnlRegistration.html:8
 msgid ""
@@ -12238,10 +11865,8 @@ msgid "Customize case for these phrases mid-string"
 msgstr "Prilagodi velike in male črke za te besedne zveze na sredini niza"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:13
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Small window resolution"
-msgstr "Največja ločljivost"
+msgstr "Ločljivost majhnega okna"
 
 #: controls\windowtitle.html:16
 msgid "Maximize window"
@@ -12281,7 +11906,7 @@ msgstr "Razvrščanje"
 
 #: dialogs\dlgEditView.html:71
 msgid "Applies to Browser and Grid views throughout the application"
-msgstr ""
+msgstr "Velja za poglede brskalnika in mreže v celotnem programu"
 
 #: dialogs\dlgMaintainLibrary.html:18
 msgid "Retain backups:"
@@ -12289,7 +11914,7 @@ msgstr "Ohrani varnostne kopije:"
 
 #: dialogs\dlgManageArtwork.html:10
 msgid "Make album artwork consistent with the first track that has artwork"
-msgstr ""
+msgstr "Poenoti naslovnico albuma s prvo skladbo, ki ima naslovnico"
 
 #: dialogs\dlgMP3Settings.html:18
 msgid "Use manual settings"
@@ -12353,10 +11978,8 @@ msgid "Level ripped tracks:"
 msgstr "Izenači s CD-ja kopirane skladbe:"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:247
-#, fuzzy
-#| msgid "Fingerprinting"
 msgid "Fingerprint"
-msgstr "Ustvarjanje prstnega odtisa"
+msgstr "Prstni odtis"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:37
 msgid "Capitalize common abbreviations"
@@ -12395,10 +12018,8 @@ msgid "Trim long paths/filenames"
 msgstr "Obreži dolge poti/imena datotek"
 
 #: dialogs\dlgMaintainLibrary.html:44
-#, fuzzy
-#| msgid "Manage views"
 msgid "Manage"
-msgstr "Upravljanje pogledov"
+msgstr "Upravljanje"
 
 #: dialogs\dlgMovedFiles.html:9
 msgid "Update the Library with the new location for the following files:"
@@ -12410,7 +12031,7 @@ msgstr "Informacije/nakup"
 
 #: dialogs\dlgRemoveDuplicates.html:49
 msgid "Locations, in this order:"
-msgstr ""
+msgstr "Lokacije, v tem vrstnem redu:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:11
 msgid ""
@@ -12453,10 +12074,8 @@ msgstr "Iz drugih programov ..."
 
 # f_video plugin
 #: dialogs\dlgOptions\pnl_Player.html:44
-#, fuzzy
-#| msgid "Output audio device"
 msgid "Output device:"
-msgstr "Izhodna avdio naprava"
+msgstr "Izhodna naprava:"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18
 msgid "Notify last.fm about playing tracks"
@@ -12499,8 +12118,6 @@ msgid "Only if rating is less than"
 msgstr "Samo če je ocena manjša od"
 
 #: dialogs\dlgSelectLocations.html:14
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset to defaults"
 msgstr "Ponastavi na privzeto"
 
@@ -12510,6 +12127,10 @@ msgid ""
 "Playing, and Search results (though sort order is ignored for Playing and "
 "playlists, and the Playing panel's settings are separate)."
 msgstr ""
+"Te nastavitve pogleda uporabi v vseh zbirkah ter v mapah, seznamih "
+"predvajanja, seznamu 'Predvajanje' in rezultatih iskanja (vrstni red se pri "
+"seznamu 'Predvajanje' in seznamih predvajanja ne upošteva, nastavitve plošče "
+"'Predvajanje' pa so ločene)."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:12
 msgid ""
@@ -12530,15 +12151,12 @@ msgid "Download podcasts to:"
 msgstr "Prenesi podkaste v:"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:12
-#, fuzzy
-#| msgid ""
-#| "Drag available elements to a panel to be displayed, or to re-order them."
 msgid ""
 "Drag elements to the area of the UI where they should display, or to re-"
 "order them."
 msgstr ""
-"Povlecite razpoložljive elemente na ploščo, ki jo želite prikazati ali "
-"prerazporediti."
+"Elemente povlecite na območje vmesnika, kjer naj bodo prikazani, ali pa jim "
+"tako spremenite vrstni red."
 
 #: dialogs\dlgOptions\pnl_Performance.html:26
 msgid ""
@@ -12561,19 +12179,14 @@ msgstr ""
 "datotek."
 
 #: dialogs\dlgOptions\pnl_Player.html:32
-#, fuzzy
-#| msgid ""
-#| "This determines what files are played when the 'Play now' command is run "
-#| "for a single file. Party Mode and Playback rule settings can override "
-#| "this default."
 msgid ""
 "This determines what files are played when the 'Play now' command is run for "
 "a single file. Party mode and Playback rule settings can override this "
 "default."
 msgstr ""
-"Določa katere datoteke se predvajajo, ko se za eno datoteko zažene ukaz "
-"'Predvajaj zdaj'. Nastavitve pravil za način zabave in predvajanje lahko "
-"preglasijo to privzeto nastavitev."
+"Določa, katere datoteke se predvajajo, ko se za eno datoteko zažene ukaz "
+"'Predvajaj zdaj'. Nastavitve načina zabave in pravil predvajanja lahko to "
+"privzeto vedenje preglasijo."
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:11
 msgid "ID3v1 tags"
@@ -12600,10 +12213,8 @@ msgid "My Library"
 msgstr "Moja knjižnica"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:34
-#, fuzzy
-#| msgid "Encoding quality"
 msgid "JPEG quality"
-msgstr "Kakovost kodiranja"
+msgstr "Kakovost JPEG"
 
 #: dialogs\dlgAutoorganize.html:27
 msgid "Resulting directories and filenames:"
@@ -12697,10 +12308,8 @@ msgid "(Unknown)"
 msgstr "(Neznano)"
 
 #: maincontent.html:42
-#, fuzzy
-#| msgid "Top panel"
 msgid "Top bar"
-msgstr "Zgornja plošča"
+msgstr "Zgornja vrstica"
 
 #: controls\artistAlbums.html:34
 msgid "EPs"
@@ -12749,16 +12358,12 @@ msgid "Verifies ripped tracks against the AccurateRip.com database"
 msgstr "Preveri skladbe, kopirane s CD-ja, z zbirko podatkov AccurateRip.com"
 
 #: dialogs\dlgMaintainLibrary.html:22
-#, fuzzy
-#| msgid "Include addons"
 msgid "Include"
-msgstr "Vključi dodatke"
+msgstr "Vključi"
 
 #: dialogs\dlgManageArtwork.html:22
-#, fuzzy
-#| msgid "Cover (front)"
 msgid "Position 'Cover (front)' first"
-msgstr "Ovitek (spredaj)"
+msgstr "Postavi 'Ovitek (spredaj)' na prvo mesto"
 
 #: dialogs\dlgMP3Settings.html:50
 msgid "Use advanced settings"
@@ -12820,10 +12425,8 @@ msgid "DLNA Settings"
 msgstr "DLNA nastavitve"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:102
-#, fuzzy
-#| msgid "Allow compilations"
 msgid "Part of a compilation"
-msgstr "Dovoli kompilacije"
+msgstr "Del kompilacije"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:32
 msgid "Scrobble content that"
@@ -12857,6 +12460,8 @@ msgstr "Opiše vse druge mape, ki naj bodo pregledane za predstavnost."
 #: controls\deviceConfig\options\pnl_Tagging.html:33
 msgid "Sets the JPEG quality used when an image must be encoded or resized."
 msgstr ""
+"Nastavi kakovost JPEG, ki se uporabi, ko je treba sliko kodirati ali ji "
+"spremeniti velikost."
 
 #: dialogs\dlgAutotagFromFilename.html:26
 msgid "Update empty fields only"
@@ -12867,10 +12472,8 @@ msgid "Encode tracks with volume leveled"
 msgstr "Kodiraj skladbe z izenačeno glasnostjo"
 
 #: dialogs\dlgManageArtwork.html:24
-#, fuzzy
-#| msgid "Destination"
 msgid "Position"
-msgstr "Cilj"
+msgstr "Postavi"
 
 #: dialogs\dlgPodcastSubscription.html:44
 msgid "Login"
@@ -12889,10 +12492,8 @@ msgid "Update & Previous song (Alt-Left)"
 msgstr "Posodobi &prejšnjo pesem (leva tipka Alt)"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:65
-#, fuzzy
-#| msgid "Each Node in each Collection"
 msgid "each node type in each Collection"
-msgstr "Vsako vozlišče v vsaki zbirki"
+msgstr "vsako vrsto vozlišča v vsaki zbirki"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:3
 msgid "Confirm desired options on copy of Library folders"
@@ -12926,10 +12527,8 @@ msgstr ""
 "MediaMonkey"
 
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:110
-#, fuzzy
-#| msgid "Image search"
 msgid "Image order"
-msgstr "Iskanje slike"
+msgstr "Vrstni red slik"
 
 #: dialogs\dlgWizard\pnlRegistration.html:6
 msgid ""
@@ -12949,6 +12548,8 @@ msgstr ""
 msgid ""
 "This determines the text encoding used when MediaMonkey saves playlists."
 msgstr ""
+"Določa kodiranje besedila, ki ga MediaMonkey uporablja pri shranjevanju "
+"seznamov predvajanja."
 
 #: dialogs\dlgAddonInstall.html:48
 msgid "I accept the terms in the license agreement"
@@ -13008,7 +12609,7 @@ msgstr "Shrani nastavitev brez potrditve."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefer synced lyrics"
-msgstr ""
+msgstr "Prednostno uporabi sinhronizirana besedila"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:16
 msgid "Fade out"
@@ -13023,6 +12624,8 @@ msgid ""
 "Limits the longer edge of converted images. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Omeji daljšo stranico pretvorjenih slik. Pustite prazno, da ohranite izvirne "
+"mere."
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:10
 msgid "Logout"
@@ -13033,6 +12636,8 @@ msgid ""
 "Set internal render resolutions. Higher values improve detail, but increase "
 "CPU usage significantly. "
 msgstr ""
+"Nastavite notranje ločljivosti upodabljanja. Višje vrednosti izboljšajo "
+"podrobnosti, vendar znatno povečajo obremenitev CPE. "
 
 #: controls\artistAlbums.html:28
 msgid "Albums - soundtrack"
@@ -13044,13 +12649,15 @@ msgstr "Singli"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:34
 msgid "UTF-16"
-msgstr ""
+msgstr "UTF-16"
 
 #: dialogs\dlgAddArtwork.html:54
 msgid ""
 "Limits the longer edge of the saved image. Leave empty to preserve the "
 "original dimensions."
 msgstr ""
+"Omeji daljšo stranico shranjene slike. Pustite prazno, da ohranite izvirne "
+"mere."
 
 #: dialogs\dlgAddonInstall.html:34
 msgid "Product type"
@@ -13066,13 +12673,11 @@ msgstr "Preveri s CD-ja kopirane skladbe"
 
 #: dialogs\dlgConvertFormat.html:50
 msgid "Rip as single file (CUE)"
-msgstr ""
+msgstr "Kopiraj kot eno datoteko (CUE)"
 
 #: dialogs\dlgMaintainLibrary.html:63
-#, fuzzy
-#| msgid "Running"
 msgid "Run"
-msgstr "V teku"
+msgstr "Zaženi"
 
 #: dialogs\dlgMovedFiles.html:17
 msgid "Unlocatable files"
@@ -13120,10 +12725,8 @@ msgstr ""
 "ali časovnim žigom."
 
 #: dialogs\dlgOptions\pnl_Library.html:52
-#, fuzzy
-#| msgid "Ignore files smaller than"
 msgid "Ignore hidden files and folders"
-msgstr "Prezri datoteke manjše od"
+msgstr "Prezri skrite datoteke in mape"
 
 #: dialogs\dlgOptions\pnl_Library.html:70
 msgid "Update file info from tags when rescanning files"
@@ -13163,7 +12766,7 @@ msgstr ""
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:11
 msgid "Open VST editors in use when playback starts"
-msgstr ""
+msgstr "Ob začetku predvajanja odpri urejevalnike uporabljenih vtičnikov VST"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:153
 msgid "Start time"
@@ -13182,16 +12785,12 @@ msgstr ""
 "minut naenkrat)."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:27
-#, fuzzy
-#| msgid "Displayed"
 msgid "Display fps"
-msgstr "Prikazano"
+msgstr "Prikaži fps"
 
 #: controls\barGraph.html:10
-#, fuzzy
-#| msgid "All files"
 msgid "All time"
-msgstr "Vse datoteke"
+msgstr "Celotno obdobje"
 
 #: controls\devicesView.html:18
 msgid "No storage configured."
@@ -13230,20 +12829,16 @@ msgid "On the fly audio burning"
 msgstr "Sprotno zapisovanje zvoka"
 
 #: dialogs\dlgManageArtwork.html:26
-#, fuzzy
-#| msgid "Save image"
 msgid "tagged images"
-msgstr "Shrani sliko"
+msgstr "slike v oznakah"
 
 #: dialogs\dlgMP3Settings.html:70
 msgid "Bitrate (min)"
 msgstr "Bitna hitrost (najmanjša)"
 
 #: dialogs\dlgRemoveDuplicates.html:14
-#, fuzzy
-#| msgid "Any"
 msgid "any"
-msgstr "Kateri koli"
+msgstr "vsaj eden"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:12
 msgid "Ignore prefixes:"
@@ -13347,20 +12942,16 @@ msgid "Create playlists of tracks newly added to the library"
 msgstr "Ustvari sezname predvajanja za skladbe, na novo dodane v knjižnico"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:68
-#, fuzzy
-#| msgid "course title"
 msgid "Secondary title"
-msgstr "naslov predavanja"
+msgstr "Dodatni naslov"
 
 #: dialogs\dlgTrackProperties\tabBasic.html:145
 msgid "Producer(s)"
 msgstr "Producent/-i"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Add new"
 msgid "Add time"
-msgstr "Dodaj novo"
+msgstr "Dodaj čas"
 
 #: controls\autoConvertConfig.html:9
 msgid "Target volume level"
@@ -13403,10 +12994,8 @@ msgid "Install addon from file"
 msgstr "Namesti dodatek iz datoteke"
 
 #: dialogs\dlgManageArtwork.html:27
-#, fuzzy
-#| msgid "Generated image"
 msgid "external images"
-msgstr "Ustvarjena slika"
+msgstr "zunanje slike"
 
 #: dialogs\dlgMP3Settings.html:95
 msgid "Strict ISO compliance"
@@ -13445,10 +13034,8 @@ msgstr ""
 "jih poveže s skladbami, ko so dodane v knjižnico."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:27
-#, fuzzy
-#| msgid "Artwork"
 msgid "Artwork size"
-msgstr "Naslovnica"
+msgstr "Velikost naslovnice"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:126
 msgid ""
@@ -13478,10 +13065,8 @@ msgid "Search the following fields via the Search bar:"
 msgstr "Išči naslednja polja z iskalno vrstico:"
 
 #: dialogs\dlgOptions\pnl_Search.html:26
-#, fuzzy
-#| msgid "Always show tray icon"
 msgid "Always show search bar"
-msgstr "Vedno pokaži ikono v pladnju"
+msgstr "Vedno pokaži iskalno vrstico"
 
 #: dialogs\dlgTrackProperties\tabArtwork.html:8
 msgid "Apply to all selected"
@@ -13515,6 +13100,11 @@ msgid ""
 "Column filter, etc.), along with which columns to display and the associated "
 "sort order."
 msgstr ""
+"S pogledi izberete, kako je prikazana posamezna vrsta vsebine: kot seznam, "
+"združeno po albumih, kot mreža itd. Pogledi določajo tudi, kateri 'elementi' "
+"so vključeni (npr. metapodatki z Wikipedije, sorodni izvajalci, filter "
+"stolpca itd.), ter katere stolpce prikažejo in v kakšnem vrstnem redu so "
+"razvrščeni."
 
 #: dialogs\dlgMovedFiles.html:24
 msgid "Update selected files in the database"
@@ -13529,10 +13119,8 @@ msgid "This is not a valid RSS link and may not subscribe correctly. "
 msgstr "Povezava RSS ni veljavna in se nanjo morda ne bo možno naročiti. "
 
 #: dialogs\dlgRemoveDuplicates.html:12
-#, fuzzy
-#| msgid "Find updates"
 msgid "Find duplicates if"
-msgstr "Poišči posodobitve"
+msgstr "Poišči dvojnike, če se ujema"
 
 #: dialogs\dlgSleep.html:17
 msgid "Start fading in"
@@ -13640,18 +13228,16 @@ msgstr ""
 "biti onemogočeno, saj lahko zmanjša kakovost kodiranih datotek."
 
 #: dialogs\dlgManageArtwork.html:29
-#, fuzzy
-#| msgid "highest"
 msgid "higher"
-msgstr "najvišje"
+msgstr "višje"
 
 #: dialogs\dlgManageArtwork.html:11
 msgid "Remove external images if inaccessible"
-msgstr ""
+msgstr "Odstrani zunanje slike, če niso dostopne"
 
 #: dialogs\dlgManageArtwork.html:33
 msgid "Convert images to the preferred format"
-msgstr ""
+msgstr "Pretvori slike v želeno obliko zapisa"
 
 #: dialogs\dlgSleep.html:24
 msgid "% of current volume"
@@ -13749,10 +13335,8 @@ msgid "Show confirmation dialog"
 msgstr "Pokaži potrditveno pogovorno okno"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:29
-#, fuzzy
-#| msgid "No playlist found"
 msgid "M3U playlist encoding"
-msgstr "Najden ni bil noben seznam predvajanja"
+msgstr "Kodiranje seznamov predvajanja M3U"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:40
 msgid "Force files to resync whenever the source file has changed (slower)"
@@ -13783,10 +13367,8 @@ msgid "Only if they have been listened to"
 msgstr "Samo če so bile poslušane"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:32
-#, fuzzy
-#| msgid "Content to display"
 msgid "Date display"
-msgstr "Vsebina za prikaz"
+msgstr "Prikaz datuma"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:18
 msgid "Confirm rename operations that exceed 64 character CD limit"
@@ -13818,7 +13400,7 @@ msgstr "Analiziraj samo datoteke z neznanimi nastavitvami izenačevanja"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
 msgid "Rescan"
-msgstr ""
+msgstr "Znova preglej"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:173
 msgid "Play counter"
@@ -13829,10 +13411,8 @@ msgid "Scan the following locations for media: "
 msgstr "Preglej medije na naslednjih mestih: "
 
 #: controls\curveGraph.html:18
-#, fuzzy
-#| msgid "Active layout"
 msgid "active days"
-msgstr "Aktivna postavitev"
+msgstr "aktivnih dni"
 
 #: controls\deviceConfig.html:8
 msgid "Sync now"
@@ -13840,7 +13420,7 @@ msgstr "Sinhroniziraj zdaj"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:31
 msgid "ASCII"
-msgstr ""
+msgstr "ASCII"
 
 #: controls\serverConfig\content.html:4
 msgid "(global settings)"
@@ -13855,16 +13435,16 @@ msgstr ""
 #: dialogs\dlgAddArtwork.html:59
 msgid "Sets the JPEG quality used when the image must be encoded or resized."
 msgstr ""
+"Nastavi kakovost JPEG, ki se uporabi, ko je treba sliko kodirati ali ji "
+"spremeniti velikost."
 
 #: dialogs\dlgConvertFormat.html:42
 msgid "Secure read (takes extra time)"
 msgstr "Varno branje (traja več časa)"
 
 #: dialogs\dlgManageArtistImages.html:22
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save online images to the artist folder"
-msgstr "Shrani sliko v datotečno mapo"
+msgstr "Shrani spletne slike v mapo izvajalca"
 
 #: dialogs\dlgMovedFiles.html:16
 msgid "Unmoved files"
@@ -13949,10 +13529,8 @@ msgid "Broadcasts"
 msgstr "Oddaje"
 
 #: controls\clockGraph.html:52
-#, fuzzy
-#| msgid "Last Played"
 msgid "Last day"
-msgstr "Nazadnje predvajano"
+msgstr "Zadnji dan"
 
 #: controls\windowtitle.html:15
 msgid "Minimize window"
@@ -13997,19 +13575,15 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:20
 msgid "Audio content (identical hash or fingerprint)"
-msgstr ""
+msgstr "Zvočna vsebina (enaka zgoščena vrednost ali prstni odtis)"
 
 #: dialogs\dlgRemoveDuplicates.html:33
-#, fuzzy
-#| msgid "is not accessible"
 msgid "Files that are accessible"
-msgstr "ni dostopno"
+msgstr "Datoteke, ki so dostopne"
 
 #: dialogs\dlgSupportedFormat.html:27
-#, fuzzy
-#| msgid "Audio format"
 msgid "Audio formats"
-msgstr "Oblika zapisa glasbe"
+msgstr "Zvočne oblike zapisa"
 
 #: dialogs\dlgSupportedFormat.html:51
 msgid "Min"
@@ -14024,14 +13598,12 @@ msgid "Show scan results dialog"
 msgstr "Pokaži pogovorno okno z rezultati pregleda"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:14
-#, fuzzy
-#| msgid "Reading metadata"
 msgid "Save metadata"
-msgstr "Branje metapodatkov"
+msgstr "Shrani metapodatke"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:49
 msgid "Prefers synced (timed) lyrics during lookup."
-msgstr ""
+msgstr "Pri iskanju da prednost sinhroniziranim (časovno usklajenim) besedilom."
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:130
 msgid "Replace existing information if confidence > "
@@ -14071,6 +13643,8 @@ msgid ""
 "Set the current line start and shift all following timestamps by the same "
 "amount (Alt+Shift+F8)"
 msgstr ""
+"Nastavi začetek trenutne vrstice in za enako vrednost premakni vse naslednje "
+"časovne oznake (Alt+Shift+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48
 msgid "subdirectory for each playlist type"
@@ -14089,13 +13663,6 @@ msgstr ""
 "sinhroniziralo kot en sam niz (npr. 'rock;pop;akustično')"
 
 #: dialogs\dlgAutotag.html:10
-#, fuzzy
-#| msgid ""
-#| "Auto-tag looks up track metadata (e.g. Artist, Genre, Album) based on the "
-#| "Title and track length, and Album metadata (e.g. Album Artist, Date) "
-#| "based on the Album. If the Title is missing it's looked up via an audio "
-#| "fingerprint. Change the recommendations if needed, and select which "
-#| "tracks to tag."
 msgid ""
 "Auto-tag looks up track metadata (e.g. Artist, Genre, Album, Series) based "
 "on the Title and track length, and Album metadata (e.g. Album Artist, Date) "
@@ -14103,17 +13670,15 @@ msgid ""
 "fingerprint. Change the recommendations if needed, and select which tracks "
 "to update."
 msgstr ""
-"Samodejna oznaka poišče metapodatke skladbe (npr. izvajalec, zvrst, album) "
-"na podlagi naslova in dolžine skladbe ter metapodatke albuma (npr. izvajalec "
-"albuma, datum) na podlagi albuma. Če naslov manjka, se ga poišče prek "
-"zvočnega prstnega odtisa. Po potrebi spremenite priporočila in izberite "
-"skladbe, ki jih želite označiti."
+"Samodejno označevanje poišče metapodatke skladbe (npr. izvajalca, zvrst, "
+"album, serijo) glede na naslov in dolžino skladbe ter metapodatke albuma "
+"(npr. izvajalca albuma, datum) glede na album. Če naslov manjka, ga poišče s "
+"prstnim odtisom zvoka. Po potrebi spremenite predloge in izberite skladbe, "
+"ki jih želite posodobiti."
 
 #: dialogs\dlgErrorLog.html:13
-#, fuzzy
-#| msgid "Skip counter"
 msgid "Stop countdown"
-msgstr "Števec preskokov"
+msgstr "Ustavi odštevanje"
 
 #: dialogs\dlgMaintainLibrary.html:46
 msgid "Maintenance"
@@ -14144,6 +13709,8 @@ msgid ""
 "Shares these View settings across all Collections. Special nodes such as "
 "Folders and Playing have separate settings."
 msgstr ""
+"Te nastavitve pogleda veljajo za vse zbirke. Posebna vozlišča, kot sta Mape "
+"in 'Predvajanje', imajo ločene nastavitve."
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:2
 msgid ""
@@ -14231,7 +13798,7 @@ msgstr "Video podkasti"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:32
 msgid "UTF-8 with BOM"
-msgstr ""
+msgstr "UTF-8 z BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:21
 msgid "Convert artwork to"
@@ -14263,6 +13830,10 @@ msgid ""
 "nodes per Collection, except that custom view settings apply globally and "
 "special nodes such as Folders and Playing have separate settings."
 msgstr ""
+"Nastavitve pogleda (stolpci, polja ob naslovnici, razvrščanje) veljajo za "
+"vsa vozlišča posamezne zbirke, razen nastavitev pogledov po meri, ki veljajo "
+"povsod, in posebnih vozlišč, kot sta Mape in 'Predvajanje', ki imajo ločene "
+"nastavitve."
 
 #: dialogs\dlgOptions\pnl_AutoDJ.html:7
 msgid "Automatically maintain at least"
@@ -14299,10 +13870,8 @@ msgid "Idle"
 msgstr "Neaktivno"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
-#, fuzzy
-#| msgid "Set as sync target"
 msgid "Set line start"
-msgstr "Nastavi kot cilj sinhronizacije"
+msgstr "Nastavi začetek vrstice"
 
 #: dialogs\dlgWizard\pnlRegistration.html:11
 msgid "use custom Collections for sub-libraries"
@@ -14349,26 +13918,20 @@ msgid "View type"
 msgstr "Način pogleda"
 
 #: dialogs\dlgManageArtwork.html:18
-#, fuzzy
-#| msgid "Select image files"
 msgid "Move tagged images to files"
-msgstr "Izberi slikovne datoteke"
+msgstr "Premakni slike iz oznak v datoteke"
 
 #: dialogs\dlgRemoveDuplicates.html:37
-#, fuzzy
-#| msgid "0 - Highest quality, very slow"
 msgid "Higher quality, in this order:"
-msgstr "0 - Najboljša kakovost, zelo počasi"
+msgstr "Višja kakovost, v tem vrstnem redu:"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:35
-#, fuzzy
-#| msgid "Playlist format"
 msgid "Display format"
-msgstr "Oblika seznama predvajanja"
+msgstr "Oblika prikaza"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:57
 msgid "Column, field, and sort configuration scope"
-msgstr ""
+msgstr "Obseg nastavitev stolpcev, polj in razvrščanja"
 
 #: dialogs\dlgOptions\pnl_Hotkeys.html:9
 msgid "Choose the action for which a Hotkey should be created"
@@ -14403,10 +13966,8 @@ msgid "Sets the size of the gap or overlap between tracks"
 msgstr "Nastavi velikost vrzeli ali prekrivanja med skladbami"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
-#, fuzzy
-#| msgid "Crossfades during seek operation"
 msgid "Crossfade during manual skips"
-msgstr "Prelivanje med iskanjem"
+msgstr "Prelivanje pri ročnem preskakovanju"
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:7
 msgid "Level playback / sync volume:"
@@ -14438,20 +13999,16 @@ msgstr ""
 "vsako oddaljeno napravo, ki se poskuša povezati."
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23
-#, fuzzy
-#| msgid "Audio streams"
 msgid "Audio sensitivity"
-msgstr "Zvočni tok"
+msgstr "Občutljivost na zvok"
 
 #: controls\barGraph.html:12
-#, fuzzy
-#| msgid "1 month"
 msgid "Last month"
-msgstr "1 mesec"
+msgstr "Zadnji mesec"
 
 #: controls\curveGraph.html:11
 msgid "Last"
-msgstr ""
+msgstr "Zadnjih"
 
 #: controls\deviceConfig\options\pnl_FileLocations.html:80
 msgid ""
@@ -14491,6 +14048,9 @@ msgid ""
 "MM, MMM, or MMMM for month, and yy or yyyy for year. This does not change "
 "the values stored in files."
 msgstr ""
+"Določa, kako sta prikazana Datum in Izvirni datum. Za dan uporabite d ali "
+"dd, za mesec M, MM, MMM ali MMMM, za leto pa yy ali yyyy. Vrednosti, "
+"shranjene v datotekah, se ne spremenijo."
 
 #: dialogs\dlgOptions\pnl_InputPlugins.html:10
 msgid "Download more input plug-ins..."
@@ -14537,11 +14097,11 @@ msgstr "Zaznamek"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25
 msgid "Set line start and shift the rest"
-msgstr ""
+msgstr "Nastavi začetek vrstice in zamakni ostale"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:24
 msgid "0.5x - 4x"
-msgstr ""
+msgstr "0,5x - 4x"
 
 #: controls\deviceConfig\syncToDevice.html:18
 msgid ""
@@ -14579,6 +14139,8 @@ msgid ""
 "Replaces artwork on the selected tracks in each album using the first track "
 "with artwork, in disc and track order."
 msgstr ""
+"Zamenja naslovnice izbranih skladb v vsakem albumu z naslovnico prve "
+"skladbe, ki jo ima (po vrstnem redu plošč in skladb)."
 
 #: dialogs\videoConvSettings.html:102
 msgid "Preserve aspect ratio"
@@ -14609,10 +14171,8 @@ msgid "Also checks for addon updates."
 msgstr "Preverja tudi posodobitve dodatkov."
 
 #: dialogs\dlgOptions\pnl_General.html:25
-#, fuzzy
-#| msgid "OS integration"
 msgid "YouTube integration"
-msgstr "OS integracija"
+msgstr "Integracija YouTube"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:83
 msgid "Auto-tagging"
@@ -14642,7 +14202,7 @@ msgstr "Dirigent/-i"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:14
 msgid "Show lyrics earlier"
-msgstr ""
+msgstr "Prikaži besedilo prej"
 
 #: dialogs\dlgWizard\pnlRegistration.html:3
 msgid ""
@@ -14653,10 +14213,8 @@ msgstr ""
 "MediaMonkey Gold:"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:18
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Large window resolution"
-msgstr "Največja ločljivost"
+msgstr "Ločljivost velikega okna"
 
 #: controls\windowtitle.html:18
 msgid "Close window"
@@ -14704,7 +14262,7 @@ msgstr "Nova različica"
 
 #: dialogs\dlgPadNumbersWithZeros.html:17
 msgid "Number of digits"
-msgstr ""
+msgstr "Število števk"
 
 #: dialogs\dlgPodcastSubscription.html:66
 msgid "Defines which episodes are to be deleted"
@@ -14728,6 +14286,9 @@ msgid ""
 "similar nodes per Collection. Exception: Each Custom view has separate "
 "settings that apply globally."
 msgstr ""
+"Nastavitve pogleda (stolpci, polja ob naslovnici, razvrščanje) deli samo med "
+"podobnimi vozlišči znotraj posamezne zbirke. Izjema: vsak pogled po meri ima "
+"ločene nastavitve, ki veljajo globalno."
 
 #: dialogs\dlgOptions\pnl_AutoOrganize.html:3
 msgid "Organize files according to the following rules"
@@ -14753,7 +14314,7 @@ msgstr "Viri"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:24
 msgid "Preferences"
-msgstr ""
+msgstr "Nastavitve"
 
 #: dialogs\dlgOptions\pnl_OSIntegration.html:15
 msgid "Determines which actions are presented when a disk is inserted"
@@ -14771,6 +14332,7 @@ msgstr "Prosojnost"
 #: dialogs\dlgOptions\pnl_TagsAndPlaylists.html:114
 msgid "When both ordering rules are enabled, 'Cover (front)' takes priority."
 msgstr ""
+"Če sta omogočeni obe pravili razvrščanja, ima prednost 'Ovitek (spredaj)'."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:65
 msgid ""
@@ -14789,10 +14351,8 @@ msgid "When analyzing Track volume, also analyze Album volume"
 msgstr "Pri analizi glasnosti skladbe analiziraj tudi glasnost albuma"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:258
-#, fuzzy
-#| msgid "Audio channels"
 msgid "Audio hash"
-msgstr "Avdio kanali"
+msgstr "Zgoščena vrednost zvoka"
 
 #: samples\genreTextLayour.html:3
 msgid "Alternative Rock"
@@ -14827,7 +14387,7 @@ msgstr "Običajno branje"
 
 #: dialogs\dlgManageViews.html:11
 msgid "Choose a View to apply to the current node"
-msgstr ""
+msgstr "Izberite pogled, ki bo uporabljen za trenutno vozlišče"
 
 #: dialogs\dlgPodcastSubscription.html:96
 msgid ""
@@ -14839,7 +14399,7 @@ msgstr ""
 
 #: dialogs\dlgRemoveDuplicates.html:65
 msgid "Copy missing metadata from deleted tracks"
-msgstr ""
+msgstr "Kopiraj manjkajoče metapodatke iz izbrisanih skladb"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:15
 msgid "when sorting by"
@@ -14848,6 +14408,7 @@ msgstr "pri razvrščanju po"
 #: dialogs\dlgOptions\pnl_Appearance.html:59
 msgid "Share column, field, and sort settings for each view across"
 msgstr ""
+"Uporabi skupne nastavitve stolpcev, polj in razvrščanja vsakega pogleda za"
 
 #: dialogs\dlgOptions\pnl_Download.html:21
 msgid "Every week"
@@ -14873,12 +14434,12 @@ msgstr "Pojavni zaslon"
 msgid ""
 "This determines the text encoding used when MediaMonkey saves .m3u files."
 msgstr ""
+"Določa kodiranje besedila, ki ga MediaMonkey uporablja pri shranjevanju "
+"datotek .m3u."
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:13
-#, fuzzy
-#| msgid "Start time"
 msgid "Subtract time"
-msgstr "Začetni čas"
+msgstr "Odštej čas"
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:25
 msgid "Choose which files to update"
@@ -14896,7 +14457,7 @@ msgstr ""
 
 #: controls\deviceConfig\options\pnl_Playlists.html:33
 msgid "UTF-8 without BOM"
-msgstr ""
+msgstr "UTF-8 brez BOM"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:10
 msgid "Remove artwork from tags if larger than:"
@@ -15086,10 +14647,8 @@ msgid "Use presets"
 msgstr "Uporabi privzeto"
 
 #: dialogs\dlgRemoveDuplicates.html:17
-#, fuzzy
-#| msgid "Use %s for the next match"
 msgid "of these match:"
-msgstr "Uporabi %s za naslednji zadetek"
+msgstr "od teh kriterijev:"
 
 #: dialogs\videoConvSettings.html:49
 msgid "large"
@@ -15122,24 +14681,20 @@ msgid "Looks up artwork if it's missing"
 msgstr "Poišče naslovnico, če ta manjka"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Sync artwork to file folders"
 msgid "Save synced lyrics to the file's folder"
-msgstr "Sinhroniziraj naslovnico v datotečne mape"
+msgstr "Shrani sinhronizirana besedila v mapo datoteke"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:40
 msgid "Applies crossfading rules also when manually skipping tracks"
-msgstr ""
+msgstr "Pravila prelivanja uporabi tudi pri ročnem preskakovanju skladb"
 
 #: dialogs\dlgOptions\pnl_Streaming.html:25
 msgid "Cache remote content when streaming:"
 msgstr "Predpomni oddaljeno vsebino med pretočnim prenosom:"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:16
-#, fuzzy
-#| msgid "Image location"
 msgid "Scan locations"
-msgstr "Lokacija slike"
+msgstr "Preglej mesta"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:182
 msgid "Skip counter"
@@ -15159,11 +14714,11 @@ msgstr "Izvrzi medij po procesu zapisovanja"
 
 #: dialogs\dlgManageArtwork.html:17
 msgid "Move external images to tags"
-msgstr ""
+msgstr "Premakni zunanje slike v oznake"
 
 #: dialogs\dlgRemoveDuplicates.html:30
 msgid "Recommend which copy to keep, preferring (in priority order):"
-msgstr ""
+msgstr "Priporoči, katero kopijo obdržati, s prednostjo (po vrstnem redu):"
 
 #: dialogs\dlgSupportedFormat.html:67
 msgid "Video format"
@@ -15171,25 +14726,21 @@ msgstr "Oblika zapisa videoposnetka"
 
 #: dialogs\dlgUpdateTags.html:11
 msgid "Remove existing tags and embedded artwork before updating"
-msgstr ""
+msgstr "Pred posodabljanjem odstrani obstoječe oznake in vdelane naslovnice"
 
 #: dialogs\videoConvSettings.html:97
 msgid "Fit size exactly"
 msgstr "Natančno določi velikost"
 
 #: dialogs\dlgOptions\pnl_Confirmations.html:14
-#, fuzzy
-#| msgid ""
-#| "If enabled, MediaMonkey will prompt you whether to delete the currently "
-#| "playing file from the system, since doing so will cause an interruption "
-#| "of playback."
 msgid ""
 "If enabled, MediaMonkey will prompt you whether to remove the currently "
 "playing file from the 'Playing' list, since doing so will cause an "
 "interruption of playback."
 msgstr ""
-"Če je omogočeno, vas bo MediaMonkey vprašal ali želite odstraniti trenutno "
-"predvajano datoteko iz sistema, saj bo to prekinilo predvajanje."
+"Če je omogočeno, vas bo MediaMonkey vprašal, ali želite trenutno predvajano "
+"datoteko odstraniti s seznama 'Predvajanje', saj se bo s tem predvajanje "
+"prekinilo."
 
 #: dialogs\dlgOptions\pnl_General.html:50
 msgid "Temporary directory:"
@@ -15200,10 +14751,8 @@ msgid ".nfo files, Path and Filenames"
 msgstr "Datoteke .nfo, pot in imena datotek"
 
 #: dialogs\dlgOptions\pnl_MetadataLookup.html:52
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Saves synced (timed) lyrics to the file's folder"
-msgstr "Shrani sliko v datotečno mapo"
+msgstr "Shrani sinhronizirana (časovno označena) besedila v mapo datoteke"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:12
 msgid "Remove silence at the beginning / end of track"
@@ -15211,7 +14760,7 @@ msgstr "Odstrani tišino na začetku / koncu skladbe"
 
 #: dialogs\dlgOptions\pnl_PlaybackRules.html:43
 msgid "Avoids applying a second fade when the track already fades naturally"
-msgstr ""
+msgstr "Ne doda dodatnega pojemanja, če skladba že sama postopno izzveni"
 
 #: dialogs\dlgWizard\pnlRegistration.html:5
 msgid ""
@@ -15248,10 +14797,8 @@ msgid "Selected Artist nodes"
 msgstr "Izbrana vozlišča izvajalca"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41
-#, fuzzy
-#| msgid "Save image to file folder"
 msgid "Save synced lyrics to file folders"
-msgstr "Shrani sliko v datotečno mapo"
+msgstr "Shrani sinhronizirana besedila v datotečne mape"
 
 #: controls\serverConfig\content.html:9
 msgid "Show index for categories with many items"
@@ -15267,17 +14814,15 @@ msgstr "Odstrani podčrtaje"
 
 #: dialogs\dlgCollectionOptions.html:24
 msgid "This determines how content in the Collection is presented."
-msgstr ""
+msgstr "Določa, kako je prikazana vsebina zbirke."
 
 #: dialogs\dlgConvertFormat.html:46
 msgid "Add converted files to the library"
 msgstr "Dodaj pretvorjene datoteke v knjižnico"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64
-#, fuzzy
-#| msgid "Each Collection"
 msgid "each Collection"
-msgstr "Vsaka zbirka"
+msgstr "vsako zbirko"
 
 #: dialogs\dlgOptions\pnl_General.html:10
 msgid "Include beta builds"
@@ -15335,7 +14880,7 @@ msgstr "Nazadnje predvajano"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26
 msgid "Set the current line start to the playback position (Alt+F8)"
-msgstr ""
+msgstr "Nastavi začetek trenutne vrstice na položaj predvajanja (Alt+F8)"
 
 #: dialogs\dlgWizard\pnlRegistration.html:9
 msgid "organize files automatically"
@@ -15346,16 +14891,12 @@ msgid "Fix quotes and apostrophes"
 msgstr "Popravi narekovaje in apostrofe"
 
 #: maincontent.html:61
-#, fuzzy
-#| msgid "Bottom panel"
 msgid "Bottom bar"
-msgstr "Spodnja plošča"
+msgstr "Spodnja vrstica"
 
 #: controls\barGraph.html:13
-#, fuzzy
-#| msgid "Last check:"
 msgid "Last week"
-msgstr "Zadnje preverjanje:"
+msgstr "Zadnji teden"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:39
 msgid ""
@@ -15378,20 +14919,16 @@ msgid "When the format is"
 msgstr "Ko je oblika zapisa"
 
 #: dialogs\dlgMaintainLibrary.html:13
-#, fuzzy
-#| msgid "Save to tag"
 msgid "Save to"
-msgstr "Shrani v oznako"
+msgstr "Shrani v"
 
 #: dialogs\dlgManageArtwork.html:15
 msgid "Move images between files and tags:"
-msgstr ""
+msgstr "Premakni slike med datotekami in oznakami:"
 
 #: dialogs\dlgManageArtwork.html:35
-#, fuzzy
-#| msgid "Configure..."
 msgid "Change..."
-msgstr "Konfiguriraj ..."
+msgstr "Spremeni ..."
 
 #: dialogs\dlgRegisterGold.html:32
 msgid "If you don't have a license key, you can"
@@ -15455,6 +14992,8 @@ msgid ""
 "When enabled, numeric fields (Track #, Disc #) are displayed with leading "
 "zeros."
 msgstr ""
+"Če je omogočeno, so številska polja (Skladba #, Plošča #) prikazana z "
+"vodilnimi ničlami."
 
 #: dialogs\dlgOptions\pnl_VolumeLeveling.html:27
 msgid "Target volume for leveling tracks:"
@@ -15485,6 +15024,8 @@ msgid ""
 "Converts this image before saving it. This selection applies only to this "
 "Add cover operation."
 msgstr ""
+"Pretvori sliko pred shranjevanjem. Izbira velja samo za to dodajanje "
+"naslovnice."
 
 #: dialogs\dlgBurn.html:26
 msgid "Cache files from network"
@@ -15519,8 +15060,6 @@ msgid "Maximum cache size"
 msgstr "Največja velikost predpomnilnika"
 
 #: dialogs\dlgOptions\pnl_PartyMode.html:3
-#, fuzzy
-#| msgid "Secure Party Mode with password:"
 msgid "Secure Party mode with password:"
 msgstr "Zaščiti način zabave z geslom:"
 
@@ -15541,6 +15080,8 @@ msgid ""
 "Converts newly added or changed images before saving them to tags or file "
 "folders."
 msgstr ""
+"Pretvori na novo dodane ali spremenjene slike, preden jih shrani v oznake "
+"ali datotečne mape."
 
 #: Scripts\caseChecker\dialogs\dlgCaseChecker.html:36
 msgid "Lowercase common short words"
