@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "POT-Creation-Date: 2026-12-21 19:47\n"
-"PO-Revision-Date: 2026-12-04 17:55+0000\n"
+"PO-Revision-Date: 2026-12-21 19:24+0000\n"
 "Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
 "bot@bots.noreply.weblate.org>\n"
 "Language-Team: Catalan <http://translations.mediamonkey.com/projects/"
@@ -38,10 +38,8 @@ msgid "Search"
 msgstr "Cerca"
 
 #: actions.js:39 
-#, fuzzy
-#| msgid "Navigation bar"
 msgid "Navigation"
-msgstr "Barra de navegació"
+msgstr "Navegació"
 
 #: actions.js:42 
 msgid "Tools"
@@ -1000,10 +998,8 @@ msgstr ""
 
 #. default
 #: actions.js:2653 dialogs/dlgMaintainLibrary.js:8 
-#, fuzzy
-#| msgid "Manage database"
 msgid "Manage database/settings"
-msgstr "Gestiona la base de dades"
+msgstr "Gestiona la base de dades/configuració"
 
 #: actions.js:2681 
 msgid "Are you sure you want to rebuild the database?"
@@ -1352,15 +1348,13 @@ msgid "E&qualizer"
 msgstr "E&qualitzador"
 
 #: actions.js:3507 dialogs/dlgOptions.js:150 
-#, fuzzy
-#| msgid "plug-ins"
 msgid "VST3 Plug-ins"
-msgstr "connectors"
+msgstr "Connectors VST3"
 
 #. The popup treats the first ampersand as a mnemonic and renders HTML.
 #: actions.js:3524 
 msgid "Manage VST Plug-ins"
-msgstr ""
+msgstr "Gestiona els connectors VST"
 
 #: actions.js:3534 actions.js:3600 actions.js:3624 controls/player.js:592 
 #: dialogs/dlgSpeedPitch.js:24 dialogs\dlgSpeedPitch.html:13
@@ -2132,7 +2126,7 @@ msgstr "Aconsegueix MediaMonkey Gold"
 #. The rack changed while the menu was open.
 #: actions.js:7935 dialogs/dlgOptions/pnl_VSTEffects.js:973 
 msgid "Could not configure plug-in \"%s\"."
-msgstr ""
+msgstr "No s'ha pogut configurar el connector \"%s\"."
 
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:8001 
@@ -2643,13 +2637,11 @@ msgstr "%s s'ha instal·lat correctament."
 #. Offline startup still checks the installed packages' own limits.
 #: uitools.js:1659 
 msgid "Incompatible addons have been disabled:"
-msgstr ""
+msgstr "S'han desactivat els complements incompatibles:"
 
 #: uitools.js:1661 
-#, fuzzy
-#| msgid "No update available"
 msgid "Addon updates are available:"
-msgstr "No hi ha cap actualització disponible"
+msgstr "Hi ha actualitzacions de complements disponibles:"
 
 #: uitools.js:1678 
 msgid "Please restart MediaMonkey to apply the changes."
@@ -2861,10 +2853,8 @@ msgstr "Lliista simplificada"
 #. onHide: inherited from Tracklist
 #. disableStateStoring: true, // store state so focused node is restored
 #: viewHandlers.js:538 viewHandlers.js:2800 
-#, fuzzy
-#| msgid "Simplified list"
 msgid "Simple list"
-msgstr "Lliista simplificada"
+msgstr "Llista simple"
 
 #. onHide: inherited from Tracklist
 #. onHide: inherited from TracklistBase
@@ -3909,10 +3899,8 @@ msgstr "Artista desconegut"
 
 #. to load the new image thumb
 #: controls/artWindow.js:933 
-#, fuzzy
-#| msgid "Save synced lyrics to file folders"
 msgid "Replace synced lyrics for %s?"
-msgstr "Desa les lletres sincronitzades a les carpetes dels fitxers"
+msgstr "Voleu substituir les lletres sincronitzades de %s?"
 
 #: controls/artWindow.js:1039 
 msgid "Remove image"
@@ -4006,10 +3994,8 @@ msgstr "Mou les imatges de l'etiqueta a un fitxer"
 
 #: controls/artworkList.js:302 dialogs/dlgManageArtwork.js:28 
 #: controls\deviceConfig\options\pnl_Tagging.html:26
-#, fuzzy
-#| msgid "Original Date"
 msgid "Original format"
-msgstr "Data original"
+msgstr "Format original"
 
 #: controls/artworkList.js:304 
 msgid "Convert to preferred format"
@@ -4289,10 +4275,8 @@ msgid "This year"
 msgstr "Aquest any"
 
 #: controls/columnGraph.js:100 
-#, fuzzy
-#| msgid "Tracks played per day"
 msgid "plays per day"
-msgstr "Pistes reproduïdes al dia"
+msgstr "reproduccions al dia"
 
 #: controls/columnGraph.js:100 controls\barGraph.html:11 
 msgid "Last year"
@@ -4354,10 +4338,8 @@ msgid "Most played artists"
 msgstr "Artistes més reproduïts"
 
 #: controls/coolGraphView.js:540 
-#, fuzzy
-#| msgid "most recent"
 msgid "Most recent days"
-msgstr "més recent"
+msgstr "Darrers dies"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:166 
@@ -6297,14 +6279,8 @@ msgid "Views: %s"
 msgstr "Vistes: %s"
 
 #: dialogs/dlgEditView.js:938 
-#, fuzzy
-#| msgid ""
-#| "Sorting is applied temporarily, and only affects display order (not play "
-#| "order) for this view."
 msgid "Sorting is applied temporarily for this view."
-msgstr ""
-"L'ordenació és temporal i només afecta l'ordre de visualització (no l'ordre "
-"de reproducció) d'aquesta vista."
+msgstr "L'ordenació és temporal i només s'aplica a aquesta vista."
 
 #: dialogs/dlgEditView.js:940 
 msgid ""
@@ -7417,7 +7393,7 @@ msgstr "Pantalla emergent"
 
 #: dialogs/dlgOptions/pnl_Player.js:174 
 msgid "'Focus' mode is active, blocking Pop-ups."
-msgstr ""
+msgstr "El mode 'Concentració' està actiu i bloqueja les finestres emergents."
 
 #: dialogs/dlgOptions/pnl_Search.js:9 
 msgid "When typing in a view:"
@@ -7537,10 +7513,8 @@ msgid "VST3 scan locations"
 msgstr "Ubicacions d'escaneig de VST3"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:662 
-#, fuzzy
-#| msgid "Scan these locations for VST3 effects:"
 msgid "Scan these locations for VST3 plug-ins:"
-msgstr "Escaneja aquestes ubicacions per trobar efectes VST3:"
+msgstr "Escaneja aquestes ubicacions per trobar connectors VST3:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:715 
 #: dialogs\dlgOptions\pnl_Download.html:22
@@ -7548,28 +7522,24 @@ msgid "Manually"
 msgstr "De forma manual"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:715 
-#, fuzzy
-#| msgid "Playback"
 msgid "On playback"
-msgstr "Reproducció"
+msgstr "En reproduir"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:715 
-#, fuzzy
-#| msgid "At startup"
 msgid "On startup"
-msgstr "Al inici"
+msgstr "En iniciar"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:756 
-#, fuzzy
-#| msgid "Close window"
 msgid "Open window"
-msgstr "Tanca la finestra"
+msgstr "Obre la finestra"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:764 
 msgid ""
 "Choose when to open the plug-in window automatically. Applies to enabled "
 "plug-ins only."
 msgstr ""
+"Trieu quan s'ha d'obrir automàticament la finestra del connector. Només "
+"s'aplica als connectors activats."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:831 
 msgid "Vendor"
@@ -8233,55 +8203,47 @@ msgstr "Analitzant%s:"
 
 #. Only the main window presents monitoring decisions. Native scanning owns the pause.
 #: helpers/monitoringMedia.js:29 
-#, fuzzy
-#| msgid ""
-#| "Monitor the drive currently connected at %s as a new location? Its files "
-#| "will be added separately from the original library entries. To preserve "
-#| "those entries, use Media Properties or Locate moved/missing files instead."
 msgid ""
 "Are you sure that you want to scan the drive connected at %s? Its files will "
 "be added as separate entries in addition to the original library entries for "
 "the previous drive. To update the original entries to point to this drive, "
 "use Location > Media Properties or Locate moved/missing files instead."
 msgstr ""
-"Voleu supervisar la unitat connectada actualment a %s com a ubicació nova? "
-"Els seus fitxers s'afegiran per separat de les entrades originals de la "
-"biblioteca. Per conservar aquestes entrades, utilitzeu Propietats dels "
+"Esteu segur que voleu escanejar la unitat connectada a %s? Els seus fitxers "
+"s'afegiran com a entrades separades, a més de les entrades originals de la "
+"biblioteca de la unitat anterior. Per actualitzar les entrades originals "
+"perquè apuntin a aquesta unitat, utilitzeu Localització > Propietats dels "
 "suports o Localitzeu fitxers moguts/que falten."
 
 #: helpers/monitoringMedia.js:40 
 msgid "Scanning of %s is still paused: the drive changed or is unavailable."
 msgstr ""
+"L'escaneig de %s continua en pausa: la unitat ha canviat o no està "
+"disponible."
 
 #: helpers/monitoringMedia.js:47 
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Scanning of %s is paused: the media is inaccessible."
-msgstr "No s'ha pogut actualitzar l'etiqueta: %s no és accessible."
+msgstr "L'escaneig de %s està en pausa: el suport no és accessible."
 
 #: helpers/monitoringMedia.js:49 
-#, fuzzy
-#| msgid ""
-#| "A different drive is connected at %s. Monitoring is paused to protect "
-#| "your existing library."
 msgid ""
 "Scanning of %s is paused: a different drive was detected. This protects your "
 "existing library."
 msgstr ""
-"Hi ha una unitat diferent connectada a %s. La supervisió està en pausa per "
-"protegir la biblioteca existent."
+"L'escaneig de %s està en pausa: s'ha detectat una unitat diferent. Així es "
+"protegeix la biblioteca existent."
 
 #: helpers/monitoringMedia.js:51 
 msgid ""
 "Scanning of %s is paused: the original drive could not be identified in the "
 "library."
 msgstr ""
+"L'escaneig de %s està en pausa: no s'ha pogut identificar la unitat original "
+"a la biblioteca."
 
 #: helpers/monitoringMedia.js:54 
-#, fuzzy
-#| msgid "Monitor this drive as a new location"
 msgid "Scan this drive as a new location"
-msgstr "Supervisa aquesta unitat com a ubicació nova"
+msgstr "Escaneja aquesta unitat com a ubicació nova"
 
 #: helpers/monitoringMedia.js:59 
 msgid "Check locations"
@@ -8479,52 +8441,56 @@ msgstr "Actualitzeu-vos a MediaMonkey %s o superior."
 #: Scripts/lastFM/listenBrainzTools.js:51 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:87
 msgid "Personal token"
-msgstr ""
+msgstr "Testimoni personal"
 
 #. Only combine failures that are still active in the visible toast.
 #: Scripts/lastFM/scrobbling.js:32 
 msgid "Your authorization is no longer valid. Please sign in again."
-msgstr ""
+msgstr "La vostra autorització ja no és vàlida. Torneu a iniciar la sessió."
 
 #: Scripts/lastFM/scrobbling.js:33 
 msgid ""
 "Could not save pending scrobbles. Please check available disk space and "
 "folder permissions."
 msgstr ""
+"No s'han pogut desar els scrobbles pendents. Comproveu l'espai disponible al "
+"disc i els permisos de la carpeta."
 
 #. still cancel Exit. Playback accounting then continues without duplicates.
 #: Scripts/lastFM/scrobbling.js:309 
 msgid ""
 "Cannot save pending scrobbles. Retry saving or close without saving them?"
 msgstr ""
+"No es poden desar els scrobbles pendents. Voleu tornar-ho a provar o tancar "
+"sense desar-los?"
 
 #: Scripts/lastFM/scrobblingLastFM.js:58 
 msgid "Last.fm requires tracks longer than 30 seconds and accepts one artist."
-msgstr ""
+msgstr "Last.fm requereix pistes de més de 30 segons i accepta un sol artista."
 
 #: Scripts/lastFM/scrobblingLastFM.js:60 
 msgid "Last.fm always receives only the first artist."
-msgstr ""
+msgstr "Last.fm sempre rep només el primer artista."
 
 #: Scripts/lastFM/scrobblingLastFM.js:61 
 msgid "Last.fm always receives only the first album artist."
-msgstr ""
+msgstr "Last.fm sempre rep només el primer artista de l'àlbum."
 
 #: Scripts/lastFM/scrobblingLastFM.js:62 
 msgid ""
 "Last.fm requires tracks longer than 30 seconds, even if this filter allows "
 "shorter tracks."
 msgstr ""
+"Last.fm requereix pistes de més de 30 segons, encara que aquest filtre "
+"permeti pistes més curtes."
 
 #: Scripts/lastFM/scrobblingLastFM.js:64 
-#, fuzzy
-#| msgid "Sign in"
 msgid "Sign in via web"
-msgstr "Inicieu la sessió"
+msgstr "Inicia la sessió al web"
 
 #: Scripts/lastFM/dialogs/dlgOptions_add.js:2 
 msgid "Scrobbling"
-msgstr ""
+msgstr "Scrobbling"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:6 
 msgid "Cache"
@@ -8536,10 +8502,14 @@ msgid ""
 "When disabled, all artists are sent to services that support multiple "
 "artists."
 msgstr ""
+"Si està desactivat, s'envien tots els artistes als serveis que admeten "
+"diversos artistes."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:28 
 msgid "The \"Only send first artist\" option also applies to album artists."
 msgstr ""
+"L'opció \"Envia només el primer artista\" també s'aplica als artistes de "
+"l'àlbum."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:32 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:176 ResStrings.pas:446
@@ -8547,95 +8517,76 @@ msgid "Length (seconds)"
 msgstr "Durada (segons)"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:42 
-#, fuzzy
-#| msgid "Connected"
 msgid "Not connected"
-msgstr "Connectat"
+msgstr "No connectat"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:52 
-#, fuzzy
-#| msgid "Disconnected"
 msgid "Disconnecting..."
-msgstr "Desconnectat"
+msgstr "S'està desconnectant..."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:52 
-#, fuzzy
-#| msgid "Connecting to"
 msgid "Connecting..."
-msgstr "Connectant-se a"
+msgstr "S'està connectant..."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:53 
-#, fuzzy
-#| msgid "There was an error while connecting to "
 msgid "There was an error while connecting. Please try again."
-msgstr "S'ha produït un error en connectar-se a "
+msgstr "S'ha produït un error en connectar-se. Torneu-ho a provar."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:54 
-#, fuzzy
-#| msgid "Could not save the sync profile."
 msgid "Could not read the scrobbling queue."
-msgstr "No s'ha pogut desar el perfil de sincronització."
+msgstr "No s'ha pogut llegir la cua de scrobbling."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:55 
 msgid "Could not save pending scrobbles. Automatic retries have stopped."
 msgstr ""
+"No s'han pogut desar els scrobbles pendents. S'han aturat els reintents "
+"automàtics."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:56 
 msgid "Could not save pending scrobbles. MediaMonkey will try again."
 msgstr ""
+"No s'han pogut desar els scrobbles pendents. MediaMonkey ho tornarà a provar."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:57 
 msgid "Cannot load scrobbling account. Please try again."
-msgstr ""
+msgstr "No es pot carregar el compte de scrobbling. Torneu-ho a provar."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:58 
-#, fuzzy
-#| msgid "Please try again"
 msgid "Please sign in again."
-msgstr "Siusplau torna-ho a provar"
+msgstr "Torneu a iniciar la sessió."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:59 
 msgid "Some scrobbles were rejected by the service and kept locally."
-msgstr ""
+msgstr "El servei ha rebutjat alguns scrobbles, que s'han conservat localment."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:60 
 msgid "Pending scrobbles could not be sent. They will be retried."
-msgstr ""
+msgstr "No s'han pogut enviar els scrobbles pendents. Es tornarà a provar."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:86 
-#, fuzzy
-#| msgid "Count"
 msgid "Account"
-msgstr "Nombre"
+msgstr "Compte"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:90 
 msgid "Get token"
-msgstr ""
+msgstr "Obtén el testimoni"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:92 
-#, fuzzy
-#| msgid "Disconnected"
 msgid "Disconnect"
-msgstr "Desconnectat"
+msgstr "Desconnecta"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:185 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:187
-#, fuzzy
-#| msgid "Cannot load settings from %s."
 msgid "Cannot load scrobbling filter."
-msgstr "No es pot carregar la configuració de %s."
+msgstr "No es pot carregar el filtre de scrobbling."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:190 
-#, fuzzy
-#| msgid "Cannot load settings from %s."
 msgid "Cannot load scrobbling settings."
-msgstr "No es pot carregar la configuració de %s."
+msgstr "No es pot carregar la configuració de scrobbling."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:204 
-#, fuzzy
-#| msgid "Cannot reset settings."
 msgid "Cannot save scrobbling settings."
-msgstr "No es pot restablir la configuració."
+msgstr "No es pot desar la configuració de scrobbling."
 
 #. not cleared yet
 #: Scripts/musicBrainz/helpers/musicBrainz.js:2277 
@@ -8927,10 +8878,8 @@ msgstr ""
 "hi."
 
 #: BackgroundStuff.pas:1301 
-#, fuzzy
-#| msgid "Invalid date"
 msgid "Invalid file format."
-msgstr "Data no vàlida"
+msgstr "Format de fitxer no vàlid."
 
 #: BackgroundStuff.pas:1445 
 msgid "%d files to be tagged"
@@ -9692,31 +9641,27 @@ msgstr ""
 
 #: Extensions.pas:1373 
 msgid "This addon does not support macOS"
-msgstr ""
+msgstr "Aquest complement no és compatible amb macOS"
 
 #: Extensions.pas:1375 
 msgid "This addon does not support Windows"
-msgstr ""
+msgstr "Aquest complement no és compatible amb Windows"
 
 #: Extensions.pas:1378 
-#, fuzzy
-#| msgid "Please update to MediaMonkey %s or higher."
 msgid "Needs MediaMonkey %s or newer"
-msgstr "Actualitzeu-vos a MediaMonkey %s o superior."
+msgstr "Requereix MediaMonkey %s o posterior"
 
 #: Extensions.pas:1380 
-#, fuzzy
-#| msgid "Queue &next in MediaMonkey %s"
 msgid "Does not work in MediaMonkey %s"
-msgstr "Afegeix &següent a MediaMonkey %s"
+msgstr "No funciona a MediaMonkey %s"
 
 #: Extensions.pas:1388 
 msgid "Not verified on macOS"
-msgstr ""
+msgstr "No verificat a macOS"
 
 #: Extensions.pas:1391 
 msgid "Not verified on Windows"
-msgstr ""
+msgstr "No verificat a Windows"
 
 #: Extensions.pas:1648 Extensions.pas:1690 Extensions.pas:1697 
 #: Extensions.pas:1780
@@ -9728,10 +9673,8 @@ msgid "Fetching update info"
 msgstr "S'està obtenint la informació d'actualització"
 
 #: Extensions.pas:1774 
-#, fuzzy
-#| msgid "Version"
 msgid "Version %s: %s"
-msgstr "Versió"
+msgstr "Versió %s: %s"
 
 #: Extensions.pas:1926 dialogs\dlgSupportedFormat.html:73 
 msgid "Profiles"
@@ -9835,10 +9778,8 @@ msgstr "Allibereu espai perquè MediaMonkey funcioni correctament."
 
 #. no subtitles filter
 #: FormatsHandler.pas:2675 
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey requires the codec pack to view subtitles."
-msgstr "MediaMonkey no pot mostrar els subtítols."
+msgstr "MediaMonkey necessita el paquet de còdecs per mostrar els subtítols."
 
 #: FormatsHandler.pas:3274 
 msgid "Video codec"
@@ -10042,37 +9983,37 @@ msgstr "Per sobre"
 #. before we take the lifetime lock and look up the current chain again.
 #: FullPlayer.pas:2638 FullPlayer.pas:3108 FullPlayer.pas:3124 
 msgid "The plug-in window is busy. Please try again."
-msgstr ""
+msgstr "La finestra del connector està ocupada. Torneu-ho a provar."
 
 #. Recovery takes the engine lock, so it must run after UnlockVSTPlayback.
 #: FullPlayer.pas:2773 
 msgid "Could not enable plug-in \"%s\"."
-msgstr ""
+msgstr "No s'ha pogut activar el connector \"%s\"."
 
 #: FullPlayer.pas:2775 
 msgid "The plug-in could not use the current audio format."
-msgstr ""
+msgstr "El connector no admet el format d'àudio actual."
 
 #: FullPlayer.pas:2777 
 msgid "The plug-in rejected its saved settings."
-msgstr ""
+msgstr "El connector ha rebutjat la configuració desada."
 
 #. A skipped preset needs validation by the running chain before publication.
 #: FullPlayer.pas:2832 
 msgid "Could not apply the plug-in settings."
-msgstr ""
+msgstr "No s'ha pogut aplicar la configuració del connector."
 
 #. retry on the next poll
 #: FullPlayer.pas:2875 
-#, fuzzy
-#| msgid "Could not save the sync profile."
 msgid "Could not open the plug-in window."
-msgstr "No s'ha pogut desar el perfil de sincronització."
+msgstr "No s'ha pogut obrir la finestra del connector."
 
 #. until a manual Configure succeeds, but do not publish its edits.
 #: FullPlayer.pas:2965 
 msgid "The old window does not control playback. Click Configure to try again."
 msgstr ""
+"La finestra antiga ja no controla la reproducció. Feu clic a Configura per "
+"tornar-ho a provar."
 
 #. using checkMedia removed, #18091
 #: FullPlayer.pas:3938 
@@ -10183,7 +10124,7 @@ msgstr "Sense configuració"
 #. Skip rejected presets, but don't report an empty rack as recovered.
 #: FullPlayer.pas:15978 FullPlayer.pas:20155 
 msgid "Could not load VST3 plug-ins"
-msgstr ""
+msgstr "No s'han pogut carregar els connectors VST3"
 
 #. Retry the idle rack on the next Play even with the same format.
 #: FullPlayer.pas:19936 
@@ -10191,10 +10132,13 @@ msgid ""
 "A VST3 plug-in is busy. Playback will continue without VST3 plug-ins. Close "
 "the plug-in dialog and restart playback to try again."
 msgstr ""
+"Un connector VST3 està ocupat. La reproducció continuarà sense connectors "
+"VST3. Tanqueu el diàleg del connector i reinicieu la reproducció per tornar-"
+"ho a provar."
 
 #: FullPlayer.pas:20152 
 msgid "Could not open VST3 plug-in windows"
-msgstr ""
+msgstr "No s'han pogut obrir les finestres dels connectors VST3"
 
 #. read data to a temporary buffer
 #: GeneralDecoder.pas:874 GeneralDecoder.pas:878 MediaMonkeyApp.pas:5623 
@@ -10574,29 +10518,21 @@ msgid "copied"
 msgstr "copiat"
 
 #: MediaManage.pas:3895 
-#, fuzzy
-#| msgid "Remove folder"
 msgid "Removing empty folders..."
-msgstr "Eliminar carpeta"
+msgstr "S'estan eliminant les carpetes buides..."
 
 #: MediaManage.pas:3967 
-#, fuzzy
-#| msgid "Searching for updates..."
 msgid "Searching for accompanying files..."
-msgstr "S'estan cercant actualitzacions..."
+msgstr "S'estan cercant els fitxers adjunts..."
 
 #. this file belongs to different folder
 #: MediaManage.pas:4123 
-#, fuzzy
-#| msgid "Moving file %d of %d (%s)"
 msgid "Moving accompanying file %d of %d (%s)"
-msgstr "Movent el fitxer %d of %d (%s)"
+msgstr "S'està movent el fitxer adjunt %d de %d (%s)"
 
 #: MediaManage.pas:4125 
-#, fuzzy
-#| msgid "Copying file %d of %d (%s)"
 msgid "Copying accompanying file %d of %d (%s)"
-msgstr "Copiant el fitxer %d of %d (%s)"
+msgstr "S'està copiant el fitxer adjunt %d de %d (%s)"
 
 #: MediaManage.pas:4580 
 msgid "Moving file $src$ to $dest$"
@@ -11638,16 +11574,16 @@ msgid "MediaMonkey Player"
 msgstr "Reproductor de MediaMonkey"
 
 #: Settings.pas:1736 
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure that you want to reset settings?"
-msgstr "Esteu segur que voleu suprimir-lo"
+msgstr "Esteu segur que voleu restablir la configuració?"
 
 #: Settings.pas:1737 dialogs\dlgMaintainLibrary.html:60 
 msgid ""
 "This will reset all user's settings to the default (including user interface "
 "settings, but leaving database unchanged)"
 msgstr ""
+"Es restablirà tota la configuració de l'usuari als valors predeterminats "
+"(inclosa la de la interfície d'usuari, però sense canviar la base de dades)"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1753 
@@ -11921,10 +11857,8 @@ msgid "To the following format:"
 msgstr "Al format següent:"
 
 #: dialogs\dlgImageSize.html:30 
-#, fuzzy
-#| msgid "Collection browser"
 msgid "Collection browser icons"
-msgstr "Navegador de col·leccions"
+msgstr "Icones del navegador de col·leccions"
 
 #: dialogs\dlgPodcastSubscription.html:93 
 msgid "most recent episodes"
@@ -12237,10 +12171,8 @@ msgid "Fetching data"
 msgstr "Obtenint dades"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:20 
-#, fuzzy
-#| msgid "Artwork colors"
 msgid "Artwork format"
-msgstr "Colors de la il·lustració"
+msgstr "Format de la il·lustració"
 
 #: dialogs\dlgAutoOrganizeRule.html:9 
 msgid "File Criteria"
@@ -12297,7 +12229,7 @@ msgstr "Activa l'ajust de velocitat"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:6 
 msgid "VST3 architecture:"
-msgstr ""
+msgstr "Arquitectura VST3:"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15 
 msgid "Show lyrics later"
@@ -12398,6 +12330,7 @@ msgstr ""
 #: dialogs\dlgOptions\pnl_Layouts.html:2 
 msgid "Layout customization is only available in Desktop mode."
 msgstr ""
+"La personalització del disseny només està disponible en mode Escriptori."
 
 #: dialogs\dlgOptions\pnl_Layouts.html:9 
 msgid "Active layout"
@@ -12447,10 +12380,8 @@ msgid "Capitalize common abbreviations"
 msgstr "Posa en majúscula les abreviatures habituals"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18 
-#, fuzzy
-#| msgid "Content to display"
 msgid "Content to scrobble"
-msgstr "Contingut per mostrar"
+msgstr "Contingut per fer scrobbling"
 
 #: controls\autoConvertConfig.html:7 
 msgid ""
@@ -12584,10 +12515,10 @@ msgid "Only if rating is less than"
 msgstr "Només si la puntuació és inferior a"
 
 #: dialogs\dlgRemoveDuplicates.html:65 
-#, fuzzy
-#| msgid "Copy missing metadata from deleted tracks"
 msgid "Copy missing metadata and playlist references from deleted tracks"
-msgstr "Copia les metadades que falten de les pistes suprimides"
+msgstr ""
+"Copia les metadades i les referències de llistes de reproducció que falten "
+"de les pistes suprimides"
 
 #: dialogs\dlgSelectLocations.html:14 
 msgid "Reset to defaults"
@@ -12686,6 +12617,8 @@ msgid ""
 "MediaMonkey can upload play history to these services to get a history of "
 "your listening habits and generate recommendations."
 msgstr ""
+"MediaMonkey pot enviar l'historial de reproducció a aquests serveis per "
+"registrar els vostres hàbits d'escolta i generar recomanacions."
 
 #: controls\searchView.html:8 
 msgid "My Library"
@@ -12821,6 +12754,9 @@ msgid ""
 "or their resolution exceeds the specified limit. Select 'Original format' to "
 "preserve the source format."
 msgstr ""
+"Les imatges només es converteixen si el seu format és diferent del "
+"seleccionat o si la resolució supera el límit especificat. Seleccioneu "
+"'Format original' per conservar el format d'origen."
 
 #: controls\deviceConfig\options\pnl_Tagging.html:46 
 msgid "Use only the first Genre when multiple Genres exist"
@@ -13041,6 +12977,10 @@ msgid ""
 "or their resolution exceeds the specified limit. Select 'Original format' to "
 "preserve the source format. These settings apply only to this image."
 msgstr ""
+"Les imatges només es converteixen si el seu format és diferent del "
+"seleccionat o si la resolució supera el límit especificat. Seleccioneu "
+"'Format original' per conservar el format d'origen. Aquesta configuració "
+"només s'aplica a aquesta imatge."
 
 #: dialogs\dlgAddonInstall.html:48 
 msgid "I accept the terms in the license agreement"
@@ -13113,19 +13053,15 @@ msgstr "Aviseu quan s’afegeixen fitxers duplicats"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25 
 msgid "Sync this line onward"
-msgstr ""
+msgstr "Sincronitza des d'aquesta línia"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:27 
-#, fuzzy
-#| msgid ""
-#| "Set the current line start and shift all following timestamps by the same "
-#| "amount (Alt+Shift+F8)"
 msgid ""
 "Set the selected line's time to the playing audio and shift subsequent lines "
 "by the same amount (Alt+Shift+F8)"
 msgstr ""
-"Estableix l'inici de la línia actual i desplaça totes les marques de temps "
-"següents la mateixa quantitat (Alt+Shift+F8)"
+"Estableix el temps de la línia seleccionada a la posició de reproducció i "
+"desplaça les línies següents la mateixa quantitat (Alt+Shift+F8)"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:9 
 msgid ""
@@ -13727,10 +13663,8 @@ msgstr ""
 "perquè pot reduir la qualitat dels fitxers codificats."
 
 #: dialogs\dlgImageSize.html:9 
-#, fuzzy
-#| msgid "Applies to: %s"
 msgid "Applies to"
-msgstr "S'aplica a: %s"
+msgstr "S'aplica a"
 
 #: dialogs\dlgManageArtwork.html:29 
 msgid "higher"
@@ -13846,10 +13780,8 @@ msgstr ""
 "hagi canviat (més lent)"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41 
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Limit resolution to:"
-msgstr "Màx. resolució"
+msgstr "Limita la resolució a:"
 
 #: dialogs\dlgAbout.html:44 
 msgid "Used for developer testing (disables automatic crashlog generation)"
@@ -14135,11 +14067,10 @@ msgid "Director(s)"
 msgstr "Director(s)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26 
-#, fuzzy
-#| msgid "Set the current line start to the playback position (Alt+F8)"
 msgid "Set the selected line's time to the playing audio (Alt+F8)"
 msgstr ""
-"Estableix l'inici de la línia actual a la posició de reproducció (Alt+F8)"
+"Estableix el temps de la línia seleccionada a la posició de reproducció "
+"(Alt+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48 
 msgid "subdirectory for each playlist type"
@@ -14155,6 +14086,9 @@ msgid ""
 "Smaller images are not enlarged. GIF and WebP images keep their original "
 "size when saved in their original format."
 msgstr ""
+"Limita el costat més llarg de les imatges desades i en conserva la relació "
+"d'aspecte. Les imatges més petites no s'amplien. Les imatges GIF i WebP "
+"conserven la mida original quan es desen en el format original."
 
 #: controls\deviceConfig\options\pnl_Tagging.html:46 
 msgid ""
@@ -14271,7 +14205,7 @@ msgstr "Evita que els usuaris facin canvis"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:10 
 msgid "Preload enabled VST3 plug-ins at startup"
-msgstr ""
+msgstr "Precarrega els connectors VST3 activats a l'inici"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:278 
 msgid "Streams"
@@ -14492,10 +14426,8 @@ msgstr ""
 "l'accés a cada dispositiu remot que intenti connectar-se."
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:13 
-#, fuzzy
-#| msgid "Notify last.fm about playing tracks"
 msgid "Notify about currently playing track"
-msgstr "Notifiqueu a last.fm la reproducció de pistes"
+msgstr "Notifica la pista que s'està reproduint"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23 
 msgid "Audio sensitivity"
@@ -14599,10 +14531,8 @@ msgid "0.5x - 4x"
 msgstr "0,5x - 4x"
 
 #: controls\curveGraph.html:18 
-#, fuzzy
-#| msgid "3 days"
 msgid "days"
-msgstr "3 dies"
+msgstr "dies"
 
 #: controls\deviceConfig\syncToDevice.html:18 
 msgid ""
@@ -14624,10 +14554,8 @@ msgstr ""
 "conté contingut nou / modificat que no es troba a la base de dades local."
 
 #: controls\deviceConfig\options\pnl_Tagging.html:23 
-#, fuzzy
-#| msgid "Save image as"
 msgid "Save images as"
-msgstr "Guarda la imatge com"
+msgstr "Desa les imatges com a"
 
 #: dialogs\dlgAutoOrganizeRule.html:11 
 msgid "Organize these files using the following Directory and Filename format"
@@ -14722,10 +14650,8 @@ msgid "Large window resolution"
 msgstr "Resolució amb la finestra gran"
 
 #: controls\curveGraph.html:11 
-#, fuzzy
-#| msgid "most recent"
 msgid "Most recent"
-msgstr "més recent"
+msgstr "Darrers"
 
 #: controls\windowtitle.html:18 
 msgid "Close window"
@@ -14870,18 +14796,15 @@ msgstr "Hash d'àudio"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25 
 msgid "Sync line to audio"
-msgstr ""
+msgstr "Sincronitza la línia amb l'àudio"
 
 #: samples\genreTextLayour.html:3 
 msgid "Alternative Rock"
 msgstr "Rock Alternatiu"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:12 
-#, fuzzy
-#| msgid "Send also Album Artist field, if different from Artist"
 msgid "Also send Album Artist field, if different from Artist"
-msgstr ""
-"Envia també el camp de l'Artista de l'Àlbum, si és diferent de l'Artista"
+msgstr "Envia també el camp Artista de l'àlbum, si és diferent d'Artista"
 
 #: controls\mainTabContent.html:25 
 msgid "Main panel (bottom)"
@@ -15011,10 +14934,8 @@ msgid "Icons"
 msgstr "Icones"
 
 #: dialogs\dlgMaintainLibrary.html:60 
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset all settings to the default"
-msgstr "Restableix la configuració predeterminada"
+msgstr "Restableix tota la configuració predeterminada"
 
 #: dialogs\dlgMovedFiles.html:15 
 msgid "Files Located in New Locations"
@@ -15171,10 +15092,8 @@ msgid "Convert file(s), replacing the originals"
 msgstr "Converteix fitxers substituint els originals"
 
 #: dialogs\dlgImageSize.html:10 
-#, fuzzy
-#| msgid "Browser & Grid views"
 msgid "(Browser & Grid views)"
-msgstr "Vistes del navegador i de la quadrícula"
+msgstr "(Vistes Navegador i Graella)"
 
 #: dialogs\dlgLogin.html:17 
 msgid "Password"
@@ -15242,16 +15161,12 @@ msgid "Skip counter"
 msgstr "Saltar comptador"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:3 
-#, fuzzy
-#| msgid "Wrong series?"
 msgid "Scrobbling services"
-msgstr "Sèrie incorrecte?"
+msgstr "Serveis de scrobbling"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:11 
-#, fuzzy
-#| msgid "Only when inactive"
 msgid "Only send first artist"
-msgstr "Només quan està inactiu"
+msgstr "Envia només el primer artista"
 
 #: controls\audiobookCollectionView.html:3 
 msgid "Recently added Albums"
@@ -15266,6 +15181,9 @@ msgid ""
 "Sets the quality used when converting an image to JPEG or resizing a JPEG "
 "image. Existing JPEG images are not recompressed unless resized."
 msgstr ""
+"Defineix la qualitat que s'utilitza en convertir una imatge a JPEG o en "
+"redimensionar una imatge JPEG. Les imatges JPEG existents no es tornen a "
+"comprimir si no es redimensionen."
 
 #: dialogs\dlgBurn.html:32 
 msgid "Eject media after the burn process"
@@ -15390,10 +15308,8 @@ msgid "Add converted files to the library"
 msgstr "Afegiu fitxers convertits a la biblioteca"
 
 #: dialogs\dlgImageSize.html:16 
-#, fuzzy
-#| msgid "Artwork colors"
 msgid "Artwork / Collages"
-msgstr "Colors de la il·lustració"
+msgstr "Il·lustracions / collages"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64 
 msgid "each Collection"
@@ -15484,7 +15400,7 @@ msgstr ""
 
 #: controls\nowPlaying\fullList.html:50 
 msgid "Up next: "
-msgstr ""
+msgstr "A continuació: "
 
 #: controls\nowPlaying\fullList.html:36 
 msgid "Save lyrics to tag"
