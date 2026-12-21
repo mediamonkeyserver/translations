@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 19:47\n"
-"PO-Revision-Date: 2026-12-04 17:54+0000\n"
+"PO-Revision-Date: 2026-12-21 19:24+0000\n"
 "Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
 "bot@bots.noreply.weblate.org>\n"
 "Language-Team: Norwegian Bokmål <http://translations.mediamonkey.com/"
@@ -39,10 +39,8 @@ msgid "Search"
 msgstr "Søk"
 
 #: actions.js:39 
-#, fuzzy
-#| msgid "Navigation bar"
 msgid "Navigation"
-msgstr "Navigasjonslinje"
+msgstr "Navigasjon"
 
 #: actions.js:42 
 msgid "Tools"
@@ -996,10 +994,8 @@ msgstr ""
 
 #. default
 #: actions.js:2653 dialogs/dlgMaintainLibrary.js:8 
-#, fuzzy
-#| msgid "Manage database"
 msgid "Manage database/settings"
-msgstr "Administrer database"
+msgstr "Administrer database/innstillinger"
 
 #: actions.js:2681 
 msgid "Are you sure you want to rebuild the database?"
@@ -1345,15 +1341,13 @@ msgid "E&qualizer"
 msgstr "E&qualizer"
 
 #: actions.js:3507 dialogs/dlgOptions.js:150 
-#, fuzzy
-#| msgid "plug-ins"
 msgid "VST3 Plug-ins"
-msgstr "Plug-ins"
+msgstr "VST3-plug-ins"
 
 #. The popup treats the first ampersand as a mnemonic and renders HTML.
 #: actions.js:3524 
 msgid "Manage VST Plug-ins"
-msgstr ""
+msgstr "Administrer VST-plug-ins"
 
 #: actions.js:3534 actions.js:3600 actions.js:3624 controls/player.js:592 
 #: dialogs/dlgSpeedPitch.js:24 dialogs\dlgSpeedPitch.html:13
@@ -2125,7 +2119,7 @@ msgstr "Få MediaMonkey Gold"
 #. The rack changed while the menu was open.
 #: actions.js:7935 dialogs/dlgOptions/pnl_VSTEffects.js:973 
 msgid "Could not configure plug-in \"%s\"."
-msgstr ""
+msgstr "Kunne ikke konfigurere plug-in \"%s\"."
 
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:8001 
@@ -2631,13 +2625,11 @@ msgstr "%s installert vellykket."
 #. Offline startup still checks the installed packages' own limits.
 #: uitools.js:1659 
 msgid "Incompatible addons have been disabled:"
-msgstr ""
+msgstr "Inkompatible tillegg er deaktivert:"
 
 #: uitools.js:1661 
-#, fuzzy
-#| msgid "No update available"
 msgid "Addon updates are available:"
-msgstr "Ingen oppdatering tilgjengelig"
+msgstr "Oppdateringer er tilgjengelige for tillegg:"
 
 #: uitools.js:1678 
 msgid "Please restart MediaMonkey to apply the changes."
@@ -2847,10 +2839,8 @@ msgstr "Forenklet liste"
 #. onHide: inherited from Tracklist
 #. disableStateStoring: true, // store state so focused node is restored
 #: viewHandlers.js:538 viewHandlers.js:2800 
-#, fuzzy
-#| msgid "Simplified list"
 msgid "Simple list"
-msgstr "Forenklet liste"
+msgstr "Enkel liste"
 
 #. onHide: inherited from Tracklist
 #. onHide: inherited from TracklistBase
@@ -3886,10 +3876,8 @@ msgstr "Ukjent Artist"
 
 #. to load the new image thumb
 #: controls/artWindow.js:933 
-#, fuzzy
-#| msgid "Save synced lyrics to file folders"
 msgid "Replace synced lyrics for %s?"
-msgstr "Lagre synkroniserte sangtekster i filmapper"
+msgstr "Erstatte synkroniserte sangtekster for %s?"
 
 #: controls/artWindow.js:1039 
 msgid "Remove image"
@@ -3983,10 +3971,8 @@ msgstr "Flytt taggede bilde(r) til fil"
 
 #: controls/artworkList.js:302 dialogs/dlgManageArtwork.js:28 
 #: controls\deviceConfig\options\pnl_Tagging.html:26
-#, fuzzy
-#| msgid "Original Date"
 msgid "Original format"
-msgstr "Original dato"
+msgstr "Originalformat"
 
 #: controls/artworkList.js:304 
 msgid "Convert to preferred format"
@@ -4267,10 +4253,8 @@ msgid "This year"
 msgstr "I år"
 
 #: controls/columnGraph.js:100 
-#, fuzzy
-#| msgid "Tracks played per day"
 msgid "plays per day"
-msgstr "Spor spilt per dag"
+msgstr "avspillinger per dag"
 
 #: controls/columnGraph.js:100 controls\barGraph.html:11 
 msgid "Last year"
@@ -4334,10 +4318,8 @@ msgid "Most played artists"
 msgstr "Mest spilte artister"
 
 #: controls/coolGraphView.js:540 
-#, fuzzy
-#| msgid "most recent"
 msgid "Most recent days"
-msgstr "nyeste"
+msgstr "Siste dager"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:166 
@@ -6253,14 +6235,8 @@ msgid "Views: %s"
 msgstr "Visninger: %s"
 
 #: dialogs/dlgEditView.js:938 
-#, fuzzy
-#| msgid ""
-#| "Sorting is applied temporarily, and only affects display order (not play "
-#| "order) for this view."
 msgid "Sorting is applied temporarily for this view."
-msgstr ""
-"Sorteringen er midlertidig og endrer bare visningsrekkefølgen (ikke "
-"avspillingsrekkefølgen) for denne visningen."
+msgstr "Sorteringen gjelder midlertidig for denne visningen."
 
 #: dialogs/dlgEditView.js:940 
 msgid ""
@@ -7360,7 +7336,7 @@ msgstr "Pop-up visning"
 
 #: dialogs/dlgOptions/pnl_Player.js:174 
 msgid "'Focus' mode is active, blocking Pop-ups."
-msgstr ""
+msgstr "'Fokus'-modus er aktiv og blokkerer popup-varsler."
 
 #: dialogs/dlgOptions/pnl_Search.js:9 
 msgid "When typing in a view:"
@@ -7480,10 +7456,8 @@ msgid "VST3 scan locations"
 msgstr "VST3-skanneplasseringer"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:662 
-#, fuzzy
-#| msgid "Scan these locations for VST3 effects:"
 msgid "Scan these locations for VST3 plug-ins:"
-msgstr "Skann disse plasseringene etter VST3-effekter:"
+msgstr "Skann disse plasseringene etter VST3-plug-ins:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:715 
 #: dialogs\dlgOptions\pnl_Download.html:22
@@ -7491,28 +7465,24 @@ msgid "Manually"
 msgstr "Manuelt"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:715 
-#, fuzzy
-#| msgid "Playback"
 msgid "On playback"
-msgstr "Avspilling"
+msgstr "Ved avspilling"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:715 
-#, fuzzy
-#| msgid "At startup"
 msgid "On startup"
 msgstr "Ved oppstart"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:756 
-#, fuzzy
-#| msgid "Close window"
 msgid "Open window"
-msgstr "Lukk vindu"
+msgstr "Åpne vindu"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:764 
 msgid ""
 "Choose when to open the plug-in window automatically. Applies to enabled "
 "plug-ins only."
 msgstr ""
+"Velg når plug-in-vinduet skal åpnes automatisk. Gjelder bare aktiverte plug-"
+"ins."
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:831 
 msgid "Vendor"
@@ -8163,55 +8133,47 @@ msgstr "Skanner %s:"
 
 #. Only the main window presents monitoring decisions. Native scanning owns the pause.
 #: helpers/monitoringMedia.js:29 
-#, fuzzy
-#| msgid ""
-#| "Monitor the drive currently connected at %s as a new location? Its files "
-#| "will be added separately from the original library entries. To preserve "
-#| "those entries, use Media Properties or Locate moved/missing files instead."
 msgid ""
 "Are you sure that you want to scan the drive connected at %s? Its files will "
 "be added as separate entries in addition to the original library entries for "
 "the previous drive. To update the original entries to point to this drive, "
 "use Location > Media Properties or Locate moved/missing files instead."
 msgstr ""
-"Vil du overvåke stasjonen som nå er koblet til %s, som en ny plassering? "
-"Filene på den legges til separat fra de opprinnelige oppføringene i "
-"biblioteket. Bruk Medieegenskaper eller Finn flyttede/manglende filer i "
-"stedet hvis du vil beholde disse oppføringene."
+"Er du sikker på at du vil skanne stasjonen som er koblet til %s? Filene på "
+"den legges til som separate oppføringer i tillegg til de opprinnelige "
+"bibliotekoppføringene for den forrige stasjonen. Hvis du vil oppdatere de "
+"opprinnelige oppføringene slik at de peker til denne stasjonen, bruker du "
+"Plassering > Medieegenskaper eller Finn flyttede/manglende filer i stedet."
 
 #: helpers/monitoringMedia.js:40 
 msgid "Scanning of %s is still paused: the drive changed or is unavailable."
 msgstr ""
+"Skanning av %s er fortsatt satt på pause: stasjonen er endret eller "
+"utilgjengelig."
 
 #: helpers/monitoringMedia.js:47 
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Scanning of %s is paused: the media is inaccessible."
-msgstr "Taggoppdatering mislyktes: %s er utilgjengelig."
+msgstr "Skanning av %s er satt på pause: mediet er utilgjengelig."
 
 #: helpers/monitoringMedia.js:49 
-#, fuzzy
-#| msgid ""
-#| "A different drive is connected at %s. Monitoring is paused to protect "
-#| "your existing library."
 msgid ""
 "Scanning of %s is paused: a different drive was detected. This protects your "
 "existing library."
 msgstr ""
-"En annen stasjon er koblet til %s. Overvåkingen er satt på pause for å "
-"beskytte det eksisterende biblioteket ditt."
+"Skanning av %s er satt på pause: en annen stasjon ble oppdaget. Dette "
+"beskytter det eksisterende biblioteket ditt."
 
 #: helpers/monitoringMedia.js:51 
 msgid ""
 "Scanning of %s is paused: the original drive could not be identified in the "
 "library."
 msgstr ""
+"Skanning av %s er satt på pause: den opprinnelige stasjonen kunne ikke "
+"identifiseres i biblioteket."
 
 #: helpers/monitoringMedia.js:54 
-#, fuzzy
-#| msgid "Monitor this drive as a new location"
 msgid "Scan this drive as a new location"
-msgstr "Overvåk denne stasjonen som en ny plassering"
+msgstr "Skann denne stasjonen som en ny plassering"
 
 #: helpers/monitoringMedia.js:59 
 msgid "Check locations"
@@ -8408,52 +8370,56 @@ msgstr "Vennligst oppdater til MediaMonkey %s eller nyere."
 #: Scripts/lastFM/listenBrainzTools.js:51 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:87
 msgid "Personal token"
-msgstr ""
+msgstr "Personlig token"
 
 #. Only combine failures that are still active in the visible toast.
 #: Scripts/lastFM/scrobbling.js:32 
 msgid "Your authorization is no longer valid. Please sign in again."
-msgstr ""
+msgstr "Autorisasjonen din er ikke lenger gyldig. Logg inn på nytt."
 
 #: Scripts/lastFM/scrobbling.js:33 
 msgid ""
 "Could not save pending scrobbles. Please check available disk space and "
 "folder permissions."
 msgstr ""
+"Kunne ikke lagre ventende scrobbles. Kontroller ledig diskplass og "
+"mappetillatelser."
 
 #. still cancel Exit. Playback accounting then continues without duplicates.
 #: Scripts/lastFM/scrobbling.js:309 
 msgid ""
 "Cannot save pending scrobbles. Retry saving or close without saving them?"
 msgstr ""
+"Kan ikke lagre ventende scrobbles. Vil du prøve å lagre igjen, eller lukke "
+"uten å lagre dem?"
 
 #: Scripts/lastFM/scrobblingLastFM.js:58 
 msgid "Last.fm requires tracks longer than 30 seconds and accepts one artist."
-msgstr ""
+msgstr "Last.fm krever spor som er lengre enn 30 sekunder, og godtar én artist."
 
 #: Scripts/lastFM/scrobblingLastFM.js:60 
 msgid "Last.fm always receives only the first artist."
-msgstr ""
+msgstr "Last.fm mottar alltid bare den første artisten."
 
 #: Scripts/lastFM/scrobblingLastFM.js:61 
 msgid "Last.fm always receives only the first album artist."
-msgstr ""
+msgstr "Last.fm mottar alltid bare den første albumartisten."
 
 #: Scripts/lastFM/scrobblingLastFM.js:62 
 msgid ""
 "Last.fm requires tracks longer than 30 seconds, even if this filter allows "
 "shorter tracks."
 msgstr ""
+"Last.fm krever spor som er lengre enn 30 sekunder, selv om dette filteret "
+"tillater kortere spor."
 
 #: Scripts/lastFM/scrobblingLastFM.js:64 
-#, fuzzy
-#| msgid "Sign in"
 msgid "Sign in via web"
-msgstr "Logg inn"
+msgstr "Logg inn via nettet"
 
 #: Scripts/lastFM/dialogs/dlgOptions_add.js:2 
 msgid "Scrobbling"
-msgstr ""
+msgstr "Scrobbling"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:6 
 msgid "Cache"
@@ -8465,10 +8431,12 @@ msgid ""
 "When disabled, all artists are sent to services that support multiple "
 "artists."
 msgstr ""
+"Når deaktivert, sendes alle artister til tjenester som støtter flere "
+"artister."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:28 
 msgid "The \"Only send first artist\" option also applies to album artists."
-msgstr ""
+msgstr "Alternativet \"Send bare første artist\" gjelder også albumartister."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:32 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:176 ResStrings.pas:446
@@ -8476,95 +8444,73 @@ msgid "Length (seconds)"
 msgstr "Lengde (sekunder)"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:42 
-#, fuzzy
-#| msgid "Connected"
 msgid "Not connected"
-msgstr "Koblet"
+msgstr "Ikke tilkoblet"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:52 
-#, fuzzy
-#| msgid "Disconnected"
 msgid "Disconnecting..."
-msgstr "Frakoblet"
+msgstr "Kobler fra..."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:52 
-#, fuzzy
-#| msgid "Connecting to"
 msgid "Connecting..."
-msgstr "Kobler til"
+msgstr "Kobler til..."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:53 
-#, fuzzy
-#| msgid "There was an error while connecting to "
 msgid "There was an error while connecting. Please try again."
-msgstr "Det oppstod en feil under tilkobling til "
+msgstr "Det oppstod en feil under tilkobling. Prøv igjen."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:54 
-#, fuzzy
-#| msgid "Could not save the sync profile."
 msgid "Could not read the scrobbling queue."
-msgstr "Kunne ikke lagre synkroniseringsprofilen."
+msgstr "Kunne ikke lese scrobbling-køen."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:55 
 msgid "Could not save pending scrobbles. Automatic retries have stopped."
-msgstr ""
+msgstr "Kunne ikke lagre ventende scrobbles. Automatiske nye forsøk er stoppet."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:56 
 msgid "Could not save pending scrobbles. MediaMonkey will try again."
-msgstr ""
+msgstr "Kunne ikke lagre ventende scrobbles. MediaMonkey prøver igjen."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:57 
 msgid "Cannot load scrobbling account. Please try again."
-msgstr ""
+msgstr "Kan ikke laste inn scrobbling-kontoen. Prøv igjen."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:58 
-#, fuzzy
-#| msgid "Please try again"
 msgid "Please sign in again."
-msgstr "Vennligst prøv igjen"
+msgstr "Logg inn på nytt."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:59 
 msgid "Some scrobbles were rejected by the service and kept locally."
-msgstr ""
+msgstr "Noen scrobbles ble avvist av tjenesten og beholdt lokalt."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:60 
 msgid "Pending scrobbles could not be sent. They will be retried."
-msgstr ""
+msgstr "Ventende scrobbles kunne ikke sendes. Det blir gjort nye forsøk."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:86 
-#, fuzzy
-#| msgid "Count"
 msgid "Account"
-msgstr "Antall"
+msgstr "Konto"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:90 
 msgid "Get token"
-msgstr ""
+msgstr "Hent token"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:92 
-#, fuzzy
-#| msgid "Disconnected"
 msgid "Disconnect"
-msgstr "Frakoblet"
+msgstr "Koble fra"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:185 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:187
-#, fuzzy
-#| msgid "Cannot load settings from %s."
 msgid "Cannot load scrobbling filter."
-msgstr "Kan ikke laste inn innstillinger fra %s."
+msgstr "Kan ikke laste inn scrobbling-filteret."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:190 
-#, fuzzy
-#| msgid "Cannot load settings from %s."
 msgid "Cannot load scrobbling settings."
-msgstr "Kan ikke laste inn innstillinger fra %s."
+msgstr "Kan ikke laste inn scrobbling-innstillingene."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:204 
-#, fuzzy
-#| msgid "Cannot reset settings."
 msgid "Cannot save scrobbling settings."
-msgstr "Kan ikke tilbakestille innstillingene."
+msgstr "Kan ikke lagre scrobbling-innstillingene."
 
 #. not cleared yet
 #: Scripts/musicBrainz/helpers/musicBrainz.js:2277 
@@ -8854,10 +8800,8 @@ msgstr ""
 "Filen er utilgjengelig eller så har du kanskje ikke tillatelse å bruke den."
 
 #: BackgroundStuff.pas:1301 
-#, fuzzy
-#| msgid "Invalid date"
 msgid "Invalid file format."
-msgstr "Ugyldig dato"
+msgstr "Ugyldig filformat."
 
 #: BackgroundStuff.pas:1445 
 msgid "%d files to be tagged"
@@ -9616,31 +9560,27 @@ msgstr ""
 
 #: Extensions.pas:1373 
 msgid "This addon does not support macOS"
-msgstr ""
+msgstr "Dette tillegget støtter ikke macOS"
 
 #: Extensions.pas:1375 
 msgid "This addon does not support Windows"
-msgstr ""
+msgstr "Dette tillegget støtter ikke Windows"
 
 #: Extensions.pas:1378 
-#, fuzzy
-#| msgid "Please update to MediaMonkey %s or higher."
 msgid "Needs MediaMonkey %s or newer"
-msgstr "Vennligst oppdater til MediaMonkey %s eller nyere."
+msgstr "Krever MediaMonkey %s eller nyere"
 
 #: Extensions.pas:1380 
-#, fuzzy
-#| msgid "Queue &next in MediaMonkey %s"
 msgid "Does not work in MediaMonkey %s"
-msgstr "Kø &neste i MediaMonkey%s"
+msgstr "Fungerer ikke i MediaMonkey %s"
 
 #: Extensions.pas:1388 
 msgid "Not verified on macOS"
-msgstr ""
+msgstr "Ikke verifisert på macOS"
 
 #: Extensions.pas:1391 
 msgid "Not verified on Windows"
-msgstr ""
+msgstr "Ikke verifisert på Windows"
 
 #: Extensions.pas:1648 Extensions.pas:1690 Extensions.pas:1697 
 #: Extensions.pas:1780
@@ -9652,10 +9592,8 @@ msgid "Fetching update info"
 msgstr "Henter oppdateringsinformasjon"
 
 #: Extensions.pas:1774 
-#, fuzzy
-#| msgid "Version"
 msgid "Version %s: %s"
-msgstr "Versjon"
+msgstr "Versjon %s: %s"
 
 #: Extensions.pas:1926 dialogs\dlgSupportedFormat.html:73 
 msgid "Profiles"
@@ -9757,10 +9695,8 @@ msgstr "Vennligst frigjør plass for at MediaMonkey skal fungere som det skal."
 
 #. no subtitles filter
 #: FormatsHandler.pas:2675 
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey requires the codec pack to view subtitles."
-msgstr "MediaMonkey klarer ikke å vise undertekster."
+msgstr "MediaMonkey krever kodekpakken for å vise undertekster."
 
 #: FormatsHandler.pas:3274 
 msgid "Video codec"
@@ -9963,37 +9899,37 @@ msgstr "over"
 #. before we take the lifetime lock and look up the current chain again.
 #: FullPlayer.pas:2638 FullPlayer.pas:3108 FullPlayer.pas:3124 
 msgid "The plug-in window is busy. Please try again."
-msgstr ""
+msgstr "Plug-in-vinduet er opptatt. Prøv igjen."
 
 #. Recovery takes the engine lock, so it must run after UnlockVSTPlayback.
 #: FullPlayer.pas:2773 
 msgid "Could not enable plug-in \"%s\"."
-msgstr ""
+msgstr "Kunne ikke aktivere plug-in \"%s\"."
 
 #: FullPlayer.pas:2775 
 msgid "The plug-in could not use the current audio format."
-msgstr ""
+msgstr "Plug-inen kunne ikke bruke gjeldende lydformat."
 
 #: FullPlayer.pas:2777 
 msgid "The plug-in rejected its saved settings."
-msgstr ""
+msgstr "Plug-inen avviste de lagrede innstillingene sine."
 
 #. A skipped preset needs validation by the running chain before publication.
 #: FullPlayer.pas:2832 
 msgid "Could not apply the plug-in settings."
-msgstr ""
+msgstr "Kunne ikke bruke plug-in-innstillingene."
 
 #. retry on the next poll
 #: FullPlayer.pas:2875 
-#, fuzzy
-#| msgid "Could not save the sync profile."
 msgid "Could not open the plug-in window."
-msgstr "Kunne ikke lagre synkroniseringsprofilen."
+msgstr "Kunne ikke åpne plug-in-vinduet."
 
 #. until a manual Configure succeeds, but do not publish its edits.
 #: FullPlayer.pas:2965 
 msgid "The old window does not control playback. Click Configure to try again."
 msgstr ""
+"Det gamle vinduet styrer ikke avspillingen. Klikk Konfigurer for å prøve "
+"igjen."
 
 #. using checkMedia removed, #18091
 #: FullPlayer.pas:3938 
@@ -10099,7 +10035,7 @@ msgstr "Ingen konfigurasjon"
 #. Skip rejected presets, but don't report an empty rack as recovered.
 #: FullPlayer.pas:15978 FullPlayer.pas:20155 
 msgid "Could not load VST3 plug-ins"
-msgstr ""
+msgstr "Kunne ikke laste inn VST3-plug-ins"
 
 #. Retry the idle rack on the next Play even with the same format.
 #: FullPlayer.pas:19936 
@@ -10107,10 +10043,12 @@ msgid ""
 "A VST3 plug-in is busy. Playback will continue without VST3 plug-ins. Close "
 "the plug-in dialog and restart playback to try again."
 msgstr ""
+"En VST3-plug-in er opptatt. Avspillingen fortsetter uten VST3-plug-ins. Lukk "
+"plug-in-dialogen og start avspillingen på nytt for å prøve igjen."
 
 #: FullPlayer.pas:20152 
 msgid "Could not open VST3 plug-in windows"
-msgstr ""
+msgstr "Kunne ikke åpne VST3-plug-in-vinduer"
 
 #. read data to a temporary buffer
 #: GeneralDecoder.pas:874 GeneralDecoder.pas:878 MediaMonkeyApp.pas:5623 
@@ -10486,29 +10424,21 @@ msgid "copied"
 msgstr "kopiert"
 
 #: MediaManage.pas:3895 
-#, fuzzy
-#| msgid "Remove selected folder(s)"
 msgid "Removing empty folders..."
-msgstr "Fjern valgte mappe(r)"
+msgstr "Fjerner tomme mapper..."
 
 #: MediaManage.pas:3967 
-#, fuzzy
-#| msgid "Searching for updates..."
 msgid "Searching for accompanying files..."
-msgstr "Søker etter oppdateringer..."
+msgstr "Søker etter tilhørende filer..."
 
 #. this file belongs to different folder
 #: MediaManage.pas:4123 
-#, fuzzy
-#| msgid "Moving file %d of %d (%s)"
 msgid "Moving accompanying file %d of %d (%s)"
-msgstr "Flytter fil %d av %d (%s)"
+msgstr "Flytter tilhørende fil %d av %d (%s)"
 
 #: MediaManage.pas:4125 
-#, fuzzy
-#| msgid "Copying file %d of %d (%s)"
 msgid "Copying accompanying file %d of %d (%s)"
-msgstr "Kopierer fil %d av %d (%s)"
+msgstr "Kopierer tilhørende fil %d av %d (%s)"
 
 #: MediaManage.pas:4580 
 msgid "Moving file $src$ to $dest$"
@@ -11571,16 +11501,16 @@ msgid "MediaMonkey Player"
 msgstr "MediaMonkey Avspiller"
 
 #: Settings.pas:1736 
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure that you want to reset settings?"
-msgstr "Er du sikker på at du vil slette"
+msgstr "Er du sikker på at du vil tilbakestille innstillingene?"
 
 #: Settings.pas:1737 dialogs\dlgMaintainLibrary.html:60 
 msgid ""
 "This will reset all user's settings to the default (including user interface "
 "settings, but leaving database unchanged)"
 msgstr ""
+"Dette vil tilbakestille alle brukerinnstillinger til standard (inkludert "
+"innstillinger for brukergrensesnittet, men databasen forblir uendret)"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1753 
@@ -11849,10 +11779,8 @@ msgid "To the following format:"
 msgstr "Til følgende format:"
 
 #: dialogs\dlgImageSize.html:30 
-#, fuzzy
-#| msgid "Collection browser"
 msgid "Collection browser icons"
-msgstr "Samlingsleser"
+msgstr "Ikoner i samlingsutforskeren"
 
 #: dialogs\dlgPodcastSubscription.html:93 
 msgid "most recent episodes"
@@ -12161,10 +12089,8 @@ msgid "Fetching data"
 msgstr "Henter data"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:20 
-#, fuzzy
-#| msgid "Artwork colors"
 msgid "Artwork format"
-msgstr "Grafikkfarger"
+msgstr "Grafikkformat"
 
 #: dialogs\dlgAutoOrganizeRule.html:9 
 msgid "File Criteria"
@@ -12218,7 +12144,7 @@ msgstr "Aktiver justering av hastighet"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:6 
 msgid "VST3 architecture:"
-msgstr ""
+msgstr "VST3-arkitektur:"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15 
 msgid "Show lyrics later"
@@ -12315,7 +12241,7 @@ msgstr "Bekreft synkronisering når det ikke er nok plass tilgjengelig"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:2 
 msgid "Layout customization is only available in Desktop mode."
-msgstr ""
+msgstr "Tilpasning av oppsettet er bare tilgjengelig i skrivebordsmodus."
 
 #: dialogs\dlgOptions\pnl_Layouts.html:9 
 msgid "Active layout"
@@ -12363,10 +12289,8 @@ msgid "Capitalize common abbreviations"
 msgstr "Kapitaliser vanlige forkortelser"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18 
-#, fuzzy
-#| msgid "Content to display"
 msgid "Content to scrobble"
-msgstr "Innhold å vise"
+msgstr "Innhold som skal scrobbles"
 
 #: controls\autoConvertConfig.html:7 
 msgid ""
@@ -12498,10 +12422,8 @@ msgid "Only if rating is less than"
 msgstr "Kun hvis vurdering er mindre enn"
 
 #: dialogs\dlgRemoveDuplicates.html:65 
-#, fuzzy
-#| msgid "Copy missing metadata from deleted tracks"
 msgid "Copy missing metadata and playlist references from deleted tracks"
-msgstr "Kopier manglende metadata fra slettede spor"
+msgstr "Kopier manglende metadata og spillelistereferanser fra slettede spor"
 
 #: dialogs\dlgSelectLocations.html:14 
 msgid "Reset to defaults"
@@ -12599,6 +12521,8 @@ msgid ""
 "MediaMonkey can upload play history to these services to get a history of "
 "your listening habits and generate recommendations."
 msgstr ""
+"MediaMonkey kan laste opp avspillingshistorikk til disse tjenestene for å "
+"føre historikk over lyttevanene dine og gi anbefalinger."
 
 #: controls\searchView.html:8 
 msgid "My Library"
@@ -12730,6 +12654,9 @@ msgid ""
 "or their resolution exceeds the specified limit. Select 'Original format' to "
 "preserve the source format."
 msgstr ""
+"Bilder konverteres bare hvis formatet avviker fra det valgte formatet eller "
+"oppløsningen overskrider den angitte grensen. Velg 'Originalformat' for å "
+"beholde kildeformatet."
 
 #: controls\deviceConfig\options\pnl_Tagging.html:46 
 msgid "Use only the first Genre when multiple Genres exist"
@@ -12941,6 +12868,9 @@ msgid ""
 "or their resolution exceeds the specified limit. Select 'Original format' to "
 "preserve the source format. These settings apply only to this image."
 msgstr ""
+"Bilder konverteres bare hvis formatet avviker fra det valgte formatet eller "
+"oppløsningen overskrider den angitte grensen. Velg 'Originalformat' for å "
+"beholde kildeformatet. Disse innstillingene gjelder bare for dette bildet."
 
 #: dialogs\dlgAddonInstall.html:48 
 msgid "I accept the terms in the license agreement"
@@ -13011,19 +12941,15 @@ msgstr "Gi advarsel når duplikate filer blir lagt til"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25 
 msgid "Sync this line onward"
-msgstr ""
+msgstr "Synkroniser fra denne linjen"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:27 
-#, fuzzy
-#| msgid ""
-#| "Set the current line start and shift all following timestamps by the same "
-#| "amount (Alt+Shift+F8)"
 msgid ""
 "Set the selected line's time to the playing audio and shift subsequent lines "
 "by the same amount (Alt+Shift+F8)"
 msgstr ""
-"Angi start for gjeldende linje og forskyv alle etterfølgende tidsstempler "
-"like mye (Alt+Shift+F8)"
+"Sett tiden for den valgte linjen til lyden som spilles, og forskyv "
+"etterfølgende linjer like mye (Alt+Shift+F8)"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:9 
 msgid ""
@@ -13602,10 +13528,8 @@ msgstr ""
 "kan redusere kvaliteten på kodede filer."
 
 #: dialogs\dlgImageSize.html:9 
-#, fuzzy
-#| msgid "Applies to: %s"
 msgid "Applies to"
-msgstr "Gjelder for: %s"
+msgstr "Gjelder for"
 
 #: dialogs\dlgManageArtwork.html:29 
 msgid "higher"
@@ -13719,10 +13643,8 @@ msgstr ""
 "Tving filer til å synkronisere på nytt når kilden er endret (langsommere)"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41 
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Limit resolution to:"
-msgstr "Maks. oppløsning"
+msgstr "Begrens oppløsning til:"
 
 #: dialogs\dlgAbout.html:44 
 msgid "Used for developer testing (disables automatic crashlog generation)"
@@ -14002,10 +13924,8 @@ msgid "Director(s)"
 msgstr "Regissør(er)"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26 
-#, fuzzy
-#| msgid "Set the current line start to the playback position (Alt+F8)"
 msgid "Set the selected line's time to the playing audio (Alt+F8)"
-msgstr "Sett starten på gjeldende linje til avspillingsposisjonen (Alt+F8)"
+msgstr "Sett tiden for den valgte linjen til lyden som spilles (Alt+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48 
 msgid "subdirectory for each playlist type"
@@ -14021,6 +13941,9 @@ msgid ""
 "Smaller images are not enlarged. GIF and WebP images keep their original "
 "size when saved in their original format."
 msgstr ""
+"Begrenser den lengste siden av lagrede bilder og beholder sideforholdet. "
+"Mindre bilder forstørres ikke. GIF- og WebP-bilder beholder den opprinnelige "
+"størrelsen når de lagres i originalformatet."
 
 #: controls\deviceConfig\options\pnl_Tagging.html:46 
 msgid ""
@@ -14133,7 +14056,7 @@ msgstr "Forhindrer brukere fra å gjøre noen endringer"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:10 
 msgid "Preload enabled VST3 plug-ins at startup"
-msgstr ""
+msgstr "Last inn aktiverte VST3-plug-ins ved oppstart"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:278 
 msgid "Streams"
@@ -14354,10 +14277,8 @@ msgstr ""
 "koble til."
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:13 
-#, fuzzy
-#| msgid "Notify last.fm about playing tracks"
 msgid "Notify about currently playing track"
-msgstr "Varsle last.fm om avspilte spor"
+msgstr "Varsle om sporet som spilles nå"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23 
 msgid "Audio sensitivity"
@@ -14458,10 +14379,8 @@ msgid "0.5x - 4x"
 msgstr "0,5x - 4x"
 
 #: controls\curveGraph.html:18 
-#, fuzzy
-#| msgid "3 days"
 msgid "days"
-msgstr "Tre dager"
+msgstr "dager"
 
 #: controls\deviceConfig\syncToDevice.html:18 
 msgid ""
@@ -14483,10 +14402,8 @@ msgstr ""
 "lokale databasen."
 
 #: controls\deviceConfig\options\pnl_Tagging.html:23 
-#, fuzzy
-#| msgid "Save image as"
 msgid "Save images as"
-msgstr "Lagre bilde som"
+msgstr "Lagre bilder som"
 
 #: dialogs\dlgAutoOrganizeRule.html:11 
 msgid "Organize these files using the following Directory and Filename format"
@@ -14577,10 +14494,8 @@ msgid "Large window resolution"
 msgstr "Oppløsning for stort vindu"
 
 #: controls\curveGraph.html:11 
-#, fuzzy
-#| msgid "most recent"
 msgid "Most recent"
-msgstr "nyeste"
+msgstr "Siste"
 
 #: controls\windowtitle.html:18 
 msgid "Close window"
@@ -14719,17 +14634,15 @@ msgstr "Lydhash"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25 
 msgid "Sync line to audio"
-msgstr ""
+msgstr "Synkroniser linje til lyd"
 
 #: samples\genreTextLayour.html:3 
 msgid "Alternative Rock"
 msgstr "Alternativ Rock"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:12 
-#, fuzzy
-#| msgid "Send also Album Artist field, if different from Artist"
 msgid "Also send Album Artist field, if different from Artist"
-msgstr "Send også Album-Artist-felt, hvis det er forskjellig fra Artist"
+msgstr "Send også albumartist-feltet, hvis det er forskjellig fra artist"
 
 #: controls\mainTabContent.html:25 
 msgid "Main panel (bottom)"
@@ -14852,10 +14765,8 @@ msgid "Icons"
 msgstr "Ikoner"
 
 #: dialogs\dlgMaintainLibrary.html:60 
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset all settings to the default"
-msgstr "Tilbakestill til standard"
+msgstr "Tilbakestill alle innstillinger til standard"
 
 #: dialogs\dlgMovedFiles.html:15 
 msgid "Files Located in New Locations"
@@ -15004,10 +14915,8 @@ msgid "Convert file(s), replacing the originals"
 msgstr "Konverter fil(er), erstatt originalene"
 
 #: dialogs\dlgImageSize.html:10 
-#, fuzzy
-#| msgid "Browser & Grid views"
 msgid "(Browser & Grid views)"
-msgstr "Nettleser og grid-visninger"
+msgstr "(Utforsker- og grid-visninger)"
 
 #: dialogs\dlgLogin.html:17 
 msgid "Password"
@@ -15074,16 +14983,12 @@ msgid "Skip counter"
 msgstr "Hoppeteller"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:3 
-#, fuzzy
-#| msgid "Wrong series?"
 msgid "Scrobbling services"
-msgstr "Feil serie?"
+msgstr "Scrobbling-tjenester"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:11 
-#, fuzzy
-#| msgid "Only when inactive"
 msgid "Only send first artist"
-msgstr "Kun når aktiv"
+msgstr "Send bare første artist"
 
 #: controls\audiobookCollectionView.html:3 
 msgid "Recently added Albums"
@@ -15098,6 +15003,9 @@ msgid ""
 "Sets the quality used when converting an image to JPEG or resizing a JPEG "
 "image. Existing JPEG images are not recompressed unless resized."
 msgstr ""
+"Angir kvaliteten som brukes når et bilde konverteres til JPEG eller et JPEG-"
+"bilde skaleres. Eksisterende JPEG-bilder komprimeres ikke på nytt med mindre "
+"de skaleres."
 
 #: dialogs\dlgBurn.html:32 
 msgid "Eject media after the burn process"
@@ -15210,10 +15118,8 @@ msgid "Add converted files to the library"
 msgstr "Legg til konverterte filer i biblioteket"
 
 #: dialogs\dlgImageSize.html:16 
-#, fuzzy
-#| msgid "Artwork colors"
 msgid "Artwork / Collages"
-msgstr "Grafikkfarger"
+msgstr "Grafikk / collager"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64 
 msgid "each Collection"
@@ -15302,7 +15208,7 @@ msgstr ""
 
 #: controls\nowPlaying\fullList.html:50 
 msgid "Up next: "
-msgstr ""
+msgstr "Neste: "
 
 #: controls\nowPlaying\fullList.html:36 
 msgid "Save lyrics to tag"
