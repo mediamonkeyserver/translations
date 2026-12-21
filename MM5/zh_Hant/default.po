@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: MediaMonkey 5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-21 19:47\n"
-"PO-Revision-Date: 2026-12-04 17:55+0000\n"
+"PO-Revision-Date: 2026-12-21 19:24+0000\n"
 "Last-Translator: MM L10n bot <bot-mediamonkey-5-x-mm-l10n-"
 "bot@bots.noreply.weblate.org>\n"
 "Language-Team: Chinese (Traditional Han script) <http://"
@@ -39,10 +39,8 @@ msgid "Search"
 msgstr "搜尋"
 
 #: actions.js:39 
-#, fuzzy
-#| msgid "Navigation bar"
 msgid "Navigation"
-msgstr "導覽列"
+msgstr "導覽"
 
 #: actions.js:42 
 msgid "Tools"
@@ -983,10 +981,8 @@ msgstr "將對應的網路磁碟機轉換為對等的 UNC (通用命名慣例) �
 
 #. default
 #: actions.js:2653 dialogs/dlgMaintainLibrary.js:8 
-#, fuzzy
-#| msgid "Manage database"
 msgid "Manage database/settings"
-msgstr "管理資料庫"
+msgstr "管理資料庫/設定"
 
 #: actions.js:2681 
 msgid "Are you sure you want to rebuild the database?"
@@ -1325,15 +1321,13 @@ msgid "E&qualizer"
 msgstr "等化器(&Q)"
 
 #: actions.js:3507 dialogs/dlgOptions.js:150 
-#, fuzzy
-#| msgid "plug-ins"
 msgid "VST3 Plug-ins"
-msgstr "外掛程式"
+msgstr "VST3 外掛程式"
 
 #. The popup treats the first ampersand as a mnemonic and renders HTML.
 #: actions.js:3524 
 msgid "Manage VST Plug-ins"
-msgstr ""
+msgstr "管理 VST 外掛程式"
 
 #: actions.js:3534 actions.js:3600 actions.js:3624 controls/player.js:592 
 #: dialogs/dlgSpeedPitch.js:24 dialogs\dlgSpeedPitch.html:13
@@ -2103,7 +2097,7 @@ msgstr "取得 MediaMonkey Gold"
 #. The rack changed while the menu was open.
 #: actions.js:7935 dialogs/dlgOptions/pnl_VSTEffects.js:973 
 msgid "Could not configure plug-in \"%s\"."
-msgstr ""
+msgstr "無法設定外掛程式 \"%s\"。"
 
 #. 'gear' button to configure output plugin, #16554
 #: actions.js:8001 
@@ -2598,13 +2592,11 @@ msgstr "成功安裝 %s。"
 #. Offline startup still checks the installed packages' own limits.
 #: uitools.js:1659 
 msgid "Incompatible addons have been disabled:"
-msgstr ""
+msgstr "已停用不相容的附加元件:"
 
 #: uitools.js:1661 
-#, fuzzy
-#| msgid "No update available"
 msgid "Addon updates are available:"
-msgstr "無可用的更新"
+msgstr "下列附加元件有可用的更新:"
 
 #: uitools.js:1678 
 msgid "Please restart MediaMonkey to apply the changes."
@@ -2814,10 +2806,8 @@ msgstr "精簡清單"
 #. onHide: inherited from Tracklist
 #. disableStateStoring: true, // store state so focused node is restored
 #: viewHandlers.js:538 viewHandlers.js:2800 
-#, fuzzy
-#| msgid "Simplified list"
 msgid "Simple list"
-msgstr "精簡清單"
+msgstr "簡單清單"
 
 #. onHide: inherited from Tracklist
 #. onHide: inherited from TracklistBase
@@ -3841,10 +3831,8 @@ msgstr "未知的演出者"
 
 #. to load the new image thumb
 #: controls/artWindow.js:933 
-#, fuzzy
-#| msgid "Save synced lyrics to file folders"
 msgid "Replace synced lyrics for %s?"
-msgstr "儲存同步歌詞至檔案資料夾"
+msgstr "是否取代 %s 的同步歌詞？"
 
 #: controls/artWindow.js:1039 
 msgid "Remove image"
@@ -3938,10 +3926,8 @@ msgstr "將標記中的圖片移至檔案"
 
 #: controls/artworkList.js:302 dialogs/dlgManageArtwork.js:28 
 #: controls\deviceConfig\options\pnl_Tagging.html:26
-#, fuzzy
-#| msgid "Original Date"
 msgid "Original format"
-msgstr "原始日期"
+msgstr "原始格式"
 
 #: controls/artworkList.js:304 
 msgid "Convert to preferred format"
@@ -4220,10 +4206,8 @@ msgid "This year"
 msgstr "今年"
 
 #: controls/columnGraph.js:100 
-#, fuzzy
-#| msgid "Tracks played per day"
 msgid "plays per day"
-msgstr "曲目播放數/天"
+msgstr "次播放/天"
 
 #: controls/columnGraph.js:100 controls\barGraph.html:11 
 msgid "Last year"
@@ -4287,10 +4271,8 @@ msgid "Most played artists"
 msgstr "最常播放的演出者"
 
 #: controls/coolGraphView.js:540 
-#, fuzzy
-#| msgid "most recent"
 msgid "Most recent days"
-msgstr "最新的"
+msgstr "最近天數"
 
 #. Display day relative to first day of data (counting backwards from today)
 #: controls/curveGraph.js:166 
@@ -6193,12 +6175,8 @@ msgid "Views: %s"
 msgstr "檢視: %s"
 
 #: dialogs/dlgEditView.js:938 
-#, fuzzy
-#| msgid ""
-#| "Sorting is applied temporarily, and only affects display order (not play "
-#| "order) for this view."
 msgid "Sorting is applied temporarily for this view."
-msgstr "排序僅暫時套用，且只影響此檢視的顯示順序 (不影響播放順序)。"
+msgstr "排序僅暫時套用於此檢視。"
 
 #: dialogs/dlgEditView.js:940 
 msgid ""
@@ -7274,7 +7252,7 @@ msgstr "快顯顯示"
 
 #: dialogs/dlgOptions/pnl_Player.js:174 
 msgid "'Focus' mode is active, blocking Pop-ups."
-msgstr ""
+msgstr "'專注' 模式已開啟，正在封鎖快顯視窗。"
 
 #: dialogs/dlgOptions/pnl_Search.js:9 
 msgid "When typing in a view:"
@@ -7391,10 +7369,8 @@ msgid "VST3 scan locations"
 msgstr "VST3 掃描位置"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:662 
-#, fuzzy
-#| msgid "Scan these locations for VST3 effects:"
 msgid "Scan these locations for VST3 plug-ins:"
-msgstr "掃描下列位置的 VST3 效果:"
+msgstr "掃描下列位置的 VST3 外掛程式:"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:715 
 #: dialogs\dlgOptions\pnl_Download.html:22
@@ -7402,28 +7378,22 @@ msgid "Manually"
 msgstr "手動"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:715 
-#, fuzzy
-#| msgid "Playback"
 msgid "On playback"
-msgstr "播放"
+msgstr "播放時"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:715 
-#, fuzzy
-#| msgid "At startup"
 msgid "On startup"
 msgstr "啟動時"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:756 
-#, fuzzy
-#| msgid "Close window"
 msgid "Open window"
-msgstr "關閉視窗"
+msgstr "開啟視窗"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:764 
 msgid ""
 "Choose when to open the plug-in window automatically. Applies to enabled "
 "plug-ins only."
-msgstr ""
+msgstr "選擇何時自動開啟外掛程式視窗。僅適用於已啟用的外掛程式。"
 
 #: dialogs/dlgOptions/pnl_VSTEffects.js:831 
 msgid "Vendor"
@@ -8047,51 +8017,39 @@ msgstr "正在掃描 %s:"
 
 #. Only the main window presents monitoring decisions. Native scanning owns the pause.
 #: helpers/monitoringMedia.js:29 
-#, fuzzy
-#| msgid ""
-#| "Monitor the drive currently connected at %s as a new location? Its files "
-#| "will be added separately from the original library entries. To preserve "
-#| "those entries, use Media Properties or Locate moved/missing files instead."
 msgid ""
 "Are you sure that you want to scan the drive connected at %s? Its files will "
 "be added as separate entries in addition to the original library entries for "
 "the previous drive. To update the original entries to point to this drive, "
 "use Location > Media Properties or Locate moved/missing files instead."
 msgstr ""
-"是否將目前連接於 %s 的磁碟監控為新位置？其檔案將與原始媒體櫃項目分開加入。若"
-"要保留這些項目，請改用 [媒體內容] 或 [尋找已移動/遺失的檔案]。"
+"您確定要掃描連接於 %s 的磁碟嗎？其檔案將以個別項目加入，原先磁碟的原始媒體櫃"
+"項目仍會保留。若要將原始項目更新為指向此磁碟，請改用 [位置] > [媒體內容] 或 "
+"[尋找已移動/遺失的檔案]。"
 
 #: helpers/monitoringMedia.js:40 
 msgid "Scanning of %s is still paused: the drive changed or is unavailable."
-msgstr ""
+msgstr "%s 的掃描仍維持暫停: 磁碟已變更或無法使用。"
 
 #: helpers/monitoringMedia.js:47 
-#, fuzzy
-#| msgid "Tag update failed: %s is inaccessible."
 msgid "Scanning of %s is paused: the media is inaccessible."
-msgstr "標記更新失敗: %s 無法存取。"
+msgstr "%s 的掃描已暫停: 無法存取媒體。"
 
 #: helpers/monitoringMedia.js:49 
-#, fuzzy
-#| msgid ""
-#| "A different drive is connected at %s. Monitoring is paused to protect "
-#| "your existing library."
 msgid ""
 "Scanning of %s is paused: a different drive was detected. This protects your "
 "existing library."
-msgstr "%s 上連接了不同的磁碟。為保護您現有的媒體櫃，監控已暫停。"
+msgstr "%s 的掃描已暫停: 偵測到不同的磁碟。此舉可保護您現有的媒體櫃。"
 
 #: helpers/monitoringMedia.js:51 
 msgid ""
 "Scanning of %s is paused: the original drive could not be identified in the "
 "library."
-msgstr ""
+msgstr "%s 的掃描已暫停: 無法在媒體櫃中識別原始磁碟。"
 
 #: helpers/monitoringMedia.js:54 
-#, fuzzy
-#| msgid "Monitor this drive as a new location"
 msgid "Scan this drive as a new location"
-msgstr "將此磁碟監控為新位置"
+msgstr "將此磁碟掃描為新位置"
 
 #: helpers/monitoringMedia.js:59 
 msgid "Check locations"
@@ -8282,52 +8240,50 @@ msgstr "請更新至 MediaMonkey %s 或更高版本。"
 #: Scripts/lastFM/listenBrainzTools.js:51 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:87
 msgid "Personal token"
-msgstr ""
+msgstr "個人權杖"
 
 #. Only combine failures that are still active in the visible toast.
 #: Scripts/lastFM/scrobbling.js:32 
 msgid "Your authorization is no longer valid. Please sign in again."
-msgstr ""
+msgstr "您的授權已失效。請重新登入。"
 
 #: Scripts/lastFM/scrobbling.js:33 
 msgid ""
 "Could not save pending scrobbles. Please check available disk space and "
 "folder permissions."
-msgstr ""
+msgstr "無法儲存待傳送的播放紀錄。請檢查可用磁碟空間和資料夾權限。"
 
 #. still cancel Exit. Playback accounting then continues without duplicates.
 #: Scripts/lastFM/scrobbling.js:309 
 msgid ""
 "Cannot save pending scrobbles. Retry saving or close without saving them?"
-msgstr ""
+msgstr "無法儲存待傳送的播放紀錄。要重試儲存，還是不儲存直接關閉？"
 
 #: Scripts/lastFM/scrobblingLastFM.js:58 
 msgid "Last.fm requires tracks longer than 30 seconds and accepts one artist."
-msgstr ""
+msgstr "Last.fm 要求曲目長度超過 30 秒，且只接受一位演出者。"
 
 #: Scripts/lastFM/scrobblingLastFM.js:60 
 msgid "Last.fm always receives only the first artist."
-msgstr ""
+msgstr "Last.fm 一律只接收第一位演出者。"
 
 #: Scripts/lastFM/scrobblingLastFM.js:61 
 msgid "Last.fm always receives only the first album artist."
-msgstr ""
+msgstr "Last.fm 一律只接收第一位專輯演出者。"
 
 #: Scripts/lastFM/scrobblingLastFM.js:62 
 msgid ""
 "Last.fm requires tracks longer than 30 seconds, even if this filter allows "
 "shorter tracks."
-msgstr ""
+msgstr "即使此篩選器允許較短的曲目，Last.fm 仍要求曲目長度超過 30 秒。"
 
 #: Scripts/lastFM/scrobblingLastFM.js:64 
-#, fuzzy
-#| msgid "Sign in"
 msgid "Sign in via web"
-msgstr "登入"
+msgstr "透過網頁登入"
 
 #: Scripts/lastFM/dialogs/dlgOptions_add.js:2 
 msgid "Scrobbling"
-msgstr ""
+msgstr "同步播放紀錄"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:6 
 msgid "Cache"
@@ -8338,11 +8294,11 @@ msgstr "快取"
 msgid ""
 "When disabled, all artists are sent to services that support multiple "
 "artists."
-msgstr ""
+msgstr "停用時，會將所有演出者傳送至支援多位演出者的服務。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:28 
 msgid "The \"Only send first artist\" option also applies to album artists."
-msgstr ""
+msgstr "\"僅傳送第一位演出者\" 選項也適用於專輯演出者。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:32 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:176 ResStrings.pas:446
@@ -8350,95 +8306,73 @@ msgid "Length (seconds)"
 msgstr "長度 (秒)"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:42 
-#, fuzzy
-#| msgid "Connected"
 msgid "Not connected"
-msgstr "已連接"
+msgstr "未連接"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:52 
-#, fuzzy
-#| msgid "Disconnected"
 msgid "Disconnecting..."
-msgstr "中斷連線"
+msgstr "正在中斷連線..."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:52 
-#, fuzzy
-#| msgid "Connecting to"
 msgid "Connecting..."
-msgstr "正在連線到"
+msgstr "正在連線..."
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:53 
-#, fuzzy
-#| msgid "There was an error while connecting to "
 msgid "There was an error while connecting. Please try again."
-msgstr "出現錯誤，當連線到 "
+msgstr "連線時發生錯誤。請再試一次。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:54 
-#, fuzzy
-#| msgid "Could not save the sync profile."
 msgid "Could not read the scrobbling queue."
-msgstr "無法儲存同步配置檔。"
+msgstr "無法讀取同步播放紀錄佇列。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:55 
 msgid "Could not save pending scrobbles. Automatic retries have stopped."
-msgstr ""
+msgstr "無法儲存待傳送的播放紀錄。已停止自動重試。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:56 
 msgid "Could not save pending scrobbles. MediaMonkey will try again."
-msgstr ""
+msgstr "無法儲存待傳送的播放紀錄。MediaMonkey 將再試一次。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:57 
 msgid "Cannot load scrobbling account. Please try again."
-msgstr ""
+msgstr "無法載入同步播放紀錄帳戶。請再試一次。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:58 
-#, fuzzy
-#| msgid "Please try again"
 msgid "Please sign in again."
-msgstr "請再試一次"
+msgstr "請重新登入。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:59 
 msgid "Some scrobbles were rejected by the service and kept locally."
-msgstr ""
+msgstr "部分播放紀錄遭服務拒絕，已保留在本機。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:60 
 msgid "Pending scrobbles could not be sent. They will be retried."
-msgstr ""
+msgstr "無法傳送待傳送的播放紀錄。系統將重試。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:86 
-#, fuzzy
-#| msgid "Count"
 msgid "Account"
-msgstr "數量"
+msgstr "帳戶"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:90 
 msgid "Get token"
-msgstr ""
+msgstr "取得權杖"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:92 
-#, fuzzy
-#| msgid "Disconnected"
 msgid "Disconnect"
 msgstr "中斷連線"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:185 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:187
-#, fuzzy
-#| msgid "Cannot load settings from %s."
 msgid "Cannot load scrobbling filter."
-msgstr "無法從 %s 載入設定。"
+msgstr "無法載入同步播放紀錄篩選器。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:190 
-#, fuzzy
-#| msgid "Cannot load settings from %s."
 msgid "Cannot load scrobbling settings."
-msgstr "無法從 %s 載入設定。"
+msgstr "無法載入同步播放紀錄設定。"
 
 #: Scripts/lastFM/dialogs/dlgOptions/pnl_lastFM.js:204 
-#, fuzzy
-#| msgid "Cannot reset settings."
 msgid "Cannot save scrobbling settings."
-msgstr "無法重設設定。"
+msgstr "無法儲存同步播放紀錄設定。"
 
 #. not cleared yet
 #: Scripts/musicBrainz/helpers/musicBrainz.js:2277 
@@ -8723,10 +8657,8 @@ msgid "The file is unavailable or you may not have permission to access it."
 msgstr "該檔案不可用，或者您可能無存取的權限。"
 
 #: BackgroundStuff.pas:1301 
-#, fuzzy
-#| msgid "Invalid date"
 msgid "Invalid file format."
-msgstr "無效的日期"
+msgstr "檔案格式無效。"
 
 #: BackgroundStuff.pas:1445 
 msgid "%d files to be tagged"
@@ -9457,31 +9389,27 @@ msgstr ""
 
 #: Extensions.pas:1373 
 msgid "This addon does not support macOS"
-msgstr ""
+msgstr "此附加元件不支援 macOS"
 
 #: Extensions.pas:1375 
 msgid "This addon does not support Windows"
-msgstr ""
+msgstr "此附加元件不支援 Windows"
 
 #: Extensions.pas:1378 
-#, fuzzy
-#| msgid "Please update to MediaMonkey %s or higher."
 msgid "Needs MediaMonkey %s or newer"
-msgstr "請更新至 MediaMonkey %s 或更高版本。"
+msgstr "需要 MediaMonkey %s 或更新版本"
 
 #: Extensions.pas:1380 
-#, fuzzy
-#| msgid "Queue &next in MediaMonkey %s"
 msgid "Does not work in MediaMonkey %s"
-msgstr "在 MediaMonkey %s 中排入下一首播放(&N)"
+msgstr "無法在 MediaMonkey %s 中運作"
 
 #: Extensions.pas:1388 
 msgid "Not verified on macOS"
-msgstr ""
+msgstr "未在 macOS 上驗證"
 
 #: Extensions.pas:1391 
 msgid "Not verified on Windows"
-msgstr ""
+msgstr "未在 Windows 上驗證"
 
 #: Extensions.pas:1648 Extensions.pas:1690 Extensions.pas:1697 
 #: Extensions.pas:1780
@@ -9493,10 +9421,8 @@ msgid "Fetching update info"
 msgstr "取得更新資訊"
 
 #: Extensions.pas:1774 
-#, fuzzy
-#| msgid "Version"
 msgid "Version %s: %s"
-msgstr "版本"
+msgstr "版本 %s: %s"
 
 #: Extensions.pas:1926 dialogs\dlgSupportedFormat.html:73 
 msgid "Profiles"
@@ -9596,10 +9522,8 @@ msgstr "請釋放空間以便 MediaMonkey 正常運作。"
 
 #. no subtitles filter
 #: FormatsHandler.pas:2675 
-#, fuzzy
-#| msgid "MediaMonkey is unable to show subtitles."
 msgid "MediaMonkey requires the codec pack to view subtitles."
-msgstr "MediaMonkey 無法顯示字幕。"
+msgstr "MediaMonkey 需要編解碼器套件才能顯示字幕。"
 
 #: FormatsHandler.pas:3274 
 msgid "Video codec"
@@ -9799,37 +9723,35 @@ msgstr "以上"
 #. before we take the lifetime lock and look up the current chain again.
 #: FullPlayer.pas:2638 FullPlayer.pas:3108 FullPlayer.pas:3124 
 msgid "The plug-in window is busy. Please try again."
-msgstr ""
+msgstr "外掛程式視窗忙碌中。請再試一次。"
 
 #. Recovery takes the engine lock, so it must run after UnlockVSTPlayback.
 #: FullPlayer.pas:2773 
 msgid "Could not enable plug-in \"%s\"."
-msgstr ""
+msgstr "無法啟用外掛程式 \"%s\"。"
 
 #: FullPlayer.pas:2775 
 msgid "The plug-in could not use the current audio format."
-msgstr ""
+msgstr "外掛程式無法使用目前的音訊格式。"
 
 #: FullPlayer.pas:2777 
 msgid "The plug-in rejected its saved settings."
-msgstr ""
+msgstr "外掛程式拒絕了其已儲存的設定。"
 
 #. A skipped preset needs validation by the running chain before publication.
 #: FullPlayer.pas:2832 
 msgid "Could not apply the plug-in settings."
-msgstr ""
+msgstr "無法套用外掛程式設定。"
 
 #. retry on the next poll
 #: FullPlayer.pas:2875 
-#, fuzzy
-#| msgid "Could not save the sync profile."
 msgid "Could not open the plug-in window."
-msgstr "無法儲存同步配置檔。"
+msgstr "無法開啟外掛程式視窗。"
 
 #. until a manual Configure succeeds, but do not publish its edits.
 #: FullPlayer.pas:2965 
 msgid "The old window does not control playback. Click Configure to try again."
-msgstr ""
+msgstr "舊視窗已無法控制播放。請按一下 [設定] 再試一次。"
 
 #. using checkMedia removed, #18091
 #: FullPlayer.pas:3938 
@@ -9933,7 +9855,7 @@ msgstr "無組態"
 #. Skip rejected presets, but don't report an empty rack as recovered.
 #: FullPlayer.pas:15978 FullPlayer.pas:20155 
 msgid "Could not load VST3 plug-ins"
-msgstr ""
+msgstr "無法載入 VST3 外掛程式"
 
 #. Retry the idle rack on the next Play even with the same format.
 #: FullPlayer.pas:19936 
@@ -9941,10 +9863,12 @@ msgid ""
 "A VST3 plug-in is busy. Playback will continue without VST3 plug-ins. Close "
 "the plug-in dialog and restart playback to try again."
 msgstr ""
+"有 VST3 外掛程式忙碌中。將在不使用 VST3 外掛程式的情況下繼續播放。請關閉外掛"
+"程式對話方塊並重新開始播放以再試一次。"
 
 #: FullPlayer.pas:20152 
 msgid "Could not open VST3 plug-in windows"
-msgstr ""
+msgstr "無法開啟 VST3 外掛程式視窗"
 
 #. read data to a temporary buffer
 #: GeneralDecoder.pas:874 GeneralDecoder.pas:878 MediaMonkeyApp.pas:5623 
@@ -10315,29 +10239,21 @@ msgid "copied"
 msgstr "已複製"
 
 #: MediaManage.pas:3895 
-#, fuzzy
-#| msgid "Remove selected folder(s)"
 msgid "Removing empty folders..."
-msgstr "刪除選取的資料夾"
+msgstr "正在刪除空白資料夾..."
 
 #: MediaManage.pas:3967 
-#, fuzzy
-#| msgid "Searching for updates..."
 msgid "Searching for accompanying files..."
-msgstr "搜尋更新..."
+msgstr "正在搜尋隨附檔案..."
 
 #. this file belongs to different folder
 #: MediaManage.pas:4123 
-#, fuzzy
-#| msgid "Moving file %d of %d (%s)"
 msgid "Moving accompanying file %d of %d (%s)"
-msgstr "正在移動 %d 個檔案，共 %d 個 (%s)"
+msgstr "正在移動第 %d 個隨附檔案，共 %d 個 (%s)"
 
 #: MediaManage.pas:4125 
-#, fuzzy
-#| msgid "Copying file %d of %d (%s)"
 msgid "Copying accompanying file %d of %d (%s)"
-msgstr "正在複製 %d 個檔案，共 %d 個 (%s)"
+msgstr "正在複製第 %d 個隨附檔案，共 %d 個 (%s)"
 
 #: MediaManage.pas:4580 
 msgid "Moving file $src$ to $dest$"
@@ -11387,16 +11303,14 @@ msgid "MediaMonkey Player"
 msgstr "MediaMonkey 播放器"
 
 #: Settings.pas:1736 
-#, fuzzy
-#| msgid "Are you sure you want to delete"
 msgid "Are you sure that you want to reset settings?"
-msgstr "您確定要刪除"
+msgstr "您確定要重設設定嗎？"
 
 #: Settings.pas:1737 dialogs\dlgMaintainLibrary.html:60 
 msgid ""
 "This will reset all user's settings to the default (including user interface "
 "settings, but leaving database unchanged)"
-msgstr ""
+msgstr "這會將所有使用者設定重設為預設值 (包括使用者介面設定，但資料庫保持不變)"
 
 #. browser applies the request only after both owners have exited.
 #: Settings.pas:1753 
@@ -11657,10 +11571,8 @@ msgid "To the following format:"
 msgstr "為以下的格式:"
 
 #: dialogs\dlgImageSize.html:30 
-#, fuzzy
-#| msgid "Collection browser"
 msgid "Collection browser icons"
-msgstr "集合瀏覽器"
+msgstr "集合瀏覽器圖示"
 
 #: dialogs\dlgPodcastSubscription.html:93 
 msgid "most recent episodes"
@@ -11950,10 +11862,8 @@ msgid "Fetching data"
 msgstr "正在獲取資料"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:20 
-#, fuzzy
-#| msgid "Artwork colors"
 msgid "Artwork format"
-msgstr "專輯圖片色彩"
+msgstr "專輯圖片格式"
 
 #: dialogs\dlgAutoOrganizeRule.html:9 
 msgid "File Criteria"
@@ -12005,7 +11915,7 @@ msgstr "啟用速度調整"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:6 
 msgid "VST3 architecture:"
-msgstr ""
+msgstr "VST3 架構:"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:15 
 msgid "Show lyrics later"
@@ -12097,7 +12007,7 @@ msgstr "當可用空間不足時確認同步作業"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:2 
 msgid "Layout customization is only available in Desktop mode."
-msgstr ""
+msgstr "版面配置自訂僅在桌面模式下可用。"
 
 #: dialogs\dlgOptions\pnl_Layouts.html:9 
 msgid "Active layout"
@@ -12143,10 +12053,8 @@ msgid "Capitalize common abbreviations"
 msgstr "將常用縮寫字母大寫"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:18 
-#, fuzzy
-#| msgid "Content to display"
 msgid "Content to scrobble"
-msgstr "要顯示的內容"
+msgstr "要同步播放紀錄的內容"
 
 #: controls\autoConvertConfig.html:7 
 msgid ""
@@ -12274,10 +12182,8 @@ msgid "Only if rating is less than"
 msgstr "僅評分低於"
 
 #: dialogs\dlgRemoveDuplicates.html:65 
-#, fuzzy
-#| msgid "Copy missing metadata from deleted tracks"
 msgid "Copy missing metadata and playlist references from deleted tracks"
-msgstr "從刪除的曲目複製遺失的中繼資料"
+msgstr "從刪除的曲目複製遺失的中繼資料和播放清單參照"
 
 #: dialogs\dlgSelectLocations.html:14 
 msgid "Reset to defaults"
@@ -12363,7 +12269,7 @@ msgstr "專輯演出者"
 msgid ""
 "MediaMonkey can upload play history to these services to get a history of "
 "your listening habits and generate recommendations."
-msgstr ""
+msgstr "MediaMonkey 可將播放歷史記錄上傳至這些服務，以記錄您的聆聽習慣並產生推薦。"
 
 #: controls\searchView.html:8 
 msgid "My Library"
@@ -12487,6 +12393,8 @@ msgid ""
 "or their resolution exceeds the specified limit. Select 'Original format' to "
 "preserve the source format."
 msgstr ""
+"僅在圖片格式與所選格式不同或解析度超過指定限制時才會轉換圖片。選取 '原始格"
+"式' 可保留來源格式。"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:46 
 msgid "Use only the first Genre when multiple Genres exist"
@@ -12689,6 +12597,8 @@ msgid ""
 "or their resolution exceeds the specified limit. Select 'Original format' to "
 "preserve the source format. These settings apply only to this image."
 msgstr ""
+"僅在圖片格式與所選格式不同或解析度超過指定限制時才會轉換圖片。選取 '原始格"
+"式' 可保留來源格式。這些設定僅適用於此圖片。"
 
 #: dialogs\dlgAddonInstall.html:48 
 msgid "I accept the terms in the license agreement"
@@ -12757,18 +12667,13 @@ msgstr "加入重複的檔案時發出警告"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25 
 msgid "Sync this line onward"
-msgstr ""
+msgstr "從此行起同步"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:27 
-#, fuzzy
-#| msgid ""
-#| "Set the current line start and shift all following timestamps by the same "
-#| "amount (Alt+Shift+F8)"
 msgid ""
 "Set the selected line's time to the playing audio and shift subsequent lines "
 "by the same amount (Alt+Shift+F8)"
-msgstr ""
-"設定目前行的開始時間，並將後續所有時間戳記平移相同的時間 (Alt+Shift+F8)"
+msgstr "將選取行的時間設為播放中音訊的位置，並將後續各行平移相同的時間 (Alt+Shift+F8)"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:9 
 msgid ""
@@ -13317,10 +13222,8 @@ msgstr ""
 "度。對於某些較舊的光碟機，應該停用此功能，因為它可能會降低編碼檔案的品質。"
 
 #: dialogs\dlgImageSize.html:9 
-#, fuzzy
-#| msgid "Applies to: %s"
 msgid "Applies to"
-msgstr "套用至: %s"
+msgstr "套用至"
 
 #: dialogs\dlgManageArtwork.html:29 
 msgid "higher"
@@ -13427,10 +13330,8 @@ msgid "Force files to resync whenever the source file has changed (slower)"
 msgstr "當來源檔案發生變更時強制檔案重新同步 (速度較慢)"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:41 
-#, fuzzy
-#| msgid "Max. resolution"
 msgid "Limit resolution to:"
-msgstr "最大解析度"
+msgstr "解析度限制為:"
 
 #: dialogs\dlgAbout.html:44 
 msgid "Used for developer testing (disables automatic crashlog generation)"
@@ -13703,10 +13604,8 @@ msgid "Director(s)"
 msgstr "導演"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:26 
-#, fuzzy
-#| msgid "Set the current line start to the playback position (Alt+F8)"
 msgid "Set the selected line's time to the playing audio (Alt+F8)"
-msgstr "將目前行的開始時間設為播放位置 (Alt+F8)"
+msgstr "將選取行的時間設為播放中音訊的位置 (Alt+F8)"
 
 #: controls\deviceConfig\options\pnl_Playlists.html:48 
 msgid "subdirectory for each playlist type"
@@ -13722,6 +13621,8 @@ msgid ""
 "Smaller images are not enlarged. GIF and WebP images keep their original "
 "size when saved in their original format."
 msgstr ""
+"限制儲存圖片較長邊的大小，並維持長寬比例。較小的圖片不會放大。以原始格式儲存"
+"時，GIF 和 WebP 圖片會保留原始尺寸。"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:46 
 msgid ""
@@ -13827,7 +13728,7 @@ msgstr "避免使用者進行任何變更"
 
 #: dialogs\dlgOptions\pnl_VSTEffects.html:10 
 msgid "Preload enabled VST3 plug-ins at startup"
-msgstr ""
+msgstr "啟動時預先載入已啟用的 VST3 外掛程式"
 
 #: dialogs\dlgTrackProperties\tabDetails.html:278 
 msgid "Streams"
@@ -14038,10 +13939,8 @@ msgstr ""
 "MediaMonkey) 進行無線同步。系統將提示您為嘗試連線的每個遠端裝置授予存取權限。"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:13 
-#, fuzzy
-#| msgid "Notify last.fm about playing tracks"
 msgid "Notify about currently playing track"
-msgstr "同步播放曲目至 Last.fm"
+msgstr "通知目前播放的曲目"
 
 #: Scripts\vis_goom\dialogs\dlgGoomConfig.html:23 
 msgid "Audio sensitivity"
@@ -14139,10 +14038,8 @@ msgid "0.5x - 4x"
 msgstr "0.5x - 4x"
 
 #: controls\curveGraph.html:18 
-#, fuzzy
-#| msgid "3 days"
 msgid "days"
-msgstr "3 天"
+msgstr "天"
 
 #: controls\deviceConfig\syncToDevice.html:18 
 msgid ""
@@ -14160,10 +14057,8 @@ msgstr ""
 "庫中的新內容/修改過的內容，則應謹慎使用刪除 '所有' 未選取內容的選項。"
 
 #: controls\deviceConfig\options\pnl_Tagging.html:23 
-#, fuzzy
-#| msgid "Save image as"
 msgid "Save images as"
-msgstr "另存圖片"
+msgstr "圖片儲存格式"
 
 #: dialogs\dlgAutoOrganizeRule.html:11 
 msgid "Organize these files using the following Directory and Filename format"
@@ -14251,10 +14146,8 @@ msgid "Large window resolution"
 msgstr "大視窗解析度"
 
 #: controls\curveGraph.html:11 
-#, fuzzy
-#| msgid "most recent"
 msgid "Most recent"
-msgstr "最新的"
+msgstr "最近"
 
 #: controls\windowtitle.html:18 
 msgid "Close window"
@@ -14387,15 +14280,13 @@ msgstr "音訊雜湊"
 
 #: dialogs\dlgTrackProperties\tabLyrics.html:25 
 msgid "Sync line to audio"
-msgstr ""
+msgstr "將此行同步至音訊"
 
 #: samples\genreTextLayour.html:3 
 msgid "Alternative Rock"
 msgstr "另類搖滾"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:12 
-#, fuzzy
-#| msgid "Send also Album Artist field, if different from Artist"
 msgid "Also send Album Artist field, if different from Artist"
 msgstr "若與演出者不同，則一併傳送專輯演出者欄位"
 
@@ -14513,10 +14404,8 @@ msgid "Icons"
 msgstr "圖示"
 
 #: dialogs\dlgMaintainLibrary.html:60 
-#, fuzzy
-#| msgid "Reset to default"
 msgid "Reset all settings to the default"
-msgstr "重設為預設值"
+msgstr "將所有設定重設為預設值"
 
 #: dialogs\dlgMovedFiles.html:15 
 msgid "Files Located in New Locations"
@@ -14651,10 +14540,8 @@ msgid "Convert file(s), replacing the originals"
 msgstr "轉換檔案，並取代原始檔案"
 
 #: dialogs\dlgImageSize.html:10 
-#, fuzzy
-#| msgid "Browser & Grid views"
 msgid "(Browser & Grid views)"
-msgstr "瀏覽器與網格檢視"
+msgstr "(瀏覽器與網格檢視)"
 
 #: dialogs\dlgLogin.html:17 
 msgid "Password"
@@ -14721,16 +14608,12 @@ msgid "Skip counter"
 msgstr "略過次數"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:3 
-#, fuzzy
-#| msgid "Wrong series?"
 msgid "Scrobbling services"
-msgstr "影集錯誤？"
+msgstr "同步播放紀錄服務"
 
 #: Scripts\lastFM\dialogs\dlgOptions\pnl_lastFM.html:11 
-#, fuzzy
-#| msgid "Only when inactive"
 msgid "Only send first artist"
-msgstr "僅在非作用中時"
+msgstr "僅傳送第一位演出者"
 
 #: controls\audiobookCollectionView.html:3 
 msgid "Recently added Albums"
@@ -14745,6 +14628,8 @@ msgid ""
 "Sets the quality used when converting an image to JPEG or resizing a JPEG "
 "image. Existing JPEG images are not recompressed unless resized."
 msgstr ""
+"設定將圖片轉換為 JPEG 或調整 JPEG 圖片大小時所用的品質。除非調整大小，否則不"
+"會重新壓縮現有的 JPEG 圖片。"
 
 #: dialogs\dlgBurn.html:32 
 msgid "Eject media after the burn process"
@@ -14854,10 +14739,8 @@ msgid "Add converted files to the library"
 msgstr "加入轉換後的檔案至媒體櫃"
 
 #: dialogs\dlgImageSize.html:16 
-#, fuzzy
-#| msgid "Artwork colors"
 msgid "Artwork / Collages"
-msgstr "專輯圖片色彩"
+msgstr "專輯圖片/拼貼"
 
 #: dialogs\dlgOptions\pnl_Appearance.html:64 
 msgid "each Collection"
@@ -14942,7 +14825,7 @@ msgstr ""
 
 #: controls\nowPlaying\fullList.html:50 
 msgid "Up next: "
-msgstr ""
+msgstr "接下來: "
 
 #: controls\nowPlaying\fullList.html:36 
 msgid "Save lyrics to tag"
